@@ -1,0 +1,1449 @@
+{
+  "schemaVersion": "dielinebench.gate4a.oracles/1",
+  "designId": "SPD082",
+  "inputs": {
+    "annotationSha256": "f8df64f3cbd633ec4a69124cf6c0abec927ff94a5989673470ec44bd8e1a98e2",
+    "kitManifestSha256": "81d8957c9ea0d5aeeccb58bd6cf500c02f5bcb9b37cf48686a0885e0c36f3ed0",
+    "oracleModelSha256": "2e7c697da2f1a71194d2e9ca5d864e7cc50957ff0c3d020a9c471bd52215db4e"
+  },
+  "acceptedLimits": [
+    "C4 P13 tuck P06"
+  ],
+  "objectFrame": {
+    "up": [
+      0,
+      0,
+      1
+    ],
+    "forward": [
+      -1,
+      0,
+      0
+    ],
+    "right": [
+      0,
+      -1,
+      0
+    ]
+  },
+  "panels": {
+    "P01": {
+      "finalOrientation": {
+        "0": {
+          "value": "left",
+          "basis": "transform of the owner's folds; view rule C7; 0.1° off left"
+        },
+        "90": {
+          "value": "up",
+          "basis": "transform of the owner's folds; view rule C7; 0.1° off up"
+        },
+        "180": {
+          "value": "right",
+          "basis": "transform of the owner's folds; view rule C7; 0.1° off right"
+        },
+        "270": {
+          "value": "down",
+          "basis": "transform of the owner's folds; view rule C7; 0.1° off down"
+        }
+      },
+      "finalNormal": {
+        "value": {
+          "reference": [
+            -1,
+            0,
+            -0.0018
+          ],
+          "object": {
+            "up": -0.0018,
+            "forward": 1,
+            "right": 0
+          },
+          "namedFace": null
+        },
+        "basis": "transform of the owner's folds"
+      },
+      "finalFace": {
+        "value": "unknown",
+        "basis": "the owner did not name P01 as an outer face"
+      },
+      "printedFace": {
+        "value": "unknown",
+        "basis": "the owner recorded P01's printed face as mixed-occluded"
+      },
+      "visibleAfterAssembly": {
+        "value": "unknown",
+        "basis": "no overlap order was physically recorded for this panel"
+      }
+    },
+    "P02": {
+      "finalOrientation": {
+        "0": {
+          "value": "down",
+          "basis": "transform of the owner's folds; view rule C7; 0.0° off down"
+        },
+        "90": {
+          "value": "left",
+          "basis": "transform of the owner's folds; view rule C7; 0.0° off left"
+        },
+        "180": {
+          "value": "up",
+          "basis": "transform of the owner's folds; view rule C7; 0.0° off up"
+        },
+        "270": {
+          "value": "right",
+          "basis": "transform of the owner's folds; view rule C7; 0.0° off right"
+        }
+      },
+      "finalNormal": {
+        "value": {
+          "reference": [
+            0.0018,
+            -0.0018,
+            -1
+          ],
+          "object": {
+            "up": -1,
+            "forward": -0.0018,
+            "right": 0.0018
+          },
+          "namedFace": null
+        },
+        "basis": "transform of the owner's folds"
+      },
+      "finalFace": {
+        "value": "unknown",
+        "basis": "the owner did not name P02 as an outer face"
+      },
+      "printedFace": {
+        "value": "unknown",
+        "basis": "the owner recorded P02's printed face as mixed-occluded"
+      },
+      "visibleAfterAssembly": {
+        "value": "unknown",
+        "basis": "no overlap order was physically recorded for this panel"
+      }
+    },
+    "P03": {
+      "finalOrientation": {
+        "0": {
+          "value": "left",
+          "basis": "transform of the owner's folds; view rule C7; 0.1° off left"
+        },
+        "90": {
+          "value": "up",
+          "basis": "transform of the owner's folds; view rule C7; 0.1° off up"
+        },
+        "180": {
+          "value": "right",
+          "basis": "transform of the owner's folds; view rule C7; 0.1° off right"
+        },
+        "270": {
+          "value": "down",
+          "basis": "transform of the owner's folds; view rule C7; 0.1° off down"
+        }
+      },
+      "finalNormal": {
+        "value": {
+          "reference": [
+            0,
+            -1,
+            0.0018
+          ],
+          "object": {
+            "up": 0.0018,
+            "forward": 0,
+            "right": 1
+          },
+          "namedFace": "right"
+        },
+        "basis": "transform of the owner's folds"
+      },
+      "finalFace": {
+        "value": "right",
+        "basis": "owner-recorded face, confirmed by the transform (C5 rule)"
+      },
+      "printedFace": {
+        "value": "unknown",
+        "basis": "C6 did not confirm it: the folded shape is not closed and convex around P06 (back): part of P13 lies 6.2 pt outside it, so inside/outside cannot be judged from the centre"
+      },
+      "visibleAfterAssembly": {
+        "value": "unknown",
+        "basis": "no overlap order was physically recorded for this panel"
+      }
+    },
+    "P04": {
+      "finalOrientation": {
+        "0": {
+          "value": "down",
+          "basis": "transform of the owner's folds; view rule C7; 0.0° off down"
+        },
+        "90": {
+          "value": "left",
+          "basis": "transform of the owner's folds; view rule C7; 0.0° off left"
+        },
+        "180": {
+          "value": "up",
+          "basis": "transform of the owner's folds; view rule C7; 0.0° off up"
+        },
+        "270": {
+          "value": "right",
+          "basis": "transform of the owner's folds; view rule C7; 0.0° off right"
+        }
+      },
+      "finalNormal": {
+        "value": {
+          "reference": [
+            -0.0018,
+            0.0018,
+            1
+          ],
+          "object": {
+            "up": 1,
+            "forward": 0.0018,
+            "right": -0.0018
+          },
+          "namedFace": null
+        },
+        "basis": "transform of the owner's folds"
+      },
+      "finalFace": {
+        "value": "unknown",
+        "basis": "the owner did not name P04 as an outer face"
+      },
+      "printedFace": {
+        "value": "unknown",
+        "basis": "the owner recorded P04's printed face as mixed-occluded"
+      },
+      "visibleAfterAssembly": {
+        "value": "unknown",
+        "basis": "no overlap order was physically recorded for this panel"
+      }
+    },
+    "P05": {
+      "finalOrientation": {
+        "0": {
+          "value": "left",
+          "basis": "transform of the owner's folds; view rule C7; 0.0° off left"
+        },
+        "90": {
+          "value": "up",
+          "basis": "transform of the owner's folds; view rule C7; 0.0° off up"
+        },
+        "180": {
+          "value": "right",
+          "basis": "transform of the owner's folds; view rule C7; 0.0° off right"
+        },
+        "270": {
+          "value": "down",
+          "basis": "transform of the owner's folds; view rule C7; 0.0° off down"
+        }
+      },
+      "finalNormal": {
+        "value": {
+          "reference": [
+            0,
+            0,
+            -1
+          ],
+          "object": {
+            "up": -1,
+            "forward": 0,
+            "right": 0
+          },
+          "namedFace": null
+        },
+        "basis": "transform of the owner's folds"
+      },
+      "finalFace": {
+        "value": "unknown",
+        "basis": "the owner did not name P05 as an outer face"
+      },
+      "printedFace": {
+        "value": "unknown",
+        "basis": "the owner recorded P05's printed face as mixed-occluded"
+      },
+      "visibleAfterAssembly": {
+        "value": "unknown",
+        "basis": "no overlap order was physically recorded for this panel"
+      }
+    },
+    "P06": {
+      "finalOrientation": {
+        "0": {
+          "value": "left",
+          "basis": "transform of the owner's folds; view rule C7; 0.0° off left"
+        },
+        "90": {
+          "value": "up",
+          "basis": "transform of the owner's folds; view rule C7; 0.0° off up"
+        },
+        "180": {
+          "value": "right",
+          "basis": "transform of the owner's folds; view rule C7; 0.0° off right"
+        },
+        "270": {
+          "value": "down",
+          "basis": "transform of the owner's folds; view rule C7; 0.0° off down"
+        }
+      },
+      "finalNormal": {
+        "value": {
+          "reference": [
+            1,
+            0,
+            0
+          ],
+          "object": {
+            "up": 0,
+            "forward": -1,
+            "right": 0
+          },
+          "namedFace": "back"
+        },
+        "basis": "transform of the owner's folds"
+      },
+      "finalFace": {
+        "value": "back",
+        "basis": "owner-recorded face, confirmed by the transform (C5 rule)"
+      },
+      "printedFace": {
+        "value": "unknown",
+        "basis": "C6 did not confirm it: the folded shape is not closed and convex around P06 (back): part of P13 lies 6.2 pt outside it, so inside/outside cannot be judged from the centre"
+      },
+      "visibleAfterAssembly": {
+        "value": "unknown",
+        "basis": "no overlap order was physically recorded for this panel"
+      }
+    },
+    "P07": {
+      "finalOrientation": {
+        "0": {
+          "value": "up",
+          "basis": "transform of the owner's folds; view rule C7; 0.0° off up"
+        },
+        "90": {
+          "value": "right",
+          "basis": "transform of the owner's folds; view rule C7; 0.0° off right"
+        },
+        "180": {
+          "value": "down",
+          "basis": "transform of the owner's folds; view rule C7; 0.0° off down"
+        },
+        "270": {
+          "value": "left",
+          "basis": "transform of the owner's folds; view rule C7; 0.0° off left"
+        }
+      },
+      "finalNormal": {
+        "value": {
+          "reference": [
+            0,
+            0,
+            -1
+          ],
+          "object": {
+            "up": -1,
+            "forward": 0,
+            "right": 0
+          },
+          "namedFace": null
+        },
+        "basis": "transform of the owner's folds"
+      },
+      "finalFace": {
+        "value": "unknown",
+        "basis": "the owner did not name P07 as an outer face"
+      },
+      "printedFace": {
+        "value": "unknown",
+        "basis": "the owner recorded P07's printed face as mixed-occluded"
+      },
+      "visibleAfterAssembly": {
+        "value": "unknown",
+        "basis": "no overlap order was physically recorded for this panel"
+      }
+    },
+    "P08": {
+      "finalOrientation": {
+        "0": {
+          "value": "left",
+          "basis": "transform of the owner's folds; view rule C7; 0.0° off left"
+        },
+        "90": {
+          "value": "up",
+          "basis": "transform of the owner's folds; view rule C7; 0.0° off up"
+        },
+        "180": {
+          "value": "right",
+          "basis": "transform of the owner's folds; view rule C7; 0.0° off right"
+        },
+        "270": {
+          "value": "down",
+          "basis": "transform of the owner's folds; view rule C7; 0.0° off down"
+        }
+      },
+      "finalNormal": {
+        "value": {
+          "reference": [
+            0,
+            1,
+            0
+          ],
+          "object": {
+            "up": 0,
+            "forward": 0,
+            "right": -1
+          },
+          "namedFace": "left"
+        },
+        "basis": "transform of the owner's folds"
+      },
+      "finalFace": {
+        "value": "left",
+        "basis": "owner-recorded face, confirmed by the transform (C5 rule)"
+      },
+      "printedFace": {
+        "value": "unknown",
+        "basis": "C6 did not confirm it: the folded shape is not closed and convex around P06 (back): part of P13 lies 6.2 pt outside it, so inside/outside cannot be judged from the centre"
+      },
+      "visibleAfterAssembly": {
+        "value": "unknown",
+        "basis": "no overlap order was physically recorded for this panel"
+      }
+    },
+    "P09": {
+      "finalOrientation": {
+        "0": {
+          "value": "up",
+          "basis": "transform of the owner's folds; view rule C7; 0.0° off up"
+        },
+        "90": {
+          "value": "right",
+          "basis": "transform of the owner's folds; view rule C7; 0.0° off right"
+        },
+        "180": {
+          "value": "down",
+          "basis": "transform of the owner's folds; view rule C7; 0.0° off down"
+        },
+        "270": {
+          "value": "left",
+          "basis": "transform of the owner's folds; view rule C7; 0.0° off left"
+        }
+      },
+      "finalNormal": {
+        "value": {
+          "reference": [
+            0,
+            0,
+            1
+          ],
+          "object": {
+            "up": 1,
+            "forward": 0,
+            "right": 0
+          },
+          "namedFace": null
+        },
+        "basis": "transform of the owner's folds"
+      },
+      "finalFace": {
+        "value": "unknown",
+        "basis": "the owner did not name P09 as an outer face"
+      },
+      "printedFace": {
+        "value": "unknown",
+        "basis": "the owner recorded P09's printed face as mixed-occluded"
+      },
+      "visibleAfterAssembly": {
+        "value": "unknown",
+        "basis": "no overlap order was physically recorded for this panel"
+      }
+    },
+    "P10": {
+      "finalOrientation": {
+        "0": {
+          "value": "right",
+          "basis": "transform of the owner's folds; view rule C7; 0.0° off right"
+        },
+        "90": {
+          "value": "down",
+          "basis": "transform of the owner's folds; view rule C7; 0.0° off down"
+        },
+        "180": {
+          "value": "left",
+          "basis": "transform of the owner's folds; view rule C7; 0.0° off left"
+        },
+        "270": {
+          "value": "up",
+          "basis": "transform of the owner's folds; view rule C7; 0.0° off up"
+        }
+      },
+      "finalNormal": {
+        "value": {
+          "reference": [
+            0,
+            0,
+            -1
+          ],
+          "object": {
+            "up": -1,
+            "forward": 0,
+            "right": 0
+          },
+          "namedFace": null
+        },
+        "basis": "transform of the owner's folds"
+      },
+      "finalFace": {
+        "value": "unknown",
+        "basis": "the owner did not name P10 as an outer face"
+      },
+      "printedFace": {
+        "value": "unknown",
+        "basis": "the owner recorded P10's printed face as mixed-occluded"
+      },
+      "visibleAfterAssembly": {
+        "value": "unknown",
+        "basis": "no overlap order was physically recorded for this panel"
+      }
+    },
+    "P11": {
+      "finalOrientation": {
+        "0": {
+          "value": "left",
+          "basis": "transform of the owner's folds; view rule C7; 0.0° off left"
+        },
+        "90": {
+          "value": "up",
+          "basis": "transform of the owner's folds; view rule C7; 0.0° off up"
+        },
+        "180": {
+          "value": "right",
+          "basis": "transform of the owner's folds; view rule C7; 0.0° off right"
+        },
+        "270": {
+          "value": "down",
+          "basis": "transform of the owner's folds; view rule C7; 0.0° off down"
+        }
+      },
+      "finalNormal": {
+        "value": {
+          "reference": [
+            -1,
+            0,
+            0
+          ],
+          "object": {
+            "up": 0,
+            "forward": 1,
+            "right": 0
+          },
+          "namedFace": "front"
+        },
+        "basis": "transform of the owner's folds"
+      },
+      "finalFace": {
+        "value": "front",
+        "basis": "owner-recorded face, confirmed by the transform (C5 rule)"
+      },
+      "printedFace": {
+        "value": "unknown",
+        "basis": "C6 did not confirm it: the folded shape is not closed and convex around P06 (back): part of P13 lies 6.2 pt outside it, so inside/outside cannot be judged from the centre"
+      },
+      "visibleAfterAssembly": {
+        "value": "unknown",
+        "basis": "no overlap order was physically recorded for this panel"
+      }
+    },
+    "P12": {
+      "finalOrientation": {
+        "0": {
+          "value": "left",
+          "basis": "transform of the owner's folds; view rule C7; 0.0° off left"
+        },
+        "90": {
+          "value": "up",
+          "basis": "transform of the owner's folds; view rule C7; 0.0° off up"
+        },
+        "180": {
+          "value": "right",
+          "basis": "transform of the owner's folds; view rule C7; 0.0° off right"
+        },
+        "270": {
+          "value": "down",
+          "basis": "transform of the owner's folds; view rule C7; 0.0° off down"
+        }
+      },
+      "finalNormal": {
+        "value": {
+          "reference": [
+            0,
+            0,
+            1
+          ],
+          "object": {
+            "up": 1,
+            "forward": 0,
+            "right": 0
+          },
+          "namedFace": "top"
+        },
+        "basis": "transform of the owner's folds"
+      },
+      "finalFace": {
+        "value": "top",
+        "basis": "owner-recorded face, confirmed by the transform (C5 rule)"
+      },
+      "printedFace": {
+        "value": "unknown",
+        "basis": "C6 did not confirm it: the folded shape is not closed and convex around P06 (back): part of P13 lies 6.2 pt outside it, so inside/outside cannot be judged from the centre"
+      },
+      "visibleAfterAssembly": {
+        "value": "unknown",
+        "basis": "no overlap order was physically recorded for this panel"
+      }
+    },
+    "P13": {
+      "finalOrientation": {
+        "0": {
+          "value": "right",
+          "basis": "transform of the owner's folds; view rule C7; 0.0° off right"
+        },
+        "90": {
+          "value": "down",
+          "basis": "transform of the owner's folds; view rule C7; 0.0° off down"
+        },
+        "180": {
+          "value": "left",
+          "basis": "transform of the owner's folds; view rule C7; 0.0° off left"
+        },
+        "270": {
+          "value": "up",
+          "basis": "transform of the owner's folds; view rule C7; 0.0° off up"
+        }
+      },
+      "finalNormal": {
+        "value": {
+          "reference": [
+            1,
+            0,
+            0
+          ],
+          "object": {
+            "up": 0,
+            "forward": -1,
+            "right": 0
+          },
+          "namedFace": null
+        },
+        "basis": "transform of the owner's folds"
+      },
+      "finalFace": {
+        "value": "unknown",
+        "basis": "the owner did not name P13 as an outer face"
+      },
+      "printedFace": {
+        "value": "unknown",
+        "basis": "the owner recorded P13's printed face as mixed-occluded"
+      },
+      "visibleAfterAssembly": {
+        "value": "unknown",
+        "basis": "no overlap order was physically recorded for this panel"
+      }
+    }
+  },
+  "pairs": [
+    {
+      "a": "P01",
+      "b": "P02",
+      "finalAdjacent": {
+        "value": true,
+        "basis": "edges meet within 4.5 pt over 100% of the shorter edge"
+      },
+      "relativeOrientation": {
+        "value": "unknown",
+        "basis": "the two printed sides do not face the same way after assembly"
+      }
+    },
+    {
+      "a": "P01",
+      "b": "P04",
+      "finalAdjacent": {
+        "value": true,
+        "basis": "edges meet within 4.5 pt over 100% of the shorter edge"
+      },
+      "relativeOrientation": {
+        "value": "unknown",
+        "basis": "the two printed sides do not face the same way after assembly"
+      }
+    },
+    {
+      "a": "P01",
+      "b": "P05",
+      "finalAdjacent": {
+        "value": false,
+        "basis": "no edge comes within 9 pt"
+      },
+      "relativeOrientation": {
+        "value": "unknown",
+        "basis": "the two printed sides do not face the same way after assembly"
+      }
+    },
+    {
+      "a": "P01",
+      "b": "P06",
+      "finalAdjacent": {
+        "value": false,
+        "basis": "no edge comes within 9 pt"
+      },
+      "relativeOrientation": {
+        "value": "unknown",
+        "basis": "the two printed sides do not face the same way after assembly"
+      }
+    },
+    {
+      "a": "P01",
+      "b": "P07",
+      "finalAdjacent": {
+        "value": "unknown",
+        "basis": "edges come close but meet over only 33% within 4.5 pt"
+      },
+      "relativeOrientation": {
+        "value": "unknown",
+        "basis": "the two printed sides do not face the same way after assembly"
+      }
+    },
+    {
+      "a": "P01",
+      "b": "P08",
+      "finalAdjacent": {
+        "value": false,
+        "basis": "no edge comes within 9 pt"
+      },
+      "relativeOrientation": {
+        "value": "unknown",
+        "basis": "the two printed sides do not face the same way after assembly"
+      }
+    },
+    {
+      "a": "P01",
+      "b": "P09",
+      "finalAdjacent": {
+        "value": false,
+        "basis": "no edge comes within 9 pt"
+      },
+      "relativeOrientation": {
+        "value": "unknown",
+        "basis": "the two printed sides do not face the same way after assembly"
+      }
+    },
+    {
+      "a": "P01",
+      "b": "P10",
+      "finalAdjacent": {
+        "value": true,
+        "basis": "edges meet within 4.5 pt over 100% of the shorter edge"
+      },
+      "relativeOrientation": {
+        "value": "unknown",
+        "basis": "the two printed sides do not face the same way after assembly"
+      }
+    },
+    {
+      "a": "P01",
+      "b": "P11",
+      "finalAdjacent": {
+        "value": true,
+        "basis": "edges meet within 4.5 pt over 100% of the shorter edge"
+      },
+      "relativeOrientation": {
+        "value": 0,
+        "basis": "transform of the owner's folds (0.1°)"
+      }
+    },
+    {
+      "a": "P01",
+      "b": "P12",
+      "finalAdjacent": {
+        "value": true,
+        "basis": "edges meet within 4.5 pt over 100% of the shorter edge"
+      },
+      "relativeOrientation": {
+        "value": "unknown",
+        "basis": "the two printed sides do not face the same way after assembly"
+      }
+    },
+    {
+      "a": "P01",
+      "b": "P13",
+      "finalAdjacent": {
+        "value": false,
+        "basis": "no edge comes within 9 pt"
+      },
+      "relativeOrientation": {
+        "value": "unknown",
+        "basis": "the two printed sides do not face the same way after assembly"
+      }
+    },
+    {
+      "a": "P02",
+      "b": "P04",
+      "finalAdjacent": {
+        "value": false,
+        "basis": "no edge comes within 9 pt"
+      },
+      "relativeOrientation": {
+        "value": "unknown",
+        "basis": "the two printed sides do not face the same way after assembly"
+      }
+    },
+    {
+      "a": "P02",
+      "b": "P05",
+      "finalAdjacent": {
+        "value": true,
+        "basis": "edges meet within 4.5 pt over 100% of the shorter edge"
+      },
+      "relativeOrientation": {
+        "value": 90,
+        "basis": "transform of the owner's folds (90.0°)"
+      }
+    },
+    {
+      "a": "P02",
+      "b": "P06",
+      "finalAdjacent": {
+        "value": true,
+        "basis": "edges meet within 4.5 pt over 100% of the shorter edge"
+      },
+      "relativeOrientation": {
+        "value": "unknown",
+        "basis": "the two printed sides do not face the same way after assembly"
+      }
+    },
+    {
+      "a": "P02",
+      "b": "P07",
+      "finalAdjacent": {
+        "value": true,
+        "basis": "edges meet within 4.5 pt over 67% of the shorter edge"
+      },
+      "relativeOrientation": {
+        "value": 180,
+        "basis": "transform of the owner's folds (180.0°)"
+      }
+    },
+    {
+      "a": "P02",
+      "b": "P08",
+      "finalAdjacent": {
+        "value": false,
+        "basis": "no edge comes within 9 pt"
+      },
+      "relativeOrientation": {
+        "value": "unknown",
+        "basis": "the two printed sides do not face the same way after assembly"
+      }
+    },
+    {
+      "a": "P02",
+      "b": "P09",
+      "finalAdjacent": {
+        "value": false,
+        "basis": "no edge comes within 9 pt"
+      },
+      "relativeOrientation": {
+        "value": "unknown",
+        "basis": "the two printed sides do not face the same way after assembly"
+      }
+    },
+    {
+      "a": "P02",
+      "b": "P10",
+      "finalAdjacent": {
+        "value": true,
+        "basis": "edges meet within 4.5 pt over 100% of the shorter edge"
+      },
+      "relativeOrientation": {
+        "value": 270,
+        "basis": "transform of the owner's folds (270.0°)"
+      }
+    },
+    {
+      "a": "P02",
+      "b": "P11",
+      "finalAdjacent": {
+        "value": true,
+        "basis": "edges meet within 4.5 pt over 100% of the shorter edge"
+      },
+      "relativeOrientation": {
+        "value": "unknown",
+        "basis": "the two printed sides do not face the same way after assembly"
+      }
+    },
+    {
+      "a": "P02",
+      "b": "P12",
+      "finalAdjacent": {
+        "value": false,
+        "basis": "no edge comes within 9 pt"
+      },
+      "relativeOrientation": {
+        "value": "unknown",
+        "basis": "the two printed sides do not face the same way after assembly"
+      }
+    },
+    {
+      "a": "P02",
+      "b": "P13",
+      "finalAdjacent": {
+        "value": false,
+        "basis": "no edge comes within 9 pt"
+      },
+      "relativeOrientation": {
+        "value": "unknown",
+        "basis": "the two printed sides do not face the same way after assembly"
+      }
+    },
+    {
+      "a": "P03",
+      "b": "P05",
+      "finalAdjacent": {
+        "value": true,
+        "basis": "edges meet within 4.5 pt over 100% of the shorter edge"
+      },
+      "relativeOrientation": {
+        "value": "unknown",
+        "basis": "the two printed sides do not face the same way after assembly"
+      }
+    },
+    {
+      "a": "P03",
+      "b": "P07",
+      "finalAdjacent": {
+        "value": false,
+        "basis": "no edge comes within 9 pt"
+      },
+      "relativeOrientation": {
+        "value": "unknown",
+        "basis": "the two printed sides do not face the same way after assembly"
+      }
+    },
+    {
+      "a": "P03",
+      "b": "P08",
+      "finalAdjacent": {
+        "value": false,
+        "basis": "no edge comes within 9 pt"
+      },
+      "relativeOrientation": {
+        "value": "unknown",
+        "basis": "the two printed sides do not face the same way after assembly"
+      }
+    },
+    {
+      "a": "P03",
+      "b": "P09",
+      "finalAdjacent": {
+        "value": false,
+        "basis": "no edge comes within 9 pt"
+      },
+      "relativeOrientation": {
+        "value": "unknown",
+        "basis": "the two printed sides do not face the same way after assembly"
+      }
+    },
+    {
+      "a": "P03",
+      "b": "P10",
+      "finalAdjacent": {
+        "value": true,
+        "basis": "edges meet within 4.5 pt over 100% of the shorter edge"
+      },
+      "relativeOrientation": {
+        "value": "unknown",
+        "basis": "the two printed sides do not face the same way after assembly"
+      }
+    },
+    {
+      "a": "P03",
+      "b": "P11",
+      "finalAdjacent": {
+        "value": true,
+        "basis": "edges meet within 4.5 pt over 100% of the shorter edge"
+      },
+      "relativeOrientation": {
+        "value": "unknown",
+        "basis": "the two printed sides do not face the same way after assembly"
+      }
+    },
+    {
+      "a": "P03",
+      "b": "P12",
+      "finalAdjacent": {
+        "value": true,
+        "basis": "edges meet within 4.5 pt over 100% of the shorter edge"
+      },
+      "relativeOrientation": {
+        "value": "unknown",
+        "basis": "the two printed sides do not face the same way after assembly"
+      }
+    },
+    {
+      "a": "P03",
+      "b": "P13",
+      "finalAdjacent": {
+        "value": "unknown",
+        "basis": "edges come close but meet over only 0% within 4.5 pt"
+      },
+      "relativeOrientation": {
+        "value": "unknown",
+        "basis": "the two printed sides do not face the same way after assembly"
+      }
+    },
+    {
+      "a": "P04",
+      "b": "P05",
+      "finalAdjacent": {
+        "value": false,
+        "basis": "no edge comes within 9 pt"
+      },
+      "relativeOrientation": {
+        "value": "unknown",
+        "basis": "the two printed sides do not face the same way after assembly"
+      }
+    },
+    {
+      "a": "P04",
+      "b": "P06",
+      "finalAdjacent": {
+        "value": true,
+        "basis": "edges meet within 4.5 pt over 100% of the shorter edge"
+      },
+      "relativeOrientation": {
+        "value": "unknown",
+        "basis": "the two printed sides do not face the same way after assembly"
+      }
+    },
+    {
+      "a": "P04",
+      "b": "P07",
+      "finalAdjacent": {
+        "value": false,
+        "basis": "no edge comes within 9 pt"
+      },
+      "relativeOrientation": {
+        "value": "unknown",
+        "basis": "the two printed sides do not face the same way after assembly"
+      }
+    },
+    {
+      "a": "P04",
+      "b": "P08",
+      "finalAdjacent": {
+        "value": false,
+        "basis": "no edge comes within 9 pt"
+      },
+      "relativeOrientation": {
+        "value": "unknown",
+        "basis": "the two printed sides do not face the same way after assembly"
+      }
+    },
+    {
+      "a": "P04",
+      "b": "P09",
+      "finalAdjacent": {
+        "value": true,
+        "basis": "edges meet within 4.5 pt over 100% of the shorter edge"
+      },
+      "relativeOrientation": {
+        "value": 180,
+        "basis": "transform of the owner's folds (180.0°)"
+      }
+    },
+    {
+      "a": "P04",
+      "b": "P10",
+      "finalAdjacent": {
+        "value": false,
+        "basis": "no edge comes within 9 pt"
+      },
+      "relativeOrientation": {
+        "value": "unknown",
+        "basis": "the two printed sides do not face the same way after assembly"
+      }
+    },
+    {
+      "a": "P04",
+      "b": "P11",
+      "finalAdjacent": {
+        "value": true,
+        "basis": "edges meet within 4.5 pt over 100% of the shorter edge"
+      },
+      "relativeOrientation": {
+        "value": "unknown",
+        "basis": "the two printed sides do not face the same way after assembly"
+      }
+    },
+    {
+      "a": "P04",
+      "b": "P12",
+      "finalAdjacent": {
+        "value": true,
+        "basis": "edges meet within 4.5 pt over 100% of the shorter edge"
+      },
+      "relativeOrientation": {
+        "value": 90,
+        "basis": "transform of the owner's folds (90.0°)"
+      }
+    },
+    {
+      "a": "P04",
+      "b": "P13",
+      "finalAdjacent": {
+        "value": "unknown",
+        "basis": "edges come close but meet over only 0% within 4.5 pt"
+      },
+      "relativeOrientation": {
+        "value": "unknown",
+        "basis": "the two printed sides do not face the same way after assembly"
+      }
+    },
+    {
+      "a": "P05",
+      "b": "P07",
+      "finalAdjacent": {
+        "value": true,
+        "basis": "edges meet within 4.5 pt over 100% of the shorter edge"
+      },
+      "relativeOrientation": {
+        "value": 90,
+        "basis": "transform of the owner's folds (90.0°)"
+      }
+    },
+    {
+      "a": "P05",
+      "b": "P08",
+      "finalAdjacent": {
+        "value": "unknown",
+        "basis": "edges come close but meet over only 10% within 4.5 pt"
+      },
+      "relativeOrientation": {
+        "value": "unknown",
+        "basis": "the two printed sides do not face the same way after assembly"
+      }
+    },
+    {
+      "a": "P05",
+      "b": "P09",
+      "finalAdjacent": {
+        "value": false,
+        "basis": "no edge comes within 9 pt"
+      },
+      "relativeOrientation": {
+        "value": "unknown",
+        "basis": "the two printed sides do not face the same way after assembly"
+      }
+    },
+    {
+      "a": "P05",
+      "b": "P10",
+      "finalAdjacent": {
+        "value": true,
+        "basis": "edges meet within 4.5 pt over 100% of the shorter edge"
+      },
+      "relativeOrientation": {
+        "value": 180,
+        "basis": "transform of the owner's folds (180.0°)"
+      }
+    },
+    {
+      "a": "P05",
+      "b": "P11",
+      "finalAdjacent": {
+        "value": false,
+        "basis": "no edge comes within 9 pt"
+      },
+      "relativeOrientation": {
+        "value": "unknown",
+        "basis": "the two printed sides do not face the same way after assembly"
+      }
+    },
+    {
+      "a": "P05",
+      "b": "P12",
+      "finalAdjacent": {
+        "value": false,
+        "basis": "no edge comes within 9 pt"
+      },
+      "relativeOrientation": {
+        "value": "unknown",
+        "basis": "the two printed sides do not face the same way after assembly"
+      }
+    },
+    {
+      "a": "P05",
+      "b": "P13",
+      "finalAdjacent": {
+        "value": false,
+        "basis": "no edge comes within 9 pt"
+      },
+      "relativeOrientation": {
+        "value": "unknown",
+        "basis": "the two printed sides do not face the same way after assembly"
+      }
+    },
+    {
+      "a": "P06",
+      "b": "P07",
+      "finalAdjacent": {
+        "value": true,
+        "basis": "edges meet within 4.5 pt over 100% of the shorter edge"
+      },
+      "relativeOrientation": {
+        "value": "unknown",
+        "basis": "the two printed sides do not face the same way after assembly"
+      }
+    },
+    {
+      "a": "P06",
+      "b": "P09",
+      "finalAdjacent": {
+        "value": true,
+        "basis": "edges meet within 4.5 pt over 100% of the shorter edge"
+      },
+      "relativeOrientation": {
+        "value": "unknown",
+        "basis": "the two printed sides do not face the same way after assembly"
+      }
+    },
+    {
+      "a": "P06",
+      "b": "P10",
+      "finalAdjacent": {
+        "value": false,
+        "basis": "no edge comes within 9 pt"
+      },
+      "relativeOrientation": {
+        "value": "unknown",
+        "basis": "the two printed sides do not face the same way after assembly"
+      }
+    },
+    {
+      "a": "P06",
+      "b": "P11",
+      "finalAdjacent": {
+        "value": false,
+        "basis": "no edge comes within 9 pt"
+      },
+      "relativeOrientation": {
+        "value": "unknown",
+        "basis": "the two printed sides do not face the same way after assembly"
+      }
+    },
+    {
+      "a": "P06",
+      "b": "P12",
+      "finalAdjacent": {
+        "value": true,
+        "basis": "edges meet within 4.5 pt over 100% of the shorter edge"
+      },
+      "relativeOrientation": {
+        "value": "unknown",
+        "basis": "the two printed sides do not face the same way after assembly"
+      }
+    },
+    {
+      "a": "P06",
+      "b": "P13",
+      "finalAdjacent": {
+        "value": "unknown",
+        "basis": "edges come close but meet over only 0% within 4.5 pt"
+      },
+      "relativeOrientation": {
+        "value": 180,
+        "basis": "transform of the owner's folds (180.0°)"
+      }
+    },
+    {
+      "a": "P07",
+      "b": "P09",
+      "finalAdjacent": {
+        "value": false,
+        "basis": "no edge comes within 9 pt"
+      },
+      "relativeOrientation": {
+        "value": "unknown",
+        "basis": "the two printed sides do not face the same way after assembly"
+      }
+    },
+    {
+      "a": "P07",
+      "b": "P10",
+      "finalAdjacent": {
+        "value": true,
+        "basis": "edges meet within 4.5 pt over 100% of the shorter edge"
+      },
+      "relativeOrientation": {
+        "value": 90,
+        "basis": "transform of the owner's folds (90.0°)"
+      }
+    },
+    {
+      "a": "P07",
+      "b": "P11",
+      "finalAdjacent": {
+        "value": true,
+        "basis": "edges meet within 4.5 pt over 100% of the shorter edge"
+      },
+      "relativeOrientation": {
+        "value": "unknown",
+        "basis": "the two printed sides do not face the same way after assembly"
+      }
+    },
+    {
+      "a": "P07",
+      "b": "P12",
+      "finalAdjacent": {
+        "value": false,
+        "basis": "no edge comes within 9 pt"
+      },
+      "relativeOrientation": {
+        "value": "unknown",
+        "basis": "the two printed sides do not face the same way after assembly"
+      }
+    },
+    {
+      "a": "P07",
+      "b": "P13",
+      "finalAdjacent": {
+        "value": false,
+        "basis": "no edge comes within 9 pt"
+      },
+      "relativeOrientation": {
+        "value": "unknown",
+        "basis": "the two printed sides do not face the same way after assembly"
+      }
+    },
+    {
+      "a": "P08",
+      "b": "P10",
+      "finalAdjacent": {
+        "value": "unknown",
+        "basis": "edges come close but meet over only 10% within 4.5 pt"
+      },
+      "relativeOrientation": {
+        "value": "unknown",
+        "basis": "the two printed sides do not face the same way after assembly"
+      }
+    },
+    {
+      "a": "P08",
+      "b": "P12",
+      "finalAdjacent": {
+        "value": true,
+        "basis": "edges meet within 4.5 pt over 100% of the shorter edge"
+      },
+      "relativeOrientation": {
+        "value": "unknown",
+        "basis": "the two printed sides do not face the same way after assembly"
+      }
+    },
+    {
+      "a": "P08",
+      "b": "P13",
+      "finalAdjacent": {
+        "value": "unknown",
+        "basis": "edges come close but meet over only 0% within 4.5 pt"
+      },
+      "relativeOrientation": {
+        "value": "unknown",
+        "basis": "the two printed sides do not face the same way after assembly"
+      }
+    },
+    {
+      "a": "P09",
+      "b": "P10",
+      "finalAdjacent": {
+        "value": false,
+        "basis": "no edge comes within 9 pt"
+      },
+      "relativeOrientation": {
+        "value": "unknown",
+        "basis": "the two printed sides do not face the same way after assembly"
+      }
+    },
+    {
+      "a": "P09",
+      "b": "P11",
+      "finalAdjacent": {
+        "value": true,
+        "basis": "edges meet within 4.5 pt over 100% of the shorter edge"
+      },
+      "relativeOrientation": {
+        "value": "unknown",
+        "basis": "the two printed sides do not face the same way after assembly"
+      }
+    },
+    {
+      "a": "P09",
+      "b": "P12",
+      "finalAdjacent": {
+        "value": true,
+        "basis": "edges meet within 4.5 pt over 100% of the shorter edge"
+      },
+      "relativeOrientation": {
+        "value": 270,
+        "basis": "transform of the owner's folds (270.0°)"
+      }
+    },
+    {
+      "a": "P09",
+      "b": "P13",
+      "finalAdjacent": {
+        "value": "unknown",
+        "basis": "edges come close but meet over only 0% within 4.5 pt"
+      },
+      "relativeOrientation": {
+        "value": "unknown",
+        "basis": "the two printed sides do not face the same way after assembly"
+      }
+    },
+    {
+      "a": "P10",
+      "b": "P12",
+      "finalAdjacent": {
+        "value": false,
+        "basis": "no edge comes within 9 pt"
+      },
+      "relativeOrientation": {
+        "value": "unknown",
+        "basis": "the two printed sides do not face the same way after assembly"
+      }
+    },
+    {
+      "a": "P10",
+      "b": "P13",
+      "finalAdjacent": {
+        "value": false,
+        "basis": "no edge comes within 9 pt"
+      },
+      "relativeOrientation": {
+        "value": "unknown",
+        "basis": "the two printed sides do not face the same way after assembly"
+      }
+    },
+    {
+      "a": "P11",
+      "b": "P13",
+      "finalAdjacent": {
+        "value": false,
+        "basis": "no edge comes within 9 pt"
+      },
+      "relativeOrientation": {
+        "value": "unknown",
+        "basis": "the two printed sides do not face the same way after assembly"
+      }
+    }
+  ]
+}

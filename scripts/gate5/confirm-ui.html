@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Held-out check (SPD134, SPD256)</title>
+<style>
+  :root { --ink: #1d2733; --muted: #5b6673; --line: #d5dbe2; --bg: #f5f7f9; --card: #fff; --blue: #1f5fa8; --yes: #1d7a46; --no: #b3261e; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--ink); background: var(--bg); }
+  header { padding: 18px 24px 8px; }
+  h1 { font-size: 20px; margin: 0 0 6px; }
+  header p { margin: 4px 0; color: var(--muted); max-width: 980px; }
+  .tabs { display: flex; gap: 8px; padding: 8px 24px 0; }
+  .tab { border: 1px solid var(--line); background: var(--card); padding: 8px 16px; border-radius: 8px 8px 0 0; cursor: pointer; font-weight: 600; }
+  .tab.on { border-bottom-color: var(--card); color: var(--blue); }
+  main { background: var(--card); border-top: 1px solid var(--line); padding: 16px 24px 32px; }
+  .views { display: grid; grid-template-columns: 2fr 1fr; gap: 16px; }
+  .view3d { height: 520px; border: 1px solid var(--line); border-radius: 10px; position: relative; background: #fbfcfd; }
+  .view3d .hint { position: absolute; left: 10px; bottom: 8px; font-size: 12px; color: var(--muted); pointer-events: none; }
+  .view3d .btns { position: absolute; right: 8px; top: 8px; display: flex; gap: 6px; }
+  .view3d .btns button { font-size: 12px; padding: 4px 8px; border: 1px solid var(--line); background: #fff; border-radius: 6px; cursor: pointer; }
+  .flat { border: 1px solid var(--line); border-radius: 10px; padding: 6px; background: #fff; max-height: 520px; overflow: auto; }
+  .flat img { width: 100%; display: block; }
+  .legend { font-size: 13px; color: var(--muted); margin: 6px 0 14px; }
+  .sw { display: inline-block; width: 12px; height: 12px; border: 1px solid #888; vertical-align: -1px; margin-right: 4px; }
+  .q { border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; margin: 10px 0; display: grid; grid-template-columns: 1fr auto; gap: 12px; align-items: center; }
+  .q .id { font-weight: 700; color: var(--blue); margin-right: 6px; }
+  .yn button { font-size: 14px; padding: 7px 16px; border: 1px solid var(--line); background: #fff; border-radius: 8px; cursor: pointer; margin-left: 6px; }
+  .yn button.yes.on { background: var(--yes); color: #fff; border-color: var(--yes); }
+  .yn button.no.on { background: var(--no); color: #fff; border-color: var(--no); }
+  details { margin: 12px 0; color: var(--muted); }
+  .save { display: flex; gap: 10px; align-items: center; margin-top: 16px; flex-wrap: wrap; }
+  .save input { font-size: 15px; padding: 7px 10px; border: 1px solid var(--line); border-radius: 8px; min-width: 240px; }
+  .save button { font-size: 15px; padding: 8px 18px; border: 0; border-radius: 8px; background: var(--blue); color: #fff; cursor: pointer; }
+  .save button:disabled { background: #9db3cc; cursor: default; }
+  .msg { font-size: 14px; }
+  .msg.ok { color: var(--yes); } .msg.err { color: var(--no); }
+  .problems { color: var(--no); font-size: 13px; }
+  @media (max-width: 900px) { .views { grid-template-columns: 1fr; } .view3d { height: 380px; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Held-out check: does the software fold each box the way it really goes together?</h1>
+  <p>Software folded each dieline from a few plain rules. For each statement, look at the 3D box (drag to rotate, scroll to zoom) and the flat sheet, then press <b>Yes</b> if it is right or <b>No</b> if it is wrong. Pressing No takes that part out of the picture. Anything you reject stays "unknown" and is never used for a question.</p>
+  <p>Please keep this page, the sheets and any screenshots away from every AI assistant.</p>
+</header>
+<div class="tabs" id="tabs"></div>
+<main>
+  <div class="views">
+    <div class="view3d" id="v3d"><div class="btns"><button data-v="front">Front</button><button data-v="top">Top</button><button data-v="iso">Corner</button><button data-v="under">Underneath</button></div><div class="hint">Drag to rotate · scroll to zoom · right-drag to move</div></div>
+    <div class="flat"><img id="flat" alt="flat dieline"></div>
+  </div>
+  <div class="legend"><span class="sw" style="background:#bcd7f2"></span>printed side, with its arrow (on the sheet every arrow points to the top of the page) &nbsp; <span class="sw" style="background:#e3cfa8"></span>blank side &nbsp; Panels left out are not drawn.</div>
+  <div id="saved" class="legend"></div>
+  <div id="problems" class="problems"></div>
+  <div id="qs"></div>
+  <details id="unk"><summary>Left unknown on purpose (no answer needed)</summary><ul id="unklist"></ul></details>
+  <div class="save"><input id="owner" placeholder="Your name" autocomplete="name"><button id="saveBtn" disabled>Save my answers for this box</button><span id="msg" class="msg"></span></div>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+<script>
+const DESIGNS = ["SPD134", "SPD256"];
+const answers = { SPD134: {}, SPD256: {} };
+let current = "SPD134", scene, camera, renderer, controls, group, info = {};
+const el = (id) => document.getElementById(id);
+
+function initThree() {
+  const host = el("v3d");
+  renderer = new THREE.WebGLRenderer({ antialias: true });
+  renderer.setPixelRatio(window.devicePixelRatio);
+  renderer.setClearColor(0xfbfcfd);
+  host.prepend(renderer.domElement);
+  scene = new THREE.Scene();
+  camera = new THREE.PerspectiveCamera(35, 1, 1, 10000);
+  controls = new THREE.OrbitControls(camera, renderer.domElement);
+  scene.add(new THREE.AmbientLight(0xffffff, 0.75));
+  const sun = new THREE.DirectionalLight(0xffffff, 0.45); sun.position.set(1, 2, 1.5); scene.add(sun);
+  const resize = () => { const w = host.clientWidth, h = host.clientHeight; renderer.setSize(w, h); camera.aspect = w / h; camera.updateProjectionMatrix(); };
+  window.addEventListener("resize", resize); resize();
+  (function loop() { requestAnimationFrame(loop); controls.update(); renderer.render(scene, camera); })();
+  document.querySelectorAll(".btns button").forEach((b) => b.onclick = () => look(b.dataset.v));
+}
+
+// The id is printed on the panel's printed face, upright as on the sheet, so it hides with the panel.
+function label(text) {
+  const c = document.createElement("canvas"); c.width = 128; c.height = 64;
+  const g = c.getContext("2d"); g.fillStyle = "rgba(255,255,255,0.9)"; g.fillRect(10, 10, 108, 44);
+  g.font = "bold 34px system-ui, sans-serif"; g.fillStyle = "#1d2733"; g.textAlign = "center"; g.textBaseline = "middle"; g.fillText(text, 64, 33);
+  const mat = new THREE.MeshBasicMaterial({ map: new THREE.CanvasTexture(c), transparent: true, side: THREE.FrontSide, polygonOffset: true, polygonOffsetFactor: -2, polygonOffsetUnits: -2 });
+  return new THREE.Mesh(new THREE.PlaneGeometry(14, 7), mat);
+}
+
+function build(data) {
+  if (group) scene.remove(group);
+  group = new THREE.Group();
+  for (const p of data.panels) {
+    const shape = new THREE.Shape(p.outer.map(([x, y]) => new THREE.Vector2(x, y)));
+    shape.holes = p.holes.map((h) => new THREE.Path(h.map(([x, y]) => new THREE.Vector2(x, y))));
+    const geo = new THREE.ShapeGeometry(shape);
+    const m = new THREE.Matrix4();
+    const [a, b, c] = p.R;
+    m.set(a[0], b[0], c[0], p.t[0], a[1], b[1], c[1], p.t[1], a[2], b[2], c[2], p.t[2], 0, 0, 0, 1);
+    const g = new THREE.Group(); g.matrixAutoUpdate = false; g.matrix.copy(m);
+    g.add(new THREE.Mesh(geo, new THREE.MeshLambertMaterial({ color: 0xbcd7f2, side: THREE.FrontSide })));
+    g.add(new THREE.Mesh(geo, new THREE.MeshLambertMaterial({ color: 0xe3cfa8, side: THREE.BackSide })));
+    const ring = p.outer.map(([x, y]) => new THREE.Vector3(x, y, 0));
+    g.add(new THREE.LineLoop(new THREE.BufferGeometry().setFromPoints(ring), new THREE.LineBasicMaterial({ color: 0x2b3440 })));
+    if (p.arrow) {
+      const [[tx, ty], [hx, hy]] = p.arrow, len = Math.hypot(hx - tx, hy - ty);
+      const arr = new THREE.ArrowHelper(new THREE.Vector3((hx - tx) / len, (hy - ty) / len, 0), new THREE.Vector3(tx, ty, 0.3), len, 0x1f5fa8, len * 0.35, len * 0.28);
+      arr.line.material.linewidth = 2; g.add(arr);
+    }
+    const s = label(p.panel); s.position.set(p.label[0], p.label[1], 0.1); g.add(s);
+    group.add(g);
+  }
+  scene.add(group);
+  const box = new THREE.Box3().setFromObject(group), ctr = box.getCenter(new THREE.Vector3());
+  info.ctr = ctr; info.size = box.getSize(new THREE.Vector3()).length();
+  controls.target.copy(ctr);
+  if (!camera.userData.placed) { look("iso"); camera.userData.placed = true; }
+}
+
+function look(v) {
+  const d = info.size * 1.15, c = info.ctr;
+  const dir = { front: [0, 0.15, 1], top: [0, 1, 0.01], iso: [0.9, 0.75, 1], under: [0.6, -0.9, 0.8] }[v];
+  const n = new THREE.Vector3(...dir).normalize().multiplyScalar(d);
+  camera.position.copy(c.clone().add(n)); camera.lookAt(c); controls.target.copy(c); controls.update();
+}
+
+async function refresh() {
+  // The picture shows every statement not answered No.
+  const shown = {}; for (const [s, a] of Object.entries(answers[current])) if (a === "no") shown[s] = "no";
+  const r = await fetch(`/api/proposal/${current}`, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ answers: shown }) });
+  const data = await r.json();
+  info.statements = data.statements; info.version = data.version;
+  build(data);
+  el("saved").textContent = data.savedVersion === null ? "Not saved yet." : data.savedVersion === data.version ? "Your answers for this box are saved." : "The wording changed since you saved: please answer this box again and save.";
+  el("saved").className = data.savedVersion !== null && data.savedVersion !== data.version ? "problems" : "legend";
+  el("problems").textContent = data.problems.length ? "Problems the software found: " + data.problems.join("; ") : (data.framed ? "" : "No natural position chosen, so the box is shown in an arbitrary direction.");
+  el("qs").innerHTML = data.statements.map((s) => `<div class="q"><div><span class="id">${s.id}</span>${s.text}</div><div class="yn"><button class="yes ${answers[current][s.id] === "yes" ? "on" : ""}" data-s="${s.id}" data-a="yes">Yes</button><button class="no ${answers[current][s.id] === "no" ? "on" : ""}" data-s="${s.id}" data-a="no">No</button></div></div>`).join("");
+  el("qs").querySelectorAll("button").forEach((b) => b.onclick = () => { answers[current][b.dataset.s] = b.dataset.a; el("msg").textContent = ""; refresh(); });
+  el("unklist").innerHTML = data.leftUnknown.length ? data.leftUnknown.map((u) => `<li>${u.why}</li>`).join("") : "<li>Nothing: every fold of this box is covered by a statement.</li>";
+  el("saveBtn").disabled = !data.statements.every((s) => answers[current][s.id]);
+}
+
+function tabs() {
+  el("tabs").innerHTML = DESIGNS.map((d) => `<div class="tab ${d === current ? "on" : ""}" data-d="${d}">${d}</div>`).join("");
+  el("tabs").querySelectorAll(".tab").forEach((t) => t.onclick = () => { current = t.dataset.d; info = {}; camera.userData.placed = false; el("msg").textContent = ""; tabs(); el("flat").src = `/kit/${current}/preview.png`; refresh(); });
+}
+
+el("saveBtn").onclick = async () => {
+  const owner = el("owner").value.trim();
+  if (!owner) { el("msg").className = "msg err"; el("msg").textContent = "Please type your name first."; return; }
+  el("msg").className = "msg"; el("msg").textContent = "Saving…";
+  try {
+    const r = await fetch(`/api/confirm/${current}`, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ answers: answers[current], owner, version: info.version }) });
+    const j = await r.json();
+    el("msg").className = "msg " + (r.ok ? "ok" : "err");
+    el("msg").textContent = r.ok ? `Saved ${current}: ${j.sha256.slice(0, 8)}.` : (j.error || (j.errors || []).join("; "));
+    if (r.ok) refresh();
+  } catch (e) {
+    el("msg").className = "msg err"; el("msg").textContent = "Not saved: the page could not reach the server. Reload and try again.";
+  }
+};
+
+initThree(); tabs(); el("flat").src = `/kit/${current}/preview.png`; refresh();
+</script>
+</body>
+</html>

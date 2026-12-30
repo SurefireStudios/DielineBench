@@ -1,0 +1,78 @@
+{
+  "runId": "RUN-gate4b-dev-anthropic-20261105T172637Z",
+  "n": 12,
+  "taskId": "SPD082-appearance-bias-07",
+  "model": "anthropic",
+  "provider": "anthropic",
+  "requestedModel": "claude-opus-5-5",
+  "resolvedModel": "claude-opus-5-5",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Messages API, anthropic-version 2026-10-21, non-streaming",
+    "temperature": "not settable: Claude Opus 5.5 rejects temperature/top_p/top_k (400); provider default sampling",
+    "topP": "not settable (see temperature)",
+    "reasoning": "adaptive thinking is always on for this model and cannot be disabled; thinking parameter omitted; thinking display left at its default (omitted), so no reasoning text is requested or returned",
+    "effort": "high",
+    "maxOutputTokens": 32000,
+    "maxOutputTokensNote": "max_tokens caps thinking and visible output together",
+    "imageResolution": "not exposed; PNG sent at native size (Gate 4B images are at most 1568 px on the long side)",
+    "refusalFallbacks": "not enabled: a server-side fallback would answer with a different model",
+    "system": "none"
+  },
+  "promptSha256": "b15743a83ea74ce432a4c9fb8d3d38bd22ca9064f38d567207969de135a921ba",
+  "imageSha256": "5dca545b7b16badc458fe45cc947366e53887886c633421eb650084b30409b96",
+  "requestBodySha256": "0d971ff1a9a8ae860045b802d68649984c67455f4a020c8ff85c354feb5acd32",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "base64",
+      "claude-opus-5-5",
+      "high",
+      "image",
+      "image/png",
+      "text",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-05T17:32:51.004Z",
+  "responseTimestamp": "2026-11-05T17:33:20.873Z",
+  "latencyMs": 29869,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "request-id": "req_011CgkBUnSexdDo3ARgU9PdT"
+  },
+  "providerResponseId": "msg_011CgkBUnkW4vCQuNCwTrk1q",
+  "finish": "end_turn",
+  "usage": {
+    "input_tokens": 2859,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 2522,
+    "output_tokens_details": {
+      "thinking_tokens": 2328
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "rawResponse": {
+    "file": "raw/12-SPD082-appearance-bias-07.response.raw",
+    "sha256": "8876fa2c2d7bf2eaa7550b2109b1b7990b3714aac74e10b0dabd854bc4ba44e0",
+    "bytes": 9514,
+    "json": true
+  },
+  "visibleText": "**left**\n\nFolded up, the shaded panels sit side by side. P11 is one face of the box, and P12 folds back along their shared crease to become the end face on P11's right-hand side (as drawn).\n\n- Looking at the outside of P11 as it lies in the flat, the logo's top points toward the top of the sheet, and P12 sits to the right.\n- To put P12 on top while still facing P11, turn the box a quarter-turn counter-clockwise about your line of sight. The edge that was on the right moves to the top.\n- That same turn moves \"up\" to \"left\", so the logo's top now points left.",
+  "parsedAnswer": null,
+  "grade": {
+    "graderVersion": "dielinebench.gate4b.grader/1",
+    "answer": null,
+    "rule": "unparsed",
+    "strictFormat": false,
+    "correct": false
+  },
+  "retryHistory": []
+}

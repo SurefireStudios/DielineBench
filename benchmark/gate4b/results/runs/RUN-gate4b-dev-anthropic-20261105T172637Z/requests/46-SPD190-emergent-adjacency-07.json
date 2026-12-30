@@ -1,0 +1,78 @@
+{
+  "runId": "RUN-gate4b-dev-anthropic-20261105T172637Z",
+  "n": 46,
+  "taskId": "SPD190-emergent-adjacency-07",
+  "model": "anthropic",
+  "provider": "anthropic",
+  "requestedModel": "claude-opus-5-5",
+  "resolvedModel": "claude-opus-5-5",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Messages API, anthropic-version 2026-10-21, non-streaming",
+    "temperature": "not settable: Claude Opus 5.5 rejects temperature/top_p/top_k (400); provider default sampling",
+    "topP": "not settable (see temperature)",
+    "reasoning": "adaptive thinking is always on for this model and cannot be disabled; thinking parameter omitted; thinking display left at its default (omitted), so no reasoning text is requested or returned",
+    "effort": "high",
+    "maxOutputTokens": 32000,
+    "maxOutputTokensNote": "max_tokens caps thinking and visible output together",
+    "imageResolution": "not exposed; PNG sent at native size (Gate 4B images are at most 1568 px on the long side)",
+    "refusalFallbacks": "not enabled: a server-side fallback would answer with a different model",
+    "system": "none"
+  },
+  "promptSha256": "7a505349f2aefa3535ff91439f4f2e13a44aae8b6230db03e4c62e1095aabc80",
+  "imageSha256": "909a351f19624b57f6dfbe01e70d2086efb5781b08a666bafe71cb137075f1af",
+  "requestBodySha256": "27ab4d1bfed1b369f45e17e95914fceaaa2c5620183146d27e3f021c4788376d",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "base64",
+      "claude-opus-5-5",
+      "high",
+      "image",
+      "image/png",
+      "text",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-05T17:51:32.051Z",
+  "responseTimestamp": "2026-11-05T17:52:20.020Z",
+  "latencyMs": 47969,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "request-id": "req_011CgkCuRpEeWvkfAWEjGDms"
+  },
+  "providerResponseId": "msg_011CgkCuSbcsUbY6xTcEeYQ7",
+  "finish": "end_turn",
+  "usage": {
+    "input_tokens": 2213,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 4262,
+    "output_tokens_details": {
+      "thinking_tokens": 4078
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "rawResponse": {
+    "file": "raw/46-SPD190-emergent-adjacency-07.response.raw",
+    "sha256": "becb588a235895ed2ca5ae64f8764f5715b0e261db1e707501c1be5aabbc4233",
+    "bytes": 16320,
+    "json": true
+  },
+  "visibleText": "**no**\n\nP12 is attached to the large panel below it, along that panel's top edge. P20 is the corner triangle at that panel's opposite end, next to the bottom flap.\n\nFolding the side wall up keeps P20 at that far end, and so does folding the triangle along its diagonal. So P20 always stays at least about 345 units from the edge where P12 hinges.\n\nP12 is only about 157 deep, so it cannot reach P20. In the assembled box, P12 is at one end of that panel and P20 is a corner piece at the other end, and their edges never meet.",
+  "parsedAnswer": null,
+  "grade": {
+    "graderVersion": "dielinebench.gate4b.grader/1",
+    "answer": null,
+    "rule": "unparsed",
+    "strictFormat": false,
+    "correct": false
+  },
+  "retryHistory": []
+}

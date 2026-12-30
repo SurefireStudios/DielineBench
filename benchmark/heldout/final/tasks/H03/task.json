@@ -1,0 +1,179 @@
+{
+  "schemaVersion": "dielinebench.gate5.task/1",
+  "designId": "SPD134",
+  "type": "orientation",
+  "panel": "P05",
+  "view": "below",
+  "rotationDeg": 90,
+  "gold": "down",
+  "hingesFromAnchor": 1,
+  "taskId": "H03",
+  "pair": null,
+  "flatDirection": "right",
+  "capability": "Physical Orientation Reasoning",
+  "determinacy": "proven",
+  "determinacyEvidence": {
+    "designId": "SPD134",
+    "panel": "P05",
+    "view": "below",
+    "status": "proven",
+    "reasons": [],
+    "path": [
+      "F07B",
+      "F06",
+      "F04",
+      "F05B"
+    ],
+    "searched": {
+      "folds": [
+        "F02",
+        "F04",
+        "F06",
+        "F07B",
+        "F05B"
+      ],
+      "combinations": 3125,
+      "survivors": 1
+    },
+    "directions": {
+      "0": [
+        "right"
+      ],
+      "90": [
+        "down"
+      ],
+      "180": [
+        "left"
+      ],
+      "270": [
+        "up"
+      ]
+    },
+    "survivors": [
+      "F02=M90 F04=M90 F06=M90 F07B=M90 F05B=M90"
+    ],
+    "recordAmongSurvivors": true,
+    "gold": {
+      "0": "right",
+      "90": "down",
+      "180": "left",
+      "270": "up"
+    }
+  },
+  "assemblySentence": "The finished object is a closed rectangular box with the printed side on the outside.",
+  "viewingFrame": {
+    "vertical": {
+      "panel": "P12",
+      "face": "top"
+    },
+    "front": "P06"
+  },
+  "sources": {
+    "annotationSha256": "aeba761c6ab85d58e6deef2c99e720ce1e0272a618257b66122310230074ad00",
+    "kitManifestSha256": "3d6269bc1e1059b9d53af0e5ffad5106f2e2f21394c9224cec27cf1af6896ec1",
+    "oracleModelSha256": "5f995a00effb4f62917c448f01db97d49e8c99cc8dc9c0c055ec11b025ea91f0"
+  },
+  "flatGeometrySha256": "5f4b16e6cfb8883c3fe7102204f5c575c63cfeabd7b57f1c52e7b8f46660e2d1",
+  "artworkSpec": {
+    "kind": "arrow",
+    "panel": "P05",
+    "rotationDeg": 90,
+    "center": {
+      "x": 178,
+      "y": 294
+    },
+    "radiusPt": 12
+  },
+  "artworkSpecSha256": "be4fe7d7ec78fb99d73be5c9f3a51536da83e451db5da9c9db09b9fc7e8e3feb",
+  "renderSpec": {
+    "schemaVersion": "dielinebench.gate4b.render/1",
+    "geometrySha256": "5f4b16e6cfb8883c3fe7102204f5c575c63cfeabd7b57f1c52e7b8f46660e2d1",
+    "shaded": [
+      "P05",
+      "P12",
+      "P06"
+    ],
+    "labels": [
+      {
+        "panel": "P05",
+        "heightPt": 9,
+        "box": {
+          "x": 163.75,
+          "y": 309.5,
+          "w": 22.5,
+          "h": 9
+        }
+      },
+      {
+        "panel": "P12",
+        "heightPt": 9,
+        "box": {
+          "x": 269.75,
+          "y": 106.5,
+          "w": 22.5,
+          "h": 9
+        }
+      },
+      {
+        "panel": "P06",
+        "heightPt": 9,
+        "box": {
+          "x": 205.75,
+          "y": 282.5,
+          "w": 22.5,
+          "h": 9
+        }
+      }
+    ],
+    "artwork": {
+      "kind": "arrow",
+      "panel": "P05",
+      "rotationDeg": 90,
+      "center": {
+        "x": 178,
+        "y": 294
+      },
+      "radiusPt": 12
+    },
+    "page": {
+      "minX": 123.374,
+      "minY": 38.252,
+      "widthPt": 262.772,
+      "heightPt": 432.851,
+      "marginPt": 18,
+      "widthPx": 952,
+      "heightPx": 1568
+    },
+    "style": {
+      "cut": {
+        "color": "#000000",
+        "width": 0.8
+      },
+      "crease": {
+        "color": "#000000",
+        "width": 0.7,
+        "dash": [
+          4,
+          3
+        ]
+      },
+      "shade": "#e6e6e6",
+      "label": "#000000",
+      "artwork": "#333333"
+    }
+  },
+  "renderSpecSha256": "1426ffd4428d88ea12c653bebfe1c2f789f7721aaaf97797af213bf9c1446bbb",
+  "model": {
+    "prompt": {
+      "path": "benchmark/heldout/final/tasks/H03/model/prompt.txt",
+      "sha256": "fcd4e780b692f4ee270af0878a7b64cdf4239da1ca9a536f28a5b7a1c77579d4"
+    },
+    "image": {
+      "path": "benchmark/heldout/final/tasks/H03/model/image.png",
+      "sha256": "82cb22349f7adefe9671fec2b869444aec26d6658d5a07248b6675076e085b70",
+      "widthPx": 952,
+      "heightPx": 1568,
+      "mediaType": "image/png"
+    }
+  }
+}

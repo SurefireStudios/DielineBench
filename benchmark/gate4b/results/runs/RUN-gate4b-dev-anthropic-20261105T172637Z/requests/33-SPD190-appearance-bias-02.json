@@ -1,0 +1,78 @@
+{
+  "runId": "RUN-gate4b-dev-anthropic-20261105T172637Z",
+  "n": 33,
+  "taskId": "SPD190-appearance-bias-02",
+  "model": "anthropic",
+  "provider": "anthropic",
+  "requestedModel": "claude-opus-5-5",
+  "resolvedModel": "claude-opus-5-5",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Messages API, anthropic-version 2026-10-21, non-streaming",
+    "temperature": "not settable: Claude Opus 5.5 rejects temperature/top_p/top_k (400); provider default sampling",
+    "topP": "not settable (see temperature)",
+    "reasoning": "adaptive thinking is always on for this model and cannot be disabled; thinking parameter omitted; thinking display left at its default (omitted), so no reasoning text is requested or returned",
+    "effort": "high",
+    "maxOutputTokens": 32000,
+    "maxOutputTokensNote": "max_tokens caps thinking and visible output together",
+    "imageResolution": "not exposed; PNG sent at native size (Gate 4B images are at most 1568 px on the long side)",
+    "refusalFallbacks": "not enabled: a server-side fallback would answer with a different model",
+    "system": "none"
+  },
+  "promptSha256": "0b18db00e262fe857e1daeddc306ccb87f3232de500a208f12f103a1358e6885",
+  "imageSha256": "212928c9ea2ff31797bb3b77b60ee25f6d3b6082ee69a6828723e60931d0a40a",
+  "requestBodySha256": "367e287e472ea1bd5753d10dd059bd3cd7ca7f14be6ef41ab77d01ef80321b49",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "base64",
+      "claude-opus-5-5",
+      "high",
+      "image",
+      "image/png",
+      "text",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-05T17:44:25.737Z",
+  "responseTimestamp": "2026-11-05T17:44:37.520Z",
+  "latencyMs": 11783,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "request-id": "req_011CgkCMzkEw46tt6WThqftK"
+  },
+  "providerResponseId": "msg_011CgkCN1944SeCGfG7qpyGV",
+  "finish": "end_turn",
+  "usage": {
+    "input_tokens": 2246,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 969,
+    "output_tokens_details": {
+      "thinking_tokens": 791
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "rawResponse": {
+    "file": "raw/33-SPD190-appearance-bias-02.response.raw",
+    "sha256": "0eeec667a1d67b5e869373f61e67bdd8446166cb4b41cc97eeacff3c98088697",
+    "bytes": 4627,
+    "json": true
+  },
+  "visibleText": "**up**\n\n1. P02 is the narrow panel joined to P08 along a single crease. On the flat sheet that crease is P02's bottom edge.\n2. In the assembled box, P08 lies flat on top and P02 folds down from that shared edge to form a side wall. Looking at P02's outside, the shared edge is now its top edge.\n3. The logo is turned 180° on the flat sheet, so its top points down on the sheet, toward that shared edge.\n4. Because the shared edge is now at the top of the wall, the logo's top points up.",
+  "parsedAnswer": null,
+  "grade": {
+    "graderVersion": "dielinebench.gate4b.grader/1",
+    "answer": null,
+    "rule": "unparsed",
+    "strictFormat": false,
+    "correct": false
+  },
+  "retryHistory": []
+}

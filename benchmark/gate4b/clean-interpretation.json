@@ -1,0 +1,189 @@
+{
+  "schemaVersion": "dielinebench.gate4b.clean-interpretation/1",
+  "approval": "The “DielineBench First Results” Gate 4B interpretation section is approved as written (owner, 2026-11-05).",
+  "frozenView": "Frozen/raw results: exactly what the pre-registered grader produced.",
+  "cleanView": "Clean reasoning interpretation: exclude the two underdetermined SPD386B adjacency questions and use the documented first-line interpretation for Claude.",
+  "conclusion": "The only clean capability family separating the tested frontier models is predicting final directional-artwork orientation after physical folding.",
+  "scope": "This is a development finding only. No broad claim about multimodal models or packaging is made from these three development structures.",
+  "d1SetAside": [
+    "SPD386B-emergent-adjacency-01",
+    "SPD386B-emergent-adjacency-02"
+  ],
+  "firstLineRule": "If the frozen grader parsed an answer, keep it. Otherwise take the first non-empty line, normalised exactly as the frozen grader normalises, if it is an answer word; but if any other line normalises to a different answer word, the response stays unparsed.",
+  "readingNote": "The first-line reading is applied to all four models from the recorded visible text. It changes nothing for GPT-6 Astra, GPT-5.6 Sol or Gemini 4 Argon, whose every answer the frozen grader already read; it adds 42 answers for Claude Opus 5.5. No model was asked again.",
+  "denominators": {
+    "overall": 45,
+    "orientationFamily": "29 (13 orientation + 16 appearance-bias)",
+    "validAdjacency": "16 (18 minus the two D1 tasks)"
+  },
+  "models": [
+    {
+      "model": "astra",
+      "displayName": "OpenAI GPT-6 Astra",
+      "runId": "RUN-gate4b-dev-astra-20261104T211813Z",
+      "frozenRaw": {
+        "overall": {
+          "correct": 44,
+          "total": 47
+        }
+      },
+      "clean": {
+        "overall": {
+          "correct": 44,
+          "total": 45
+        },
+        "orientationFamily": {
+          "correct": 28,
+          "total": 29
+        },
+        "validAdjacency": {
+          "correct": 16,
+          "total": 16
+        }
+      },
+      "readBy": {
+        "frozen": 47,
+        "first-line": 0,
+        "unparsed": 0
+      },
+      "tasksSetAside": [
+        {
+          "taskId": "SPD386B-emergent-adjacency-01",
+          "gold": "yes",
+          "answer": "no"
+        },
+        {
+          "taskId": "SPD386B-emergent-adjacency-02",
+          "gold": "no",
+          "answer": "yes"
+        }
+      ]
+    },
+    {
+      "model": "anthropic",
+      "displayName": "Anthropic Claude Opus 5.5",
+      "runId": "RUN-gate4b-dev-anthropic-20261105T172637Z",
+      "frozenRaw": {
+        "overall": {
+          "correct": 5,
+          "total": 47
+        }
+      },
+      "clean": {
+        "overall": {
+          "correct": 41,
+          "total": 45
+        },
+        "orientationFamily": {
+          "correct": 25,
+          "total": 29
+        },
+        "validAdjacency": {
+          "correct": 16,
+          "total": 16
+        }
+      },
+      "readBy": {
+        "frozen": 5,
+        "first-line": 42,
+        "unparsed": 0
+      },
+      "tasksSetAside": [
+        {
+          "taskId": "SPD386B-emergent-adjacency-01",
+          "gold": "yes",
+          "answer": "no"
+        },
+        {
+          "taskId": "SPD386B-emergent-adjacency-02",
+          "gold": "no",
+          "answer": "yes"
+        }
+      ]
+    },
+    {
+      "model": "openai",
+      "displayName": "OpenAI GPT-5.6 Sol",
+      "runId": "RUN-gate4b-dev-openai-20261105T175256Z",
+      "frozenRaw": {
+        "overall": {
+          "correct": 42,
+          "total": 47
+        }
+      },
+      "clean": {
+        "overall": {
+          "correct": 41,
+          "total": 45
+        },
+        "orientationFamily": {
+          "correct": 25,
+          "total": 29
+        },
+        "validAdjacency": {
+          "correct": 16,
+          "total": 16
+        }
+      },
+      "readBy": {
+        "frozen": 47,
+        "first-line": 0,
+        "unparsed": 0
+      },
+      "tasksSetAside": [
+        {
+          "taskId": "SPD386B-emergent-adjacency-01",
+          "gold": "yes",
+          "answer": "no"
+        },
+        {
+          "taskId": "SPD386B-emergent-adjacency-02",
+          "gold": "no",
+          "answer": "no"
+        }
+      ]
+    },
+    {
+      "model": "google",
+      "displayName": "Google Gemini 4 Argon",
+      "runId": "RUN-gate4b-dev-google-20261105T182154Z",
+      "frozenRaw": {
+        "overall": {
+          "correct": 46,
+          "total": 47
+        }
+      },
+      "clean": {
+        "overall": {
+          "correct": 45,
+          "total": 45
+        },
+        "orientationFamily": {
+          "correct": 29,
+          "total": 29
+        },
+        "validAdjacency": {
+          "correct": 16,
+          "total": 16
+        }
+      },
+      "readBy": {
+        "frozen": 47,
+        "first-line": 0,
+        "unparsed": 0
+      },
+      "tasksSetAside": [
+        {
+          "taskId": "SPD386B-emergent-adjacency-01",
+          "gold": "yes",
+          "answer": "yes"
+        },
+        {
+          "taskId": "SPD386B-emergent-adjacency-02",
+          "gold": "no",
+          "answer": "yes"
+        }
+      ]
+    }
+  ]
+}

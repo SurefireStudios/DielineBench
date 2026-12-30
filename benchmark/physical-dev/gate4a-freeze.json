@@ -1,0 +1,691 @@
+{
+  "schemaVersion": "dielinebench.gate4a.freeze/1",
+  "status": "frozen",
+  "statement": "Freeze of the Gate 4A physical ground truth for the development structures SPD082, SPD386B and SPD190: print kits, the owner's physical records and save logs, photos, fold results, consistency checks, development oracles and task candidates. Every fold and face value comes from the owner's physical samples; no value was read from photos or drawings by software, and no model was queried. Development-only: no task is selected for the benchmark.",
+  "timestamp": null,
+  "timestampNote": "No clock time is recorded so the freeze is deterministic; saves.log files carry the record times.",
+  "ownerApproval": {
+    "by": "owner (human designer review)",
+    "date": "2026-11-04",
+    "statement": "Reviewed, freeze it"
+  },
+  "frozenReferences": {
+    "gate1": {
+      "file": "corpus/pool/gate1-freeze.json",
+      "sha256": "eb0faa4c1a2e76aaf076749bd675553ec8643533c5e0a34061651ab32f83c242",
+      "match": 19,
+      "total": 19
+    },
+    "gate2": {
+      "file": "benchmark/pilot5/pilot5-freeze.json",
+      "sha256": "2534b4dfb046ae909df11883de2c9476bec91ba310d4d59a42977c79ab851a46",
+      "match": 78,
+      "total": 78
+    },
+    "gate3": {
+      "file": "benchmark/results/gate3-freeze.json",
+      "sha256": "84f82c0dd353b2ed1accb267e897eb4d54ce812e19a3dc76c465251ad2133bd1",
+      "total": 101,
+      "match": 101
+    }
+  },
+  "acceptedLimits": {
+    "path": "benchmark/physical-dev/accepted-limits.json",
+    "entries": [
+      {
+        "designId": "SPD082",
+        "check": "C4",
+        "subject": "P13 tuck P06",
+        "reason": "The lid P12 is 99.9 pt deep from its hinge but the box opening is 93.7 pt, so with rigid flat panels the tuck hinge sits 6.2 pt (2.2 mm) outside the back wall. On paper the lid bows slightly and the tuck goes inside, as the owner observed.",
+        "decision": "Owner, 2026-11-03: \"Yes, known limit\"."
+      }
+    ]
+  },
+  "structures": [
+    {
+      "designId": "SPD082",
+      "oracleModel": {
+        "path": "corpus/pool/oracle-models/SPD082.json",
+        "sha256": "2e7c697da2f1a71194d2e9ca5d864e7cc50957ff0c3d020a9c471bd52215db4e"
+      },
+      "kitManifestSha256": "81d8957c9ea0d5aeeccb58bd6cf500c02f5bcb9b37cf48686a0885e0c36f3ed0",
+      "annotation": {
+        "path": "benchmark/physical-dev/SPD082/annotation.json",
+        "sha256": "f8df64f3cbd633ec4a69124cf6c0abec927ff94a5989673470ec44bd8e1a98e2",
+        "status": "complete",
+        "ready": true,
+        "counts": {
+          "folds": 12,
+          "foldsUnknown": 0,
+          "foldsEstablished": 12,
+          "panels": 13,
+          "panelsPrintedFaceUnknown": 0,
+          "panelsArrowUnknown": 13,
+          "photoSlotsFilled": 8,
+          "steps": 0
+        }
+      },
+      "referencePanel": "P12",
+      "checkSummary": {
+        "pass": 10,
+        "inconsistent": 1,
+        "not-checkable": 1,
+        "warning": 8,
+        "fail": 0
+      },
+      "acceptedModelLimits": [
+        "C4 P13 tuck P06"
+      ],
+      "taskCandidates": 21,
+      "photos": {
+        "flatBeforeCutting": [
+          {
+            "file": "PXL_20261103_183353521.jpg",
+            "sha256": "c846ab9920eb71a3999baec4cc6f8bd8543156feff50a55cfb63a485c64a6135"
+          }
+        ],
+        "cutAndScored": [
+          {
+            "file": "PXL_20261103_183825943.jpg",
+            "sha256": "6585306152c7dd763c310c2763d2956ad5a2ab68f463c63e41a3eec60f4dfe68"
+          }
+        ],
+        "partlyAssembled": [
+          {
+            "file": "PXL_20261103_183937961.jpg",
+            "sha256": "2d94d706c2dea4ad82e7ed50b42ff9134aa88dbc4ab616c70cd7bcf4bd45326b"
+          }
+        ],
+        "assembledFront": [
+          {
+            "file": "PXL_20261103_184036934.jpg",
+            "sha256": "9d19b6fd125f58aa03221ba6ce643c966481c24906ced9905701c342191ce1f0"
+          }
+        ],
+        "assembledBack": [
+          {
+            "file": "PXL_20261103_184042652.jpg",
+            "sha256": "969d0210a7853d93e54fe5d84e382c25500c56b4c89c8781874bbb71613a5dcb"
+          }
+        ],
+        "assembledTop": [
+          {
+            "file": "PXL_20261103_184046954.jpg",
+            "sha256": "819c72e4562797228f2a0261264f26e5b897c03e201339f500e5eb5b14ddda43"
+          }
+        ],
+        "assembledBottom": [
+          {
+            "file": "PXL_20261103_184051341.jpg",
+            "sha256": "71f1fb12967fb2d11692c2f6148f52bf71a9ab135516fc3a056c6ac352415ce4"
+          }
+        ],
+        "perspective": [
+          {
+            "file": "PXL_20261103_184056573.jpg",
+            "sha256": "3b3c9f310b9f0462aa0dedbb4caa792ee10dd1efcb43062a011650229b7fdcaf"
+          }
+        ],
+        "other": []
+      }
+    },
+    {
+      "designId": "SPD386B",
+      "oracleModel": {
+        "path": "corpus/pool/oracle-models/SPD386B.json",
+        "sha256": "d9a7212c6722d1938fc255a6c8c9c51b5feff03d678d3e3a57c6b8fbedc54252"
+      },
+      "kitManifestSha256": "ba79c68968c9c1fd723dd0c89a21759481f070cb381d8c73705f97b7f4ebf224",
+      "annotation": {
+        "path": "benchmark/physical-dev/SPD386B/annotation.json",
+        "sha256": "0478e50e2c4b1d0047ed8d4ff443637c90c9e76b586f1e96b25162eaa8d60f94",
+        "status": "complete",
+        "ready": true,
+        "counts": {
+          "folds": 7,
+          "foldsUnknown": 0,
+          "foldsEstablished": 7,
+          "panels": 8,
+          "panelsPrintedFaceUnknown": 0,
+          "panelsArrowUnknown": 8,
+          "photoSlotsFilled": 8,
+          "steps": 0
+        }
+      },
+      "referencePanel": "P05",
+      "checkSummary": {
+        "pass": 4,
+        "inconsistent": 0,
+        "not-checkable": 2,
+        "warning": 1,
+        "fail": 0
+      },
+      "acceptedModelLimits": [],
+      "taskCandidates": 2,
+      "photos": {
+        "flatBeforeCutting": [
+          {
+            "file": "PXL_20261103_184955447.jpg",
+            "sha256": "3505ee988711eadd397f36cdab10cce0e4af46ef11189c85e9f65ececdf950f5"
+          }
+        ],
+        "cutAndScored": [
+          {
+            "file": "PXL_20261103_185254139.jpg",
+            "sha256": "9aa5555687b5462f2e4a3efeb9c8ac6a583373533b75bf2b9266e7e6aadea2ee"
+          }
+        ],
+        "partlyAssembled": [
+          {
+            "file": "PXL_20261103_190008100.jpg",
+            "sha256": "94ce870994dfedbb3adee4cb514a44edcca280b408bee428b4ac28456022a9e7"
+          }
+        ],
+        "assembledFront": [
+          {
+            "file": "PXL_20261103_190017810.jpg",
+            "sha256": "1429d3cec44e9ff1d8953d198bb2ef75b95d53a98b6cad046172f5690133c029"
+          }
+        ],
+        "assembledBack": [
+          {
+            "file": "PXL_20261103_190024761.jpg",
+            "sha256": "0c71485aaff4aaa0c7ca5108d7bd77b77e0483ad9a0c97b12b9244760dd1d05b"
+          }
+        ],
+        "assembledTop": [
+          {
+            "file": "PXL_20261103_185940349.jpg",
+            "sha256": "17c1fe11f8bf4ca7fad8b7d39756b6a52036b294af3d3eeb9f78bb24647aa52f"
+          }
+        ],
+        "assembledBottom": [
+          {
+            "file": "PXL_20261103_190024761.jpg",
+            "sha256": "0c71485aaff4aaa0c7ca5108d7bd77b77e0483ad9a0c97b12b9244760dd1d05b"
+          }
+        ],
+        "perspective": [
+          {
+            "file": "PXL_20261103_190019934.jpg",
+            "sha256": "a48630cf22d9fe2d5330d1ee454ad986c6d3f779df3ade370000d79fca9e05a4"
+          }
+        ],
+        "other": [
+          {
+            "file": "PXL_20261103_185944299.jpg",
+            "sha256": "7c2816fc09d3868e8ce61d0e63a01986a11e4266e651386d977de3416f13509c"
+          }
+        ]
+      }
+    },
+    {
+      "designId": "SPD190",
+      "oracleModel": {
+        "path": "corpus/pool/oracle-models/SPD190.json",
+        "sha256": "6cf8fa25c54d0b85a200ede35c0e4a97836347962582441a5598d54d2daed358"
+      },
+      "kitManifestSha256": "54f4b28e836c0e21ce3404fae51157899e5d0fb9f5468f476dfd7cbbbe24a815",
+      "annotation": {
+        "path": "benchmark/physical-dev/SPD190/annotation.json",
+        "sha256": "e4f59cd738891564b4eab275a7e08ae50df8428f9850368952182688178d1d2c",
+        "status": "complete",
+        "ready": true,
+        "counts": {
+          "folds": 22,
+          "foldsUnknown": 0,
+          "foldsEstablished": 22,
+          "panels": 23,
+          "panelsPrintedFaceUnknown": 0,
+          "panelsArrowUnknown": 23,
+          "photoSlotsFilled": 8,
+          "steps": 0
+        }
+      },
+      "referencePanel": "P17",
+      "checkSummary": {
+        "pass": 29,
+        "inconsistent": 0,
+        "not-checkable": 1,
+        "warning": 41,
+        "fail": 0
+      },
+      "acceptedModelLimits": [],
+      "taskCandidates": 24,
+      "photos": {
+        "flatBeforeCutting": [
+          {
+            "file": "PXL_20261103_185003223.jpg",
+            "sha256": "aa0c7826b88947f1c7dacc9dc3a86899bbacbf7da0fad4936da05aeafe0fd914"
+          }
+        ],
+        "cutAndScored": [
+          {
+            "file": "PXL_20261103_191835132.jpg",
+            "sha256": "2bf74af12261ba61b5faecfdb4aeb4e82d7349470f72447fa60c8bdaaa3f962a"
+          }
+        ],
+        "partlyAssembled": [
+          {
+            "file": "PXL_20261103_191000626.jpg",
+            "sha256": "1fa9ba4ada80823d7d916acd14705c5182f39645a1920afa6180cf4901276688"
+          }
+        ],
+        "assembledFront": [
+          {
+            "file": "PXL_20261103_191408909.jpg",
+            "sha256": "ac35b113017e9905c4c64413dc0e08039264912e04c720d8d629654b68435b6d"
+          }
+        ],
+        "assembledBack": [
+          {
+            "file": "PXL_20261103_191411707.jpg",
+            "sha256": "5cdefd3d68160184a2e7f910398ba5885ed9e02862cdf07270a0a212efea99c0"
+          }
+        ],
+        "assembledTop": [
+          {
+            "file": "PXL_20261103_191407186.jpg",
+            "sha256": "f70c639e8bc86d1b70fd6dc1a5abadfb5f17b122b9dd318ea58cf31cfc63ec7a"
+          }
+        ],
+        "assembledBottom": [
+          {
+            "file": "PXL_20261103_191415197.jpg",
+            "sha256": "f67e26919f937d27f01680b4eb40ceb1f9cc73925a7876540d1a76c3dbaad8da"
+          }
+        ],
+        "perspective": [
+          {
+            "file": "PXL_20261103_191425823.jpg",
+            "sha256": "669a1fd0acdcef47ff618e28a8ada1befcb67aae4b788baf4bfad775ff013f66"
+          }
+        ],
+        "other": [
+          {
+            "file": "PXL_20261103_191419868.jpg",
+            "sha256": "1d02954fbd3ba1ddc70152dcaad753be9f2a4ea19209fe3f7542ffec44ba1a7d"
+          },
+          {
+            "file": "PXL_20261103_191335818.jpg",
+            "sha256": "2ad14ccee7a6bc8ae889876d91ea99b6f9715790163cb78050dfe3bb9144639e"
+          },
+          {
+            "file": "PXL_20261103_191139443.jpg",
+            "sha256": "7f5f83d8efa2c64c180df2b7b78aafce7e817b45548e92595244e0ef8304e852"
+          }
+        ]
+      }
+    }
+  ],
+  "files": [
+    {
+      "path": "benchmark/physical-dev/accepted-limits.json",
+      "sha256": "440a6111c1b9dbad0d86686db5620e034efaa76c69fe25d35438845353b71ba8"
+    },
+    {
+      "path": "benchmark/physical-dev/arrow-readings-retired.json",
+      "sha256": "5732bb7041eaaa59b3fc69c3089018db536283cbcc5af4dde9ad9f2bbc39e457"
+    },
+    {
+      "path": "benchmark/physical-dev/fold-report.md",
+      "sha256": "95ded7fa12671c6ad59b5946e95e9e29d9eeb8ed9a1a17da2e6fffc85d0e066e"
+    },
+    {
+      "path": "benchmark/physical-dev/SPD082/annotation.json",
+      "sha256": "f8df64f3cbd633ec4a69124cf6c0abec927ff94a5989673470ec44bd8e1a98e2"
+    },
+    {
+      "path": "benchmark/physical-dev/SPD082/fold-result.json",
+      "sha256": "5af9b23a85f803aeb61ae5f68af4497857e380885156166af4a1497861d09e5b"
+    },
+    {
+      "path": "benchmark/physical-dev/SPD082/fold-views.svg",
+      "sha256": "d5dc29768ca592ef1cca97926eec84266ffeaa3c696780e07724fde48c882c63"
+    },
+    {
+      "path": "benchmark/physical-dev/SPD082/kit-manifest.json",
+      "sha256": "81d8957c9ea0d5aeeccb58bd6cf500c02f5bcb9b37cf48686a0885e0c36f3ed0"
+    },
+    {
+      "path": "benchmark/physical-dev/SPD082/oracle-answers.json",
+      "sha256": "16faf0faeab515e26a0f3d9c88d386d8e74dc1f063840dc42eb702f55b251d28"
+    },
+    {
+      "path": "benchmark/physical-dev/SPD082/photos/PXL_20261103_183353521.jpg",
+      "sha256": "c846ab9920eb71a3999baec4cc6f8bd8543156feff50a55cfb63a485c64a6135"
+    },
+    {
+      "path": "benchmark/physical-dev/SPD082/photos/PXL_20261103_183825943.jpg",
+      "sha256": "6585306152c7dd763c310c2763d2956ad5a2ab68f463c63e41a3eec60f4dfe68"
+    },
+    {
+      "path": "benchmark/physical-dev/SPD082/photos/PXL_20261103_183937961.jpg",
+      "sha256": "2d94d706c2dea4ad82e7ed50b42ff9134aa88dbc4ab616c70cd7bcf4bd45326b"
+    },
+    {
+      "path": "benchmark/physical-dev/SPD082/photos/PXL_20261103_184036934.jpg",
+      "sha256": "9d19b6fd125f58aa03221ba6ce643c966481c24906ced9905701c342191ce1f0"
+    },
+    {
+      "path": "benchmark/physical-dev/SPD082/photos/PXL_20261103_184042652.jpg",
+      "sha256": "969d0210a7853d93e54fe5d84e382c25500c56b4c89c8781874bbb71613a5dcb"
+    },
+    {
+      "path": "benchmark/physical-dev/SPD082/photos/PXL_20261103_184046954.jpg",
+      "sha256": "819c72e4562797228f2a0261264f26e5b897c03e201339f500e5eb5b14ddda43"
+    },
+    {
+      "path": "benchmark/physical-dev/SPD082/photos/PXL_20261103_184051341.jpg",
+      "sha256": "71f1fb12967fb2d11692c2f6148f52bf71a9ab135516fc3a056c6ac352415ce4"
+    },
+    {
+      "path": "benchmark/physical-dev/SPD082/photos/PXL_20261103_184056573.jpg",
+      "sha256": "3b3c9f310b9f0462aa0dedbb4caa792ee10dd1efcb43062a011650229b7fdcaf"
+    },
+    {
+      "path": "benchmark/physical-dev/SPD082/preview.png",
+      "sha256": "327c0e9fb24932af8485a8c8c7760208ed1a94e957fe630c88648954341679cb"
+    },
+    {
+      "path": "benchmark/physical-dev/SPD082/print-a4.pdf",
+      "sha256": "d0d6df8477fa9d6c036c4273cc3b5329a7313f6067f747415010f1ac41e9ff38"
+    },
+    {
+      "path": "benchmark/physical-dev/SPD082/print-letter.pdf",
+      "sha256": "eba255548a15c3b79f29cbeef9f5cc20bb48654f4f0ed3be0de46fcdcb6f471a"
+    },
+    {
+      "path": "benchmark/physical-dev/SPD082/print.svg",
+      "sha256": "4a6523047b813781f8d0f6990f911356b12c3f162b704c7bf02fe8b51540ee42"
+    },
+    {
+      "path": "benchmark/physical-dev/SPD082/README.md",
+      "sha256": "5a7dfc900c2eae588ce85d681b701b67217a8e4b9e6fec20002cb78beb82742e"
+    },
+    {
+      "path": "benchmark/physical-dev/SPD082/saves.log",
+      "sha256": "4a8a127ce62feb47c8378d3cf5969d941919d24e767deecc0192f9c56012e519"
+    },
+    {
+      "path": "benchmark/physical-dev/SPD190/annotation.json",
+      "sha256": "e4f59cd738891564b4eab275a7e08ae50df8428f9850368952182688178d1d2c"
+    },
+    {
+      "path": "benchmark/physical-dev/SPD190/fold-result.json",
+      "sha256": "e5cdef7cec2e9f6d9ca38a68bcb0ebe90646dd75cd6c07481ddd78f1f3098109"
+    },
+    {
+      "path": "benchmark/physical-dev/SPD190/fold-views.svg",
+      "sha256": "67e1c35f0671d83bf986f68779e3fb5cc014bb7466790e73dd21fd08aa5739cf"
+    },
+    {
+      "path": "benchmark/physical-dev/SPD190/kit-manifest.json",
+      "sha256": "54f4b28e836c0e21ce3404fae51157899e5d0fb9f5468f476dfd7cbbbe24a815"
+    },
+    {
+      "path": "benchmark/physical-dev/SPD190/oracle-answers.json",
+      "sha256": "6be8736cfcede415cee2f376c2bb7cdcb7d77cf7cf66c5e7a466c1e34b9d4e22"
+    },
+    {
+      "path": "benchmark/physical-dev/SPD190/photos/PXL_20261103_185003223.jpg",
+      "sha256": "aa0c7826b88947f1c7dacc9dc3a86899bbacbf7da0fad4936da05aeafe0fd914"
+    },
+    {
+      "path": "benchmark/physical-dev/SPD190/photos/PXL_20261103_191000626.jpg",
+      "sha256": "1fa9ba4ada80823d7d916acd14705c5182f39645a1920afa6180cf4901276688"
+    },
+    {
+      "path": "benchmark/physical-dev/SPD190/photos/PXL_20261103_191139443.jpg",
+      "sha256": "7f5f83d8efa2c64c180df2b7b78aafce7e817b45548e92595244e0ef8304e852"
+    },
+    {
+      "path": "benchmark/physical-dev/SPD190/photos/PXL_20261103_191335818.jpg",
+      "sha256": "2ad14ccee7a6bc8ae889876d91ea99b6f9715790163cb78050dfe3bb9144639e"
+    },
+    {
+      "path": "benchmark/physical-dev/SPD190/photos/PXL_20261103_191407186.jpg",
+      "sha256": "f70c639e8bc86d1b70fd6dc1a5abadfb5f17b122b9dd318ea58cf31cfc63ec7a"
+    },
+    {
+      "path": "benchmark/physical-dev/SPD190/photos/PXL_20261103_191408909.jpg",
+      "sha256": "ac35b113017e9905c4c64413dc0e08039264912e04c720d8d629654b68435b6d"
+    },
+    {
+      "path": "benchmark/physical-dev/SPD190/photos/PXL_20261103_191411707.jpg",
+      "sha256": "5cdefd3d68160184a2e7f910398ba5885ed9e02862cdf07270a0a212efea99c0"
+    },
+    {
+      "path": "benchmark/physical-dev/SPD190/photos/PXL_20261103_191415197.jpg",
+      "sha256": "f67e26919f937d27f01680b4eb40ceb1f9cc73925a7876540d1a76c3dbaad8da"
+    },
+    {
+      "path": "benchmark/physical-dev/SPD190/photos/PXL_20261103_191419868.jpg",
+      "sha256": "1d02954fbd3ba1ddc70152dcaad753be9f2a4ea19209fe3f7542ffec44ba1a7d"
+    },
+    {
+      "path": "benchmark/physical-dev/SPD190/photos/PXL_20261103_191425823.jpg",
+      "sha256": "669a1fd0acdcef47ff618e28a8ada1befcb67aae4b788baf4bfad775ff013f66"
+    },
+    {
+      "path": "benchmark/physical-dev/SPD190/photos/PXL_20261103_191835132.jpg",
+      "sha256": "2bf74af12261ba61b5faecfdb4aeb4e82d7349470f72447fa60c8bdaaa3f962a"
+    },
+    {
+      "path": "benchmark/physical-dev/SPD190/preview.png",
+      "sha256": "0ee96f9d6de79c9985e6b0a16d1ccadb3d067fb40d0c7c1d53c4f950c853d3f2"
+    },
+    {
+      "path": "benchmark/physical-dev/SPD190/print-a4.pdf",
+      "sha256": "8d0030917aef56bfacf0bdd05325c4243bf903d8da68d169330275423a0dda0c"
+    },
+    {
+      "path": "benchmark/physical-dev/SPD190/print-letter.pdf",
+      "sha256": "f4c4e6fc1fa07f7036fb81387fe6ce1536075258e89b4a2bb334ff166eb8e6c0"
+    },
+    {
+      "path": "benchmark/physical-dev/SPD190/print.svg",
+      "sha256": "21be0b5e167cb832f202074dc6f66cfe7653f81b0a8492fd38fb5094a481253c"
+    },
+    {
+      "path": "benchmark/physical-dev/SPD190/README.md",
+      "sha256": "fc29517d3c9a616bfe6416a9a7badf67927c21db5f85ead0b80d4f847ec0f42c"
+    },
+    {
+      "path": "benchmark/physical-dev/SPD190/saves.log",
+      "sha256": "930fd291ff66d9e67d174a71f30f46e5e5b33424c5e28e5ad0a4ec71f04c39c1"
+    },
+    {
+      "path": "benchmark/physical-dev/SPD386B/annotation.json",
+      "sha256": "0478e50e2c4b1d0047ed8d4ff443637c90c9e76b586f1e96b25162eaa8d60f94"
+    },
+    {
+      "path": "benchmark/physical-dev/SPD386B/fold-candidates.json",
+      "sha256": "387ae42215e0d35b65c6b4a85194d1c533d4f523ef96f2bd162b449c822217b6"
+    },
+    {
+      "path": "benchmark/physical-dev/SPD386B/fold-candidates.png",
+      "sha256": "4abd9b4120999093f2143151dbd2ef2bddb9fee63f0984e0b147b1eaa3a27070"
+    },
+    {
+      "path": "benchmark/physical-dev/SPD386B/fold-candidates.svg",
+      "sha256": "d77342585f5cb75c60f5e91693346273f8a8a27a5a7fcbc22b79d306b029e0df"
+    },
+    {
+      "path": "benchmark/physical-dev/SPD386B/fold-result.json",
+      "sha256": "1db94e810d536c4d8e74cba97228c13aea742ed92ce851a23e818e2a69fc01f5"
+    },
+    {
+      "path": "benchmark/physical-dev/SPD386B/fold-views.svg",
+      "sha256": "50130806a58455a4c3736d7c1698688ba88be92dd76381f77173d7d63b47e407"
+    },
+    {
+      "path": "benchmark/physical-dev/SPD386B/kit-manifest.json",
+      "sha256": "ba79c68968c9c1fd723dd0c89a21759481f070cb381d8c73705f97b7f4ebf224"
+    },
+    {
+      "path": "benchmark/physical-dev/SPD386B/oracle-answers.json",
+      "sha256": "2bdfc2d5890604df2ca3de6b1009fa7a21a0071c69b9453bc8ae35da9a289d7d"
+    },
+    {
+      "path": "benchmark/physical-dev/SPD386B/photos/PXL_20261103_184955447.jpg",
+      "sha256": "3505ee988711eadd397f36cdab10cce0e4af46ef11189c85e9f65ececdf950f5"
+    },
+    {
+      "path": "benchmark/physical-dev/SPD386B/photos/PXL_20261103_185254139.jpg",
+      "sha256": "9aa5555687b5462f2e4a3efeb9c8ac6a583373533b75bf2b9266e7e6aadea2ee"
+    },
+    {
+      "path": "benchmark/physical-dev/SPD386B/photos/PXL_20261103_185940349.jpg",
+      "sha256": "17c1fe11f8bf4ca7fad8b7d39756b6a52036b294af3d3eeb9f78bb24647aa52f"
+    },
+    {
+      "path": "benchmark/physical-dev/SPD386B/photos/PXL_20261103_185944299.jpg",
+      "sha256": "7c2816fc09d3868e8ce61d0e63a01986a11e4266e651386d977de3416f13509c"
+    },
+    {
+      "path": "benchmark/physical-dev/SPD386B/photos/PXL_20261103_190008100.jpg",
+      "sha256": "94ce870994dfedbb3adee4cb514a44edcca280b408bee428b4ac28456022a9e7"
+    },
+    {
+      "path": "benchmark/physical-dev/SPD386B/photos/PXL_20261103_190017810.jpg",
+      "sha256": "1429d3cec44e9ff1d8953d198bb2ef75b95d53a98b6cad046172f5690133c029"
+    },
+    {
+      "path": "benchmark/physical-dev/SPD386B/photos/PXL_20261103_190019934.jpg",
+      "sha256": "a48630cf22d9fe2d5330d1ee454ad986c6d3f779df3ade370000d79fca9e05a4"
+    },
+    {
+      "path": "benchmark/physical-dev/SPD386B/photos/PXL_20261103_190024761.jpg",
+      "sha256": "0c71485aaff4aaa0c7ca5108d7bd77b77e0483ad9a0c97b12b9244760dd1d05b"
+    },
+    {
+      "path": "benchmark/physical-dev/SPD386B/preview.png",
+      "sha256": "20d89d6e57a7691251b5b194ecf7f9eed67c57ad22b7ca6ae04b19475dd4817b"
+    },
+    {
+      "path": "benchmark/physical-dev/SPD386B/print-a4.pdf",
+      "sha256": "a969a52951c5f18dfcefa9f9702e3affe81f604a0aa513267296d7811c6065bb"
+    },
+    {
+      "path": "benchmark/physical-dev/SPD386B/print-letter.pdf",
+      "sha256": "520958397c29c0d0b3cd53daf9983cfdf3ead4c2a3811d2b9c7f931b55a44f49"
+    },
+    {
+      "path": "benchmark/physical-dev/SPD386B/print.svg",
+      "sha256": "fc9e3d6271bcc82b25b02751996f7e093952ebfc1a3ca2e2b0215b1ef65c1bd7"
+    },
+    {
+      "path": "benchmark/physical-dev/SPD386B/README.md",
+      "sha256": "7661a5f1a2d0cced0011c9ee6fbc94f86402fb7bdb88febc453479ebdd0d3ba2"
+    },
+    {
+      "path": "benchmark/physical-dev/SPD386B/saves.log",
+      "sha256": "bbe09ac1a28a194826c33b50d44b5e94ccc42cd74a9cf325f6cef3914eed7102"
+    },
+    {
+      "path": "benchmark/physical-dev/task-candidates.json",
+      "sha256": "00d5216ac1075cb46913ac3eb3afe341cfd48572c5516021b5becd129466f625"
+    },
+    {
+      "path": "benchmark/physical-dev/task-candidates.md",
+      "sha256": "d0dcb858358f1bf7e23d27a83eff52d2a25319d289ceb0cfd7e00e2039ec60ae"
+    },
+    {
+      "path": "corpus/pool/oracle-models/SPD082.json",
+      "sha256": "2e7c697da2f1a71194d2e9ca5d864e7cc50957ff0c3d020a9c471bd52215db4e"
+    },
+    {
+      "path": "corpus/pool/oracle-models/SPD190.json",
+      "sha256": "6cf8fa25c54d0b85a200ede35c0e4a97836347962582441a5598d54d2daed358"
+    },
+    {
+      "path": "corpus/pool/oracle-models/SPD386B.json",
+      "sha256": "d9a7212c6722d1938fc255a6c8c9c51b5feff03d678d3e3a57c6b8fbedc54252"
+    },
+    {
+      "path": "docs/gate-4a-plan.md",
+      "sha256": "90efcf49156471060ef877f3296a666d1dedf9a6c364d337785675c9df474d17"
+    },
+    {
+      "path": "scripts/gate4a/annotation.ts",
+      "sha256": "d44a24763da1b610d7bb557c69dc791305361d5bc6cd30489716a13417119336"
+    },
+    {
+      "path": "scripts/gate4a/answers.ts",
+      "sha256": "88bbbf1f593a64bbdca605d3c596c469d7700f69fd5dfc513fee687a033cd190"
+    },
+    {
+      "path": "scripts/gate4a/candidates.ts",
+      "sha256": "55227387b9ca5aa78699e119d015edeeed749011d682d9e63dcf62812967df59"
+    },
+    {
+      "path": "scripts/gate4a/checks.ts",
+      "sha256": "d4b8578407ae2ea42a01e405da4dbde36203e4eff1eb7fb1a88e3072f417a2ad"
+    },
+    {
+      "path": "scripts/gate4a/common.ts",
+      "sha256": "fbe41450590c6967d87dabaf402a5ee18f5e12ce478aa30e3ef18107afcc0521"
+    },
+    {
+      "path": "scripts/gate4a/fold.ts",
+      "sha256": "649c117c8c895cc972f3c77415f18518ca2dc90023884cfe8d29eb7a0a2977ef"
+    },
+    {
+      "path": "scripts/gate4a/font.ts",
+      "sha256": "c264f407e67ffe7e6880821a9a3e4eeabf606af3ae048636743ac6d300908ef6"
+    },
+    {
+      "path": "scripts/gate4a/freeze-cli.ts",
+      "sha256": "3a33be672c774785bd4c025df03c1be78fb11c24db4c4f754f4836e1d83cb4fc"
+    },
+    {
+      "path": "scripts/gate4a/freeze.ts",
+      "sha256": "59ea7e371633d17732e365db9df08ba834bccd6860becead7ee17e43f1aaa6de"
+    },
+    {
+      "path": "scripts/gate4a/hinges.ts",
+      "sha256": "7bd04a783c1acf989139a20c15892d49a834e338734a3b97cb1e3e61f302f929"
+    },
+    {
+      "path": "scripts/gate4a/kit.ts",
+      "sha256": "6b4b1c1a143f2ec326cf0619d6c23a9373c2deaa0d9fc6c27ae1b4d1fe651a6b"
+    },
+    {
+      "path": "scripts/gate4a/oracles.ts",
+      "sha256": "7023620e52615cbf3794254ab04e2dd82130f394875739c0d285ca56b1921f47"
+    },
+    {
+      "path": "scripts/gate4a/pdf.ts",
+      "sha256": "d87ea0698b7cef54edf741591edc94cc75512fd2cd68e354fb1897b4621011d3"
+    },
+    {
+      "path": "scripts/gate4a/render3d.ts",
+      "sha256": "d42a7d2d91ea0b2d9f674361d97e9b448930ab5f199c52769907d08e9882e693"
+    },
+    {
+      "path": "scripts/gate4a/review-server.ts",
+      "sha256": "fd171e3a7227e3b4ef4cbb1514cd1ddb568644d4ad5a9446d76399b28468f3f3"
+    },
+    {
+      "path": "scripts/gate4a/review-ui.html",
+      "sha256": "6a5329f64c35dd5edbd6022770ce8ffcd418e3790e93640921793240cd23a2cc"
+    },
+    {
+      "path": "scripts/gate4a/run.ts",
+      "sha256": "32f3dff6a2e5ac9b45f5ff473e7a6540a5524a81d8c849624e5b8ef3e0575bfb"
+    },
+    {
+      "path": "scripts/gate4a/tasks.ts",
+      "sha256": "5d7ae784c9bf2dfea4d59c864bc095d1641dd30bc7eb12a872057c5ed73ae51d"
+    },
+    {
+      "path": "scripts/gate4a/transform.ts",
+      "sha256": "ccbac1d2bf1af7f3bd318b698ef86539fac13b8eca793746b85edcf2b2850178"
+    },
+    {
+      "path": "tests/gate4a.test.ts",
+      "sha256": "b9882e8ba79d65907e15598315872b06f39ff0cb23d7098a0acf583ee6eba285"
+    }
+  ]
+}

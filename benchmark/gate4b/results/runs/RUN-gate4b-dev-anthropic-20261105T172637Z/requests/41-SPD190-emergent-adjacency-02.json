@@ -1,0 +1,78 @@
+{
+  "runId": "RUN-gate4b-dev-anthropic-20261105T172637Z",
+  "n": 41,
+  "taskId": "SPD190-emergent-adjacency-02",
+  "model": "anthropic",
+  "provider": "anthropic",
+  "requestedModel": "claude-opus-5-5",
+  "resolvedModel": "claude-opus-5-5",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Messages API, anthropic-version 2026-10-21, non-streaming",
+    "temperature": "not settable: Claude Opus 5.5 rejects temperature/top_p/top_k (400); provider default sampling",
+    "topP": "not settable (see temperature)",
+    "reasoning": "adaptive thinking is always on for this model and cannot be disabled; thinking parameter omitted; thinking display left at its default (omitted), so no reasoning text is requested or returned",
+    "effort": "high",
+    "maxOutputTokens": 32000,
+    "maxOutputTokensNote": "max_tokens caps thinking and visible output together",
+    "imageResolution": "not exposed; PNG sent at native size (Gate 4B images are at most 1568 px on the long side)",
+    "refusalFallbacks": "not enabled: a server-side fallback would answer with a different model",
+    "system": "none"
+  },
+  "promptSha256": "873534adb709726717c8ef1bee6aaa529c037795c50d0638292cf41b5a694b0d",
+  "imageSha256": "ab1eea2813b029d9beb95650075ae13c0811f88887a09a81e30b39b0a678fd5b",
+  "requestBodySha256": "26943d4a5cb683042c5e13dd565ea33f1297303f121909da463a60faa5582aeb",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "base64",
+      "claude-opus-5-5",
+      "high",
+      "image",
+      "image/png",
+      "text",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-05T17:48:28.987Z",
+  "responseTimestamp": "2026-11-05T17:49:00.471Z",
+  "latencyMs": 31484,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "request-id": "req_011CgkCfvtZthiTJtQR4pC98"
+  },
+  "providerResponseId": "msg_011CgkCfwBwEDVMy6ydLrUQe",
+  "finish": "end_turn",
+  "usage": {
+    "input_tokens": 2213,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 2716,
+    "output_tokens_details": {
+      "thinking_tokens": 2410
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "rawResponse": {
+    "file": "raw/41-SPD190-emergent-adjacency-02.response.raw",
+    "sha256": "220b6066ebbafcfd1063a3b99d3e8225a813e95729f3a8fb088c2f8e21b97879",
+    "bytes": 10936,
+    "json": true
+  },
+  "visibleText": "**yes**\n\nThis assumes the reading below, which I couldn't fully confirm from the drawing.\n\n1. The centre strip runs P02, then a large panel, then a narrow panel, then another large panel, then the bottom-centre panel. I read the two large panels as the top and bottom of a closed box, and the narrow panel between them as the back wall.\n2. P02 folds down from the top to form the front wall. The bottom-centre panel folds up from the bottom and lies over the same front face, so the front is two layers.\n3. P23 is the flap hinged on the right edge of that bottom-centre front panel. It turns 90° and lies against the right side wall.\n4. So P02's right edge and P23's fold edge both sit on the front-right vertical corner. They meet there, as at a corner of the box.\n\nThe diagonal creases in the side panels don't fit neatly into this reading. If they produce a different shape, such as chamfered corners, the answer could change.",
+  "parsedAnswer": null,
+  "grade": {
+    "graderVersion": "dielinebench.gate4b.grader/1",
+    "answer": null,
+    "rule": "unparsed",
+    "strictFormat": false,
+    "correct": false
+  },
+  "retryHistory": []
+}

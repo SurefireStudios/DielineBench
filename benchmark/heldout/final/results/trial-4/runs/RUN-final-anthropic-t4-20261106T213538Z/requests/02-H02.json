@@ -1,0 +1,80 @@
+{
+  "runId": "RUN-final-anthropic-t4-20261106T213538Z",
+  "n": 2,
+  "trial": 4,
+  "taskId": "H02",
+  "model": "anthropic",
+  "provider": "anthropic",
+  "requestedModel": "claude-opus-5-5",
+  "resolvedModel": "claude-opus-5-5",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Messages API, anthropic-version 2026-10-21, non-streaming",
+    "temperature": "not settable: Claude Opus 5.5 rejects temperature/top_p/top_k (400); provider default sampling",
+    "topP": "not settable (see temperature)",
+    "reasoning": "adaptive thinking is always on for this model and cannot be disabled; thinking parameter omitted; thinking display left at its default (omitted), so no reasoning text is requested or returned",
+    "effort": "high",
+    "maxOutputTokens": 32000,
+    "maxOutputTokensNote": "max_tokens caps thinking and visible output together",
+    "imageResolution": "not exposed; PNG sent at native size (Gate 4B images are at most 1568 px on the long side)",
+    "refusalFallbacks": "not enabled: a server-side fallback would answer with a different model",
+    "system": "none"
+  },
+  "promptSha256": "bde38180c62a2cb0d5d70dcfee1af638e4c4c89e949433765b2cd080c89b6a76",
+  "imageSha256": "4ed343eed07f3dcbe56738cc2443643f8df1c6341b989bebc6555e504ffd2c15",
+  "requestBodySha256": "23855891bab8edbb3983688e71b67eaa06a5b43455825d74c8f50c3b86092133",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "base64",
+      "claude-opus-5-5",
+      "high",
+      "image",
+      "image/png",
+      "text",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-06T21:36:08.024Z",
+  "responseTimestamp": "2026-11-06T21:36:32.072Z",
+  "latencyMs": 24048,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "request-id": "req_011CgnPqiHc65FgxP39V1e6z"
+  },
+  "providerResponseId": "msg_011CgnPqiayQnQ6fedScAEKv",
+  "finish": "end_turn",
+  "usage": {
+    "input_tokens": 2372,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 2332,
+    "output_tokens_details": {
+      "thinking_tokens": 1857
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "rawResponse": {
+    "file": "raw/02-H02.response.raw",
+    "sha256": "e7b3fd4fe351490916569dae0fe07c0de2cf322065d8e6882880930c3a4b9f89",
+    "bytes": 8373,
+    "json": true
+  },
+  "visibleText": "**Folding the sheet**\n\n1. The centre column is a strip of four panels that wraps into a tube: P02, then P06, then the unlabelled panel below P06 (call it C), then the panel below that (call it D).\n2. The small flap at the bottom of D is the glue flap. It joins the tube to the top edge of P02.\n3. P12 is hinged on D's right edge. It folds over as one end of the box, and its tuck flap goes in beside the thumb-notch on P06.\n4. The other flaps on the column are dust flaps.\n\n**Placing the box**\n\n- Keep D flat, facing the viewer.\n- C folds back from D's top edge and becomes the top face.\n- P06 becomes the back face.\n- P02 becomes the bottom face. Its top edge (in the flat sheet) meets D at the glue flap, and its bottom edge joins P06.\n- P12 is the end face on the right.\n\n**Where the arrow points in 3D**\n\nOn the flat sheet, the arrow runs from P02's edge shared with P06 toward its edge shared with D. In the box, it therefore points away from P06 and toward D.\n\n**Re-orienting as asked**\n\n- Turn the box so P12 is on top and P06 faces you.\n- P02 is then a side face, sitting on your left.\n- Walk around to look straight at P02. P06 is now on your right and D is on your left.\n- The arrow points away from P06, toward D, which is to the left.\n\nFinal answer: left",
+  "parsedAnswer": "left",
+  "grade": {
+    "graderVersion": "dielinebench.gate5.grader/2",
+    "answer": "left",
+    "rule": "final-line",
+    "strictFormat": true,
+    "valid": true,
+    "correct": true
+  },
+  "retryHistory": []
+}

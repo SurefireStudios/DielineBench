@@ -1,0 +1,75 @@
+{
+  "runId": "RUN-final-astra-t1-20261106T192346Z",
+  "n": 2,
+  "trial": 1,
+  "taskId": "H02",
+  "model": "astra",
+  "provider": "openai",
+  "requestedModel": "gpt-6-astra",
+  "resolvedModel": "gpt-6-astra",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Responses API, non-streaming, store: false (no server-side conversation state)",
+    "temperature": "not sent: not documented for GPT-6 Astra with reasoning; provider default sampling",
+    "topP": "not sent",
+    "reasoning": "reasoning.effort max (highest documented level for gpt-6-astra); no reasoning summary requested",
+    "effort": "max",
+    "maxOutputTokens": 128000,
+    "maxOutputTokensNote": "documented maximum for gpt-6-astra; caps reasoning and visible output together",
+    "imageResolution": "input_image detail \"original\" (documented for gpt-6-astra as preserving the image's dimensions)",
+    "system": "none (no instructions field)",
+    "transport": "node:https, 60 min timeout, no response-header timeout"
+  },
+  "promptSha256": "bde38180c62a2cb0d5d70dcfee1af638e4c4c89e949433765b2cd080c89b6a76",
+  "imageSha256": "4ed343eed07f3dcbe56738cc2443643f8df1c6341b989bebc6555e504ffd2c15",
+  "requestBodySha256": "ce33570776fc6598a6be7fb159f63f2e72bb305b1cf637a019c9fa0962eea58d",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "gpt-6-astra",
+      "input_image",
+      "input_text",
+      "max",
+      "original",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-06T19:24:29.855Z",
+  "responseTimestamp": "2026-11-06T19:25:32.829Z",
+  "latencyMs": 62974,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "x-request-id": "req_77098b69320846188e56b394f1975f7d"
+  },
+  "providerResponseId": "resp_02821c905172f66d016aee296deea487d0a0e36c359a63f13a",
+  "finish": "completed",
+  "usage": {
+    "input_tokens": 2079,
+    "input_tokens_details": {
+      "cache_write_tokens": 2076,
+      "cached_tokens": 0
+    },
+    "output_tokens": 1920,
+    "output_tokens_details": {
+      "reasoning_tokens": 1836
+    },
+    "total_tokens": 3999
+  },
+  "rawResponse": {
+    "file": "raw/02-H02.response.raw",
+    "sha256": "14be6f47ea59da127f30c4011f9ef35a0b50f9a3585e1462081481f8fb0d04b2",
+    "bytes": 30980,
+    "json": true
+  },
+  "visibleText": "The four panels in the vertical strip form the box’s walls. P12 folds over them as the lid, so their right-hand edges in the flat sheet become the top rim.\n\nThus P02’s original right edge is now at the top. Viewed from its printed outside, this is a 90° counterclockwise rotation, turning its upward arrow to the left.\n\nFinal answer: left",
+  "parsedAnswer": "left",
+  "grade": {
+    "graderVersion": "dielinebench.gate5.grader/2",
+    "answer": "left",
+    "rule": "final-line",
+    "strictFormat": true,
+    "valid": true,
+    "correct": true
+  },
+  "retryHistory": []
+}

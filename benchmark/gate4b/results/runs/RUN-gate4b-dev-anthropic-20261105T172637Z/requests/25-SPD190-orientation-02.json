@@ -1,0 +1,78 @@
+{
+  "runId": "RUN-gate4b-dev-anthropic-20261105T172637Z",
+  "n": 25,
+  "taskId": "SPD190-orientation-02",
+  "model": "anthropic",
+  "provider": "anthropic",
+  "requestedModel": "claude-opus-5-5",
+  "resolvedModel": "claude-opus-5-5",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Messages API, anthropic-version 2026-10-21, non-streaming",
+    "temperature": "not settable: Claude Opus 5.5 rejects temperature/top_p/top_k (400); provider default sampling",
+    "topP": "not settable (see temperature)",
+    "reasoning": "adaptive thinking is always on for this model and cannot be disabled; thinking parameter omitted; thinking display left at its default (omitted), so no reasoning text is requested or returned",
+    "effort": "high",
+    "maxOutputTokens": 32000,
+    "maxOutputTokensNote": "max_tokens caps thinking and visible output together",
+    "imageResolution": "not exposed; PNG sent at native size (Gate 4B images are at most 1568 px on the long side)",
+    "refusalFallbacks": "not enabled: a server-side fallback would answer with a different model",
+    "system": "none"
+  },
+  "promptSha256": "29c5758b81643cebe595549082a9fe9d5dae2c817cc4581889695dd216455c54",
+  "imageSha256": "c6f598f09b5d02bc9fe6087389b166ac24077c124f56b2495dd4fb408ab7baed",
+  "requestBodySha256": "5fd3801375f305c5ab47c58b6cee44ebc5423a0cec58161c1e79961bf26ef3d9",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "base64",
+      "claude-opus-5-5",
+      "high",
+      "image",
+      "image/png",
+      "text",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-05T17:39:19.743Z",
+  "responseTimestamp": "2026-11-05T17:40:14.140Z",
+  "latencyMs": 54397,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "request-id": "req_011CgkBySVf9jrQ4rTzKiidB"
+  },
+  "providerResponseId": "msg_011CgkBySpWW6knYnxiDXbz8",
+  "finish": "end_turn",
+  "usage": {
+    "input_tokens": 2256,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 4859,
+    "output_tokens_details": {
+      "thinking_tokens": 4436
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "rawResponse": {
+    "file": "raw/25-SPD190-orientation-02.response.raw",
+    "sha256": "ab382691924bef5a8e2d3060dd4970992037acaa012ef66bace094179a604a51",
+    "bytes": 18342,
+    "json": true
+  },
+  "visibleText": "**down**\n\nThis relies on my reading of how the box assembles, since the dieline doesn't state fold directions.\n\n1. **Box layout.** P08 is the lid (top). P02 is the wall hanging from the P08 edge nearest P02, so with P02 facing you, that edge is the front. The flap on the sheet's left of P08 folds down to become the box's right side wall. On that wall, \"away from P08\" points down and \"toward the sheet bottom\" points away from you.\n\n2. **Where P04 goes.** P04 is a corner triangle. It is cut free on two edges and joined to the side flap only by the diagonal crease. I assume it folds 180° along that diagonal and tucks against the side wall, as a corner gusset.\n\n3. **Arrow direction.** Folding over a diagonal running left-and-down reflects the arrow from \"toward the sheet bottom\" to \"toward the sheet left.\" On the side wall, \"toward the sheet left\" is straight down.\n\nThe arrow therefore lies in the wall's plane pointing vertically down. A vertical direction looks the same from either face of the panel, so the answer holds whichever side of P04 you view as its outside.\n\nIf P04 were instead left unfolded, the arrow would point right. I don't expect that, because a loose corner triangle like this is normally folded in.",
+  "parsedAnswer": null,
+  "grade": {
+    "graderVersion": "dielinebench.gate4b.grader/1",
+    "answer": null,
+    "rule": "unparsed",
+    "strictFormat": false,
+    "correct": false
+  },
+  "retryHistory": []
+}

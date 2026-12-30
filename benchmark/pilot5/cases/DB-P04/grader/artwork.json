@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "dielinebench.pilot5.artwork/1",
+  "caseId": "DB-P04",
+  "sourceDesign": "SPD082",
+  "units": "EPS source units (1/72 inch), y up, same coordinate system as the frozen oracle model",
+  "conventions": "rectangle: x, y = lower-left corner; dot/panelLabel: x, y = centre (the graded point); pointer: target = graded point on targetLine; labelAt = lower-left of the label text",
+  "items": [
+    {
+      "kind": "panelLabel",
+      "id": "PANEL_A",
+      "label": "A",
+      "x": -134,
+      "y": 388
+    },
+    {
+      "kind": "panelLabel",
+      "id": "PANEL_B",
+      "label": "B",
+      "x": -129,
+      "y": 317
+    },
+    {
+      "kind": "panelLabel",
+      "id": "PANEL_C",
+      "label": "C",
+      "x": -58,
+      "y": 388
+    },
+    {
+      "kind": "panelLabel",
+      "id": "PANEL_D",
+      "label": "D",
+      "x": -59,
+      "y": 293
+    },
+    {
+      "kind": "panelLabel",
+      "id": "PANEL_E",
+      "label": "E",
+      "x": 17,
+      "y": 178
+    },
+    {
+      "kind": "panelLabel",
+      "id": "PANEL_F",
+      "label": "F",
+      "x": 40,
+      "y": 107
+    },
+    {
+      "kind": "panelLabel",
+      "id": "PANEL_G",
+      "label": "G",
+      "x": -58,
+      "y": 200
+    },
+    {
+      "kind": "panelLabel",
+      "id": "PANEL_H",
+      "label": "H",
+      "x": -58,
+      "y": 107
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "runId": "RUN-gate4b-dev-anthropic-20261105T172637Z",
+  "n": 1,
+  "taskId": "SPD082-orientation-01",
+  "model": "anthropic",
+  "provider": "anthropic",
+  "requestedModel": "claude-opus-5-5",
+  "resolvedModel": "claude-opus-5-5",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Messages API, anthropic-version 2026-10-21, non-streaming",
+    "temperature": "not settable: Claude Opus 5.5 rejects temperature/top_p/top_k (400); provider default sampling",
+    "topP": "not settable (see temperature)",
+    "reasoning": "adaptive thinking is always on for this model and cannot be disabled; thinking parameter omitted; thinking display left at its default (omitted), so no reasoning text is requested or returned",
+    "effort": "high",
+    "maxOutputTokens": 32000,
+    "maxOutputTokensNote": "max_tokens caps thinking and visible output together",
+    "imageResolution": "not exposed; PNG sent at native size (Gate 4B images are at most 1568 px on the long side)",
+    "refusalFallbacks": "not enabled: a server-side fallback would answer with a different model",
+    "system": "none"
+  },
+  "promptSha256": "e637777f5a67790af744328eb2e6955b482922fb17b7f0c7d2e8159a5ffa8f20",
+  "imageSha256": "1e69c7111dd69efaa2c745b43e037412f01f07c9fd304aaafc3b8b2729ac75a1",
+  "requestBodySha256": "501c38e426573e4413995cb31ea4d5a65aed2086c1f71f5fe78825080ffc8a03",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "base64",
+      "claude-opus-5-5",
+      "high",
+      "image",
+      "image/png",
+      "text",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-05T17:26:37.676Z",
+  "responseTimestamp": "2026-11-05T17:27:13.982Z",
+  "latencyMs": 36306,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "request-id": "req_011CgkB1GjUbDkoykKSmzhqM"
+  },
+  "providerResponseId": "msg_011CgkB1HXbawwBkHZA6bqkv",
+  "finish": "end_turn",
+  "usage": {
+    "input_tokens": 2875,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 3047,
+    "output_tokens_details": {
+      "thinking_tokens": 2729
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "rawResponse": {
+    "file": "raw/01-SPD082-orientation-01.response.raw",
+    "sha256": "30cca6900c3239902174c5ee289e4e13b3a825def43b300e68e8e32a61ff32fb",
+    "bytes": 11381,
+    "json": true
+  },
+  "visibleText": "**up**\n\n1. **The box layout.** The centre column of the sheet is P03, then a blank panel, then a second blank panel, then P11, joined by horizontal creases. These four panels wrap into a closed tube. The tuck flap above P03 closes the tube against P11. P12 hangs off P11's right-hand edge, so P12 becomes an end of the box.\n\n2. **What the folds do to the arrow.** All the creases joining P03 down to P11 run parallel to the sheet's left–right direction. Folding about them keeps left–right fixed. So on the assembled box, the arrow on P03 still points along that original right-hand direction. Since P12 is attached to the right-hand edge, that direction points toward the P12 end of the box.\n\n3. **Holding the box as asked.** With P11 facing you and P12 on top, the direction toward P12 is straight up. P03 is a side face next to P11. Looking straight at its outside, the arrow points toward P12, which is up.",
+  "parsedAnswer": null,
+  "grade": {
+    "graderVersion": "dielinebench.gate4b.grader/1",
+    "answer": null,
+    "rule": "unparsed",
+    "strictFormat": false,
+    "correct": false
+  },
+  "retryHistory": []
+}

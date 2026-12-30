@@ -1,0 +1,166 @@
+{
+  "schemaVersion": "dielinebench.gate4a.physical-annotation/1",
+  "designId": "SPD386B",
+  "kit": {
+    "manifestSha256": "ba79c68968c9c1fd723dd0c89a21759481f070cb381d8c73705f97b7f4ebf224",
+    "oracleModelSha256": "d9a7212c6722d1938fc255a6c8c9c51b5feff03d678d3e3a57c6b8fbedc54252"
+  },
+  "status": "complete",
+  "annotator": {
+    "name": "stephen fitzgerald",
+    "role": "human designer review (not a certified structural-packaging engineer)"
+  },
+  "date": "2026-11-03",
+  "material": {
+    "stock": "80 gsm",
+    "note": null
+  },
+  "printScale": {
+    "paper": "letter",
+    "printedAtActualSize": "no",
+    "squareMeasuredMm": 41.28,
+    "barMeasuredMm": 79.375
+  },
+  "folds": {
+    "F01": {
+      "folded": "yes",
+      "direction": "mountain",
+      "angle": "90",
+      "customAngleDeg": null,
+      "confidence": "physically-established",
+      "note": null
+    },
+    "F02": {
+      "folded": "yes",
+      "direction": "valley",
+      "angle": "90",
+      "customAngleDeg": null,
+      "confidence": "physically-established",
+      "note": null
+    },
+    "F03": {
+      "folded": "yes",
+      "direction": "valley",
+      "angle": "90",
+      "customAngleDeg": null,
+      "confidence": "physically-established",
+      "note": null
+    },
+    "F04": {
+      "folded": "yes",
+      "direction": "valley",
+      "angle": "90",
+      "customAngleDeg": null,
+      "confidence": "physically-established",
+      "note": null
+    },
+    "F05": {
+      "folded": "yes",
+      "direction": "valley",
+      "angle": "90",
+      "customAngleDeg": null,
+      "confidence": "physically-established",
+      "note": null
+    },
+    "F06": {
+      "folded": "yes",
+      "direction": "valley",
+      "angle": "90",
+      "customAngleDeg": null,
+      "confidence": "physically-established",
+      "note": null
+    },
+    "F07": {
+      "folded": "yes",
+      "direction": "mountain",
+      "angle": "90",
+      "customAngleDeg": null,
+      "confidence": "physically-established",
+      "note": null
+    }
+  },
+  "panels": {
+    "P01": {
+      "printedFace": "interior",
+      "arrowDirection": "unknown",
+      "finalFace": "interior",
+      "note": null
+    },
+    "P02": {
+      "printedFace": "interior",
+      "arrowDirection": "unknown",
+      "finalFace": "interior",
+      "note": null
+    },
+    "P03": {
+      "printedFace": "interior",
+      "arrowDirection": "unknown",
+      "finalFace": "left",
+      "note": null
+    },
+    "P04": {
+      "printedFace": "interior",
+      "arrowDirection": "unknown",
+      "finalFace": "interior",
+      "note": null
+    },
+    "P05": {
+      "printedFace": "interior",
+      "arrowDirection": "unknown",
+      "finalFace": "interior",
+      "note": null
+    },
+    "P06": {
+      "printedFace": "interior",
+      "arrowDirection": "unknown",
+      "finalFace": "interior",
+      "note": null
+    },
+    "P07": {
+      "printedFace": "interior",
+      "arrowDirection": "unknown",
+      "finalFace": "interior",
+      "note": null
+    },
+    "P08": {
+      "printedFace": "interior",
+      "arrowDirection": "unknown",
+      "finalFace": "interior",
+      "note": null
+    }
+  },
+  "relations": [],
+  "assembly": {
+    "steps": []
+  },
+  "photos": {
+    "flatBeforeCutting": [
+      "PXL_20261103_184955447.jpg"
+    ],
+    "cutAndScored": [
+      "PXL_20261103_185254139.jpg"
+    ],
+    "partlyAssembled": [
+      "PXL_20261103_190008100.jpg"
+    ],
+    "assembledFront": [
+      "PXL_20261103_190017810.jpg"
+    ],
+    "assembledBack": [
+      "PXL_20261103_190024761.jpg"
+    ],
+    "assembledTop": [
+      "PXL_20261103_185940349.jpg"
+    ],
+    "assembledBottom": [
+      "PXL_20261103_190024761.jpg"
+    ],
+    "perspective": [
+      "PXL_20261103_190019934.jpg"
+    ],
+    "other": [
+      "PXL_20261103_185944299.jpg"
+    ]
+  },
+  "notes": "Built on 80 gsm paper, printed oversize. Folds checked on my sample; shape matches the book."
+}

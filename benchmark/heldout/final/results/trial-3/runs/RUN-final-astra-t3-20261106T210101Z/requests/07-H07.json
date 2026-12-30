@@ -1,0 +1,75 @@
+{
+  "runId": "RUN-final-astra-t3-20261106T210101Z",
+  "n": 7,
+  "trial": 3,
+  "taskId": "H07",
+  "model": "astra",
+  "provider": "openai",
+  "requestedModel": "gpt-6-astra",
+  "resolvedModel": "gpt-6-astra",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Responses API, non-streaming, store: false (no server-side conversation state)",
+    "temperature": "not sent: not documented for GPT-6 Astra with reasoning; provider default sampling",
+    "topP": "not sent",
+    "reasoning": "reasoning.effort max (highest documented level for gpt-6-astra); no reasoning summary requested",
+    "effort": "max",
+    "maxOutputTokens": 128000,
+    "maxOutputTokensNote": "documented maximum for gpt-6-astra; caps reasoning and visible output together",
+    "imageResolution": "input_image detail \"original\" (documented for gpt-6-astra as preserving the image's dimensions)",
+    "system": "none (no instructions field)",
+    "transport": "node:https, 60 min timeout, no response-header timeout"
+  },
+  "promptSha256": "9c5d51fcae560f5fac9637a6ead784a5a55aa64a16b67462d5f393dd0399110b",
+  "imageSha256": "b8d0e4c19bf5b220fe24d7074026bd701eb0cc484e7d81a0ae706264ca3367b5",
+  "requestBodySha256": "735b45b828704488a58aace15873fc865115519b3f7f172cb04e8d6c1aa37c81",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "gpt-6-astra",
+      "input_image",
+      "input_text",
+      "max",
+      "original",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-06T21:07:16.361Z",
+  "responseTimestamp": "2026-11-06T21:07:44.728Z",
+  "latencyMs": 28367,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "x-request-id": "req_1d84acbadb3941218b72d0f30051ce1b"
+  },
+  "providerResponseId": "resp_0b09057ed6cc9cf8016aee418499fc87d0becd543b8fae4f70",
+  "finish": "completed",
+  "usage": {
+    "input_tokens": 2163,
+    "input_tokens_details": {
+      "cache_write_tokens": 2160,
+      "cached_tokens": 0
+    },
+    "output_tokens": 925,
+    "output_tokens_details": {
+      "reasoning_tokens": 864
+    },
+    "total_tokens": 3088
+  },
+  "rawResponse": {
+    "file": "raw/07-H07.response.raw",
+    "sha256": "57e60538e1f51dd85e86c93350e4f47157ab9fa4826bf38a9e4db9787e42c232",
+    "bytes": 16739,
+    "json": true
+  },
+  "visibleText": "With P12 as the base and P23 at the front, P04 folds over the opposite wall’s top edge and down inside the tray. The logo’s top points away from that fold, so it ends up pointing down toward the tray’s base.\n\nFinal answer: down",
+  "parsedAnswer": "down",
+  "grade": {
+    "graderVersion": "dielinebench.gate5.grader/2",
+    "answer": "down",
+    "rule": "final-line",
+    "strictFormat": true,
+    "valid": true,
+    "correct": true
+  },
+  "retryHistory": []
+}

@@ -1,0 +1,474 @@
+{
+  "schemaVersion": "dielinebench.gate3.results-freeze/1",
+  "status": "frozen",
+  "statement": "Freeze of the original three-model Gate 3 Pilot-5 evaluation. Raw responses are hashed exactly as received; no response was altered or regenerated. Any later supplemental run (Gate 3B) is recorded separately.",
+  "timestamp": null,
+  "timestampNote": "No clock time is recorded so the freeze is deterministic; run ids and run.json carry the run times.",
+  "gate1Freeze": {
+    "path": "corpus/pool/gate1-freeze.json",
+    "sha256": "eb0faa4c1a2e76aaf076749bd675553ec8643533c5e0a34061651ab32f83c242"
+  },
+  "gate2Freeze": {
+    "path": "benchmark/pilot5/pilot5-freeze.json",
+    "sha256": "2534b4dfb046ae909df11883de2c9476bec91ba310d4d59a42977c79ab851a46"
+  },
+  "graderVersion": "dielinebench.pilot5.grader/2",
+  "graderNote": "The grader code and gold answers are frozen in the Gate 2 freeze; each run's grader outputs are the grade field of its requests/*.json artifacts.",
+  "metricDefinitions": {
+    "path": "docs/gate-3-plan.md",
+    "sha256": "0f7c68799e0f0254481c2c59fbc59ec349c0e94acab83a42d74aba38ba895786"
+  },
+  "primaryRuns": {
+    "anthropic": "RUN-gate3-pilot5-anthropic-20261102T191407Z",
+    "openai": "RUN-gate3-pilot5-openai-20261102T191524Z",
+    "google": "RUN-gate3-pilot5-google-20261102T192754Z"
+  },
+  "runs": [
+    {
+      "runId": "RUN-gate3-pilot5-anthropic-20261102T191407Z",
+      "provider": "anthropic",
+      "requestedModel": "claude-opus-5-5",
+      "role": "primary (scored)",
+      "modelResponses": 11,
+      "failedAttemptsByHttpStatus": {},
+      "manifestSha256": "1c7d9dacb4c8a8c8558d4dd56a0f2f00e016ee216b2c0a63d08a0fb8dd947cb4"
+    },
+    {
+      "runId": "RUN-gate3-pilot5-google-20261102T191803Z",
+      "provider": "google",
+      "requestedModel": "gemini-4-argon",
+      "role": "not primary: no model response; excluded from scoring",
+      "modelResponses": 0,
+      "failedAttemptsByHttpStatus": {
+        "429": 4
+      },
+      "manifestSha256": null
+    },
+    {
+      "runId": "RUN-gate3-pilot5-google-20261102T192754Z",
+      "provider": "google",
+      "requestedModel": "gemini-4-argon",
+      "role": "primary (scored)",
+      "modelResponses": 11,
+      "failedAttemptsByHttpStatus": {
+        "503": 9
+      },
+      "manifestSha256": "5067d2532bb495594e8fa60ef743853289b48e29985ad3ef76f615b75f9b31c2"
+    },
+    {
+      "runId": "RUN-gate3-pilot5-openai-20261102T191524Z",
+      "provider": "openai",
+      "requestedModel": "gpt-5.6-sol",
+      "role": "primary (scored)",
+      "modelResponses": 11,
+      "failedAttemptsByHttpStatus": {},
+      "manifestSha256": "c870ca75c6b63b6442ee5761a02791b32ca08b941bc531d05e6d0df06541039c"
+    }
+  ],
+  "files": [
+    {
+      "path": "benchmark/results/gate3-dry-run-verification.md",
+      "sha256": "e46dedb7545d1b45d1b97402b6cd81e0ecd50ba68b2ee9e846c0e95bd8f0a0d2"
+    },
+    {
+      "path": "benchmark/results/gate3-dry-run.json",
+      "sha256": "e17ea214b10ffe3a51f903cda629a60ba242909e2909a4a81daa8402687a551f"
+    },
+    {
+      "path": "benchmark/results/gate3-gemini-infrastructure-note.md",
+      "sha256": "9dca08d2c27f0877b5688b8de227072a7017e00fb7e9c69d2167ee308f6c9a22"
+    },
+    {
+      "path": "benchmark/results/gate3-pilot5-report.md",
+      "sha256": "2d2c8283e124ea8f70ced4b92067aa5d25bc6a6f1be5e209e7e0e800cbccb820"
+    },
+    {
+      "path": "benchmark/results/primary-runs.json",
+      "sha256": "debd33e182add7266b0e92f5f260615d9d3f99dd1c948fc3e6f4fb16c62d4771"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-anthropic-20261102T191407Z/raw/01-DB-P01.response.raw",
+      "sha256": "e4941ebdc37423cb6b944331ac25710fb95c49d0c6771f0f23816080e4da79dc"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-anthropic-20261102T191407Z/raw/02-DB-P02.response.raw",
+      "sha256": "1b5dde43318c5968f6ef4c3d72c2ab13d553f854a3edff8d73c998f06432112c"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-anthropic-20261102T191407Z/raw/03-DB-P03.response.raw",
+      "sha256": "99c46ff68b8ebd41333b29687be8f8358e5a422a4c30bc2abf4c6ff8dca8476f"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-anthropic-20261102T191407Z/raw/04-DB-P04.response.raw",
+      "sha256": "90f3ed0491f765eae0f9118be5b01fad134085efb1c822efdd7bd01256dc4bd8"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-anthropic-20261102T191407Z/raw/05-DB-P05.response.raw",
+      "sha256": "29c9ade7529da3831bd995b7ca21181f4912a309544151e7e14e0c64b76e3456"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-anthropic-20261102T191407Z/raw/06-DB-P01-CF1.response.raw",
+      "sha256": "42d094bee05e203aec06c2b804ed61fb5838f65d54a3582fb23abb8d7b2db6a2"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-anthropic-20261102T191407Z/raw/07-DB-P02-CF1.response.raw",
+      "sha256": "ed55e9e333d075713e907180c9cc7fff92db6218cbc749bc349b551ad9efcf42"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-anthropic-20261102T191407Z/raw/08-DB-P02-CF2.response.raw",
+      "sha256": "b7f829391b202dedcbdb24274d718226773917ddc34cd1a8d86c385f6f69fb21"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-anthropic-20261102T191407Z/raw/09-DB-P03-CF1.response.raw",
+      "sha256": "eba45ada2110962eff991fc70f1fe69798b7ec0c0e788aaeefebece2489b3eec"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-anthropic-20261102T191407Z/raw/10-DB-P04-CF1.response.raw",
+      "sha256": "f783b81e002a4ffeacb1359791289f0de809f1d559efb070bf090bff77d8cdb4"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-anthropic-20261102T191407Z/raw/11-DB-P05-CF1.response.raw",
+      "sha256": "f1e088638e7ffd42573f66af59bf2d7ae6d4116cc51ee0bc518f017f073c27f8"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-anthropic-20261102T191407Z/requests/01-DB-P01.json",
+      "sha256": "f9847d2225bf463f5063c62dea0cbdfd5c5407928f9ee2b9e6475b23ac5a91b1"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-anthropic-20261102T191407Z/requests/02-DB-P02.json",
+      "sha256": "0c5ba82f0c61f4913c90e16fe5141cb31bb017b232b49de11e5ade2ef62f19b9"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-anthropic-20261102T191407Z/requests/03-DB-P03.json",
+      "sha256": "37a92efb995063773e1d2584112d24a3029c937a2ed81569cfde71b7567480c0"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-anthropic-20261102T191407Z/requests/04-DB-P04.json",
+      "sha256": "20c5a51b8b829497689a6d79273eda1c44b363d504cc74f466a1505cfd743f87"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-anthropic-20261102T191407Z/requests/05-DB-P05.json",
+      "sha256": "dce6aee87e1eaca6828b65d2e435539745ba8e46a6ef73ad30b620f76c769069"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-anthropic-20261102T191407Z/requests/06-DB-P01-CF1.json",
+      "sha256": "51f924bd57191fac28a4245632b0312785ad5adbc6dfd3e8803eb2e28fe84701"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-anthropic-20261102T191407Z/requests/07-DB-P02-CF1.json",
+      "sha256": "15d83f459e4a3705438d5109c68920d1edd3ace3400982698074af1b1412a4b4"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-anthropic-20261102T191407Z/requests/08-DB-P02-CF2.json",
+      "sha256": "be797aca343cff752cc392cb954091b233428f0a09f3fffe3a36837bf4b1835b"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-anthropic-20261102T191407Z/requests/09-DB-P03-CF1.json",
+      "sha256": "5c5ce305ce1c68f9b156153f24962ade07de4607df96734b65a5e194c7c8ce1c"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-anthropic-20261102T191407Z/requests/10-DB-P04-CF1.json",
+      "sha256": "8b5755b76789ffc6f2a3834e84ea9037d14e64071b361d18b645ff20ce17c9b6"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-anthropic-20261102T191407Z/requests/11-DB-P05-CF1.json",
+      "sha256": "b8244b9e2804d0bef604e16d3ab996c3ba3872d002f99ce257698c75a0bb7e38"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-anthropic-20261102T191407Z/run-manifest.json",
+      "sha256": "1c7d9dacb4c8a8c8558d4dd56a0f2f00e016ee216b2c0a63d08a0fb8dd947cb4"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-anthropic-20261102T191407Z/run.json",
+      "sha256": "41d674b066144c8d471ff18b1b95af79fce0484be3ea973a6246ddda5e5d991a"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-google-20261102T191803Z/attempts/01-DB-P01-attempt1.json",
+      "sha256": "12b8e45f897d8263ae33ca3f71011a3954a4caa37694a8de0833127ec5c3c99d"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-google-20261102T191803Z/attempts/01-DB-P01-attempt2.json",
+      "sha256": "1851aa318d93c0370beaeb936768f8d5d694cb4ae8c33a8e56a2e3ba2d0f8b0a"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-google-20261102T191803Z/attempts/01-DB-P01-attempt3.json",
+      "sha256": "95b2c295de32e32ed8953b8e594e8d9733908879afac41011f3afe1c5aedcca0"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-google-20261102T191803Z/attempts/01-DB-P01-attempt4.json",
+      "sha256": "8871ae8fa3f23b0b8c0e551c1d05972c09dc78252ebc632ecfc0b446ec22d277"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-google-20261102T191803Z/run.json",
+      "sha256": "65c1739963bedb3c9c16a65deda54cc458b4af791518db62546ec56d0e8d0339"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-google-20261102T192754Z/attempts/01-DB-P01-attempt1.json",
+      "sha256": "dd997fc4880ffedc13f73426fc6ec674a329d75e97b9e0fd91ce0f8ad868c6b5"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-google-20261102T192754Z/attempts/02-DB-P02-attempt1.json",
+      "sha256": "fac9bec8b595e1ac2e83a19064e689dbc51ef20dbc53d1de00cf343d773df1eb"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-google-20261102T192754Z/attempts/02-DB-P02-attempt2.json",
+      "sha256": "9adced600f92309c9426ad676bf0918e76d221f8632d0288beb374fc683d5708"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-google-20261102T192754Z/attempts/02-DB-P02-attempt3.json",
+      "sha256": "d40640a25415018a3c54c982dd45f3cc22734186b91d672fda377b4116caf45c"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-google-20261102T192754Z/attempts/03-DB-P03-attempt1.json",
+      "sha256": "506152920a4cf0d51fc305aaf0c25f4e6db0acd0840ec5dfe0c572101dbb43de"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-google-20261102T192754Z/attempts/06-DB-P01-CF1-attempt1.json",
+      "sha256": "7c6b54278b7d222835ce1e00e3f377bf0b9ba00370919abc47996934742e41aa"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-google-20261102T192754Z/attempts/08-DB-P02-CF2-attempt1.json",
+      "sha256": "2cfa9b6c42d28c4e06ce719ed9f078420b2512e5438203336c5e18a6f0dc6b72"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-google-20261102T192754Z/attempts/09-DB-P03-CF1-attempt1.json",
+      "sha256": "6aed5757b7f3a296eb11cf009f4487fd8205944d84e4ce27a623d9dc90f8bf15"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-google-20261102T192754Z/attempts/10-DB-P04-CF1-attempt1.json",
+      "sha256": "206efa505b9531f92ad1465ea7afdb02f7b1c59976014057ad2df8808a04e5dc"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-google-20261102T192754Z/raw/01-DB-P01.response.raw",
+      "sha256": "f90230216a9954da3404f082b649af20f776c683c40459aa21c68fc9b93803a9"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-google-20261102T192754Z/raw/02-DB-P02.response.raw",
+      "sha256": "c93005466f35e95fe12ba0bfadf138bda0f4d628304df37c13d721dbaa79a5aa"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-google-20261102T192754Z/raw/03-DB-P03.response.raw",
+      "sha256": "af08bfade41eb09aedd4af37623c21fa65feaed1dc3466f4a98b941878492365"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-google-20261102T192754Z/raw/04-DB-P04.response.raw",
+      "sha256": "30d73e6a4a86b14504a3058fb4b72c0642748937506c0c291ff868e29895ce33"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-google-20261102T192754Z/raw/05-DB-P05.response.raw",
+      "sha256": "6c6e1cc36e3efcb26050dc375401ad7506b19c5b15dbb218816216e184f425da"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-google-20261102T192754Z/raw/06-DB-P01-CF1.response.raw",
+      "sha256": "30fef2ed9c2365bb7b3f65840fe7a42b2e5018e9f61995ab95bae82bdd5f0f7c"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-google-20261102T192754Z/raw/07-DB-P02-CF1.response.raw",
+      "sha256": "c2d45e2fc81b7da0fe0026fdcd302cd76b0706a50d30067bc50ee5a1fc4b1a36"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-google-20261102T192754Z/raw/08-DB-P02-CF2.response.raw",
+      "sha256": "966bc2c1dda28528a03494d5bcd795493a7cc8c7f5474e3e8113ad159183a381"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-google-20261102T192754Z/raw/09-DB-P03-CF1.response.raw",
+      "sha256": "a8de7f92b049faeb9dcc8c24f205793d73417483b484236bf0dddfb44b8527cd"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-google-20261102T192754Z/raw/10-DB-P04-CF1.response.raw",
+      "sha256": "01c4d7f001a809b777ca7c7b9d5f0af4acd80ff9752db01ef79e968cc03119f1"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-google-20261102T192754Z/raw/11-DB-P05-CF1.response.raw",
+      "sha256": "2cdf71770b5262823ed84fde08ba3b4ccea28b1e3356504884ec891339d396e3"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-google-20261102T192754Z/requests/01-DB-P01.json",
+      "sha256": "392e8ad12421c7a9bbd3b75a248775f70f37c786ad4ea74b9c03b1e169f4fbed"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-google-20261102T192754Z/requests/02-DB-P02.json",
+      "sha256": "4f2ca85f6b457b30d63756fa47a81fa8cd603b7189d402d87284c4a1cda7576d"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-google-20261102T192754Z/requests/03-DB-P03.json",
+      "sha256": "07ad037222f3e5e7a415186afa4bdd501e75f54257722e7f42aafabe0b0cff1f"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-google-20261102T192754Z/requests/04-DB-P04.json",
+      "sha256": "42373e7751c5b970104099fef7aedba8d75e27e75e7b47ad538619544efe1a6c"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-google-20261102T192754Z/requests/05-DB-P05.json",
+      "sha256": "708f5d8a084d80193a9d3d4d0010cb8778ef32affcf1aae142ebe3dbf0b6d63b"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-google-20261102T192754Z/requests/06-DB-P01-CF1.json",
+      "sha256": "09928720cd7c2645cc772064a2036f4b49be79c674698df1ee13a430095891b8"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-google-20261102T192754Z/requests/07-DB-P02-CF1.json",
+      "sha256": "04eda5caeb80add8684582424d1941af62b8a0e96c4cf9e2d7190567eaf75b5d"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-google-20261102T192754Z/requests/08-DB-P02-CF2.json",
+      "sha256": "7e4cb4cc84b1740661ab4f7810cf45c5a66c96e580ee8413c989f1bc6af14bc4"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-google-20261102T192754Z/requests/09-DB-P03-CF1.json",
+      "sha256": "6959ca9920362a5b26b6e96b90453100a770030e88783b0da5773d8666031eb3"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-google-20261102T192754Z/requests/10-DB-P04-CF1.json",
+      "sha256": "abfed4f32f85cc809d03669ae778c9e492aeb8880c01502e2baa75a5bae13634"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-google-20261102T192754Z/requests/11-DB-P05-CF1.json",
+      "sha256": "6bef2ba015b32679b8c26487e54832c2657566a2e969c2665ee6ccd0354fc90c"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-google-20261102T192754Z/run-manifest.json",
+      "sha256": "5067d2532bb495594e8fa60ef743853289b48e29985ad3ef76f615b75f9b31c2"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-google-20261102T192754Z/run.json",
+      "sha256": "d59eb4751ca5c907de730a7038c91149707a6dffe0f5252eea61e151de32ae88"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-openai-20261102T191524Z/raw/01-DB-P01.response.raw",
+      "sha256": "4ebb5d4800e298a722dab72bc2b1aa40f7b775a89f60c69c67c48bebf901a23d"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-openai-20261102T191524Z/raw/02-DB-P02.response.raw",
+      "sha256": "ab636479c70c8ad40010d4b3f2f0c6b35608723a0df5c950b08c41a555807795"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-openai-20261102T191524Z/raw/03-DB-P03.response.raw",
+      "sha256": "f8baa5b8d12e19c2ec3b5ba77380fbfdcfa51a3310b3224970ecaab56d9d14f3"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-openai-20261102T191524Z/raw/04-DB-P04.response.raw",
+      "sha256": "b1c694ade3086ea29289e6e4c6ff77c82a2999333f392366377415856cb89395"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-openai-20261102T191524Z/raw/05-DB-P05.response.raw",
+      "sha256": "4612864a5a695728176e1184f55d223f941a7fa733bf405c429ff480b2bd3186"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-openai-20261102T191524Z/raw/06-DB-P01-CF1.response.raw",
+      "sha256": "0abb3991dcb1888f31d8d8e62c86b7e67ce384a98be247619f8f26a7c89169cc"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-openai-20261102T191524Z/raw/07-DB-P02-CF1.response.raw",
+      "sha256": "b032ebb0adceefd00ad8cac328b3e43288f7cda0881585127aef9b0153558541"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-openai-20261102T191524Z/raw/08-DB-P02-CF2.response.raw",
+      "sha256": "8f2dc0d02d8e9edfe53abf1f67f052bd057b85c4ed31c92991a762a9cb265dc6"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-openai-20261102T191524Z/raw/09-DB-P03-CF1.response.raw",
+      "sha256": "5b47882fe158544e65af225b4d556b80618243dfe0aa25968a9eb0591ec2973f"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-openai-20261102T191524Z/raw/10-DB-P04-CF1.response.raw",
+      "sha256": "861e4da06857a33b9047c816c003f90a43f231a4d5363e53bebaba5973c7f72b"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-openai-20261102T191524Z/raw/11-DB-P05-CF1.response.raw",
+      "sha256": "006936a06f736d40029cf5d05093cabd3ff26a2d8ff58dafe4192bd7e22abfbd"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-openai-20261102T191524Z/requests/01-DB-P01.json",
+      "sha256": "845090b9eac6c6f8ac2d3fff396ef1a477902fe6b88ccf6db9b7e06b2ef0c7f9"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-openai-20261102T191524Z/requests/02-DB-P02.json",
+      "sha256": "05f880a5953d014aa148a179c08f357abd8c8d78ec10c2d7790adaaf5ad95677"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-openai-20261102T191524Z/requests/03-DB-P03.json",
+      "sha256": "feb42f8a2095319ba477f3be05fb632b7de1fc9d31992bb0a7b93be8d77c0502"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-openai-20261102T191524Z/requests/04-DB-P04.json",
+      "sha256": "3a766d1d1d6c3fb35ef0d2b5b6492429879fc74c8fd68aac61e2ca539a281579"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-openai-20261102T191524Z/requests/05-DB-P05.json",
+      "sha256": "a0d66147f57dbb04e60a67bc04941cd17f0d20ebdb3a47f9adb2b0a1647041dc"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-openai-20261102T191524Z/requests/06-DB-P01-CF1.json",
+      "sha256": "8243ced894ce55ecf8dcf31d0203829b6837d8b666b39f1fcaf016fd71aea5d3"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-openai-20261102T191524Z/requests/07-DB-P02-CF1.json",
+      "sha256": "5a08db315336f921c9614ef2c27b0af6f404c8221c1dff0f52901b569df72cde"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-openai-20261102T191524Z/requests/08-DB-P02-CF2.json",
+      "sha256": "1475bac0e42ebc34ab491416d1aefac43281f0912bddd90f2bbdc48b108de251"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-openai-20261102T191524Z/requests/09-DB-P03-CF1.json",
+      "sha256": "98ead5d23e44032812c12372594525b4e167a05e00b49860798419e930bfb0cd"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-openai-20261102T191524Z/requests/10-DB-P04-CF1.json",
+      "sha256": "677373c4a523570cd1b642cf645c5c68ff0e4c93225ae7aad17cdce39529a51e"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-openai-20261102T191524Z/requests/11-DB-P05-CF1.json",
+      "sha256": "3c7fcf36cb7ee861c1f5a54789d681f8e0482f97abc82450207f8e26af357183"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-openai-20261102T191524Z/run-manifest.json",
+      "sha256": "c870ca75c6b63b6442ee5761a02791b32ca08b941bc531d05e6d0df06541039c"
+    },
+    {
+      "path": "benchmark/results/runs/RUN-gate3-pilot5-openai-20261102T191524Z/run.json",
+      "sha256": "3a771a8847f0b9f01d79273039e88c64d66954f746088ee1dbe13eac6a885154"
+    },
+    {
+      "path": "docs/gate-3-plan.md",
+      "sha256": "0f7c68799e0f0254481c2c59fbc59ec349c0e94acab83a42d74aba38ba895786"
+    },
+    {
+      "path": "scripts/gate3/evaluate.ts",
+      "sha256": "1823744c1a0c28f0258aa0aeaf1f736dec4191674edd98caf4913adff1bf8db2"
+    },
+    {
+      "path": "scripts/gate3/frozen.ts",
+      "sha256": "d58fbf88c4ea6973631f9dae4f5cbf2bc3ef2f27e7debd1aa467302de3088685"
+    },
+    {
+      "path": "scripts/gate3/grading.ts",
+      "sha256": "a4df1d63ceeb13ac47686a3a60db18370192b18c82d9ed988e8760b6dee9ddcb"
+    },
+    {
+      "path": "scripts/gate3/metrics.ts",
+      "sha256": "898cafd3bec1f83fcaad0a5b97939a5ec91c434062c15b95e684527275b7354d"
+    },
+    {
+      "path": "scripts/gate3/providers.ts",
+      "sha256": "8d55850fc33fcf28d9d4bda5e9606aabe95440b75146c2dd3e474e016fde3345"
+    },
+    {
+      "path": "scripts/gate3/report.ts",
+      "sha256": "070120d7ec9ba2af72d825350495a210b38b71bdbe260c2862eb1931b160ac82"
+    },
+    {
+      "path": "scripts/gate3/run.ts",
+      "sha256": "61fe694e0c74484b8601c40f376e5db40dbee8cfdb47ba9870b2b85e42c127e3"
+    },
+    {
+      "path": "scripts/gate3/store.ts",
+      "sha256": "ab5c1bd27cb62a34166e391158018b93369e29fbb6b4e57b9e3f439b166acfbd"
+    },
+    {
+      "path": "tests/gate3.test.ts",
+      "sha256": "4d090cc6f548e46e85a99ed580a18c8998c45e16e5c727ab0fc0d605b79f6e60"
+    }
+  ]
+}

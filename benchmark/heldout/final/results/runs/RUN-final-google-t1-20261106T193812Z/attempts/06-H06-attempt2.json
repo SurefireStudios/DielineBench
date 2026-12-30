@@ -1,0 +1,8 @@
+{
+  "taskId": "H06",
+  "attempt": 2,
+  "requestedAt": "2026-11-06T19:55:28.926Z",
+  "latencyMs": 307622,
+  "transient": true,
+  "detail": "network error: TypeError: fetch failed"
+}

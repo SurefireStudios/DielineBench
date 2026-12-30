@@ -1,0 +1,523 @@
+{
+  "schemaVersion": "dielinebench.pilot5.gold/1",
+  "caseId": "DB-P04",
+  "sourceDesign": "SPD082",
+  "capability": "adjacency_topology",
+  "counterfactualOf": null,
+  "oracle": {
+    "modelFile": "corpus/pool/oracle-models/SPD082.json",
+    "modelSha256": "2e7c697da2f1a71194d2e9ca5d864e7cc50957ff0c3d020a9c471bd52215db4e",
+    "tolerances": {
+      "bandPt": 3,
+      "onLinePt": 1.5,
+      "edgeMatchPt": 1,
+      "minSharedPt": 3
+    }
+  },
+  "graderVersion": "dielinebench.pilot5.grader/2",
+  "expectedResponse": {
+    "A-B": "cut",
+    "A-C": "fold",
+    "B-D": "fold",
+    "E-F": "cut",
+    "E-G": "fold",
+    "F-H": "fold",
+    "C-G": "none"
+  },
+  "requirements": [
+    {
+      "id": "A-B",
+      "key": "A-B",
+      "type": "enum",
+      "options": [
+        "fold",
+        "cut",
+        "none"
+      ],
+      "expected": "cut"
+    },
+    {
+      "id": "A-C",
+      "key": "A-C",
+      "type": "enum",
+      "options": [
+        "fold",
+        "cut",
+        "none"
+      ],
+      "expected": "fold"
+    },
+    {
+      "id": "B-D",
+      "key": "B-D",
+      "type": "enum",
+      "options": [
+        "fold",
+        "cut",
+        "none"
+      ],
+      "expected": "fold"
+    },
+    {
+      "id": "E-F",
+      "key": "E-F",
+      "type": "enum",
+      "options": [
+        "fold",
+        "cut",
+        "none"
+      ],
+      "expected": "cut"
+    },
+    {
+      "id": "E-G",
+      "key": "E-G",
+      "type": "enum",
+      "options": [
+        "fold",
+        "cut",
+        "none"
+      ],
+      "expected": "fold"
+    },
+    {
+      "id": "F-H",
+      "key": "F-H",
+      "type": "enum",
+      "options": [
+        "fold",
+        "cut",
+        "none"
+      ],
+      "expected": "fold"
+    },
+    {
+      "id": "C-G",
+      "key": "C-G",
+      "type": "enum",
+      "options": [
+        "fold",
+        "cut",
+        "none"
+      ],
+      "expected": "none"
+    }
+  ],
+  "evidence": [
+    {
+      "object": "A",
+      "oracle": "panelAt",
+      "input": {
+        "x": -134,
+        "y": 388
+      },
+      "result": {
+        "status": "panel",
+        "panel": "P02",
+        "piece": "K1"
+      },
+      "clarity": {
+        "band": 10,
+        "result": {
+          "status": "panel",
+          "panel": "P02",
+          "piece": "K1"
+        }
+      },
+      "explanation": "Label A sits on P02."
+    },
+    {
+      "object": "B",
+      "oracle": "panelAt",
+      "input": {
+        "x": -129,
+        "y": 317
+      },
+      "result": {
+        "status": "panel",
+        "panel": "P05",
+        "piece": "K1"
+      },
+      "clarity": {
+        "band": 10,
+        "result": {
+          "status": "panel",
+          "panel": "P05",
+          "piece": "K1"
+        }
+      },
+      "explanation": "Label B sits on P05."
+    },
+    {
+      "object": "C",
+      "oracle": "panelAt",
+      "input": {
+        "x": -58,
+        "y": 388
+      },
+      "result": {
+        "status": "panel",
+        "panel": "P03",
+        "piece": "K1"
+      },
+      "clarity": {
+        "band": 10,
+        "result": {
+          "status": "panel",
+          "panel": "P03",
+          "piece": "K1"
+        }
+      },
+      "explanation": "Label C sits on P03."
+    },
+    {
+      "object": "D",
+      "oracle": "panelAt",
+      "input": {
+        "x": -59,
+        "y": 293
+      },
+      "result": {
+        "status": "panel",
+        "panel": "P06",
+        "piece": "K1"
+      },
+      "clarity": {
+        "band": 10,
+        "result": {
+          "status": "panel",
+          "panel": "P06",
+          "piece": "K1"
+        }
+      },
+      "explanation": "Label D sits on P06."
+    },
+    {
+      "object": "E",
+      "oracle": "panelAt",
+      "input": {
+        "x": 17,
+        "y": 178
+      },
+      "result": {
+        "status": "panel",
+        "panel": "P09",
+        "piece": "K1"
+      },
+      "clarity": {
+        "band": 10,
+        "result": {
+          "status": "panel",
+          "panel": "P09",
+          "piece": "K1"
+        }
+      },
+      "explanation": "Label E sits on P09."
+    },
+    {
+      "object": "F",
+      "oracle": "panelAt",
+      "input": {
+        "x": 40,
+        "y": 107
+      },
+      "result": {
+        "status": "panel",
+        "panel": "P12",
+        "piece": "K1"
+      },
+      "clarity": {
+        "band": 10,
+        "result": {
+          "status": "panel",
+          "panel": "P12",
+          "piece": "K1"
+        }
+      },
+      "explanation": "Label F sits on P12."
+    },
+    {
+      "object": "G",
+      "oracle": "panelAt",
+      "input": {
+        "x": -58,
+        "y": 200
+      },
+      "result": {
+        "status": "panel",
+        "panel": "P08",
+        "piece": "K1"
+      },
+      "clarity": {
+        "band": 10,
+        "result": {
+          "status": "panel",
+          "panel": "P08",
+          "piece": "K1"
+        }
+      },
+      "explanation": "Label G sits on P08."
+    },
+    {
+      "object": "H",
+      "oracle": "panelAt",
+      "input": {
+        "x": -58,
+        "y": 107
+      },
+      "result": {
+        "status": "panel",
+        "panel": "P11",
+        "piece": "K1"
+      },
+      "clarity": {
+        "band": 10,
+        "result": {
+          "status": "panel",
+          "panel": "P11",
+          "piece": "K1"
+        }
+      },
+      "explanation": "Label H sits on P11."
+    },
+    {
+      "object": "A-B",
+      "oracle": "adjacentPanels",
+      "input": {
+        "panel": "P02",
+        "other": "P05"
+      },
+      "result": {
+        "relation": "cut",
+        "acrossCrease": [
+          {
+            "panel": "P03",
+            "sharedLength": 93.571,
+            "lines": [
+              "F05"
+            ]
+          }
+        ],
+        "acrossCut": [
+          {
+            "panel": "P05",
+            "sharedLength": 48.054,
+            "lines": [
+              "C01"
+            ]
+          }
+        ],
+        "ambiguous": []
+      },
+      "explanation": "P02 and P05 touch only along cut C01 over 48.054 units, so they separate when cut out."
+    },
+    {
+      "object": "A-C",
+      "oracle": "adjacentPanels",
+      "input": {
+        "panel": "P02",
+        "other": "P03"
+      },
+      "result": {
+        "relation": "fold",
+        "acrossCrease": [
+          {
+            "panel": "P03",
+            "sharedLength": 93.571,
+            "lines": [
+              "F05"
+            ]
+          }
+        ],
+        "acrossCut": [
+          {
+            "panel": "P05",
+            "sharedLength": 48.054,
+            "lines": [
+              "C01"
+            ]
+          }
+        ],
+        "ambiguous": []
+      },
+      "explanation": "P02 and P03 share crease F05 over 93.571 units."
+    },
+    {
+      "object": "B-D",
+      "oracle": "adjacentPanels",
+      "input": {
+        "panel": "P05",
+        "other": "P06"
+      },
+      "result": {
+        "relation": "fold",
+        "acrossCrease": [
+          {
+            "panel": "P06",
+            "sharedLength": 93.872,
+            "lines": [
+              "F05"
+            ]
+          }
+        ],
+        "acrossCut": [
+          {
+            "panel": "P02",
+            "sharedLength": 48.054,
+            "lines": [
+              "C01"
+            ]
+          }
+        ],
+        "ambiguous": []
+      },
+      "explanation": "P05 and P06 share crease F05 over 93.872 units."
+    },
+    {
+      "object": "E-F",
+      "oracle": "adjacentPanels",
+      "input": {
+        "panel": "P09",
+        "other": "P12"
+      },
+      "result": {
+        "relation": "cut",
+        "acrossCrease": [
+          {
+            "panel": "P08",
+            "sharedLength": 93.724,
+            "lines": [
+              "F07"
+            ]
+          }
+        ],
+        "acrossCut": [
+          {
+            "panel": "P12",
+            "sharedLength": 48.496,
+            "lines": [
+              "C03"
+            ]
+          }
+        ],
+        "ambiguous": []
+      },
+      "explanation": "P09 and P12 touch only along cut C03 over 48.496 units, so they separate when cut out."
+    },
+    {
+      "object": "E-G",
+      "oracle": "adjacentPanels",
+      "input": {
+        "panel": "P09",
+        "other": "P08"
+      },
+      "result": {
+        "relation": "fold",
+        "acrossCrease": [
+          {
+            "panel": "P08",
+            "sharedLength": 93.724,
+            "lines": [
+              "F07"
+            ]
+          }
+        ],
+        "acrossCut": [
+          {
+            "panel": "P12",
+            "sharedLength": 48.496,
+            "lines": [
+              "C03"
+            ]
+          }
+        ],
+        "ambiguous": []
+      },
+      "explanation": "P09 and P08 share crease F07 over 93.724 units."
+    },
+    {
+      "object": "F-H",
+      "oracle": "adjacentPanels",
+      "input": {
+        "panel": "P12",
+        "other": "P11"
+      },
+      "result": {
+        "relation": "fold",
+        "acrossCrease": [
+          {
+            "panel": "P11",
+            "sharedLength": 94.029,
+            "lines": [
+              "F07"
+            ]
+          },
+          {
+            "panel": "P13",
+            "sharedLength": 94.029,
+            "lines": [
+              "F08"
+            ]
+          }
+        ],
+        "acrossCut": [
+          {
+            "panel": "P09",
+            "sharedLength": 48.496,
+            "lines": [
+              "C03"
+            ]
+          }
+        ],
+        "ambiguous": []
+      },
+      "explanation": "P12 and P11 share crease F07 over 94.029 units."
+    },
+    {
+      "object": "C-G",
+      "oracle": "adjacentPanels",
+      "input": {
+        "panel": "P03",
+        "other": "P08"
+      },
+      "result": {
+        "relation": "none",
+        "acrossCrease": [
+          {
+            "panel": "P01",
+            "sharedLength": 98.186,
+            "lines": [
+              "F01"
+            ]
+          },
+          {
+            "panel": "P02",
+            "sharedLength": 93.571,
+            "lines": [
+              "F05"
+            ]
+          },
+          {
+            "panel": "P04",
+            "sharedLength": 93.743,
+            "lines": [
+              "F02"
+            ]
+          },
+          {
+            "panel": "P06",
+            "sharedLength": 98.186,
+            "lines": [
+              "F03"
+            ]
+          }
+        ],
+        "acrossCut": [],
+        "ambiguous": []
+      },
+      "explanation": "P03 and P08 do not touch; their outlines are at least 93.7 units apart."
+    }
+  ],
+  "dependencies": [],
+  "humanJudgement": "none in the answer: every expected value is computed by the frozen Gate 1 oracles from the stored artwork coordinates"
+}

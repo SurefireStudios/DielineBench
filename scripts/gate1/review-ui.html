@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gate 1 review</title>
+<style>
+  :root { --ink:#111; --muted:#666; --line:#d4d4d8; --bg:#fafafa; --ok:#15803d; --warn:#b45309; --bad:#b91c1c; --accent:#1d4ed8; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:14px/1.45 Arial, Helvetica, sans-serif; color:var(--ink); background:#fff; display:flex; min-height:100vh; }
+  nav { width:230px; flex:0 0 230px; border-right:1px solid var(--line); background:var(--bg); padding:12px; position:sticky; top:0; height:100vh; overflow:auto; }
+  nav h1 { font-size:15px; margin:0 0 4px; }
+  nav .sub { color:var(--muted); font-size:12px; margin-bottom:10px; }
+  nav button { display:flex; justify-content:space-between; width:100%; text-align:left; border:1px solid transparent; background:none; padding:6px 8px; border-radius:6px; cursor:pointer; font:inherit; }
+  nav button.on { background:#fff; border-color:var(--line); font-weight:bold; }
+  nav .st { font-size:12px; color:var(--muted); }
+  nav .st.done { color:var(--ok); }
+  main { flex:1; padding:16px 24px 80px; max-width:1500px; }
+  label.rev { display:block; margin:10px 0; font-size:12px; color:var(--muted); }
+  label.rev input { width:100%; padding:5px; font:inherit; }
+  .row { display:flex; gap:16px; flex-wrap:wrap; }
+  .row > figure { flex:1 1 520px; margin:0; }
+  figure img { width:100%; border:1px solid var(--line); background:#fff; }
+  figcaption { font-size:12px; color:var(--muted); margin-bottom:4px; }
+  table { border-collapse:collapse; margin:8px 0; width:100%; }
+  td, th { border:1px solid var(--line); padding:5px 8px; text-align:left; vertical-align:top; }
+  th { background:var(--bg); font-weight:normal; color:var(--muted); width:220px; }
+  h2 { font-size:17px; margin:24px 0 6px; }
+  .q td:first-child { width:60%; }
+  .q label { margin-right:14px; cursor:pointer; white-space:nowrap; }
+  textarea, .probe input { width:100%; font:inherit; padding:5px; }
+  textarea { min-height:60px; }
+  .savebar { margin:24px 0 0; padding:12px; border-top:1px solid var(--line); }
+  .savebar button { font:inherit; font-weight:bold; padding:8px 28px; border:1px solid var(--accent); background:var(--accent); color:#fff; border-radius:6px; cursor:pointer; }
+  .savebar button:disabled { opacity:.5; cursor:default; }
+  .signoff { margin:10px 0; padding:10px; border:1px solid var(--line); border-radius:6px; background:var(--bg); }
+  .probewrap { display:flex; gap:16px; align-items:flex-start; flex-wrap:wrap; }
+  .probewrap .probes { flex:0 0 290px; flex-direction:column; }
+  .locator { flex:1 1 420px; position:sticky; top:8px; }
+  .locimg { position:relative; display:block; }
+  .locimg img { width:100%; display:block; border:1px solid var(--line); }
+  .lbox { position:absolute; min-width:6px; min-height:6px; border:2px solid #c026d3; }
+  .lbox span { position:absolute; bottom:100%; left:-2px; font:bold 11px Arial, sans-serif; color:#c026d3; background:#fff; padding:0 2px; }
+  .lbox.on { border-width:3px; background:rgba(192,38,211,.12); box-shadow:0 0 0 2px #fff; z-index:1; }
+  .probe { flex:0 0 290px; border:1px solid var(--line); border-radius:6px; padding:8px; }
+  .probe img { width:270px; height:270px; border:1px solid var(--line); }
+  .probe select { width:100%; font:inherit; padding:4px; margin:3px 0; }
+  .gaps { display:flex; gap:10px; flex-wrap:wrap; }
+  .gaps figure { flex:0 0 200px; margin:0; } .gaps img { width:200px; }
+  #status { position:fixed; bottom:12px; right:16px; padding:6px 12px; border-radius:6px; background:#fff; border:1px solid var(--line); font-size:13px; }
+  #status.err { border-color:var(--bad); color:var(--bad); }
+  .muted { color:var(--muted); }
+  ul.notes li { margin:3px 0; }
+</style>
+</head>
+<body>
+<nav>
+  <h1>Gate 1 review</h1>
+  <div class="sub">Local only · human designer review (not engineering certification)</div>
+  <label class="rev">Reviewer name<input id="reviewer" autocomplete="name"></label>
+  <div id="list"></div>
+  <p class="sub" id="totals"></p>
+</nav>
+<main id="main"><p class="muted">Loading…</p></main>
+<div id="status">Loading…</div>
+<script>
+const $ = (s, el = document) => el.querySelector(s);
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+let data, review, labels, current;
+
+function status(msg, err = false) { const s = $("#status"); s.textContent = msg; s.className = err ? "err" : ""; }
+
+async function post(url, body) {
+  const r = await fetch(url, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body) });
+  const j = await r.json();
+  if (!r.ok) throw new Error(j.error || r.statusText);
+  return j;
+}
+
+// Nothing is written until the reviewer clicks Save; Save writes every pending change.
+let dirty = false;
+function changed() {
+  dirty = true;
+  status("Unsaved changes · click Save at the bottom", true);
+  renderList();
+}
+
+async function saveAll() {
+  const btn = $("#save");
+  if (btn) btn.disabled = true;
+  status("Saving…");
+  try {
+    review.date = new Date().toISOString().slice(0, 10);
+    await post("/api/review", review);
+    await post("/api/labels", labels);
+    dirty = false;
+    status("Saved " + new Date().toLocaleTimeString());
+    renderList();
+    return true;
+  } catch (e) {
+    status("Not saved: " + e.message, true);
+    return false;
+  } finally {
+    if (btn) btn.disabled = false;
+  }
+}
+
+window.addEventListener("beforeunload", (e) => { if (dirty) e.preventDefault(); });
+
+function designDone(id) {
+  const r = review.designs[id];
+  const d = data.designs.find((x) => x.id === id);
+  const n = d.probes.filter((p) => labels.labels[p.id].panel && labels.labels[p.id].line).length;
+  return { signed: r.signedOff, n };
+}
+
+function renderList() {
+  $("#list").innerHTML = data.designs.map((d) => {
+    const { signed, n } = designDone(d.id);
+    const done = signed && n === 4;
+    return `<button data-id="${d.id}" class="${d.id === current ? "on" : ""}"><span>${d.id}</span><span class="st ${done ? "done" : ""}">${signed ? "✓ signed" : "–"} · ${n}/4</span></button>`;
+  }).join("");
+  for (const b of document.querySelectorAll("#list button")) b.onclick = () => leaveTo(b.dataset.id);
+  const signed = data.designs.filter((d) => review.designs[d.id].signedOff).length;
+  const probes = data.designs.reduce((a, d) => a + designDone(d.id).n, 0);
+  $("#totals").textContent = `Signed off ${signed}/${data.designs.length} · probes labelled ${probes}/${data.designs.length * 4}`;
+}
+
+async function leaveTo(id) {
+  if (id === current) return;
+  if (dirty) {
+    if (!confirm(`You have unsaved changes on ${current}.\n\nOK = save them and continue · Cancel = stay on this page`)) return;
+    if (!(await saveAll())) return;
+  }
+  show(id);
+}
+
+function show(id) {
+  current = id;
+  const d = data.designs.find((x) => x.id === id);
+  const r = review.designs[id];
+  const panelOpts = ["", ...d.panels, ...data.panelSpecial];
+  $("#main").innerHTML = `
+    <h1 style="font-size:20px;margin:0">${d.id} <span class="muted">${esc(d.title)}</span></h1>
+    <p class="muted">Intended roles: ${esc(d.roles.join(", "))}</p>
+    <div class="row">
+      <figure><figcaption>Supplied JPG</figcaption><img src="/${d.jpg}" alt="${d.id} JPG"></figure>
+      <figure><figcaption>Parsed structure: panels shaded by piece, fold lines F…, closed gaps in red, the 4 probes in magenta</figcaption><img src="/${d.annotated}" alt="${d.id} parsed structure"></figure>
+    </div>
+    <h2>Parsed values</h2>
+    <table>${d.facts.map(([k, v]) => `<tr><th>${esc(k)}</th><td>${esc(v)}</td></tr>`).join("")}</table>
+    ${d.checkNotes.length ? `<p class="muted">Notes from the automated checks:</p><ul class="notes">${d.checkNotes.map((n) => `<li>${esc(n)}</li>`).join("")}</ul>` : ""}
+    ${d.gaps.length ? `<h2>Closed drafting gaps</h2><p class="muted">Red ring = free line end; blue ring = where the parser joined it.</p><div class="gaps">${d.gaps.map((g) => `<figure><figcaption>${g.id} · ${g.kind} · ${g.length}</figcaption><img src="/${g.img}" alt="${g.id}"></figure>`).join("")}</div>` : ""}
+    <h2>1. Structure checklist</h2>
+    <table class="q">${data.checklist.map((c) => `<tr><td>${esc(c.question)}</td><td>
+      <label><input type="radio" name="${c.key}" value="true" ${r[c.key] === true ? "checked" : ""}> Agree</label>
+      <label><input type="radio" name="${c.key}" value="false" ${r[c.key] === false ? "checked" : ""}> Disagree</label></td></tr>`).join("")}</table>
+    <label>Notes (required for any "Disagree")<textarea id="notes">${esc(r.notes)}</textarea></label>
+    <div class="signoff"><label><input type="checkbox" id="signed" ${r.signedOff ? "checked" : ""}> I have reviewed ${d.id} as a human designer and sign off this checklist.</label></div>
+    <h2>2. Precommitted probes (4)</h2>
+    <p class="muted">For each magenta point: <b>panel</b> = the panel it lies in, <i>outside</i>, <i>on-line</i> (on or right next to a line, so you cannot say) or <i>unsure</i>; <b>line</b> = what is drawn exactly there. Each crop is the supplied JPG, 25 units around the point, which is the centre of the hollow magenta ring; panel ids are on the full parsed drawing above.</p>
+    <div class="probewrap">
+    <div class="probes">${d.probes.map((p) => {
+      const l = labels.labels[p.id];
+      return `<div class="probe" data-id="${p.id}"><b>${p.id}</b> <span class="muted">(${p.x}, ${p.y})</span><br><img src="/${p.img}" alt="${p.id}">
+        <select data-k="panel">${panelOpts.map((o) => `<option value="${o}" ${l.panel === o || (!l.panel && !o) ? "selected" : ""}>${o ? "panel: " + o : "panel: choose…"}</option>`).join("")}</select>
+        <select data-k="line">${["", ...data.lineLabels].map((o) => `<option value="${o}" ${l.line === o || (!l.line && !o) ? "selected" : ""}>${o ? "line: " + o : "line: choose…"}</option>`).join("")}</select>
+        <input data-k="note" placeholder="note (optional)" value="${esc(l.note)}"></div>`;
+    }).join("")}</div>
+    <div class="locator"><figcaption>Where each crop is · point at a crop to highlight it · click to open full size</figcaption>
+      <a class="locimg" href="/${d.annotated}" target="_blank"><img src="/${d.annotated}" alt="${d.id} overview">${d.probes.map((p) =>
+        `<div class="lbox" data-id="${p.id}" style="left:${p.box.x * 100}%;top:${p.box.y * 100}%;width:${p.box.w * 100}%;height:${p.box.h * 100}%"><span>${esc(p.id.split("-").at(-1))}</span></div>`).join("")}</a>
+    </div>
+    </div>
+    <div class="savebar"><button id="save">Save</button> <span class="muted">Saves everything you have changed, on every design.</span></div>`;
+
+  for (const c of data.checklist)
+    for (const el of document.getElementsByName(c.key))
+      el.onchange = () => { r[c.key] = el.value === "true"; if (r.signedOff && !canSign(r)) { r.signedOff = false; $("#signed").checked = false; } changed(); };
+  $("#notes").oninput = (e) => { r.notes = e.target.value; changed(); };
+  $("#signed").onchange = (e) => {
+    if (e.target.checked && !canSign(r)) { e.target.checked = false; status("Answer every checklist item (and add a note for any Disagree) before signing off.", true); return; }
+    r.signedOff = e.target.checked; changed();
+  };
+  for (const box of document.querySelectorAll(".probe")) {
+    const lbox = document.querySelector(`.lbox[data-id="${box.dataset.id}"]`);
+    const on = (v) => () => lbox.classList.toggle("on", v);
+    box.onmouseenter = on(true); box.onmouseleave = on(false);
+    box.addEventListener("focusin", on(true)); box.addEventListener("focusout", on(false));
+    const l = labels.labels[box.dataset.id];
+    for (const el of box.querySelectorAll("[data-k]")) {
+      const ev = el.tagName === "INPUT" ? "oninput" : "onchange";
+      el[ev] = () => { const k = el.dataset.k; l[k] = k === "note" ? el.value : el.value || null; changed(); };
+    }
+  }
+  $("#save").onclick = saveAll;
+  renderList();
+  window.scrollTo(0, 0);
+}
+
+function canSign(r) {
+  return data.checklist.every((c) => r[c.key] === true || r[c.key] === false) && (data.checklist.every((c) => r[c.key] === true) || r.notes.trim() !== "");
+}
+
+(async () => {
+  try {
+    [data, review, labels] = await Promise.all(["/data", "/api/review", "/api/labels"].map((u) => fetch(u).then((r) => r.json())));
+    $("#reviewer").value = review.reviewer;
+    $("#reviewer").oninput = (e) => { review.reviewer = e.target.value; changed(); };
+    show(data.designs[0].id);
+    status("Ready · click Save at the bottom of the page to keep your answers");
+  } catch (e) { status("Could not load: " + e.message, true); }
+})();
+</script>
+</body>
+</html>

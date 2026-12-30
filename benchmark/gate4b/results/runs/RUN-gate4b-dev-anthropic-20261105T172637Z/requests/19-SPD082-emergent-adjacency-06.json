@@ -1,0 +1,78 @@
+{
+  "runId": "RUN-gate4b-dev-anthropic-20261105T172637Z",
+  "n": 19,
+  "taskId": "SPD082-emergent-adjacency-06",
+  "model": "anthropic",
+  "provider": "anthropic",
+  "requestedModel": "claude-opus-5-5",
+  "resolvedModel": "claude-opus-5-5",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Messages API, anthropic-version 2026-10-21, non-streaming",
+    "temperature": "not settable: Claude Opus 5.5 rejects temperature/top_p/top_k (400); provider default sampling",
+    "topP": "not settable (see temperature)",
+    "reasoning": "adaptive thinking is always on for this model and cannot be disabled; thinking parameter omitted; thinking display left at its default (omitted), so no reasoning text is requested or returned",
+    "effort": "high",
+    "maxOutputTokens": 32000,
+    "maxOutputTokensNote": "max_tokens caps thinking and visible output together",
+    "imageResolution": "not exposed; PNG sent at native size (Gate 4B images are at most 1568 px on the long side)",
+    "refusalFallbacks": "not enabled: a server-side fallback would answer with a different model",
+    "system": "none"
+  },
+  "promptSha256": "5197a3f2397de8149458c4daf6ba49703afc3fd6f0cfc0b2bb8cdc312e0a81f9",
+  "imageSha256": "624c6faf17278e153eabbf6d7a81d86a07dc114754401fb642666c54731dc837",
+  "requestBodySha256": "7a7e5071b6eee416f6ca25b83704b20b1572b2eb95dfa8d6087bfbb03fa56710",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "base64",
+      "claude-opus-5-5",
+      "high",
+      "image",
+      "image/png",
+      "text",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-05T17:36:37.995Z",
+  "responseTimestamp": "2026-11-05T17:37:31.826Z",
+  "latencyMs": 53831,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "request-id": "req_011CgkBmX3AXcWZhjdbKgvPL"
+  },
+  "providerResponseId": "msg_011CgkBmXUxhjBxC8zyT1J1k",
+  "finish": "end_turn",
+  "usage": {
+    "input_tokens": 2829,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 4862,
+    "output_tokens_details": {
+      "thinking_tokens": 4677
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "rawResponse": {
+    "file": "raw/19-SPD082-emergent-adjacency-06.response.raw",
+    "sha256": "323d10e0a4f28ae27b7f6b31e446c0b175c5fc93cbe6a525c1d8422506fa79f0",
+    "bytes": 17194,
+    "json": true
+  },
+  "visibleText": "**no**\n\nThis assumes my reading of the fold is right; the dieline does not state fold directions. The four central-column panels fold into a square tube, closed by the strip along the top edge. P04 and P08 end up on opposite faces of that tube.\n\nAt the right-hand end, P04 and P08's own side flap fold in from opposite sides as dust flaps. Each reaches only about halfway across the end before the tuck lid closes over them. P04's free edge therefore stops near the middle of the end face and never reaches P08's edge. Its other edges meet only the two panels between them.",
+  "parsedAnswer": null,
+  "grade": {
+    "graderVersion": "dielinebench.gate4b.grader/1",
+    "answer": null,
+    "rule": "unparsed",
+    "strictFormat": false,
+    "correct": false
+  },
+  "retryHistory": []
+}

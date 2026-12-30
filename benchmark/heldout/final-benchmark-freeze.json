@@ -1,0 +1,601 @@
+{
+  "schemaVersion": "dielinebench.gate5.final-freeze/1",
+  "status": "frozen",
+  "statement": "Final held-out benchmark, frozen before any model sees a task. Capability: Physical Orientation Reasoning. The golds are computed from fold records that the owner confirmed from software pictures; no physical sample of either held-out structure was made, and no record is marked physically established.",
+  "timestamp": null,
+  "timestampNote": "No clock time is recorded so the freeze is deterministic.",
+  "frozenReferences": {
+    "gate1": {
+      "file": "corpus/pool/gate1-freeze.json",
+      "sha256": "eb0faa4c1a2e76aaf076749bd675553ec8643533c5e0a34061651ab32f83c242",
+      "match": 19,
+      "total": 19
+    },
+    "gate2": {
+      "file": "benchmark/pilot5/pilot5-freeze.json",
+      "sha256": "2534b4dfb046ae909df11883de2c9476bec91ba310d4d59a42977c79ab851a46",
+      "match": 78,
+      "total": 78
+    },
+    "gate3": {
+      "file": "benchmark/results/gate3-freeze.json",
+      "sha256": "84f82c0dd353b2ed1accb267e897eb4d54ce812e19a3dc76c465251ad2133bd1",
+      "total": 101,
+      "match": 101
+    },
+    "gate4a": {
+      "file": "benchmark/physical-dev/gate4a-freeze.json",
+      "sha256": "4cfef51faf980e6d9c677c6fad96526990a288a3f4da640bf20ab511caac7d9f",
+      "match": 92,
+      "total": 92
+    },
+    "gate4bDev": {
+      "file": "benchmark/gate4b/gate4b-dev-freeze.json",
+      "sha256": "91369a9a9ea4741f204bf45ce9b77ee86173d0f4ab54c187fa02b303a5770b46",
+      "match": 163,
+      "total": 163
+    },
+    "gate4bResults": {
+      "file": "benchmark/gate4b/gate4b-results-freeze.json",
+      "sha256": "d339a1ecdb5f7093ce50ebc147813234b86717aea40552346baf3261604430f4",
+      "match": 407,
+      "total": 407
+    }
+  },
+  "heldoutRecord": {
+    "file": "benchmark/heldout/heldout-structures.json",
+    "sha256": "5c29c34812018fa8ac45f24ff71db228b22a01a334324aaa23daf4613dc85f77"
+  },
+  "exposureAtFreeze": {
+    "verdict": "clean",
+    "designsEverSent": [
+      "SPD082",
+      "SPD156",
+      "SPD190",
+      "SPD212",
+      "SPD372A",
+      "SPD386B",
+      "SPD404A"
+    ],
+    "derivedFilesChecked": 49
+  },
+  "records": {
+    "SPD134": {
+      "file": "benchmark/heldout/SPD134/annotation.json",
+      "sha256": "aeba761c6ab85d58e6deef2c99e720ce1e0272a618257b66122310230074ad00"
+    },
+    "SPD256": {
+      "file": "benchmark/heldout/SPD256/annotation.json",
+      "sha256": "40a2d5f150c685e1345264d4975f691534388b966a8c456685fce8c371c55f84"
+    }
+  },
+  "review": {
+    "owner": "Stephen Fitzgerald",
+    "at": "2026-11-06T18:51:05.126Z",
+    "setSha256": "bd6ac188fc911cb081658d819d33cc5b667c48d280ebc4f0d27dad629b87da66"
+  },
+  "selectionVersion": "dielinebench.gate5.selection/1",
+  "graderVersion": "dielinebench.gate5.grader/2",
+  "metricsVersion": "dielinebench.gate5.metrics/2",
+  "renderSchema": "dielinebench.gate4b.render/1",
+  "tasks": [
+    {
+      "taskId": "H01",
+      "designId": "SPD134",
+      "type": "orientation",
+      "gold": "up",
+      "artworkSpecSha256": "fc1a4cec58f6e826bd4cff988ce2d4e6249a6846f6bf4f61b7fa207c365a3d89",
+      "prompt": {
+        "path": "benchmark/heldout/final/tasks/H01/model/prompt.txt",
+        "sha256": "e662affc03b26e65ec0ecf089f3c277fa463a0856619b282861e23e4054eb426"
+      },
+      "image": {
+        "path": "benchmark/heldout/final/tasks/H01/model/image.png",
+        "sha256": "d7958a754b597e340e0d5a24ff1403868540ad0edcbbbd4e53bd6d27725339c4",
+        "widthPx": 952,
+        "heightPx": 1568,
+        "mediaType": "image/png"
+      }
+    },
+    {
+      "taskId": "H02",
+      "designId": "SPD134",
+      "type": "orientation",
+      "gold": "left",
+      "artworkSpecSha256": "e476d212eb8d26a01183cd1c533b54b5d7f5ae69fbe634c0de34bda609fb88cf",
+      "prompt": {
+        "path": "benchmark/heldout/final/tasks/H02/model/prompt.txt",
+        "sha256": "bde38180c62a2cb0d5d70dcfee1af638e4c4c89e949433765b2cd080c89b6a76"
+      },
+      "image": {
+        "path": "benchmark/heldout/final/tasks/H02/model/image.png",
+        "sha256": "4ed343eed07f3dcbe56738cc2443643f8df1c6341b989bebc6555e504ffd2c15",
+        "widthPx": 952,
+        "heightPx": 1568,
+        "mediaType": "image/png"
+      }
+    },
+    {
+      "taskId": "H03",
+      "designId": "SPD134",
+      "type": "orientation",
+      "gold": "down",
+      "artworkSpecSha256": "be4fe7d7ec78fb99d73be5c9f3a51536da83e451db5da9c9db09b9fc7e8e3feb",
+      "prompt": {
+        "path": "benchmark/heldout/final/tasks/H03/model/prompt.txt",
+        "sha256": "fcd4e780b692f4ee270af0878a7b64cdf4239da1ca9a536f28a5b7a1c77579d4"
+      },
+      "image": {
+        "path": "benchmark/heldout/final/tasks/H03/model/image.png",
+        "sha256": "82cb22349f7adefe9671fec2b869444aec26d6658d5a07248b6675076e085b70",
+        "widthPx": 952,
+        "heightPx": 1568,
+        "mediaType": "image/png"
+      }
+    },
+    {
+      "taskId": "H04",
+      "designId": "SPD134",
+      "type": "orientation",
+      "gold": "right",
+      "artworkSpecSha256": "d79db0be484c3baf53ff6a1991215b8df5bcdf01077e556f88e1f6eb61cb5aa2",
+      "prompt": {
+        "path": "benchmark/heldout/final/tasks/H04/model/prompt.txt",
+        "sha256": "6278b0df944072663e4ce29266b33af09253f0e5bdc95a11f78c41654f832bd5"
+      },
+      "image": {
+        "path": "benchmark/heldout/final/tasks/H04/model/image.png",
+        "sha256": "21f3349c334ebe865ac2a241c210701e8877d5ecde74dc9e63f4b953520f4eae",
+        "widthPx": 952,
+        "heightPx": 1568,
+        "mediaType": "image/png"
+      }
+    },
+    {
+      "taskId": "H05",
+      "designId": "SPD256",
+      "type": "orientation",
+      "gold": "left",
+      "artworkSpecSha256": "0541c512ef288c5dd184c0ef048f046828a065ded5090b16c077df1337c333b5",
+      "prompt": {
+        "path": "benchmark/heldout/final/tasks/H05/model/prompt.txt",
+        "sha256": "7e0ed94f123168e4fbc95bb618f91bf673dcf9ffca334015c2fcf3f347c3d150"
+      },
+      "image": {
+        "path": "benchmark/heldout/final/tasks/H05/model/image.png",
+        "sha256": "eabb499e1c11463d51f28a1e90b480fafcae1a11e279b1b8ec99c64373488185",
+        "widthPx": 988,
+        "heightPx": 1568,
+        "mediaType": "image/png"
+      }
+    },
+    {
+      "taskId": "H06",
+      "designId": "SPD256",
+      "type": "orientation",
+      "gold": "right",
+      "artworkSpecSha256": "894afd7ba9066b56f52bdedd651d400f50e076b0d1863f9de34547ffc4e3ef1b",
+      "prompt": {
+        "path": "benchmark/heldout/final/tasks/H06/model/prompt.txt",
+        "sha256": "5cc2f6d8a51dc51a5aa9a3609c9ff6537cf63da1402fbf11202e4933f52b6dbb"
+      },
+      "image": {
+        "path": "benchmark/heldout/final/tasks/H06/model/image.png",
+        "sha256": "05cbab007031a90e139a5e1a4346ad6ef3a9e6db0a175698d2c88126ba4e6360",
+        "widthPx": 988,
+        "heightPx": 1568,
+        "mediaType": "image/png"
+      }
+    },
+    {
+      "taskId": "H07",
+      "designId": "SPD256",
+      "type": "appearance-bias",
+      "gold": "down",
+      "artworkSpecSha256": "22e6870f0f92e243b40ec8ccdd28a6664517a7b9fa39c266a92990d941841e22",
+      "prompt": {
+        "path": "benchmark/heldout/final/tasks/H07/model/prompt.txt",
+        "sha256": "9c5d51fcae560f5fac9637a6ead784a5a55aa64a16b67462d5f393dd0399110b"
+      },
+      "image": {
+        "path": "benchmark/heldout/final/tasks/H07/model/image.png",
+        "sha256": "b8d0e4c19bf5b220fe24d7074026bd701eb0cc484e7d81a0ae706264ca3367b5",
+        "widthPx": 988,
+        "heightPx": 1568,
+        "mediaType": "image/png"
+      }
+    },
+    {
+      "taskId": "H08",
+      "designId": "SPD256",
+      "type": "appearance-bias",
+      "gold": "up",
+      "artworkSpecSha256": "79c0c85a81f0445c7bc90372bdff4cd8190530d964c9f4165fcc973ffff22e8e",
+      "prompt": {
+        "path": "benchmark/heldout/final/tasks/H08/model/prompt.txt",
+        "sha256": "4790c958be05dbed12d50ed8680326f295aac4d2b8518d1dd60cc932e5135f7a"
+      },
+      "image": {
+        "path": "benchmark/heldout/final/tasks/H08/model/image.png",
+        "sha256": "724e580832654b93568e8d59014bbcb916e7c3114b3e386eb23816a7722f11b4",
+        "widthPx": 988,
+        "heightPx": 1568,
+        "mediaType": "image/png"
+      }
+    }
+  ],
+  "files": [
+    {
+      "path": "benchmark/heldout/final/answer-key.json",
+      "sha256": "95e51f76d002426cdf86aaba48878619717d44c0832ccb304937fbef5b7f0127"
+    },
+    {
+      "path": "benchmark/heldout/final/determinacy.json",
+      "sha256": "24b70ad2cd7ea50240a53c534648e0784e30e7f22e6fb18b50e02b6403b646ce"
+    },
+    {
+      "path": "benchmark/heldout/final/fold-result-SPD134.json",
+      "sha256": "2dd8cc8ec376e67a4ed091372696eb747ebc6e5dfd2d9edc2b1c66901fc6f839"
+    },
+    {
+      "path": "benchmark/heldout/final/fold-result-SPD256.json",
+      "sha256": "a090811552caa6ac9dfb7a5d0b755b31e222d04f0223ab8fd10e15c76e3622fe"
+    },
+    {
+      "path": "benchmark/heldout/final/physical-spot-check.md",
+      "sha256": "ee3e5e7f683d82345216582c5f120097f631ba60440b148f5c48964d65dc5aaa"
+    },
+    {
+      "path": "benchmark/heldout/final/review.json",
+      "sha256": "5825f69c175fbb034731fddc4e625f113529be6fefa90743e437fd7f0934e898"
+    },
+    {
+      "path": "benchmark/heldout/final/selection.json",
+      "sha256": "8241eedcd5510a87ddaf0e63b0a298f32a6adf7f9bc97ef361feca33108d8f1f"
+    },
+    {
+      "path": "benchmark/heldout/final/tasks/H01/model/image.png",
+      "sha256": "d7958a754b597e340e0d5a24ff1403868540ad0edcbbbd4e53bd6d27725339c4"
+    },
+    {
+      "path": "benchmark/heldout/final/tasks/H01/model/prompt.txt",
+      "sha256": "e662affc03b26e65ec0ecf089f3c277fa463a0856619b282861e23e4054eb426"
+    },
+    {
+      "path": "benchmark/heldout/final/tasks/H01/task.json",
+      "sha256": "9b54413058a8f8b88905d76d822f3a05473d2d12ae548e1eb788963bf22bf362"
+    },
+    {
+      "path": "benchmark/heldout/final/tasks/H02/model/image.png",
+      "sha256": "4ed343eed07f3dcbe56738cc2443643f8df1c6341b989bebc6555e504ffd2c15"
+    },
+    {
+      "path": "benchmark/heldout/final/tasks/H02/model/prompt.txt",
+      "sha256": "bde38180c62a2cb0d5d70dcfee1af638e4c4c89e949433765b2cd080c89b6a76"
+    },
+    {
+      "path": "benchmark/heldout/final/tasks/H02/task.json",
+      "sha256": "b79a4f2c30ead9ffd7dc304391d436f1d581522e7ee869806762778dc6e98402"
+    },
+    {
+      "path": "benchmark/heldout/final/tasks/H03/model/image.png",
+      "sha256": "82cb22349f7adefe9671fec2b869444aec26d6658d5a07248b6675076e085b70"
+    },
+    {
+      "path": "benchmark/heldout/final/tasks/H03/model/prompt.txt",
+      "sha256": "fcd4e780b692f4ee270af0878a7b64cdf4239da1ca9a536f28a5b7a1c77579d4"
+    },
+    {
+      "path": "benchmark/heldout/final/tasks/H03/task.json",
+      "sha256": "d6e14159feabf020ac9091e13379fdaf98c826ffcf615a6b49e847e835240387"
+    },
+    {
+      "path": "benchmark/heldout/final/tasks/H04/model/image.png",
+      "sha256": "21f3349c334ebe865ac2a241c210701e8877d5ecde74dc9e63f4b953520f4eae"
+    },
+    {
+      "path": "benchmark/heldout/final/tasks/H04/model/prompt.txt",
+      "sha256": "6278b0df944072663e4ce29266b33af09253f0e5bdc95a11f78c41654f832bd5"
+    },
+    {
+      "path": "benchmark/heldout/final/tasks/H04/task.json",
+      "sha256": "60d7421e92c1d0500d3e0f56de2f17e069a2f096e330f73e4bfda89495d6ca28"
+    },
+    {
+      "path": "benchmark/heldout/final/tasks/H05/model/image.png",
+      "sha256": "eabb499e1c11463d51f28a1e90b480fafcae1a11e279b1b8ec99c64373488185"
+    },
+    {
+      "path": "benchmark/heldout/final/tasks/H05/model/prompt.txt",
+      "sha256": "7e0ed94f123168e4fbc95bb618f91bf673dcf9ffca334015c2fcf3f347c3d150"
+    },
+    {
+      "path": "benchmark/heldout/final/tasks/H05/task.json",
+      "sha256": "bed5bf0f4b0f925b47c7cea23c63f7acdad5285cbe2ded73d3a6e7741cac6970"
+    },
+    {
+      "path": "benchmark/heldout/final/tasks/H06/model/image.png",
+      "sha256": "05cbab007031a90e139a5e1a4346ad6ef3a9e6db0a175698d2c88126ba4e6360"
+    },
+    {
+      "path": "benchmark/heldout/final/tasks/H06/model/prompt.txt",
+      "sha256": "5cc2f6d8a51dc51a5aa9a3609c9ff6537cf63da1402fbf11202e4933f52b6dbb"
+    },
+    {
+      "path": "benchmark/heldout/final/tasks/H06/task.json",
+      "sha256": "2adf9d267a1b6582028792c3140206d27fc3d2683b23922b91ffa10b12c805c6"
+    },
+    {
+      "path": "benchmark/heldout/final/tasks/H07/model/image.png",
+      "sha256": "b8d0e4c19bf5b220fe24d7074026bd701eb0cc484e7d81a0ae706264ca3367b5"
+    },
+    {
+      "path": "benchmark/heldout/final/tasks/H07/model/prompt.txt",
+      "sha256": "9c5d51fcae560f5fac9637a6ead784a5a55aa64a16b67462d5f393dd0399110b"
+    },
+    {
+      "path": "benchmark/heldout/final/tasks/H07/task.json",
+      "sha256": "4f8d71b2f446206ab2cc8b531e91189d7fd827f32be530f90dbc6da71870e9f6"
+    },
+    {
+      "path": "benchmark/heldout/final/tasks/H08/model/image.png",
+      "sha256": "724e580832654b93568e8d59014bbcb916e7c3114b3e386eb23816a7722f11b4"
+    },
+    {
+      "path": "benchmark/heldout/final/tasks/H08/model/prompt.txt",
+      "sha256": "4790c958be05dbed12d50ed8680326f295aac4d2b8518d1dd60cc932e5135f7a"
+    },
+    {
+      "path": "benchmark/heldout/final/tasks/H08/task.json",
+      "sha256": "a0a2af05b544357d81bb4a939455ebd1a4ed02faddbef098f1ccec8fa73e3724"
+    },
+    {
+      "path": "benchmark/heldout/finish-run.log",
+      "sha256": "a85c412609bd64b1d4309cf50253e3b6f29779909debf1ca3e21314fb88aad67"
+    },
+    {
+      "path": "benchmark/heldout/heldout-structures.json",
+      "sha256": "5c29c34812018fa8ac45f24ff71db228b22a01a334324aaa23daf4613dc85f77"
+    },
+    {
+      "path": "benchmark/heldout/SPD134/annotation.json",
+      "sha256": "aeba761c6ab85d58e6deef2c99e720ce1e0272a618257b66122310230074ad00"
+    },
+    {
+      "path": "benchmark/heldout/SPD134/confirmations.log",
+      "sha256": "f9d32143dac7255946eb0fc84529ed81c13cfa5ee4c6259622ab392d2cb4514a"
+    },
+    {
+      "path": "benchmark/heldout/SPD134/kit-manifest.json",
+      "sha256": "3d6269bc1e1059b9d53af0e5ffad5106f2e2f21394c9224cec27cf1af6896ec1"
+    },
+    {
+      "path": "benchmark/heldout/SPD134/preview.png",
+      "sha256": "3a723ce1c249793d98adf0136bdb8f385c4a639b2bd7a4bfe1b0fbac44b03883"
+    },
+    {
+      "path": "benchmark/heldout/SPD134/print-a4.pdf",
+      "sha256": "32e513219ab4f4b9aed9aec7d65b0c9dbdaf2bc3ce3f3ca06132aa7be4347fbe"
+    },
+    {
+      "path": "benchmark/heldout/SPD134/print-letter.pdf",
+      "sha256": "c1cb01045ac43e1dc81d0a8b4bab2eb0c0c8c07e2278c18e6ae2c416f2d02fa7"
+    },
+    {
+      "path": "benchmark/heldout/SPD134/print.svg",
+      "sha256": "fc11eb9762fa0b7093011c9f48fb948f86a64fb9a572a881fc645f525950ca73"
+    },
+    {
+      "path": "benchmark/heldout/SPD134/README.md",
+      "sha256": "9846b989f9e9cf6492e2c31548228758ab736ac10bf67c545d742a2349bdc066"
+    },
+    {
+      "path": "benchmark/heldout/SPD134/saves.log",
+      "sha256": "f529990c5f99a8f0b3a020fc03087873b1071b429d8158ece06bc110e57ac7bb"
+    },
+    {
+      "path": "benchmark/heldout/SPD256/annotation.json",
+      "sha256": "40a2d5f150c685e1345264d4975f691534388b966a8c456685fce8c371c55f84"
+    },
+    {
+      "path": "benchmark/heldout/SPD256/confirmations.log",
+      "sha256": "f62f6700fc25036d2fdf1f4646e4f2827e96b611ca12fdf3d1b3c70a90b515a5"
+    },
+    {
+      "path": "benchmark/heldout/SPD256/kit-manifest.json",
+      "sha256": "10ab5307329ceec01ec17a195391b24ee594f76e95d75750dbbc6f8ea98ac98d"
+    },
+    {
+      "path": "benchmark/heldout/SPD256/preview.png",
+      "sha256": "74e4a77cc91651200c33fa22ac08fccb98be5af9e8e0f6ed47d0e7db71cb322d"
+    },
+    {
+      "path": "benchmark/heldout/SPD256/print-a4.pdf",
+      "sha256": "d54b894d7361ecc86835dedbc9286d926472e0969eb95ec8e1d317f22432a603"
+    },
+    {
+      "path": "benchmark/heldout/SPD256/print-letter.pdf",
+      "sha256": "fb6090e9eb25b6e0a0d1f5c743f5735683a58409c5039f1f24241850086d3444"
+    },
+    {
+      "path": "benchmark/heldout/SPD256/print.svg",
+      "sha256": "2c946cef8ff6d3f3a0879f9c4f9cb33b4ab8a9c0941b485366a5361c288c89f8"
+    },
+    {
+      "path": "benchmark/heldout/SPD256/README.md",
+      "sha256": "f9d0235a08ccb8cf8a87bd6b603c928db8a7271ee63a6cc46d28705dca1570b8"
+    },
+    {
+      "path": "benchmark/heldout/SPD256/saves.log",
+      "sha256": "166dd802f86f5e0f80c311f3af466179d00b138db24fa8972a7b1a8967b6483d"
+    },
+    {
+      "path": "docs/gate-5-plan.md",
+      "sha256": "25bc7e014a4c7e7295c1f6840d0cde269adbcd43afeedd22a677144ccf4cb0a7"
+    },
+    {
+      "path": "scripts/gate3/evaluate.ts",
+      "sha256": "1823744c1a0c28f0258aa0aeaf1f736dec4191674edd98caf4913adff1bf8db2"
+    },
+    {
+      "path": "scripts/gate3/providers.ts",
+      "sha256": "8d55850fc33fcf28d9d4bda5e9606aabe95440b75146c2dd3e474e016fde3345"
+    },
+    {
+      "path": "scripts/gate3/store.ts",
+      "sha256": "ab5c1bd27cb62a34166e391158018b93369e29fbb6b4e57b9e3f439b166acfbd"
+    },
+    {
+      "path": "scripts/gate3b/astra.ts",
+      "sha256": "5c14c40d418324f7e5c1a053dd0445da1f7c7d0fe49de76d40decddf42ff8e63"
+    },
+    {
+      "path": "scripts/gate4a/annotation.ts",
+      "sha256": "d44a24763da1b610d7bb557c69dc791305361d5bc6cd30489716a13417119336"
+    },
+    {
+      "path": "scripts/gate4a/checks.ts",
+      "sha256": "d4b8578407ae2ea42a01e405da4dbde36203e4eff1eb7fb1a88e3072f417a2ad"
+    },
+    {
+      "path": "scripts/gate4a/font.ts",
+      "sha256": "c264f407e67ffe7e6880821a9a3e4eeabf606af3ae048636743ac6d300908ef6"
+    },
+    {
+      "path": "scripts/gate4a/hinges.ts",
+      "sha256": "7bd04a783c1acf989139a20c15892d49a834e338734a3b97cb1e3e61f302f929"
+    },
+    {
+      "path": "scripts/gate4a/oracles.ts",
+      "sha256": "7023620e52615cbf3794254ab04e2dd82130f394875739c0d285ca56b1921f47"
+    },
+    {
+      "path": "scripts/gate4a/transform.ts",
+      "sha256": "ccbac1d2bf1af7f3bd318b698ef86539fac13b8eca793746b85edcf2b2850178"
+    },
+    {
+      "path": "scripts/gate4b/evaluate.ts",
+      "sha256": "4ba2973641874ddca8a06e9909e235f751973f31919969fbf1fac50add5b3ab7"
+    },
+    {
+      "path": "scripts/gate4b/grade.ts",
+      "sha256": "adda6c52d0502f3f471c52e6a60be3ace7fee67bd2e0684fb6e3693bc2785afc"
+    },
+    {
+      "path": "scripts/gate4b/prompts.ts",
+      "sha256": "bc2a1fd6f661dd0d5420a54005089e4128938d174740b310af782531703b85c0"
+    },
+    {
+      "path": "scripts/gate4b/render.ts",
+      "sha256": "2399948b3c7e36526faa29f9fa17cda250455087cd350c8873c7bf7c55924f9b"
+    },
+    {
+      "path": "scripts/gate5/build-tasks.ts",
+      "sha256": "ac3f16e19812cc6a94902f866716888d3ae52400393f4d5bcb9d35baa5af019f"
+    },
+    {
+      "path": "scripts/gate5/common.ts",
+      "sha256": "f1dca5a6330726f371b2310b417f19a23058b3d27503a4d2cfac3c9e0b7eeddb"
+    },
+    {
+      "path": "scripts/gate5/confirm-ui.html",
+      "sha256": "99a8bd15413ea671c0e3979e199e3279d89224002f25feb0729f3c6e5af58181"
+    },
+    {
+      "path": "scripts/gate5/determinacy.ts",
+      "sha256": "71c693ff052573331cf757127c8c38be4e119c7cb4ff336500185ebbc10f0e41"
+    },
+    {
+      "path": "scripts/gate5/evaluate.ts",
+      "sha256": "03d717ae45a9d40a983201b5d14f6d57a083d46f6726bad38193999d7efc3b68"
+    },
+    {
+      "path": "scripts/gate5/exposure-cli.ts",
+      "sha256": "353e8851f7c41b630c5ed28aa4f39e66e2a74de13d7e0e78378ac3f57069c346"
+    },
+    {
+      "path": "scripts/gate5/exposure.ts",
+      "sha256": "36cd2af57e344529e24b106d4ca124523acf91fdb9b325f14bee78d32f1f72cb"
+    },
+    {
+      "path": "scripts/gate5/final-review.ts",
+      "sha256": "3fbb85cf78c9564fa3d3baac8220f3207d96a101b404ee2418504f9d33e0b553"
+    },
+    {
+      "path": "scripts/gate5/final-set-cli.ts",
+      "sha256": "4825269f783bf02b051b41727c8187a54faef836e46a7d99d4cf9875d2ce9ba4"
+    },
+    {
+      "path": "scripts/gate5/final-set.ts",
+      "sha256": "867e712ed60bcbcf6ab5f30bf45133c75c994dbf805d976ccaac361d2d5673f4"
+    },
+    {
+      "path": "scripts/gate5/final-ui.html",
+      "sha256": "69e7f501af4a5a1d8582393ed8f1ed71e2364999bed429b8b680d0780a8ecb16"
+    },
+    {
+      "path": "scripts/gate5/fold.ts",
+      "sha256": "303ec4f08b572f3a8da323f8818502cd16a6cc8d386e91033fff4e760f52577b"
+    },
+    {
+      "path": "scripts/gate5/grade.ts",
+      "sha256": "0f24a1a605b1318473097cfbbcf20eb26062e2817918829f1b64db4cfb1cf0a6"
+    },
+    {
+      "path": "scripts/gate5/grader-check.ts",
+      "sha256": "cbe1589cb1c4356cb89aa2146c7a1d2f24833d8e743dac35d4c932685b0ed4be"
+    },
+    {
+      "path": "scripts/gate5/kit.ts",
+      "sha256": "a9db35426b519290101357101b9392910b0e6257dc2c7ff04eb3db1259871fb0"
+    },
+    {
+      "path": "scripts/gate5/layout.ts",
+      "sha256": "38db80adfa73fdeda3da2d383070cf0d34eced065ed8f286811cfb52a052d2bd"
+    },
+    {
+      "path": "scripts/gate5/live.ts",
+      "sha256": "5532f2b09cd6adba53ec7eb60400b0b9385fbaaaf8c7942daebbaccee225f62a"
+    },
+    {
+      "path": "scripts/gate5/metrics.ts",
+      "sha256": "48113cd82b171ac01c15bfe372a7f01064b8cfd50aac5e906d9f168852e3e5e2"
+    },
+    {
+      "path": "scripts/gate5/proposal-view.ts",
+      "sha256": "ad12c7a216315719aacae32935f628bf34eaf531d2980913d0875d922b569333"
+    },
+    {
+      "path": "scripts/gate5/proposals.ts",
+      "sha256": "ba6093f167da0bbb06939b08196f90b412f2ad8a08dfc6ffb26e7ee1120d978f"
+    },
+    {
+      "path": "scripts/gate5/results.ts",
+      "sha256": "f88b6e18b9bfec05176835eccc92e76a6d0fdc512cf0662f6b169ebdfc47fec3"
+    },
+    {
+      "path": "scripts/gate5/review-page.ts",
+      "sha256": "269c62aeb1d0f02897a3b179c7d28731fe07171becd958ea78b351d4f98a1f2b"
+    },
+    {
+      "path": "scripts/gate5/review-server.ts",
+      "sha256": "5b21959d52066ec1cb2d06e3606d24be803fd015570b29276798e5d2efc98de9"
+    },
+    {
+      "path": "scripts/gate5/run.ts",
+      "sha256": "ca8838ede46eadfb1dab74e766f5d491e9f3c33a63935cbe454cbe9b2593298b"
+    },
+    {
+      "path": "scripts/gate5/tasks.ts",
+      "sha256": "7973fe3c2ff225c4d1a4f1e0ebfb2514847443fcb28598f8802a5a7d20d93cdc"
+    },
+    {
+      "path": "tests/gate5-final.test.ts",
+      "sha256": "5670dd729d6e9de43229bff0e4f5ebf2d54b6ba3900e78b3643a7fc21686586b"
+    },
+    {
+      "path": "tests/gate5.test.ts",
+      "sha256": "459dfe1893fcf5e072f931a827ddaa4533ff3e8d7c1f4739b38c30c10848e4f5"
+    }
+  ]
+}

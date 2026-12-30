@@ -1,0 +1,154 @@
+{
+  "schemaVersion": "dielinebench.gate4b.task/1",
+  "taskId": "SPD190-orientation-06",
+  "candidateId": "SPD190-orientation-06",
+  "designId": "SPD190",
+  "type": "orientation",
+  "gate4aFreezeSha256": "4cfef51faf980e6d9c677c6fad96526990a288a3f4da640bf20ab511caac7d9f",
+  "sources": {
+    "taskCandidates": {
+      "path": "benchmark/physical-dev/task-candidates.json",
+      "sha256": "00d5216ac1075cb46913ac3eb3afe341cfd48572c5516021b5becd129466f625"
+    },
+    "oracleModel": {
+      "path": "corpus/pool/oracle-models/SPD190.json",
+      "sha256": "6cf8fa25c54d0b85a200ede35c0e4a97836347962582441a5598d54d2daed358"
+    },
+    "kitManifest": {
+      "path": "benchmark/physical-dev/SPD190/kit-manifest.json",
+      "sha256": "54f4b28e836c0e21ce3404fae51157899e5d0fb9f5468f476dfd7cbbbe24a815"
+    },
+    "oracleAnswers": {
+      "path": "benchmark/physical-dev/SPD190/oracle-answers.json",
+      "sha256": "6be8736cfcede415cee2f376c2bb7cdcb7d77cf7cf66c5e7a466c1e34b9d4e22"
+    }
+  },
+  "flatGeometrySha256": "4a2a2e2085cbce841627b5fb1e6da1b88b454f2ddd14b1f4d98a238a63f96860",
+  "artworkSpec": {
+    "kind": "arrow",
+    "panel": "P08",
+    "rotationDeg": 270,
+    "center": {
+      "x": 176,
+      "y": -71
+    },
+    "radiusPt": 16
+  },
+  "artworkSpecSha256": "c26a5f509592bbec92f8b054d57da45ab220766efd3bdceaa99ab01c747cd56e",
+  "renderSpec": {
+    "schemaVersion": "dielinebench.gate4b.render/1",
+    "geometrySha256": "4a2a2e2085cbce841627b5fb1e6da1b88b454f2ddd14b1f4d98a238a63f96860",
+    "shaded": [
+      "P08",
+      "P02"
+    ],
+    "labels": [
+      {
+        "panel": "P08",
+        "heightPt": 9,
+        "box": {
+          "x": 144.75,
+          "y": -54.5,
+          "w": 22.5,
+          "h": 9
+        }
+      },
+      {
+        "panel": "P02",
+        "heightPt": 9,
+        "box": {
+          "x": 115.75,
+          "y": 16.5,
+          "w": 22.5,
+          "h": 9
+        }
+      }
+    ],
+    "artwork": {
+      "kind": "arrow",
+      "panel": "P08",
+      "rotationDeg": 270,
+      "center": {
+        "x": 176,
+        "y": -71
+      },
+      "radiusPt": 16
+    },
+    "page": {
+      "minX": 45.152,
+      "minY": -386.504,
+      "widthPt": 262.298,
+      "heightPt": 447.028,
+      "marginPt": 18,
+      "widthPx": 920,
+      "heightPx": 1568
+    },
+    "style": {
+      "cut": {
+        "color": "#000000",
+        "width": 0.8
+      },
+      "crease": {
+        "color": "#000000",
+        "width": 0.7,
+        "dash": [
+          4,
+          3
+        ]
+      },
+      "shade": "#e6e6e6",
+      "label": "#000000",
+      "artwork": "#333333"
+    }
+  },
+  "renderSpecSha256": "59a0b474ffce3f24e4907c319905aa574fb18f2fbfc85783729eada0e3734992",
+  "model": {
+    "prompt": {
+      "path": "benchmark/gate4b/tasks/SPD190-orientation-06/model/prompt.txt",
+      "sha256": "f2d4ffc62fe2a7390c5ded17cc09ba0608a01a0186a684034306398ebf5d3da7"
+    },
+    "image": {
+      "path": "benchmark/gate4b/tasks/SPD190-orientation-06/model/image.png",
+      "sha256": "652c3d88c1e7fec613364b9fb136121a13e2590157fb06f97ed0533c9013e2d2",
+      "widthPx": 920,
+      "heightPx": 1568,
+      "mediaType": "image/png"
+    }
+  },
+  "answerKind": "direction",
+  "presentedChoices": "none: the prompt asks for an exact answer word; no ordered choice list is shown",
+  "gold": "right",
+  "choicesUnordered": [
+    "down",
+    "left",
+    "right",
+    "up"
+  ],
+  "pair": null,
+  "flatDirection": "left",
+  "oracleEvidence": [
+    {
+      "call": "finalOrientation(P08, 270)",
+      "basis": "transform of the owner's folds; view rule C7; 0.0° off right"
+    }
+  ],
+  "frozenCandidate": {
+    "id": "SPD190-orientation-06",
+    "designId": "SPD190",
+    "type": "orientation",
+    "question": "Panel P08 has an arrow printed on it, pointing to the left-hand edge of the flat sheet (seen from the printed side). Assemble the structure and hold it with panel P08 on top and panel P02 facing you. Look straight down at panel P08, with the edge nearest you at the bottom of your view. Which way does the arrow on P08 point?",
+    "choices": [
+      "up",
+      "right",
+      "down",
+      "left"
+    ],
+    "gold": "right",
+    "oracle": [
+      {
+        "call": "finalOrientation(P08, 270)",
+        "basis": "transform of the owner's folds; view rule C7; 0.0° off right"
+      }
+    ]
+  }
+}

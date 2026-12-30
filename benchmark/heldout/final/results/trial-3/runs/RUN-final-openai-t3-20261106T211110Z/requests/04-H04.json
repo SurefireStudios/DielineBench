@@ -1,0 +1,74 @@
+{
+  "runId": "RUN-final-openai-t3-20261106T211110Z",
+  "n": 4,
+  "trial": 3,
+  "taskId": "H04",
+  "model": "openai",
+  "provider": "openai",
+  "requestedModel": "gpt-5.6-sol",
+  "resolvedModel": "gpt-5.6-sol",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Responses API, non-streaming, store: false (no server-side conversation state)",
+    "temperature": "not sent: not documented as supported for GPT-5.6 Sol with reasoning; provider default sampling",
+    "topP": "not sent",
+    "reasoning": "reasoning.effort high; no reasoning summary requested",
+    "effort": "high",
+    "maxOutputTokens": 32000,
+    "maxOutputTokensNote": "max_output_tokens caps reasoning and visible output together",
+    "imageResolution": "input_image detail \"original\" (full resolution, as documented for GPT-5.6)",
+    "system": "none (no instructions field)"
+  },
+  "promptSha256": "6278b0df944072663e4ce29266b33af09253f0e5bdc95a11f78c41654f832bd5",
+  "imageSha256": "21f3349c334ebe865ac2a241c210701e8877d5ecde74dc9e63f4b953520f4eae",
+  "requestBodySha256": "1a42ca0697405c905451ffe93aef92cf122e4200b9c8fbd935c8b1c85c19e847",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "gpt-5.6-sol",
+      "high",
+      "input_image",
+      "input_text",
+      "original",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-06T21:12:45.876Z",
+  "responseTimestamp": "2026-11-06T21:13:27.303Z",
+  "latencyMs": 41427,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "x-request-id": "req_eb6f29d4d3754afc9e2d2a5ba08e1734"
+  },
+  "providerResponseId": "resp_03792cddb63033e6016aee42cdf5a487d0803c78b1283c2be2",
+  "finish": "completed",
+  "usage": {
+    "input_tokens": 2079,
+    "input_tokens_details": {
+      "cache_write_tokens": 2076,
+      "cached_tokens": 0
+    },
+    "output_tokens": 3191,
+    "output_tokens_details": {
+      "reasoning_tokens": 3106
+    },
+    "total_tokens": 5270
+  },
+  "rawResponse": {
+    "file": "raw/04-H04.response.raw",
+    "sha256": "ec72bddcacf1ebe41dda25bcb45fff8d6a4769037f3107cc36a222fd53015cfb",
+    "bytes": 48071,
+    "json": true
+  },
+  "visibleText": "P07’s upper edge meets P06, while its lower edge meets the panel opposite P06. The arrow therefore points from the P06/front edge toward the back edge. With P12 on top, P07 forms the left side of the box. Viewed straight at that side, front is to the right and back is to the left, so the arrow points left.\n\nFinal answer: left",
+  "parsedAnswer": "left",
+  "grade": {
+    "graderVersion": "dielinebench.gate5.grader/2",
+    "answer": "left",
+    "rule": "final-line",
+    "strictFormat": true,
+    "valid": true,
+    "correct": false
+  },
+  "retryHistory": []
+}

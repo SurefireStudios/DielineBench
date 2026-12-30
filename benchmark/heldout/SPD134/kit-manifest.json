@@ -1,0 +1,822 @@
+{
+  "schemaVersion": "dielinebench.gate5.heldout-kit/1",
+  "designId": "SPD134",
+  "role": "Gate 5 held-out structure (final benchmark). Never a development structure; no evaluated model may see it before the final benchmark freeze.",
+  "heldoutRecord": {
+    "file": "benchmark/heldout/heldout-structures.json",
+    "sha256": "5c29c34812018fa8ac45f24ff71db228b22a01a334324aaa23daf4613dc85f77"
+  },
+  "oracleModel": {
+    "file": "corpus/pool/oracle-models/SPD134.json",
+    "sha256": "5f995a00effb4f62917c448f01db97d49e8c99cc8dc9c0c055ec11b025ea91f0"
+  },
+  "epsSha256": "8bc66b2a200a98a3b50c2510ddd160b4354ea73c03d5a7215e943b0e82b5ea01",
+  "frozenReferences": {
+    "gate1": {
+      "file": "corpus/pool/gate1-freeze.json",
+      "sha256": "eb0faa4c1a2e76aaf076749bd675553ec8643533c5e0a34061651ab32f83c242"
+    },
+    "gate2": {
+      "file": "benchmark/pilot5/pilot5-freeze.json",
+      "sha256": "2534b4dfb046ae909df11883de2c9476bec91ba310d4d59a42977c79ab851a46"
+    },
+    "gate3": {
+      "file": "benchmark/results/gate3-freeze.json",
+      "sha256": "84f82c0dd353b2ed1accb267e897eb4d54ce812e19a3dc76c465251ad2133bd1"
+    },
+    "gate4a": {
+      "file": "benchmark/physical-dev/gate4a-freeze.json",
+      "sha256": "4cfef51faf980e6d9c677c6fad96526990a288a3f4da640bf20ab511caac7d9f"
+    },
+    "gate4bDev": {
+      "file": "benchmark/gate4b/gate4b-dev-freeze.json",
+      "sha256": "91369a9a9ea4741f204bf45ce9b77ee86173d0f4ab54c187fa02b303a5770b46"
+    },
+    "gate4bResults": {
+      "file": "benchmark/gate4b/gate4b-results-freeze.json",
+      "sha256": "d339a1ecdb5f7093ce50ebc147813234b86717aea40552346baf3261604430f4"
+    }
+  },
+  "layoutCode": "scripts/gate5/layout.ts: the frozen Gate 4A layout rules, with a held-out title and, for panels too small to hold their id clear of every line, the id on bare paper beside the panel (labelOutside)",
+  "geometry": "Cut and score lines are the frozen Gate 1 oracle-model polylines, unchanged. Units: EPS source units (1/72 inch, y up), printed at 1 unit = 1 pt.",
+  "referenceFace": "The printed (inked) face. It is the EPS drawn face, not mirrored. Mountain/valley and exterior/interior are judged from it.",
+  "arrowConvention": "Each arrow runs from tail to tip in the +y direction of the EPS coordinates, which is the top of the printed sheet.",
+  "foldSemantics": "None. Every fold direction, angle, face, orientation and relation comes from the physical sample; the record starts with every semantic field unknown.",
+  "sheet": {
+    "widthPt": 385.333,
+    "heightPt": 646.851,
+    "modelToSheet": {
+      "dx": -62.093,
+      "dy": -20.252
+    }
+  },
+  "scaleReferences": {
+    "squareSidePt": 72,
+    "squareSideMm": 25.4,
+    "barLengthPt": 141.732,
+    "barLengthMm": 50
+  },
+  "clearancesPt": {
+    "panelMarks": 3,
+    "foldLabels": 2.5
+  },
+  "panels": [
+    {
+      "panel": "P01",
+      "arrow": {
+        "tail": {
+          "x": 251,
+          "y": 409.25
+        },
+        "tip": {
+          "x": 251,
+          "y": 425.25
+        },
+        "lengthPt": 16
+      },
+      "labelBox": {
+        "x": 244.75,
+        "y": 402.75,
+        "w": 12.5,
+        "h": 5
+      },
+      "piece": "K1",
+      "areaPt2": 1502.251,
+      "labelOutside": false
+    },
+    {
+      "panel": "P02",
+      "arrow": {
+        "tail": {
+          "x": 212,
+          "y": 406
+        },
+        "tip": {
+          "x": 212,
+          "y": 422
+        },
+        "lengthPt": 16
+      },
+      "labelBox": {
+        "x": 216.7,
+        "y": 411.5,
+        "w": 12.5,
+        "h": 5
+      },
+      "piece": "K1",
+      "areaPt2": 3736.665,
+      "labelOutside": false
+    },
+    {
+      "panel": "P03",
+      "arrow": {
+        "tail": {
+          "x": 169,
+          "y": 400
+        },
+        "tip": {
+          "x": 169,
+          "y": 416
+        },
+        "lengthPt": 16
+      },
+      "labelBox": {
+        "x": 173.7,
+        "y": 405.5,
+        "w": 12.5,
+        "h": 5
+      },
+      "piece": "K1",
+      "areaPt2": 2087.853,
+      "labelOutside": false
+    },
+    {
+      "panel": "P04",
+      "arrow": {
+        "tail": {
+          "x": 153,
+          "y": 358
+        },
+        "tip": {
+          "x": 153,
+          "y": 370
+        },
+        "lengthPt": 12
+      },
+      "labelBox": {
+        "x": 156.9,
+        "y": 361.5,
+        "w": 12.5,
+        "h": 5
+      },
+      "piece": "K1",
+      "areaPt2": 1070.981,
+      "labelOutside": false
+    },
+    {
+      "panel": "P05",
+      "arrow": {
+        "tail": {
+          "x": 163,
+          "y": 288
+        },
+        "tip": {
+          "x": 163,
+          "y": 304
+        },
+        "lengthPt": 16
+      },
+      "labelBox": {
+        "x": 167.7,
+        "y": 293.5,
+        "w": 12.5,
+        "h": 5
+      },
+      "piece": "K1",
+      "areaPt2": 4079.159,
+      "labelOutside": false
+    },
+    {
+      "panel": "P06",
+      "arrow": {
+        "tail": {
+          "x": 213,
+          "y": 335
+        },
+        "tip": {
+          "x": 213,
+          "y": 351
+        },
+        "lengthPt": 16
+      },
+      "labelBox": {
+        "x": 217.7,
+        "y": 340.5,
+        "w": 12.5,
+        "h": 5
+      },
+      "piece": "K1",
+      "areaPt2": 5292.432,
+      "labelOutside": false
+    },
+    {
+      "panel": "P07",
+      "arrow": {
+        "tail": {
+          "x": 213,
+          "y": 215
+        },
+        "tip": {
+          "x": 213,
+          "y": 231
+        },
+        "lengthPt": 16
+      },
+      "labelBox": {
+        "x": 217.7,
+        "y": 220.5,
+        "w": 12.5,
+        "h": 5
+      },
+      "piece": "K1",
+      "areaPt2": 3813.288,
+      "labelOutside": false
+    },
+    {
+      "panel": "P08",
+      "arrow": {
+        "tail": {
+          "x": 251,
+          "y": 218.25
+        },
+        "tip": {
+          "x": 251,
+          "y": 234.25
+        },
+        "lengthPt": 16
+      },
+      "labelBox": {
+        "x": 244.75,
+        "y": 211.75,
+        "w": 12.5,
+        "h": 5
+      },
+      "piece": "K1",
+      "areaPt2": 1429.984,
+      "labelOutside": false
+    },
+    {
+      "panel": "P09",
+      "arrow": {
+        "tail": {
+          "x": 169,
+          "y": 209
+        },
+        "tip": {
+          "x": 169,
+          "y": 225
+        },
+        "lengthPt": 16
+      },
+      "labelBox": {
+        "x": 173.7,
+        "y": 214.5,
+        "w": 12.5,
+        "h": 5
+      },
+      "piece": "K1",
+      "areaPt2": 2066.577,
+      "labelOutside": false
+    },
+    {
+      "panel": "P10",
+      "arrow": {
+        "tail": {
+          "x": 153,
+          "y": 166
+        },
+        "tip": {
+          "x": 153,
+          "y": 178
+        },
+        "lengthPt": 12
+      },
+      "labelBox": {
+        "x": 156.9,
+        "y": 169.5,
+        "w": 12.5,
+        "h": 5
+      },
+      "piece": "K1",
+      "areaPt2": 1070.945,
+      "labelOutside": false
+    },
+    {
+      "panel": "P11",
+      "arrow": {
+        "tail": {
+          "x": 340,
+          "y": 120
+        },
+        "tip": {
+          "x": 340,
+          "y": 136
+        },
+        "lengthPt": 16
+      },
+      "labelBox": {
+        "x": 344.7,
+        "y": 125.5,
+        "w": 12.5,
+        "h": 5
+      },
+      "piece": "K1",
+      "areaPt2": 5143.105,
+      "labelOutside": false
+    },
+    {
+      "panel": "P12",
+      "arrow": {
+        "tail": {
+          "x": 276,
+          "y": 120
+        },
+        "tip": {
+          "x": 276,
+          "y": 136
+        },
+        "lengthPt": 16
+      },
+      "labelBox": {
+        "x": 280.7,
+        "y": 125.5,
+        "w": 12.5,
+        "h": 5
+      },
+      "piece": "K1",
+      "areaPt2": 8844.286,
+      "labelOutside": false
+    },
+    {
+      "panel": "P13",
+      "arrow": {
+        "tail": {
+          "x": 213,
+          "y": 120
+        },
+        "tip": {
+          "x": 213,
+          "y": 136
+        },
+        "lengthPt": 16
+      },
+      "labelBox": {
+        "x": 217.7,
+        "y": 125.5,
+        "w": 12.5,
+        "h": 5
+      },
+      "piece": "K1",
+      "areaPt2": 5452.829,
+      "labelOutside": false
+    },
+    {
+      "panel": "P14",
+      "arrow": {
+        "tail": {
+          "x": 163,
+          "y": 96
+        },
+        "tip": {
+          "x": 163,
+          "y": 112
+        },
+        "lengthPt": 16
+      },
+      "labelBox": {
+        "x": 167.7,
+        "y": 101.5,
+        "w": 12.5,
+        "h": 5
+      },
+      "piece": "K1",
+      "areaPt2": 4073.286,
+      "labelOutside": false
+    },
+    {
+      "panel": "P15",
+      "arrow": {
+        "tail": {
+          "x": 217,
+          "y": 60.5
+        },
+        "tip": {
+          "x": 217,
+          "y": 67.5
+        },
+        "lengthPt": 7
+      },
+      "labelBox": {
+        "x": 219.9,
+        "y": 62,
+        "w": 10,
+        "h": 4
+      },
+      "piece": "K1",
+      "areaPt2": 574.718,
+      "labelOutside": false
+    }
+  ],
+  "folds": [
+    {
+      "foldId": "F01",
+      "line": "F01",
+      "panels": [
+        "P01",
+        "P02"
+      ],
+      "axis": [
+        {
+          "x": 240.803,
+          "y": 374.501
+        },
+        {
+          "x": 240.803,
+          "y": 453.086
+        }
+      ],
+      "length": 78.585,
+      "modelSharedLength": 77.459,
+      "straightnessPt": 0.921,
+      "labelBox": {
+        "x": 224.053,
+        "y": 403.185,
+        "w": 13.75,
+        "h": 5.5
+      },
+      "labelOutside": false
+    },
+    {
+      "foldId": "F02",
+      "line": "F02",
+      "panels": [
+        "P02",
+        "P06"
+      ],
+      "axis": [
+        {
+          "x": 193.284,
+          "y": 374.433
+        },
+        {
+          "x": 240.807,
+          "y": 374.501
+        }
+      ],
+      "length": 47.523,
+      "modelSharedLength": 47.523,
+      "straightnessPt": 1.126,
+      "labelBox": {
+        "x": 210.162,
+        "y": 377.477,
+        "w": 13.75,
+        "h": 5.5
+      },
+      "labelOutside": false
+    },
+    {
+      "foldId": "F03",
+      "line": "F03",
+      "panels": [
+        "P04",
+        "P05"
+      ],
+      "axis": [
+        {
+          "x": 157.374,
+          "y": 338.499
+        },
+        {
+          "x": 187.751,
+          "y": 369.006
+        }
+      ],
+      "length": 43.052,
+      "modelSharedLength": 41.937,
+      "straightnessPt": 0.049,
+      "labelBox": {
+        "x": 172.64,
+        "y": 344.079,
+        "w": 13.75,
+        "h": 5.5
+      },
+      "labelOutside": false
+    },
+    {
+      "foldId": "F04",
+      "line": "F04",
+      "panels": [
+        "P06",
+        "P07"
+      ],
+      "axis": [
+        {
+          "x": 193.267,
+          "y": 262.635
+        },
+        {
+          "x": 241.725,
+          "y": 262.436
+        }
+      ],
+      "length": 48.458,
+      "modelSharedLength": 47.805,
+      "straightnessPt": 0.259,
+      "labelBox": {
+        "x": 210.645,
+        "y": 265.564,
+        "w": 13.75,
+        "h": 5.5
+      },
+      "labelOutside": false
+    },
+    {
+      "foldId": "F05A",
+      "line": "F05",
+      "panels": [
+        "P02",
+        "P03"
+      ],
+      "axis": [
+        {
+          "x": 193.257,
+          "y": 453.073
+        },
+        {
+          "x": 193.284,
+          "y": 374.433
+        }
+      ],
+      "length": 78.64,
+      "modelSharedLength": 78.64,
+      "straightnessPt": 0,
+      "labelBox": {
+        "x": 171.475,
+        "y": 418.863,
+        "w": 18.792,
+        "h": 5.5
+      },
+      "labelOutside": false
+    },
+    {
+      "foldId": "F05B",
+      "line": "F05",
+      "panels": [
+        "P05",
+        "P06"
+      ],
+      "axis": [
+        {
+          "x": 193.267,
+          "y": 262.635
+        },
+        {
+          "x": 193.284,
+          "y": 374.433
+        }
+      ],
+      "length": 111.798,
+      "modelSharedLength": 111.798,
+      "straightnessPt": 0,
+      "labelBox": {
+        "x": 171.483,
+        "y": 315.786,
+        "w": 18.792,
+        "h": 5.5
+      },
+      "labelOutside": false
+    },
+    {
+      "foldId": "F05C",
+      "line": "F05",
+      "panels": [
+        "P07",
+        "P09"
+      ],
+      "axis": [
+        {
+          "x": 193.256,
+          "y": 262.635
+        },
+        {
+          "x": 193.3,
+          "y": 183.778
+        }
+      ],
+      "length": 78.857,
+      "modelSharedLength": 77.528,
+      "straightnessPt": 0.011,
+      "labelBox": {
+        "x": 171.48,
+        "y": 228.335,
+        "w": 18.792,
+        "h": 5.5
+      },
+      "labelOutside": false
+    },
+    {
+      "foldId": "F05D",
+      "line": "F05",
+      "panels": [
+        "P13",
+        "P14"
+      ],
+      "axis": [
+        {
+          "x": 193.257,
+          "y": 71.245
+        },
+        {
+          "x": 193.257,
+          "y": 183.778
+        }
+      ],
+      "length": 112.533,
+      "modelSharedLength": 111.632,
+      "straightnessPt": 0.043,
+      "labelBox": {
+        "x": 171.465,
+        "y": 124.762,
+        "w": 18.792,
+        "h": 5.5
+      },
+      "labelOutside": false
+    },
+    {
+      "foldId": "F06",
+      "line": "F06",
+      "panels": [
+        "P07",
+        "P13"
+      ],
+      "axis": [
+        {
+          "x": 193.3,
+          "y": 183.778
+        },
+        {
+          "x": 241.707,
+          "y": 183.838
+        }
+      ],
+      "length": 48.407,
+      "modelSharedLength": 48.407,
+      "straightnessPt": 0,
+      "labelBox": {
+        "x": 210.621,
+        "y": 186.817,
+        "w": 13.75,
+        "h": 5.5
+      },
+      "labelOutside": false
+    },
+    {
+      "foldId": "F07A",
+      "line": "F07",
+      "panels": [
+        "P07",
+        "P08"
+      ],
+      "axis": [
+        {
+          "x": 241.707,
+          "y": 183.838
+        },
+        {
+          "x": 241.724,
+          "y": 262.439
+        }
+      ],
+      "length": 78.601,
+      "modelSharedLength": 78.339,
+      "straightnessPt": 0.652,
+      "labelBox": {
+        "x": 219.922,
+        "y": 212.531,
+        "w": 18.792,
+        "h": 5.5
+      },
+      "labelOutside": false
+    },
+    {
+      "foldId": "F07B",
+      "line": "F07",
+      "panels": [
+        "P12",
+        "P13"
+      ],
+      "axis": [
+        {
+          "x": 241.707,
+          "y": 183.838
+        },
+        {
+          "x": 241.724,
+          "y": 71.32
+        }
+      ],
+      "length": 112.518,
+      "modelSharedLength": 112.518,
+      "straightnessPt": 0,
+      "labelBox": {
+        "x": 244.716,
+        "y": 124.831,
+        "w": 18.792,
+        "h": 5.5
+      },
+      "labelOutside": false
+    },
+    {
+      "foldId": "F08",
+      "line": "F08",
+      "panels": [
+        "P10",
+        "P14"
+      ],
+      "axis": [
+        {
+          "x": 157.374,
+          "y": 146.961
+        },
+        {
+          "x": 187.751,
+          "y": 177.468
+        }
+      ],
+      "length": 43.052,
+      "modelSharedLength": 41.611,
+      "straightnessPt": 0.049,
+      "labelBox": {
+        "x": 172.64,
+        "y": 152.541,
+        "w": 13.75,
+        "h": 5.5
+      },
+      "labelOutside": false
+    },
+    {
+      "foldId": "F09",
+      "line": "F09",
+      "panels": [
+        "P11",
+        "P12"
+      ],
+      "axis": [
+        {
+          "x": 320.366,
+          "y": 71.491
+        },
+        {
+          "x": 320.427,
+          "y": 183.788
+        }
+      ],
+      "length": 112.297,
+      "modelSharedLength": 112.297,
+      "straightnessPt": 0,
+      "labelBox": {
+        "x": 303.645,
+        "y": 124.895,
+        "w": 13.75,
+        "h": 5.5
+      },
+      "labelOutside": false
+    },
+    {
+      "foldId": "F10",
+      "line": "F10",
+      "panels": [
+        "P13",
+        "P15"
+      ],
+      "axis": [
+        {
+          "x": 193.257,
+          "y": 71.245
+        },
+        {
+          "x": 241.724,
+          "y": 71.32
+        }
+      ],
+      "length": 48.467,
+      "modelSharedLength": 48.467,
+      "straightnessPt": 0,
+      "labelBox": {
+        "x": 210.607,
+        "y": 74.293,
+        "w": 13.75,
+        "h": 5.5
+      },
+      "labelOutside": false
+    }
+  ],
+  "hingeGraph": {
+    "pieces": [
+      {
+        "id": "K1",
+        "panels": 15,
+        "hinges": 14,
+        "connected": true,
+        "loops": 0
+      }
+    ]
+  },
+  "files": {
+    "print.svg": "fc11eb9762fa0b7093011c9f48fb948f86a64fb9a572a881fc645f525950ca73",
+    "print-letter.pdf": "c1cb01045ac43e1dc81d0a8b4bab2eb0c0c8c07e2278c18e6ae2c416f2d02fa7",
+    "print-a4.pdf": "32e513219ab4f4b9aed9aec7d65b0c9dbdaf2bc3ce3f3ca06132aa7be4347fbe",
+    "preview.png": "3a723ce1c249793d98adf0136bdb8f385c4a639b2bd7a4bfe1b0fbac44b03883",
+    "README.md": "9846b989f9e9cf6492e2c31548228758ab736ac10bf67c545d742a2349bdc066"
+  }
+}

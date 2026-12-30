@@ -1,0 +1,102 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "dielinebench.fold-annotation/0.1",
+  "title": "DielineBench fold annotation (proposed, Gate 1)",
+  "description": "Human-supplied physical semantics for one design. None of these values can be read from the EPS files; every value must come from a physical sample or source documentation, and every unknown stays null. Geometry ids (F01…, P01…, K1…) refer to the Gate 1 oracle model of the same design.",
+  "type": "object",
+  "required": ["schemaVersion", "designId", "oracleModelSha256", "annotator", "method", "printSide", "folds", "assembly"],
+  "properties": {
+    "schemaVersion": { "const": "dielinebench.fold-annotation/0.1" },
+    "designId": { "type": "string", "pattern": "^SPD[0-9]{3}[AB]?$" },
+    "oracleModelSha256": { "type": "string", "description": "SHA-256 of the oracle-model JSON the ids refer to; annotations are void if the model changes." },
+    "annotator": {
+      "type": "object",
+      "required": ["name", "role"],
+      "properties": { "name": { "type": "string" }, "role": { "type": "string", "description": "e.g. 'project owner, human designer review'. Do not claim certification that does not exist." } }
+    },
+    "method": {
+      "type": "object",
+      "required": ["source"],
+      "properties": {
+        "source": { "enum": ["physical-sample", "source-documentation", "both"] },
+        "sampleDescription": { "type": ["string", "null"], "description": "Board, scale and how the sample was cut and creased." },
+        "photos": { "type": "array", "items": { "type": "string" } },
+        "date": { "type": ["string", "null"], "format": "date" }
+      }
+    },
+    "printSide": {
+      "description": "Which face of the flat sheet is the printed / outside face once assembled. 'drawn-face' = the side facing the viewer in the EPS.",
+      "enum": ["drawn-face", "reverse-face", "unknown", null]
+    },
+    "folds": {
+      "type": "array",
+      "description": "One entry per fold line id in the oracle model; every fold line must appear exactly once.",
+      "items": {
+        "type": "object",
+        "required": ["foldLine", "panels", "direction", "angleDeg", "folded", "confidence"],
+        "properties": {
+          "foldLine": { "type": "string", "pattern": "^F[0-9]{2}$" },
+          "panels": {
+            "type": "array",
+            "description": "Panel pairs this fold line hinges, copied from the oracle model (crease adjacency).",
+            "items": { "type": "array", "items": { "type": "string" }, "minItems": 2, "maxItems": 2 }
+          },
+          "direction": {
+            "description": "Seen from the drawn face: 'mountain' = the crease rises towards the viewer, 'valley' = it sinks away.",
+            "enum": ["mountain", "valley", "unknown", null]
+          },
+          "angleDeg": {
+            "description": "Dihedral fold angle in the assembled state, 0 = flat (unfolded), 180 = folded flat back on itself.",
+            "type": ["number", "null"],
+            "minimum": 0,
+            "maximum": 180
+          },
+          "angleTolerance": { "type": ["number", "null"], "description": "± degrees the annotator is confident in." },
+          "folded": { "description": "Whether this crease is folded in the assembled state at all (some creases are scores that stay flat).", "type": ["boolean", "null"] },
+          "insideFaceOf": {
+            "description": "For each hinged panel pair, which panel's drawn face ends up on the inside of the fold.",
+            "type": ["object", "null"],
+            "additionalProperties": { "enum": ["drawn-face-inside", "reverse-face-inside", "unknown"] }
+          },
+          "confidence": { "enum": ["established", "probable", "unknown"] },
+          "note": { "type": ["string", "null"] }
+        }
+      }
+    },
+    "assembly": {
+      "type": "object",
+      "required": ["joins", "order"],
+      "properties": {
+        "joins": {
+          "type": "array",
+          "description": "Panels that end up fixed or locked to each other (glued, tucked, slotted). Panel ids may be in different pieces.",
+          "items": {
+            "type": "object",
+            "required": ["a", "b", "kind"],
+            "properties": {
+              "a": { "type": "string" },
+              "b": { "type": "string" },
+              "kind": { "enum": ["glued", "tucked", "slot-lock", "other", "unknown"] },
+              "contactFaces": { "type": ["string", "null"], "description": "e.g. 'P03 reverse face on P07 drawn face'." }
+            }
+          }
+        },
+        "order": {
+          "type": ["array", "null"],
+          "description": "Assembly steps in order; each step lists fold lines folded and/or joins made in it.",
+          "items": { "type": "object", "properties": { "folds": { "type": "array", "items": { "type": "string" } }, "joins": { "type": "array", "items": { "type": "integer" } }, "note": { "type": ["string", "null"] } } }
+        },
+        "pieceRelations": {
+          "type": ["array", "null"],
+          "description": "Multi-piece designs: how separate pieces relate once assembled (e.g. one inserted into another).",
+          "items": { "type": "object", "properties": { "a": { "type": "string", "pattern": "^K[0-9]+$" }, "b": { "type": "string", "pattern": "^K[0-9]+$" }, "relation": { "type": "string" } } }
+        }
+      }
+    },
+    "overlaps": {
+      "type": ["array", "null"],
+      "description": "Optional. Panels that overlap in the assembled state, outermost first, as seen from outside the finished object.",
+      "items": { "type": "object", "properties": { "region": { "type": "string" }, "stackOutsideToInside": { "type": "array", "items": { "type": "string" } } } }
+    }
+  }
+}

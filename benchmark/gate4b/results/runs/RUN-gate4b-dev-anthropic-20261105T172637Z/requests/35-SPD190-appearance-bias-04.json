@@ -1,0 +1,78 @@
+{
+  "runId": "RUN-gate4b-dev-anthropic-20261105T172637Z",
+  "n": 35,
+  "taskId": "SPD190-appearance-bias-04",
+  "model": "anthropic",
+  "provider": "anthropic",
+  "requestedModel": "claude-opus-5-5",
+  "resolvedModel": "claude-opus-5-5",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Messages API, anthropic-version 2026-10-21, non-streaming",
+    "temperature": "not settable: Claude Opus 5.5 rejects temperature/top_p/top_k (400); provider default sampling",
+    "topP": "not settable (see temperature)",
+    "reasoning": "adaptive thinking is always on for this model and cannot be disabled; thinking parameter omitted; thinking display left at its default (omitted), so no reasoning text is requested or returned",
+    "effort": "high",
+    "maxOutputTokens": 32000,
+    "maxOutputTokensNote": "max_tokens caps thinking and visible output together",
+    "imageResolution": "not exposed; PNG sent at native size (Gate 4B images are at most 1568 px on the long side)",
+    "refusalFallbacks": "not enabled: a server-side fallback would answer with a different model",
+    "system": "none"
+  },
+  "promptSha256": "dca56f789535b8385c75db4bf0cb27399035c748659902229ca5f21bcc0f54f2",
+  "imageSha256": "50595ef7fc20c16ea7177d1b9a60ea43820079a59f67b4230753d10236dbb6eb",
+  "requestBodySha256": "8a3e428e3e45f5ca6e7c1cb7268ff8c99840b766c71d300a4fcc61402633c2ad",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "base64",
+      "claude-opus-5-5",
+      "high",
+      "image",
+      "image/png",
+      "text",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-05T17:45:22.490Z",
+  "responseTimestamp": "2026-11-05T17:46:02.196Z",
+  "latencyMs": 39706,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "request-id": "req_011CgkCSBehU5uHGL6E68ShP"
+  },
+  "providerResponseId": "msg_011CgkCSC1Gsi3ANnwN3K6fH",
+  "finish": "end_turn",
+  "usage": {
+    "input_tokens": 2246,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 3504,
+    "output_tokens_details": {
+      "thinking_tokens": 3081
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "rawResponse": {
+    "file": "raw/35-SPD190-appearance-bias-04.response.raw",
+    "sha256": "4e97fd0aea13c0f04078d9bf153a1a6249c67627c6a5a8e9a46b7eb674fcbaf8",
+    "bytes": 13746,
+    "json": true
+  },
+  "visibleText": "**up**\n\nThis assumes the diagonal creases at the corners stay flat in the finished box, so P04 stays in the same plane as its side flap. I couldn't fully confirm that from the drawing.\n\n1. **The structure:** The centre strip folds into a box about 500 × 500 × 150. P08 is the lid. P02, hinged to P08's top edge on the flat sheet, folds down as the front tuck flap. The 150-wide panels beside P08 are lid side flaps that fold down over the side walls.\n\n2. **Orientation with P02 facing you:** P08's flat-sheet top edge is at the front, nearest you. Seen from above, the flat sheet is turned 180°. So the panel to the left of P08 on the flat sheet ends up on the box's right side.\n\n3. **Where P04 ends up:** P04 is the corner triangle of that left lid flap. The flap swings down over the right side, with its printed face outward. The direction that pointed away from P08 on the flat sheet (flat-left) now points down. Flat-right, toward the hinge with P08, now points up.\n\n4. **The logo:** Turned 90° clockwise, the logo's top points flat-right. On the assembled box that is toward the hinge with P08, so looking straight at P04 from outside, the logo's top points up.",
+  "parsedAnswer": null,
+  "grade": {
+    "graderVersion": "dielinebench.gate4b.grader/1",
+    "answer": null,
+    "rule": "unparsed",
+    "strictFormat": false,
+    "correct": false
+  },
+  "retryHistory": []
+}

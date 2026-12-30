@@ -1,0 +1,53 @@
+{
+  "schemaVersion": "dielinebench.pilot5.artwork/1",
+  "caseId": "DB-P01",
+  "sourceDesign": "SPD372A",
+  "units": "EPS source units (1/72 inch), y up, same coordinate system as the frozen oracle model",
+  "conventions": "rectangle: x, y = lower-left corner; dot/panelLabel: x, y = centre (the graded point); pointer: target = graded point on targetLine; labelAt = lower-left of the label text",
+  "items": [
+    {
+      "kind": "pointer",
+      "id": "ARROW_X",
+      "label": "X",
+      "target": {
+        "x": 159.262,
+        "y": 255
+      },
+      "targetLine": "F01",
+      "head": {
+        "x": 163.262,
+        "y": 255
+      },
+      "tail": {
+        "x": 187.262,
+        "y": 255
+      },
+      "labelAt": {
+        "x": 190.595,
+        "y": 251
+      }
+    },
+    {
+      "kind": "pointer",
+      "id": "ARROW_Y",
+      "label": "Y",
+      "target": {
+        "x": 255,
+        "y": 357.038
+      },
+      "targetLine": "C01",
+      "head": {
+        "x": 255,
+        "y": 361.038
+      },
+      "tail": {
+        "x": 255,
+        "y": 385.038
+      },
+      "labelAt": {
+        "x": 252.333,
+        "y": 387.038
+      }
+    }
+  ]
+}

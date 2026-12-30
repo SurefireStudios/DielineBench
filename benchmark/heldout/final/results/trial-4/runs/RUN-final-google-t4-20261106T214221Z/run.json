@@ -1,0 +1,104 @@
+{
+  "runId": "RUN-final-google-t4-20261106T214221Z",
+  "startedAt": "2026-11-06T21:42:21.442Z",
+  "schemaVersion": "dielinebench.gate5.run/1",
+  "benchmark": "DielineBench final held-out benchmark: Physical Orientation Reasoning",
+  "finalFreezeSha256": "5c0296e5a8c61ffbf6acb8701ecc57b8487a26e11bb003d4997c6914a10614a8",
+  "model": "google",
+  "trial": 4,
+  "provider": "google",
+  "displayName": "Google Gemini 4 Argon",
+  "requestedModel": "gemini-4-argon",
+  "endpoint": "https://generativelanguage.googleapis.com/v1beta/models/gemini-4-argon:generateContent",
+  "publicHeaders": {
+    "content-type": "application/json"
+  },
+  "credential": "DIELINEBENCH_GEMINI_API_KEY (value never recorded)",
+  "config": {
+    "api": "Gemini API generateContent (v1beta), non-streaming",
+    "temperature": "not sent: Google says sampling parameters are ignored for Gemini 4 Argon; provider default",
+    "topP": "not sent (ignored by this model)",
+    "reasoning": "thinkingConfig.thinkingLevel high (the highest documented level); includeThoughts false, so no thought summaries are requested",
+    "effort": "high",
+    "maxOutputTokens": 32000,
+    "maxOutputTokensNote": "maxOutputTokens as documented; thinking-token accounting follows the provider",
+    "imageResolution": "per-part mediaResolution.level MEDIA_RESOLUTION_HIGH",
+    "system": "none (no systemInstruction)"
+  },
+  "graderVersion": "dielinebench.gate5.grader/2",
+  "metricsVersion": "dielinebench.gate5.metrics/2",
+  "harness": {
+    "scripts/gate5/build-tasks.ts": "ac3f16e19812cc6a94902f866716888d3ae52400393f4d5bcb9d35baa5af019f",
+    "scripts/gate5/common.ts": "f1dca5a6330726f371b2310b417f19a23058b3d27503a4d2cfac3c9e0b7eeddb",
+    "scripts/gate5/determinacy.ts": "71c693ff052573331cf757127c8c38be4e119c7cb4ff336500185ebbc10f0e41",
+    "scripts/gate5/evaluate.ts": "03d717ae45a9d40a983201b5d14f6d57a083d46f6726bad38193999d7efc3b68",
+    "scripts/gate5/exposure-cli.ts": "353e8851f7c41b630c5ed28aa4f39e66e2a74de13d7e0e78378ac3f57069c346",
+    "scripts/gate5/exposure.ts": "36cd2af57e344529e24b106d4ca124523acf91fdb9b325f14bee78d32f1f72cb",
+    "scripts/gate5/final-review.ts": "3fbb85cf78c9564fa3d3baac8220f3207d96a101b404ee2418504f9d33e0b553",
+    "scripts/gate5/final-set-cli.ts": "4825269f783bf02b051b41727c8187a54faef836e46a7d99d4cf9875d2ce9ba4",
+    "scripts/gate5/final-set.ts": "867e712ed60bcbcf6ab5f30bf45133c75c994dbf805d976ccaac361d2d5673f4",
+    "scripts/gate5/fold.ts": "303ec4f08b572f3a8da323f8818502cd16a6cc8d386e91033fff4e760f52577b",
+    "scripts/gate5/grade.ts": "0f24a1a605b1318473097cfbbcf20eb26062e2817918829f1b64db4cfb1cf0a6",
+    "scripts/gate5/grader-check.ts": "cbe1589cb1c4356cb89aa2146c7a1d2f24833d8e743dac35d4c932685b0ed4be",
+    "scripts/gate5/kit.ts": "a9db35426b519290101357101b9392910b0e6257dc2c7ff04eb3db1259871fb0",
+    "scripts/gate5/layout.ts": "38db80adfa73fdeda3da2d383070cf0d34eced065ed8f286811cfb52a052d2bd",
+    "scripts/gate5/live.ts": "5532f2b09cd6adba53ec7eb60400b0b9385fbaaaf8c7942daebbaccee225f62a",
+    "scripts/gate5/metrics.ts": "48113cd82b171ac01c15bfe372a7f01064b8cfd50aac5e906d9f168852e3e5e2",
+    "scripts/gate5/proposal-view.ts": "ad12c7a216315719aacae32935f628bf34eaf531d2980913d0875d922b569333",
+    "scripts/gate5/proposals.ts": "ba6093f167da0bbb06939b08196f90b412f2ad8a08dfc6ffb26e7ee1120d978f",
+    "scripts/gate5/results.ts": "f88b6e18b9bfec05176835eccc92e76a6d0fdc512cf0662f6b169ebdfc47fec3",
+    "scripts/gate5/review-page.ts": "269c62aeb1d0f02897a3b179c7d28731fe07171becd958ea78b351d4f98a1f2b",
+    "scripts/gate5/review-server.ts": "5b21959d52066ec1cb2d06e3606d24be803fd015570b29276798e5d2efc98de9",
+    "scripts/gate5/run.ts": "ca8838ede46eadfb1dab74e766f5d491e9f3c33a63935cbe454cbe9b2593298b",
+    "scripts/gate5/tasks.ts": "7973fe3c2ff225c4d1a4f1e0ebfb2514847443fcb28598f8802a5a7d20d93cdc",
+    "scripts/gate4b/evaluate.ts": "4ba2973641874ddca8a06e9909e235f751973f31919969fbf1fac50add5b3ab7",
+    "scripts/gate3/providers.ts": "8d55850fc33fcf28d9d4bda5e9606aabe95440b75146c2dd3e474e016fde3345",
+    "scripts/gate3/evaluate.ts": "1823744c1a0c28f0258aa0aeaf1f736dec4191674edd98caf4913adff1bf8db2",
+    "scripts/gate3/store.ts": "ab5c1bd27cb62a34166e391158018b93369e29fbb6b4e57b9e3f439b166acfbd",
+    "scripts/gate3b/astra.ts": "5c14c40d418324f7e5c1a053dd0445da1f7c7d0fe49de76d40decddf42ff8e63"
+  },
+  "order": [
+    {
+      "taskId": "H01",
+      "promptSha256": "e662affc03b26e65ec0ecf089f3c277fa463a0856619b282861e23e4054eb426",
+      "imageSha256": "d7958a754b597e340e0d5a24ff1403868540ad0edcbbbd4e53bd6d27725339c4"
+    },
+    {
+      "taskId": "H02",
+      "promptSha256": "bde38180c62a2cb0d5d70dcfee1af638e4c4c89e949433765b2cd080c89b6a76",
+      "imageSha256": "4ed343eed07f3dcbe56738cc2443643f8df1c6341b989bebc6555e504ffd2c15"
+    },
+    {
+      "taskId": "H03",
+      "promptSha256": "fcd4e780b692f4ee270af0878a7b64cdf4239da1ca9a536f28a5b7a1c77579d4",
+      "imageSha256": "82cb22349f7adefe9671fec2b869444aec26d6658d5a07248b6675076e085b70"
+    },
+    {
+      "taskId": "H04",
+      "promptSha256": "6278b0df944072663e4ce29266b33af09253f0e5bdc95a11f78c41654f832bd5",
+      "imageSha256": "21f3349c334ebe865ac2a241c210701e8877d5ecde74dc9e63f4b953520f4eae"
+    },
+    {
+      "taskId": "H05",
+      "promptSha256": "7e0ed94f123168e4fbc95bb618f91bf673dcf9ffca334015c2fcf3f347c3d150",
+      "imageSha256": "eabb499e1c11463d51f28a1e90b480fafcae1a11e279b1b8ec99c64373488185"
+    },
+    {
+      "taskId": "H06",
+      "promptSha256": "5cc2f6d8a51dc51a5aa9a3609c9ff6537cf63da1402fbf11202e4933f52b6dbb",
+      "imageSha256": "05cbab007031a90e139a5e1a4346ad6ef3a9e6db0a175698d2c88126ba4e6360"
+    },
+    {
+      "taskId": "H07",
+      "promptSha256": "9c5d51fcae560f5fac9637a6ead784a5a55aa64a16b67462d5f393dd0399110b",
+      "imageSha256": "b8d0e4c19bf5b220fe24d7074026bd701eb0cc484e7d81a0ae706264ca3367b5"
+    },
+    {
+      "taskId": "H08",
+      "promptSha256": "4790c958be05dbed12d50ed8680326f295aac4d2b8518d1dd60cc932e5135f7a",
+      "imageSha256": "724e580832654b93568e8d59014bbcb916e7c3114b3e386eb23816a7722f11b4"
+    }
+  ],
+  "requests": "one fresh request per task: one user turn (frozen image + frozen prompt), no system prompt, no history, no tools",
+  "repetitions": "5 trials per task, fixed before any request; every trial is reported and none is replaced"
+}

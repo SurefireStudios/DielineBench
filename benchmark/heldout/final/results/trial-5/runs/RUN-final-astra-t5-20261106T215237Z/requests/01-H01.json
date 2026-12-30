@@ -1,0 +1,75 @@
+{
+  "runId": "RUN-final-astra-t5-20261106T215237Z",
+  "n": 1,
+  "trial": 5,
+  "taskId": "H01",
+  "model": "astra",
+  "provider": "openai",
+  "requestedModel": "gpt-6-astra",
+  "resolvedModel": "gpt-6-astra",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Responses API, non-streaming, store: false (no server-side conversation state)",
+    "temperature": "not sent: not documented for GPT-6 Astra with reasoning; provider default sampling",
+    "topP": "not sent",
+    "reasoning": "reasoning.effort max (highest documented level for gpt-6-astra); no reasoning summary requested",
+    "effort": "max",
+    "maxOutputTokens": 128000,
+    "maxOutputTokensNote": "documented maximum for gpt-6-astra; caps reasoning and visible output together",
+    "imageResolution": "input_image detail \"original\" (documented for gpt-6-astra as preserving the image's dimensions)",
+    "system": "none (no instructions field)",
+    "transport": "node:https, 60 min timeout, no response-header timeout"
+  },
+  "promptSha256": "e662affc03b26e65ec0ecf089f3c277fa463a0856619b282861e23e4054eb426",
+  "imageSha256": "d7958a754b597e340e0d5a24ff1403868540ad0edcbbbd4e53bd6d27725339c4",
+  "requestBodySha256": "310aeabe3c107ae4fa39af68bb8e1e96937a62b60cd3eaa576792dd36fe85ddc",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "gpt-6-astra",
+      "input_image",
+      "input_text",
+      "max",
+      "original",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-06T21:52:37.470Z",
+  "responseTimestamp": "2026-11-06T21:53:21.286Z",
+  "latencyMs": 43816,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "x-request-id": "req_f03ef96e70904689afc4740a7195d786"
+  },
+  "providerResponseId": "resp_0aed2bb67bdcf33a016aee4c25c61c87d0969c005a6a8386a2",
+  "finish": "completed",
+  "usage": {
+    "input_tokens": 2093,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 2090
+    },
+    "output_tokens": 1714,
+    "output_tokens_details": {
+      "reasoning_tokens": 1645
+    },
+    "total_tokens": 3807
+  },
+  "rawResponse": {
+    "file": "raw/01-H01.response.raw",
+    "sha256": "3051e3cfdf049b671db4aba9a2f23a7a788c12309e1dda4e10992af475da5762",
+    "bytes": 29395,
+    "json": true
+  },
+  "visibleText": "The narrow panel between P12 and P14 becomes the back wall, opposite P06. P14 folds across the bottom, with its arrow pointing toward its hinge at that back wall. In the specified underside view, the front edge is at the bottom, so the arrow points toward the top.\n\nFinal answer: up",
+  "parsedAnswer": "up",
+  "grade": {
+    "graderVersion": "dielinebench.gate5.grader/2",
+    "answer": "up",
+    "rule": "final-line",
+    "strictFormat": true,
+    "valid": true,
+    "correct": true
+  },
+  "retryHistory": []
+}

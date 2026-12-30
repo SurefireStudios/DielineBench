@@ -1,0 +1,119 @@
+{
+  "runId": "RUN-gate3-pilot5-google-20261102T192754Z",
+  "n": 1,
+  "caseId": "DB-P01",
+  "counterfactual": false,
+  "provider": "google",
+  "requestedModel": "gemini-4-argon",
+  "resolvedModel": "gemini-4-argon",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Gemini API generateContent (v1beta), non-streaming",
+    "temperature": "not sent: Google says sampling parameters are ignored for Gemini 4 Argon; provider default",
+    "topP": "not sent (ignored by this model)",
+    "reasoning": "thinkingConfig.thinkingLevel high (the highest documented level); includeThoughts false, so no thought summaries are requested",
+    "effort": "high",
+    "maxOutputTokens": 32000,
+    "maxOutputTokensNote": "maxOutputTokens as documented; thinking-token accounting follows the provider",
+    "imageResolution": "per-part mediaResolution.level MEDIA_RESOLUTION_HIGH",
+    "system": "none (no systemInstruction)"
+  },
+  "promptSha256": "79e0b3a6152aa791b352114a2568de47069eb9bfa4b4f0be73a89f4218ef171c",
+  "imageSha256": "28ba05948cdcb9511fb7debe11ab0417bfa2176d3311d053cf62a1955f8a8817",
+  "requestBodySha256": "720468cd5c34febc75a7d0c570507f952f5ce7de1c2f25cbc43ea9a38fc68410",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "MEDIA_RESOLUTION_HIGH",
+      "high",
+      "image/png",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-02T19:28:12.122Z",
+  "responseTimestamp": "2026-11-02T19:28:25.888Z",
+  "latencyMs": 13766,
+  "httpStatus": 200,
+  "providerRequestId": {},
+  "providerResponseId": "TOToapvOFd-HqtsPqIrG0QQ",
+  "finish": "STOP",
+  "usage": {
+    "promptTokenCount": 1385,
+    "candidatesTokenCount": 28,
+    "totalTokenCount": 1864,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 305
+      },
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1080
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 28
+      }
+    ],
+    "thoughtsTokenCount": 451
+  },
+  "rawResponse": {
+    "file": "raw/01-DB-P01.response.raw",
+    "sha256": "f90230216a9954da3404f082b649af20f776c683c40459aa21c68fc9b93803a9",
+    "bytes": 3217,
+    "json": true
+  },
+  "visibleText": "{\"panels\": 3, \"pieces\": 1, \"X\": \"crease\", \"Y\": \"cut\"}",
+  "parsedAnswer": {
+    "panels": 3,
+    "pieces": 1,
+    "X": "crease",
+    "Y": "cut"
+  },
+  "grade": {
+    "caseId": "DB-P01",
+    "graderVersion": "dielinebench.pilot5.grader/2",
+    "responseStatus": "ok",
+    "parseMode": "raw",
+    "strictFormatCompliance": true,
+    "requirements": [
+      {
+        "id": "panels",
+        "outcome": "correct",
+        "expected": 3,
+        "given": 3
+      },
+      {
+        "id": "pieces",
+        "outcome": "correct",
+        "expected": 1,
+        "given": 1
+      },
+      {
+        "id": "X",
+        "outcome": "correct",
+        "expected": "crease",
+        "given": "crease"
+      },
+      {
+        "id": "Y",
+        "outcome": "correct",
+        "expected": "cut",
+        "given": "cut"
+      }
+    ],
+    "extraKeys": [],
+    "counts": {
+      "correct": 4,
+      "incorrect": 0,
+      "missing": 0,
+      "invalid": 0
+    },
+    "requirementAccuracy": 1,
+    "complete": true,
+    "findings": []
+  },
+  "strictFormatCompliance": true
+}

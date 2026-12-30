@@ -1,0 +1,1167 @@
+{
+  "schemaVersion": "dielinebench.gate4a.kit/1",
+  "designId": "SPD190",
+  "role": "Gate 4A development structure (not held out)",
+  "oracleModel": {
+    "file": "corpus/pool/oracle-models/SPD190.json",
+    "sha256": "6cf8fa25c54d0b85a200ede35c0e4a97836347962582441a5598d54d2daed358"
+  },
+  "epsSha256": "595328577a4bba742670c24bf02bfe2e4e4acbdb8b164ed84b79e0354e0fe9c4",
+  "frozenReferences": {
+    "gate1": {
+      "file": "corpus/pool/gate1-freeze.json",
+      "sha256": "eb0faa4c1a2e76aaf076749bd675553ec8643533c5e0a34061651ab32f83c242"
+    },
+    "gate2": {
+      "file": "benchmark/pilot5/pilot5-freeze.json",
+      "sha256": "2534b4dfb046ae909df11883de2c9476bec91ba310d4d59a42977c79ab851a46"
+    },
+    "gate3": {
+      "file": "benchmark/results/gate3-freeze.json",
+      "sha256": "84f82c0dd353b2ed1accb267e897eb4d54ce812e19a3dc76c465251ad2133bd1"
+    }
+  },
+  "geometry": "Cut and score lines are the frozen Gate 1 oracle-model polylines, unchanged. Units: EPS source units (1/72 inch, y up), printed at 1 unit = 1 pt.",
+  "referenceFace": "The printed (inked) face. It is the EPS drawn face, not mirrored. Mountain/valley and exterior/interior are judged from it.",
+  "arrowConvention": "Each arrow runs from tail to tip in the +y direction of the EPS coordinates, which is the top of the printed sheet.",
+  "sheet": {
+    "widthPt": 414.667,
+    "heightPt": 661.028,
+    "modelToSheet": {
+      "dx": 31.032,
+      "dy": 404.504
+    }
+  },
+  "scaleReferences": {
+    "squareSidePt": 72,
+    "squareSideMm": 25.4,
+    "barLengthPt": 141.732,
+    "barLengthMm": 50
+  },
+  "clearancesPt": {
+    "panelMarks": 3,
+    "foldLabels": 2.5
+  },
+  "panels": [
+    {
+      "panel": "P01",
+      "arrow": {
+        "tail": {
+          "x": 80,
+          "y": 12
+        },
+        "tip": {
+          "x": 80,
+          "y": 28
+        },
+        "lengthPt": 16
+      },
+      "labelBox": {
+        "x": 84.7,
+        "y": 17.5,
+        "w": 12.5,
+        "h": 5
+      },
+      "piece": "K1",
+      "areaPt2": 1641.555
+    },
+    {
+      "panel": "P02",
+      "arrow": {
+        "tail": {
+          "x": 127,
+          "y": 13
+        },
+        "tip": {
+          "x": 127,
+          "y": 29
+        },
+        "lengthPt": 16
+      },
+      "labelBox": {
+        "x": 131.7,
+        "y": 18.5,
+        "w": 12.5,
+        "h": 5
+      },
+      "piece": "K1",
+      "areaPt2": 6022.505
+    },
+    {
+      "panel": "P03",
+      "arrow": {
+        "tail": {
+          "x": 263,
+          "y": 12
+        },
+        "tip": {
+          "x": 263,
+          "y": 28
+        },
+        "lengthPt": 16
+      },
+      "labelBox": {
+        "x": 267.7,
+        "y": 17.5,
+        "w": 12.5,
+        "h": 5
+      },
+      "piece": "K1",
+      "areaPt2": 1677.61
+    },
+    {
+      "panel": "P04",
+      "arrow": {
+        "tail": {
+          "x": 73,
+          "y": -13.5
+        },
+        "tip": {
+          "x": 73,
+          "y": -4.5
+        },
+        "lengthPt": 9
+      },
+      "labelBox": {
+        "x": 76.3,
+        "y": -11,
+        "w": 10,
+        "h": 4
+      },
+      "piece": "K1",
+      "areaPt2": 853.889
+    },
+    {
+      "panel": "P05",
+      "arrow": {
+        "tail": {
+          "x": 269,
+          "y": -15
+        },
+        "tip": {
+          "x": 269,
+          "y": -3
+        },
+        "lengthPt": 12
+      },
+      "labelBox": {
+        "x": 272.9,
+        "y": -11.5,
+        "w": 12.5,
+        "h": 5
+      },
+      "piece": "K1",
+      "areaPt2": 895.911
+    },
+    {
+      "panel": "P06",
+      "arrow": {
+        "tail": {
+          "x": 263,
+          "y": -96
+        },
+        "tip": {
+          "x": 263,
+          "y": -80
+        },
+        "lengthPt": 16
+      },
+      "labelBox": {
+        "x": 267.7,
+        "y": -90.5,
+        "w": 12.5,
+        "h": 5
+      },
+      "piece": "K1",
+      "areaPt2": 4189.681
+    },
+    {
+      "panel": "P07",
+      "arrow": {
+        "tail": {
+          "x": 80,
+          "y": -101
+        },
+        "tip": {
+          "x": 80,
+          "y": -85
+        },
+        "lengthPt": 16
+      },
+      "labelBox": {
+        "x": 84.7,
+        "y": -95.5,
+        "w": 12.5,
+        "h": 5
+      },
+      "piece": "K1",
+      "areaPt2": 4155.356
+    },
+    {
+      "panel": "P08",
+      "arrow": {
+        "tail": {
+          "x": 171,
+          "y": -83
+        },
+        "tip": {
+          "x": 171,
+          "y": -67
+        },
+        "lengthPt": 16
+      },
+      "labelBox": {
+        "x": 175.7,
+        "y": -77.5,
+        "w": 12.5,
+        "h": 5
+      },
+      "piece": "K1",
+      "areaPt2": 20071.237
+    },
+    {
+      "panel": "P09",
+      "arrow": {
+        "tail": {
+          "x": 269,
+          "y": -138
+        },
+        "tip": {
+          "x": 269,
+          "y": -126
+        },
+        "lengthPt": 12
+      },
+      "labelBox": {
+        "x": 272.9,
+        "y": -134.5,
+        "w": 12.5,
+        "h": 5
+      },
+      "piece": "K1",
+      "areaPt2": 902.353
+    },
+    {
+      "panel": "P10",
+      "arrow": {
+        "tail": {
+          "x": 73,
+          "y": -137.5
+        },
+        "tip": {
+          "x": 73,
+          "y": -128.5
+        },
+        "lengthPt": 9
+      },
+      "labelBox": {
+        "x": 76.3,
+        "y": -135,
+        "w": 10,
+        "h": 4
+      },
+      "piece": "K1",
+      "areaPt2": 848.607
+    },
+    {
+      "panel": "P11",
+      "arrow": {
+        "tail": {
+          "x": 263,
+          "y": -175
+        },
+        "tip": {
+          "x": 263,
+          "y": -159
+        },
+        "lengthPt": 16
+      },
+      "labelBox": {
+        "x": 267.7,
+        "y": -169.5,
+        "w": 12.5,
+        "h": 5
+      },
+      "piece": "K1",
+      "areaPt2": 1742.367
+    },
+    {
+      "panel": "P12",
+      "arrow": {
+        "tail": {
+          "x": 128,
+          "y": -172
+        },
+        "tip": {
+          "x": 128,
+          "y": -156
+        },
+        "lengthPt": 16
+      },
+      "labelBox": {
+        "x": 132.7,
+        "y": -166.5,
+        "w": 12.5,
+        "h": 5
+      },
+      "piece": "K1",
+      "areaPt2": 6435.588
+    },
+    {
+      "panel": "P13",
+      "arrow": {
+        "tail": {
+          "x": 80,
+          "y": -176
+        },
+        "tip": {
+          "x": 80,
+          "y": -160
+        },
+        "lengthPt": 16
+      },
+      "labelBox": {
+        "x": 84.7,
+        "y": -170.5,
+        "w": 12.5,
+        "h": 5
+      },
+      "piece": "K1",
+      "areaPt2": 1703.738
+    },
+    {
+      "panel": "P14",
+      "arrow": {
+        "tail": {
+          "x": 73,
+          "y": -200.5
+        },
+        "tip": {
+          "x": 73,
+          "y": -191.5
+        },
+        "lengthPt": 9
+      },
+      "labelBox": {
+        "x": 76.3,
+        "y": -198,
+        "w": 10,
+        "h": 4
+      },
+      "piece": "K1",
+      "areaPt2": 856.212
+    },
+    {
+      "panel": "P15",
+      "arrow": {
+        "tail": {
+          "x": 271,
+          "y": -201.5
+        },
+        "tip": {
+          "x": 271,
+          "y": -192.5
+        },
+        "lengthPt": 9
+      },
+      "labelBox": {
+        "x": 274.3,
+        "y": -199,
+        "w": 10,
+        "h": 4
+      },
+      "piece": "K1",
+      "areaPt2": 896.059
+    },
+    {
+      "panel": "P16",
+      "arrow": {
+        "tail": {
+          "x": 80,
+          "y": -285
+        },
+        "tip": {
+          "x": 80,
+          "y": -269
+        },
+        "lengthPt": 16
+      },
+      "labelBox": {
+        "x": 84.7,
+        "y": -279.5,
+        "w": 12.5,
+        "h": 5
+      },
+      "piece": "K1",
+      "areaPt2": 4026.653
+    },
+    {
+      "panel": "P17",
+      "arrow": {
+        "tail": {
+          "x": 171,
+          "y": -268
+        },
+        "tip": {
+          "x": 171,
+          "y": -252
+        },
+        "lengthPt": 16
+      },
+      "labelBox": {
+        "x": 175.7,
+        "y": -262.5,
+        "w": 12.5,
+        "h": 5
+      },
+      "piece": "K1",
+      "areaPt2": 19674.946
+    },
+    {
+      "panel": "P18",
+      "arrow": {
+        "tail": {
+          "x": 263,
+          "y": -281
+        },
+        "tip": {
+          "x": 263,
+          "y": -265
+        },
+        "lengthPt": 16
+      },
+      "labelBox": {
+        "x": 267.7,
+        "y": -275.5,
+        "w": 12.5,
+        "h": 5
+      },
+      "piece": "K1",
+      "areaPt2": 4083.227
+    },
+    {
+      "panel": "P19",
+      "arrow": {
+        "tail": {
+          "x": 269,
+          "y": -323
+        },
+        "tip": {
+          "x": 269,
+          "y": -311
+        },
+        "lengthPt": 12
+      },
+      "labelBox": {
+        "x": 272.9,
+        "y": -319.5,
+        "w": 12.5,
+        "h": 5
+      },
+      "piece": "K1",
+      "areaPt2": 894.672
+    },
+    {
+      "panel": "P20",
+      "arrow": {
+        "tail": {
+          "x": 73,
+          "y": -321.5
+        },
+        "tip": {
+          "x": 73,
+          "y": -312.5
+        },
+        "lengthPt": 9
+      },
+      "labelBox": {
+        "x": 76.3,
+        "y": -319,
+        "w": 10,
+        "h": 4
+      },
+      "piece": "K1",
+      "areaPt2": 866.45
+    },
+    {
+      "panel": "P21",
+      "arrow": {
+        "tail": {
+          "x": 80,
+          "y": -359
+        },
+        "tip": {
+          "x": 80,
+          "y": -343
+        },
+        "lengthPt": 16
+      },
+      "labelBox": {
+        "x": 84.7,
+        "y": -353.5,
+        "w": 12.5,
+        "h": 5
+      },
+      "piece": "K1",
+      "areaPt2": 1645.662
+    },
+    {
+      "panel": "P22",
+      "arrow": {
+        "tail": {
+          "x": 127,
+          "y": -355
+        },
+        "tip": {
+          "x": 127,
+          "y": -339
+        },
+        "lengthPt": 16
+      },
+      "labelBox": {
+        "x": 131.7,
+        "y": -349.5,
+        "w": 12.5,
+        "h": 5
+      },
+      "piece": "K1",
+      "areaPt2": 6027.707
+    },
+    {
+      "panel": "P23",
+      "arrow": {
+        "tail": {
+          "x": 263,
+          "y": -359
+        },
+        "tip": {
+          "x": 263,
+          "y": -343
+        },
+        "lengthPt": 16
+      },
+      "labelBox": {
+        "x": 267.7,
+        "y": -353.5,
+        "w": 12.5,
+        "h": 5
+      },
+      "piece": "K1",
+      "areaPt2": 1678.828
+    }
+  ],
+  "folds": [
+    {
+      "foldId": "F01",
+      "line": "F01",
+      "panels": [
+        "P02",
+        "P08"
+      ],
+      "axis": [
+        {
+          "x": 105.21,
+          "y": -0.002
+        },
+        {
+          "x": 246.884,
+          "y": -0.029
+        }
+      ],
+      "length": 141.674,
+      "modelSharedLength": 141.674,
+      "straightnessPt": 0,
+      "labelBox": {
+        "x": 169.173,
+        "y": 2.986,
+        "w": 13.75,
+        "h": 5.5
+      }
+    },
+    {
+      "foldId": "F02",
+      "line": "F02",
+      "panels": [
+        "P04",
+        "P07"
+      ],
+      "axis": [
+        {
+          "x": 63.863,
+          "y": -41.248
+        },
+        {
+          "x": 105.21,
+          "y": -0.002
+        }
+      ],
+      "length": 58.402,
+      "modelSharedLength": 58.402,
+      "straightnessPt": 0,
+      "labelBox": {
+        "x": 84.584,
+        "y": -30.315,
+        "w": 13.75,
+        "h": 5.5
+      }
+    },
+    {
+      "foldId": "F03",
+      "line": "F03",
+      "panels": [
+        "P05",
+        "P06"
+      ],
+      "axis": [
+        {
+          "x": 246.884,
+          "y": -0.029
+        },
+        {
+          "x": 289.113,
+          "y": -42.306
+        }
+      ],
+      "length": 59.755,
+      "modelSharedLength": 59.755,
+      "straightnessPt": 0,
+      "labelBox": {
+        "x": 254.185,
+        "y": -30.849,
+        "w": 13.75,
+        "h": 5.5
+      }
+    },
+    {
+      "foldId": "F04",
+      "line": "F04",
+      "panels": [
+        "P06",
+        "P09"
+      ],
+      "axis": [
+        {
+          "x": 246.878,
+          "y": -141.624
+        },
+        {
+          "x": 289.162,
+          "y": -99.011
+        }
+      ],
+      "length": 60.032,
+      "modelSharedLength": 60.032,
+      "straightnessPt": 0,
+      "labelBox": {
+        "x": 254.176,
+        "y": -116.153,
+        "w": 13.75,
+        "h": 5.5
+      }
+    },
+    {
+      "foldId": "F05",
+      "line": "F05",
+      "panels": [
+        "P07",
+        "P10"
+      ],
+      "axis": [
+        {
+          "x": 63.863,
+          "y": -100.685
+        },
+        {
+          "x": 105.153,
+          "y": -141.7
+        }
+      ],
+      "length": 58.199,
+      "modelSharedLength": 58.199,
+      "straightnessPt": 0,
+      "labelBox": {
+        "x": 84.537,
+        "y": -116.993,
+        "w": 13.75,
+        "h": 5.5
+      }
+    },
+    {
+      "foldId": "F06",
+      "line": "F06",
+      "panels": [
+        "P08",
+        "P12"
+      ],
+      "axis": [
+        {
+          "x": 105.153,
+          "y": -141.7
+        },
+        {
+          "x": 246.878,
+          "y": -141.624
+        }
+      ],
+      "length": 141.725,
+      "modelSharedLength": 141.725,
+      "straightnessPt": 0,
+      "labelBox": {
+        "x": 169.137,
+        "y": -138.658,
+        "w": 13.75,
+        "h": 5.5
+      }
+    },
+    {
+      "foldId": "F07A",
+      "line": "F07",
+      "panels": [
+        "P01",
+        "P02"
+      ],
+      "axis": [
+        {
+          "x": 105.21,
+          "y": -0.002
+        },
+        {
+          "x": 105.241,
+          "y": 42.496
+        }
+      ],
+      "length": 42.498,
+      "modelSharedLength": 42.498,
+      "straightnessPt": 0,
+      "labelBox": {
+        "x": 83.441,
+        "y": 31.255,
+        "w": 18.792,
+        "h": 5.5
+      }
+    },
+    {
+      "foldId": "F07B",
+      "line": "F07",
+      "panels": [
+        "P07",
+        "P08"
+      ],
+      "axis": [
+        {
+          "x": 105.153,
+          "y": -141.7
+        },
+        {
+          "x": 105.21,
+          "y": -0.002
+        }
+      ],
+      "length": 141.698,
+      "modelSharedLength": 141.698,
+      "straightnessPt": 0,
+      "labelBox": {
+        "x": 83.389,
+        "y": -73.596,
+        "w": 18.792,
+        "h": 5.5
+      }
+    },
+    {
+      "foldId": "F07C",
+      "line": "F07",
+      "panels": [
+        "P12",
+        "P13"
+      ],
+      "axis": [
+        {
+          "x": 105.153,
+          "y": -141.7
+        },
+        {
+          "x": 105.197,
+          "y": -187.086
+        }
+      ],
+      "length": 45.386,
+      "modelSharedLength": 45.386,
+      "straightnessPt": 0,
+      "labelBox": {
+        "x": 83.372,
+        "y": -158.078,
+        "w": 18.792,
+        "h": 5.5
+      }
+    },
+    {
+      "foldId": "F07D",
+      "line": "F07",
+      "panels": [
+        "P16",
+        "P17"
+      ],
+      "axis": [
+        {
+          "x": 105.197,
+          "y": -187.086
+        },
+        {
+          "x": 105.222,
+          "y": -325.908
+        }
+      ],
+      "length": 138.822,
+      "modelSharedLength": 138.822,
+      "straightnessPt": 0,
+      "labelBox": {
+        "x": 108.21,
+        "y": -259.245,
+        "w": 18.792,
+        "h": 5.5
+      }
+    },
+    {
+      "foldId": "F07E",
+      "line": "F07",
+      "panels": [
+        "P21",
+        "P22"
+      ],
+      "axis": [
+        {
+          "x": 105.222,
+          "y": -325.908
+        },
+        {
+          "x": 105.241,
+          "y": -368.476
+        }
+      ],
+      "length": 42.568,
+      "modelSharedLength": 42.568,
+      "straightnessPt": 0,
+      "labelBox": {
+        "x": 83.435,
+        "y": -341.434,
+        "w": 18.792,
+        "h": 5.5
+      }
+    },
+    {
+      "foldId": "F08A",
+      "line": "F08",
+      "panels": [
+        "P02",
+        "P03"
+      ],
+      "axis": [
+        {
+          "x": 246.828,
+          "y": 42.519
+        },
+        {
+          "x": 246.884,
+          "y": -0.029
+        }
+      ],
+      "length": 42.548,
+      "modelSharedLength": 42.548,
+      "straightnessPt": 0,
+      "labelBox": {
+        "x": 225.061,
+        "y": 18.479,
+        "w": 18.792,
+        "h": 5.5
+      }
+    },
+    {
+      "foldId": "F08B",
+      "line": "F08",
+      "panels": [
+        "P06",
+        "P08"
+      ],
+      "axis": [
+        {
+          "x": 246.878,
+          "y": -141.624
+        },
+        {
+          "x": 246.884,
+          "y": -0.029
+        }
+      ],
+      "length": 141.595,
+      "modelSharedLength": 141.595,
+      "straightnessPt": 0,
+      "labelBox": {
+        "x": 225.089,
+        "y": -73.576,
+        "w": 18.792,
+        "h": 5.5
+      }
+    },
+    {
+      "foldId": "F08C",
+      "line": "F08",
+      "panels": [
+        "P11",
+        "P12"
+      ],
+      "axis": [
+        {
+          "x": 246.878,
+          "y": -141.624
+        },
+        {
+          "x": 246.884,
+          "y": -187.068
+        }
+      ],
+      "length": 45.444,
+      "modelSharedLength": 45.444,
+      "straightnessPt": 0,
+      "labelBox": {
+        "x": 225.089,
+        "y": -167.098,
+        "w": 18.792,
+        "h": 5.5
+      }
+    },
+    {
+      "foldId": "F08D",
+      "line": "F08",
+      "panels": [
+        "P17",
+        "P18"
+      ],
+      "axis": [
+        {
+          "x": 246.884,
+          "y": -187.068
+        },
+        {
+          "x": 246.92,
+          "y": -325.959
+        }
+      ],
+      "length": 138.891,
+      "modelSharedLength": 138.891,
+      "straightnessPt": 0,
+      "labelBox": {
+        "x": 249.903,
+        "y": -259.26,
+        "w": 18.792,
+        "h": 5.5
+      }
+    },
+    {
+      "foldId": "F08E",
+      "line": "F08",
+      "panels": [
+        "P22",
+        "P23"
+      ],
+      "axis": [
+        {
+          "x": 246.846,
+          "y": -368.497
+        },
+        {
+          "x": 246.92,
+          "y": -325.959
+        }
+      ],
+      "length": 42.538,
+      "modelSharedLength": 42.538,
+      "straightnessPt": 0,
+      "labelBox": {
+        "x": 225.087,
+        "y": -349.956,
+        "w": 18.792,
+        "h": 5.5
+      }
+    },
+    {
+      "foldId": "F09",
+      "line": "F09",
+      "panels": [
+        "P12",
+        "P17"
+      ],
+      "axis": [
+        {
+          "x": 105.197,
+          "y": -187.086
+        },
+        {
+          "x": 246.884,
+          "y": -187.068
+        }
+      ],
+      "length": 141.687,
+      "modelSharedLength": 141.687,
+      "straightnessPt": 0,
+      "labelBox": {
+        "x": 169.165,
+        "y": -184.076,
+        "w": 13.75,
+        "h": 5.5
+      }
+    },
+    {
+      "foldId": "F10",
+      "line": "F10",
+      "panels": [
+        "P14",
+        "P16"
+      ],
+      "axis": [
+        {
+          "x": 63.806,
+          "y": -228.458
+        },
+        {
+          "x": 105.197,
+          "y": -187.086
+        }
+      ],
+      "length": 58.522,
+      "modelSharedLength": 58.522,
+      "straightnessPt": 0,
+      "labelBox": {
+        "x": 84.558,
+        "y": -217.457,
+        "w": 13.75,
+        "h": 5.5
+      }
+    },
+    {
+      "foldId": "F11",
+      "line": "F11",
+      "panels": [
+        "P15",
+        "P18"
+      ],
+      "axis": [
+        {
+          "x": 246.884,
+          "y": -187.068
+        },
+        {
+          "x": 289.201,
+          "y": -229.461
+        }
+      ],
+      "length": 59.899,
+      "modelSharedLength": 59.899,
+      "straightnessPt": 0,
+      "labelBox": {
+        "x": 254.226,
+        "y": -217.944,
+        "w": 13.75,
+        "h": 5.5
+      }
+    },
+    {
+      "foldId": "F12",
+      "line": "F12",
+      "panels": [
+        "P16",
+        "P20"
+      ],
+      "axis": [
+        {
+          "x": 63.805,
+          "y": -284.142
+        },
+        {
+          "x": 105.222,
+          "y": -325.908
+        }
+      ],
+      "length": 58.82,
+      "modelSharedLength": 58.82,
+      "straightnessPt": 0,
+      "labelBox": {
+        "x": 84.61,
+        "y": -300.862,
+        "w": 13.75,
+        "h": 5.5
+      }
+    },
+    {
+      "foldId": "F13",
+      "line": "F13",
+      "panels": [
+        "P18",
+        "P19"
+      ],
+      "axis": [
+        {
+          "x": 246.92,
+          "y": -325.959
+        },
+        {
+          "x": 289.168,
+          "y": -283.709
+        }
+      ],
+      "length": 59.749,
+      "modelSharedLength": 59.749,
+      "straightnessPt": 0,
+      "labelBox": {
+        "x": 254.235,
+        "y": -300.65,
+        "w": 13.75,
+        "h": 5.5
+      }
+    },
+    {
+      "foldId": "F14",
+      "line": "F14",
+      "panels": [
+        "P17",
+        "P22"
+      ],
+      "axis": [
+        {
+          "x": 105.222,
+          "y": -325.908
+        },
+        {
+          "x": 246.92,
+          "y": -325.959
+        }
+      ],
+      "length": 141.698,
+      "modelSharedLength": 141.698,
+      "straightnessPt": 0,
+      "labelBox": {
+        "x": 169.198,
+        "y": -322.931,
+        "w": 13.75,
+        "h": 5.5
+      }
+    }
+  ],
+  "hingeGraph": {
+    "pieces": [
+      {
+        "id": "K1",
+        "panels": 23,
+        "hinges": 22,
+        "connected": true,
+        "loops": 0
+      }
+    ]
+  },
+  "files": {
+    "print.svg": "21be0b5e167cb832f202074dc6f66cfe7653f81b0a8492fd38fb5094a481253c",
+    "print-letter.pdf": "f4c4e6fc1fa07f7036fb81387fe6ce1536075258e89b4a2bb334ff166eb8e6c0",
+    "print-a4.pdf": "8d0030917aef56bfacf0bdd05325c4243bf903d8da68d169330275423a0dda0c",
+    "preview.png": "0ee96f9d6de79c9985e6b0a16d1ccadb3d067fb40d0c7c1d53c4f950c853d3f2",
+    "README.md": "fc29517d3c9a616bfe6416a9a7badf67927c21db5f85ead0b80d4f847ec0f42c"
+  }
+}

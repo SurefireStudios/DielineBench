@@ -1,0 +1,119 @@
+{
+  "schemaVersion": "dielinebench.pilot5.artwork/1",
+  "caseId": "DB-P03-CF1",
+  "sourceDesign": "SPD156",
+  "units": "EPS source units (1/72 inch), y up, same coordinate system as the frozen oracle model",
+  "conventions": "rectangle: x, y = lower-left corner; dot/panelLabel: x, y = centre (the graded point); pointer: target = graded point on targetLine; labelAt = lower-left of the label text",
+  "items": [
+    {
+      "kind": "dot",
+      "id": "DOT_A",
+      "label": "A",
+      "x": 186.137,
+      "y": 385.221,
+      "labelAt": {
+        "x": 177.204,
+        "y": 381.221
+      }
+    },
+    {
+      "kind": "dot",
+      "id": "DOT_B",
+      "label": "B",
+      "x": 188.757,
+      "y": 405.048,
+      "labelAt": {
+        "x": 192.357,
+        "y": 401.048
+      }
+    },
+    {
+      "kind": "dot",
+      "id": "DOT_C",
+      "label": "C",
+      "x": 316.561,
+      "y": 318.156,
+      "labelAt": {
+        "x": 320.161,
+        "y": 314.156
+      }
+    },
+    {
+      "kind": "dot",
+      "id": "DOT_D",
+      "label": "D",
+      "x": 329.288,
+      "y": 330.885,
+      "labelAt": {
+        "x": 332.888,
+        "y": 326.885
+      }
+    },
+    {
+      "kind": "dot",
+      "id": "DOT_E",
+      "label": "E",
+      "x": 200,
+      "y": 265,
+      "labelAt": {
+        "x": 203.6,
+        "y": 261
+      }
+    },
+    {
+      "kind": "dot",
+      "id": "DOT_F",
+      "label": "F",
+      "x": 305,
+      "y": 245,
+      "labelAt": {
+        "x": 308.6,
+        "y": 241
+      }
+    },
+    {
+      "kind": "dot",
+      "id": "DOT_G",
+      "label": "G",
+      "x": 323.721,
+      "y": 126.024,
+      "labelAt": {
+        "x": 327.321,
+        "y": 122.024
+      }
+    },
+    {
+      "kind": "dot",
+      "id": "DOT_H",
+      "label": "H",
+      "x": 322.146,
+      "y": 106.086,
+      "labelAt": {
+        "x": 325.746,
+        "y": 102.086
+      }
+    },
+    {
+      "kind": "dot",
+      "id": "DOT_I",
+      "label": "I",
+      "x": 252.491,
+      "y": 416.316,
+      "labelAt": {
+        "x": 243.558,
+        "y": 412.316
+      }
+    },
+    {
+      "kind": "dot",
+      "id": "DOT_J",
+      "label": "J",
+      "x": 266.528,
+      "y": 402.07,
+      "labelAt": {
+        "x": 270.128,
+        "y": 398.07
+      }
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "schemaVersion": "dielinebench.gate4a.physical-annotation/1",
+  "designId": "SPD082",
+  "kit": {
+    "manifestSha256": "81d8957c9ea0d5aeeccb58bd6cf500c02f5bcb9b37cf48686a0885e0c36f3ed0",
+    "oracleModelSha256": "2e7c697da2f1a71194d2e9ca5d864e7cc50957ff0c3d020a9c471bd52215db4e"
+  },
+  "status": "complete",
+  "annotator": {
+    "name": "stephen fitzgerald",
+    "role": "human designer review (not a certified structural-packaging engineer)"
+  },
+  "date": "2026-11-03",
+  "material": {
+    "stock": "80 gsm paper",
+    "note": null
+  },
+  "printScale": {
+    "paper": "letter",
+    "printedAtActualSize": "yes",
+    "squareMeasuredMm": 25.4,
+    "barMeasuredMm": 50
+  },
+  "folds": {
+    "F01": {
+      "folded": "yes",
+      "direction": "mountain",
+      "angle": "90",
+      "customAngleDeg": null,
+      "confidence": "physically-established",
+      "note": null
+    },
+    "F02": {
+      "folded": "yes",
+      "direction": "mountain",
+      "angle": "90",
+      "customAngleDeg": null,
+      "confidence": "physically-established",
+      "note": null
+    },
+    "F03": {
+      "folded": "yes",
+      "direction": "mountain",
+      "angle": "90",
+      "customAngleDeg": null,
+      "confidence": "physically-established",
+      "note": null
+    },
+    "F04": {
+      "folded": "yes",
+      "direction": "mountain",
+      "angle": "90",
+      "customAngleDeg": null,
+      "confidence": "physically-established",
+      "note": null
+    },
+    "F05A": {
+      "folded": "yes",
+      "direction": "mountain",
+      "angle": "90",
+      "customAngleDeg": null,
+      "confidence": "physically-established",
+      "note": null
+    },
+    "F05B": {
+      "folded": "yes",
+      "direction": "mountain",
+      "angle": "90",
+      "customAngleDeg": null,
+      "confidence": "physically-established",
+      "note": null
+    },
+    "F05C": {
+      "folded": "yes",
+      "direction": "mountain",
+      "angle": "90",
+      "customAngleDeg": null,
+      "confidence": "physically-established",
+      "note": null
+    },
+    "F05D": {
+      "folded": "yes",
+      "direction": "mountain",
+      "angle": "90",
+      "customAngleDeg": null,
+      "confidence": "physically-established",
+      "note": null
+    },
+    "F06": {
+      "folded": "yes",
+      "direction": "mountain",
+      "angle": "90",
+      "customAngleDeg": null,
+      "confidence": "physically-established",
+      "note": null
+    },
+    "F07A": {
+      "folded": "yes",
+      "direction": "mountain",
+      "angle": "90",
+      "customAngleDeg": null,
+      "confidence": "physically-established",
+      "note": null
+    },
+    "F07B": {
+      "folded": "yes",
+      "direction": "mountain",
+      "angle": "90",
+      "customAngleDeg": null,
+      "confidence": "physically-established",
+      "note": null
+    },
+    "F08": {
+      "folded": "yes",
+      "direction": "mountain",
+      "angle": "90",
+      "customAngleDeg": null,
+      "confidence": "physically-established",
+      "note": null
+    }
+  },
+  "panels": {
+    "P01": {
+      "printedFace": "mixed-occluded",
+      "arrowDirection": "unknown",
+      "finalFace": "interior",
+      "note": null
+    },
+    "P02": {
+      "printedFace": "mixed-occluded",
+      "arrowDirection": "unknown",
+      "finalFace": "interior",
+      "note": null
+    },
+    "P03": {
+      "printedFace": "exterior",
+      "arrowDirection": "unknown",
+      "finalFace": "right",
+      "note": null
+    },
+    "P04": {
+      "printedFace": "mixed-occluded",
+      "arrowDirection": "unknown",
+      "finalFace": "interior",
+      "note": null
+    },
+    "P05": {
+      "printedFace": "mixed-occluded",
+      "arrowDirection": "unknown",
+      "finalFace": "interior",
+      "note": null
+    },
+    "P06": {
+      "printedFace": "exterior",
+      "arrowDirection": "unknown",
+      "finalFace": "back",
+      "note": null
+    },
+    "P07": {
+      "printedFace": "mixed-occluded",
+      "arrowDirection": "unknown",
+      "finalFace": "interior",
+      "note": null
+    },
+    "P08": {
+      "printedFace": "exterior",
+      "arrowDirection": "unknown",
+      "finalFace": "left",
+      "note": null
+    },
+    "P09": {
+      "printedFace": "mixed-occluded",
+      "arrowDirection": "unknown",
+      "finalFace": "interior",
+      "note": null
+    },
+    "P10": {
+      "printedFace": "mixed-occluded",
+      "arrowDirection": "unknown",
+      "finalFace": "interior",
+      "note": null
+    },
+    "P11": {
+      "printedFace": "exterior",
+      "arrowDirection": "unknown",
+      "finalFace": "front",
+      "note": null
+    },
+    "P12": {
+      "printedFace": "exterior",
+      "arrowDirection": "unknown",
+      "finalFace": "top",
+      "note": null
+    },
+    "P13": {
+      "printedFace": "mixed-occluded",
+      "arrowDirection": "unknown",
+      "finalFace": "interior",
+      "note": null
+    }
+  },
+  "relations": [
+    {
+      "a": "P13",
+      "b": "P06",
+      "kind": "tuck",
+      "outer": null,
+      "note": "Owner, 2026-11-03: the tuck goes inside the box, not outside."
+    }
+  ],
+  "assembly": {
+    "steps": []
+  },
+  "photos": {
+    "flatBeforeCutting": [
+      "PXL_20261103_183353521.jpg"
+    ],
+    "cutAndScored": [
+      "PXL_20261103_183825943.jpg"
+    ],
+    "partlyAssembled": [
+      "PXL_20261103_183937961.jpg"
+    ],
+    "assembledFront": [
+      "PXL_20261103_184036934.jpg"
+    ],
+    "assembledBack": [
+      "PXL_20261103_184042652.jpg"
+    ],
+    "assembledTop": [
+      "PXL_20261103_184046954.jpg"
+    ],
+    "assembledBottom": [
+      "PXL_20261103_184051341.jpg"
+    ],
+    "perspective": [
+      "PXL_20261103_184056573.jpg"
+    ],
+    "other": []
+  },
+  "notes": "Built on 80 gsm paper, printed oversize. Folds checked on my sample; shape matches the book."
+}

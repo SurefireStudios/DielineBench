@@ -1,0 +1,56 @@
+{
+  "date": "2026-11-03",
+  "reason": "Owner instruction: the recorded arrow readings disagreed with the folded shapes; set to unknown so the folded geometry supplies arrow directions. These are the values the records held before the change.",
+  "readings": {
+    "SPD082": {
+      "P01": "not-visible",
+      "P02": "not-visible",
+      "P03": "right",
+      "P04": "not-visible",
+      "P05": "not-visible",
+      "P06": "right",
+      "P07": "not-visible",
+      "P08": "right",
+      "P09": "not-visible",
+      "P10": "not-visible",
+      "P11": "right",
+      "P12": "up",
+      "P13": "not-visible"
+    },
+    "SPD386B": {
+      "P01": "up",
+      "P02": "up",
+      "P03": "up",
+      "P04": "up",
+      "P05": "up",
+      "P06": "up",
+      "P07": "up",
+      "P08": "up"
+    },
+    "SPD190": {
+      "P01": "down",
+      "P02": "down",
+      "P03": "down",
+      "P04": "left",
+      "P05": "right",
+      "P06": "right",
+      "P07": "right",
+      "P08": "down",
+      "P09": "right",
+      "P10": "left",
+      "P11": "up",
+      "P12": "up",
+      "P13": "up",
+      "P14": "right",
+      "P15": "left",
+      "P16": "right",
+      "P17": "up",
+      "P18": "left",
+      "P19": "left",
+      "P20": "right",
+      "P21": "down",
+      "P22": "down",
+      "P23": "down"
+    }
+  }
+}

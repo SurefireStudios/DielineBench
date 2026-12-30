@@ -1,0 +1,74 @@
+{
+  "runId": "RUN-final-openai-t5-20261106T220205Z",
+  "n": 6,
+  "trial": 5,
+  "taskId": "H06",
+  "model": "openai",
+  "provider": "openai",
+  "requestedModel": "gpt-5.6-sol",
+  "resolvedModel": "gpt-5.6-sol",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Responses API, non-streaming, store: false (no server-side conversation state)",
+    "temperature": "not sent: not documented as supported for GPT-5.6 Sol with reasoning; provider default sampling",
+    "topP": "not sent",
+    "reasoning": "reasoning.effort high; no reasoning summary requested",
+    "effort": "high",
+    "maxOutputTokens": 32000,
+    "maxOutputTokensNote": "max_output_tokens caps reasoning and visible output together",
+    "imageResolution": "input_image detail \"original\" (full resolution, as documented for GPT-5.6)",
+    "system": "none (no instructions field)"
+  },
+  "promptSha256": "5cc2f6d8a51dc51a5aa9a3609c9ff6537cf63da1402fbf11202e4933f52b6dbb",
+  "imageSha256": "05cbab007031a90e139a5e1a4346ad6ef3a9e6db0a175698d2c88126ba4e6360",
+  "requestBodySha256": "8c236496a7687f7efa1d9873bd911245b20469a7cf2f770102a8e437c9888327",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "gpt-5.6-sol",
+      "high",
+      "input_image",
+      "input_text",
+      "original",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-06T22:04:37.382Z",
+  "responseTimestamp": "2026-11-06T22:04:49.751Z",
+  "latencyMs": 12369,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "x-request-id": "req_013c43f69e8842329e30b2b780bce3f2"
+  },
+  "providerResponseId": "resp_0f9deaae58dc6fa1016aee4ef5769887d0b1d2fde0fae2fd9c",
+  "finish": "completed",
+  "usage": {
+    "input_tokens": 2167,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 2164
+    },
+    "output_tokens": 963,
+    "output_tokens_details": {
+      "reasoning_tokens": 891
+    },
+    "total_tokens": 3130
+  },
+  "rawResponse": {
+    "file": "raw/06-H06.response.raw",
+    "sha256": "fe13024167b09c6d4729c72eabc76f3e8a5c28eab5858e1c16a3593b60f41f61",
+    "bytes": 17362,
+    "json": true
+  },
+  "visibleText": "P23 is the front wall, so the top of the flat sheet becomes the rear of the tray. Folding P16 over the right wall does not reverse its front-to-rear direction, so its arrow points toward the rear. Viewed from inside while facing the right wall, the rear is to the left.\n\nFinal answer: left",
+  "parsedAnswer": "left",
+  "grade": {
+    "graderVersion": "dielinebench.gate5.grader/2",
+    "answer": "left",
+    "rule": "final-line",
+    "strictFormat": true,
+    "valid": true,
+    "correct": false
+  },
+  "retryHistory": []
+}

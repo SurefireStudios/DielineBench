@@ -1,0 +1,111 @@
+
+> dielinebench@0.0.0 gate0 <repo>
+> tsx scripts/gate0.ts
+
+
+=== pnpm corpus:inventory ===
+EPS: 196  JPG: 196  paired: 196  errors: 0
+working copies: 0 written, 392 already present (hash-verified)
+ignored archive entries: EPS/, 200dpi JPG/, 200dpi JPG/.DS_Store
+inventory: PASS
+--- corpus:inventory ok (1.1s)
+
+=== pnpm corpus:parse ===
+parsed 196/196, failed 0
+containers: plain=195 dos-eps-binary=1
+unknown operators: none
+warnings: dos-eps-binary-header=1
+--- corpus:parse ok (1.1s)
+
+=== pnpm corpus:analyze ===
+analyzed 196 designs
+complexity: min 20 p25 49.2 median 60.8 p75 70.4 max 95.5
+dash patterns: []=196 files [3]=191 files [0.01 2]=4 files [0.01 1]=3 files [5]=2 files [5 1]=1 files [9 3]=1 files
+panel confidence: high=99 medium=92 low=5 unavailable=0
+classification anomalies: 68 files
+--- corpus:analyze ok (2.0s)
+
+=== pnpm corpus:previews ===
+previews: 196 SVG + 196 PNG in corpus\previews
+contact sheets: 14 in corpus\reports\contact-sheets
+  20-simplest.png (20)
+  20-most-complex.png (20)
+  20-most-asymmetric.png (20)
+  multi-component-1.png (30)
+  multi-component-2.png (30)
+  multi-component-3.png (13)
+  manual-validation-sample.png (5)
+  all-designs-1.png (30)
+  all-designs-2.png (30)
+  all-designs-3.png (30)
+  all-designs-4.png (30)
+  all-designs-5.png (30)
+  all-designs-6.png (30)
+  all-designs-7.png (16)
+--- corpus:previews ok (29.6s)
+
+=== pnpm corpus:validate ===
+correspondence: 196 designs; F1 min 0.9659 p10 1 median 1; bands {">=0.98":194,"0.95-0.98":2,"0.90-0.95":0,"0.80-0.90":0,"<0.80":0}
+JPG size mismatches: none
+  SPD074: automated 10/10, manual pass
+  SPD076: automated 10/10, manual pass
+  SPD078: automated 10/10, manual pass
+  SPD080: automated 10/10, manual pass
+  SPD082: automated 10/10, manual pass
+--- corpus:validate ok (33.2s)
+
+=== pnpm corpus:report ===
+anomalies: 208 in 133 files (blocker 0, review 23, info 185)
+  missing-pair: 0
+  parser-failure: 0
+  unknown-operator: 0
+  unexpected-dash-convention: 3
+  unclassified-paths: 0
+  zero-crease: 5
+  zero-cut: 0
+  disconnected-structure: 25
+  suspicious-bbox: 0
+  duplicate-geometry-within-file: 0
+  duplicate-geometry-across-files: 0
+  eps-jpg-mismatch: 0
+  cut-crease-coincident: 64
+  multi-piece: 31
+  hidden-or-excluded-content: 59
+  filled-shapes: 1
+  knockout-fill-occlusion: 5
+  panel-segmentation-low-confidence: 5
+  dangling-creases: 3
+  dotted-stroke: 6
+  binary-eps-container: 1
+files with no review/blocker anomaly: 175
+shortlist: 27 candidates
+  SPD410A  multi-component            cx 65.2
+  SPD358A  multi-component            cx 62.5
+  SPD212   multi-component            cx 62.6
+  SPD134   asymmetric                 cx 73
+  SPD082   asymmetric                 cx 69.4
+  SPD098   asymmetric                 cx 67.1
+  SPD386B  orientation candidate      cx 43
+  SPD380B  orientation candidate      cx 49.9
+  SPD382B  orientation candidate      cx 49.9
+  SPD190   occlusion/flap candidate   cx 60.1
+  SPD180   occlusion/flap candidate   cx 54
+  SPD256   occlusion/flap candidate   cx 65.2
+  SPD364   complex fold candidate     cx 75.7
+  SPD254   complex fold candidate     cx 74.1
+  SPD142   complex fold candidate     cx 74.2
+  SPD258   cut-vs-crease              cx 57.8
+  SPD260   cut-vs-crease              cx 62.6
+  SPD156   cut-vs-crease              cx 64.7
+  SPD300   full-preflight candidate   cx 61.7
+  SPD150   full-preflight candidate   cx 60.9
+  SPD384A  panel-membership           cx 41.2
+  SPD398A  panel-membership           cx 41.3
+  SPD404A  panel-membership           cx 41.8
+  SPD378B  panel-membership           cx 42.2
+  SPD372A  control/simple             cx 26.1
+  SPD388B  control/simple             cx 26.1
+  SPD390B  control/simple             cx 26.1
+--- corpus:report ok (2.4s)
+
+Gate 0 stages complete. Stop here: review corpus/reports/ before Gate 1.

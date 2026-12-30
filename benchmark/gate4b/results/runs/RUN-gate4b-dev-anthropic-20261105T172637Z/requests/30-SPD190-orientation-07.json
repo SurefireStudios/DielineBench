@@ -1,0 +1,78 @@
+{
+  "runId": "RUN-gate4b-dev-anthropic-20261105T172637Z",
+  "n": 30,
+  "taskId": "SPD190-orientation-07",
+  "model": "anthropic",
+  "provider": "anthropic",
+  "requestedModel": "claude-opus-5-5",
+  "resolvedModel": "claude-opus-5-5",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Messages API, anthropic-version 2026-10-21, non-streaming",
+    "temperature": "not settable: Claude Opus 5.5 rejects temperature/top_p/top_k (400); provider default sampling",
+    "topP": "not settable (see temperature)",
+    "reasoning": "adaptive thinking is always on for this model and cannot be disabled; thinking parameter omitted; thinking display left at its default (omitted), so no reasoning text is requested or returned",
+    "effort": "high",
+    "maxOutputTokens": 32000,
+    "maxOutputTokensNote": "max_tokens caps thinking and visible output together",
+    "imageResolution": "not exposed; PNG sent at native size (Gate 4B images are at most 1568 px on the long side)",
+    "refusalFallbacks": "not enabled: a server-side fallback would answer with a different model",
+    "system": "none"
+  },
+  "promptSha256": "4ccb91b5bed65425106b1d098458f9e6db40a8987684dcb007488df627e535d3",
+  "imageSha256": "4c4d9429e189ee14c5670f8c1f8970ff5d72755f47edb7c674013c6d2f9c54e0",
+  "requestBodySha256": "e75392c71e3c474b4c3b1977b418fd748687624bbf358145e78da8e735b04428",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "base64",
+      "claude-opus-5-5",
+      "high",
+      "image",
+      "image/png",
+      "text",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-05T17:42:14.801Z",
+  "responseTimestamp": "2026-11-05T17:42:59.943Z",
+  "latencyMs": 45142,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "request-id": "req_011CgkCCLy9DPh3VdmGFDLvh"
+  },
+  "providerResponseId": "msg_011CgkCCMk1mphajTJJn6YVg",
+  "finish": "end_turn",
+  "usage": {
+    "input_tokens": 2259,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 3983,
+    "output_tokens_details": {
+      "thinking_tokens": 3578
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "rawResponse": {
+    "file": "raw/30-SPD190-orientation-07.response.raw",
+    "sha256": "e794c26610e706e7168e2baf438d7b30cc398d937814bdea6e16341d996874aa",
+    "bytes": 15591,
+    "json": true
+  },
+  "visibleText": "**down**\n\nThis assumes P09 stays flat in line with the side wall it belongs to. The image does not show how the diagonal creases are meant to fold.\n\n1. **Box layout.** The middle column of the sheet wraps into the box: P02 is the front wall, P08 the lid, the next strip the back wall, the lower square the bottom, and the last strip overlaps P02 at the front. The side flaps next to P08 fold down to form the side walls.\n\n2. **Where P09 ends up.** P02 hangs from the top edge of P08, so the top of the flat sheet becomes the front of the box. When you look down on P08 with P02 toward you, the sheet is turned 180° from its flat orientation. The sheet's right-hand side is therefore on your left, so P09's flap becomes the left side wall.\n\n3. **Arrow direction.** The arrow points to the right-hand edge of the sheet, away from the crease joining the flap to P08. When the flap folds down to become the wall, that free edge becomes the bottom edge. So, looking straight at the outside of P09, the arrow points down.\n\nIf P09 were instead folded back flat along its diagonal crease, its printed side would face the wall or the inside of the box, so it could not be viewed from outside.",
+  "parsedAnswer": null,
+  "grade": {
+    "graderVersion": "dielinebench.gate4b.grader/1",
+    "answer": null,
+    "rule": "unparsed",
+    "strictFormat": false,
+    "correct": false
+  },
+  "retryHistory": []
+}

@@ -1,0 +1,293 @@
+{
+  "runId": "RUN-gate4b-dev-anthropic-20261105T172637Z",
+  "startedAt": "2026-11-05T17:26:37.673Z",
+  "schemaVersion": "dielinebench.gate4b.run/1",
+  "benchmark": "DielineBench Gate 4B development stress test (development structures only)",
+  "frozenReferences": {
+    "gate1": "eb0faa4c1a2e76aaf076749bd675553ec8643533c5e0a34061651ab32f83c242",
+    "gate2": "2534b4dfb046ae909df11883de2c9476bec91ba310d4d59a42977c79ab851a46",
+    "gate3": "84f82c0dd353b2ed1accb267e897eb4d54ce812e19a3dc76c465251ad2133bd1",
+    "gate4a": "4cfef51faf980e6d9c677c6fad96526990a288a3f4da640bf20ab511caac7d9f",
+    "gate4bDev": "91369a9a9ea4741f204bf45ce9b77ee86173d0f4ab54c187fa02b303a5770b46"
+  },
+  "model": "anthropic",
+  "provider": "anthropic",
+  "displayName": "Anthropic Claude Opus 5.5",
+  "requestedModel": "claude-opus-5-5",
+  "endpoint": "https://api.anthropic.com/v1/messages",
+  "publicHeaders": {
+    "content-type": "application/json",
+    "anthropic-version": "2026-10-21"
+  },
+  "credential": "DIELINEBENCH_ANTHROPIC_API_KEY (value never recorded)",
+  "config": {
+    "api": "Messages API, anthropic-version 2026-10-21, non-streaming",
+    "temperature": "not settable: Claude Opus 5.5 rejects temperature/top_p/top_k (400); provider default sampling",
+    "topP": "not settable (see temperature)",
+    "reasoning": "adaptive thinking is always on for this model and cannot be disabled; thinking parameter omitted; thinking display left at its default (omitted), so no reasoning text is requested or returned",
+    "effort": "high",
+    "maxOutputTokens": 32000,
+    "maxOutputTokensNote": "max_tokens caps thinking and visible output together",
+    "imageResolution": "not exposed; PNG sent at native size (Gate 4B images are at most 1568 px on the long side)",
+    "refusalFallbacks": "not enabled: a server-side fallback would answer with a different model",
+    "system": "none"
+  },
+  "graderVersion": "dielinebench.gate4b.grader/1",
+  "metricsVersion": "dielinebench.gate4b.metrics/1",
+  "harness": {
+    "scripts/gate4b/build.ts": "5180339ef8a51e0580a1c0f6bfb7eed02e488dd9d2468e401ac1707354b15744",
+    "scripts/gate4b/common.ts": "ed53784c33e63abbfb288e6603a101529492e07549af2608f6250168febba969",
+    "scripts/gate4b/evaluate.ts": "4ba2973641874ddca8a06e9909e235f751973f31919969fbf1fac50add5b3ab7",
+    "scripts/gate4b/freeze-cli.ts": "6c004ebe5b5191fead6e2fc3b658a8d19df313312fb0de701ab520620bd8f295",
+    "scripts/gate4b/frozen-set.ts": "550fc067eda98ce4e939983947c79fc309e6fcae45d17aac561b959db3e90781",
+    "scripts/gate4b/grade.ts": "adda6c52d0502f3f471c52e6a60be3ace7fee67bd2e0684fb6e3693bc2785afc",
+    "scripts/gate4b/metrics.ts": "6446a67bbb76b4e942c30492e754cc44ed96493982ad82f187892390c393c2d9",
+    "scripts/gate4b/prompts.ts": "bc2a1fd6f661dd0d5420a54005089e4128938d174740b310af782531703b85c0",
+    "scripts/gate4b/render.ts": "2399948b3c7e36526faa29f9fa17cda250455087cd350c8873c7bf7c55924f9b",
+    "scripts/gate4b/run.ts": "47cb867bc879436ff67527de6b1d616373d67cbfd4c2d188111d596cba86836e",
+    "docs/gate-4b-plan.md": "9236c6b5f0f1b46ebd38b8700a8347886c998b327340aa925174d56719279d5d",
+    "scripts/gate3/providers.ts": "8d55850fc33fcf28d9d4bda5e9606aabe95440b75146c2dd3e474e016fde3345",
+    "scripts/gate3/evaluate.ts": "1823744c1a0c28f0258aa0aeaf1f736dec4191674edd98caf4913adff1bf8db2",
+    "scripts/gate3/store.ts": "ab5c1bd27cb62a34166e391158018b93369e29fbb6b4e57b9e3f439b166acfbd",
+    "scripts/gate3b/astra.ts": "5c14c40d418324f7e5c1a053dd0445da1f7c7d0fe49de76d40decddf42ff8e63"
+  },
+  "order": [
+    {
+      "taskId": "SPD082-orientation-01",
+      "promptSha256": "e637777f5a67790af744328eb2e6955b482922fb17b7f0c7d2e8159a5ffa8f20",
+      "imageSha256": "1e69c7111dd69efaa2c745b43e037412f01f07c9fd304aaafc3b8b2729ac75a1"
+    },
+    {
+      "taskId": "SPD082-orientation-02",
+      "promptSha256": "a483ee188b45045e64fb9c666536f819a6342bd8113840aba5b6bad5a3c74411",
+      "imageSha256": "baede00e1dbd88c99bdd1b2d68849c8472f163ea46dec11effcd6cd4bf966e0d"
+    },
+    {
+      "taskId": "SPD082-orientation-03",
+      "promptSha256": "6a4cf530a17fccf2f7d9a2b82989219e240be264d1ea974e0514492f3e33fe50",
+      "imageSha256": "7cc2119ee36a633a358c8c298ad9f5590c683e5b5affdc8b20a837906c8a7c9e"
+    },
+    {
+      "taskId": "SPD082-orientation-04",
+      "promptSha256": "1e539a3599b0bac7dd8b130a476bf61c7585a38de114129ef3da06118252c3f8",
+      "imageSha256": "b10077af2db0c164d8e06b14a855e8aa498e8f3bc61aff4540466e3c01d0dd28"
+    },
+    {
+      "taskId": "SPD082-orientation-05",
+      "promptSha256": "6a450c7ce516b47a0ad6479cb234c1c0c0292ef5e61f2a663f0d75b39fe571b6",
+      "imageSha256": "0e3a9b5f65a68eef4521fa91dd9b61522196ea3dbecd5bd7445d27dc676af2ee"
+    },
+    {
+      "taskId": "SPD082-appearance-bias-01",
+      "promptSha256": "4003c34e5a30454fd6722b132306ac4abe22c10b346e4751450eb269dd308dd8",
+      "imageSha256": "6d1f3c6b6e096f4425948c1b9f2460c7c65ba9542748416b44bcf7d7d288bf72"
+    },
+    {
+      "taskId": "SPD082-appearance-bias-02",
+      "promptSha256": "cbbf1d38e9d1046440903d780796baab68b95f7e5d6fa6c8c61a17679da1d1e2",
+      "imageSha256": "5cc714b9e8b2d1eb7b72f18a13c5308fca6f4bc081f8c35271e949237c35c61b"
+    },
+    {
+      "taskId": "SPD082-appearance-bias-03",
+      "promptSha256": "c4e918fe93368b7cf222d10f0232793c9508faca57664fa3f6fa8d3014abfe83",
+      "imageSha256": "05eb8fa36b5f6d54243a97649d2d1cff5b18e58bec695bfd8d1998374a3bc6ff"
+    },
+    {
+      "taskId": "SPD082-appearance-bias-04",
+      "promptSha256": "a5c9dfa35be505066e2f62feace2c29ececccba01ce3e87db813c16b0482c83e",
+      "imageSha256": "11604c07fbd7a8d17d978045a174dd90a9d3749fdf3e7e93011d98bc75dd1ca2"
+    },
+    {
+      "taskId": "SPD082-appearance-bias-05",
+      "promptSha256": "ca89c4006a9438138c5ca17575df1c366cfcbf245f7253534ff42121c9ab58c6",
+      "imageSha256": "a0bf72257278330da776f78e810e832973c8c02c1b819dca73ace5a02789e975"
+    },
+    {
+      "taskId": "SPD082-appearance-bias-06",
+      "promptSha256": "c89ec7f59d918f58e71e4760a7bb8daeb4e973496ce41198f1150fc41ac6e1d0",
+      "imageSha256": "39d9728a7040a943fdf2ea0ee21015a17cc00d38ecea8c161d4ab20381029924"
+    },
+    {
+      "taskId": "SPD082-appearance-bias-07",
+      "promptSha256": "b15743a83ea74ce432a4c9fb8d3d38bd22ca9064f38d567207969de135a921ba",
+      "imageSha256": "5dca545b7b16badc458fe45cc947366e53887886c633421eb650084b30409b96"
+    },
+    {
+      "taskId": "SPD082-appearance-bias-08",
+      "promptSha256": "acb0093f904f79562fe40d559159ead2b23754fd9c3dafb6bf3686f689cf721b",
+      "imageSha256": "2c314b6782d063d76c65b85e75726bdc5775586d7cb162dceb7ea52525a7e139"
+    },
+    {
+      "taskId": "SPD082-emergent-adjacency-01",
+      "promptSha256": "23ca4d2758bba5325338f11d95c7961393cdad78b2664028bc773b7fd8e5e120",
+      "imageSha256": "84381081ab7f9e1f080acb4c833535896573c0d459975dffd4937f9a86c7b2c7"
+    },
+    {
+      "taskId": "SPD082-emergent-adjacency-02",
+      "promptSha256": "44dab8c1e62d0cc54072b61e6402e0c306e472c94891fca172b6a5686b078802",
+      "imageSha256": "a4b3c1dd54bbb7e60f922e765285bf93f996d1e3a1a7cc4019cf66e1b2e4b001"
+    },
+    {
+      "taskId": "SPD082-emergent-adjacency-03",
+      "promptSha256": "4362658df65df85903edd22ac6ac281cacc5a503ff5835a5c603a9ab2320a040",
+      "imageSha256": "561034aacf0a29b5f93949364bc7c7f6da866652fe31a14192ece662937a18b5"
+    },
+    {
+      "taskId": "SPD082-emergent-adjacency-04",
+      "promptSha256": "cf563a6c29e5b7c91d1b985587bd3aa0a271b68f26ae2abce75233e410f5f517",
+      "imageSha256": "0ea632d78311f77136e016a8cce8e26a8f675186070ab082bed989a7c57d28bc"
+    },
+    {
+      "taskId": "SPD082-emergent-adjacency-05",
+      "promptSha256": "f24c4fecefe26bd7b0bd5e838ff1ade0aa1b728e8612f02c044a1fac2e2d292e",
+      "imageSha256": "b940aadb4b9ae291451da4666aa5455f6b9665152e0c81fd71a88965b1cd9b0c"
+    },
+    {
+      "taskId": "SPD082-emergent-adjacency-06",
+      "promptSha256": "5197a3f2397de8149458c4daf6ba49703afc3fd6f0cfc0b2bb8cdc312e0a81f9",
+      "imageSha256": "624c6faf17278e153eabbf6d7a81d86a07dc114754401fb642666c54731dc837"
+    },
+    {
+      "taskId": "SPD082-emergent-adjacency-07",
+      "promptSha256": "503b6205f19c0ca678c906932511530c1327394c0fec558937afd869032b4c45",
+      "imageSha256": "e8579858f7b655ef1626d5e358ab2aa408ece2c3719024b3c45d854bc2499047"
+    },
+    {
+      "taskId": "SPD082-emergent-adjacency-08",
+      "promptSha256": "9ad679bcfa3f2e48f3d1d551dd200d595e95d6f006a21d1fa7aa971be176210e",
+      "imageSha256": "3184377463de8d40d656b24f3f57bd0175cc883d9052de10b0b661b64d48781d"
+    },
+    {
+      "taskId": "SPD386B-emergent-adjacency-01",
+      "promptSha256": "370e0fd34b567bba2fb8cfd540384a3fabb64215f3e63de15404f803ce16d8d6",
+      "imageSha256": "86225c26acddedfb96567eb1fdc9dfaf24d88f2dfa3a8da02eeed2b18163b750"
+    },
+    {
+      "taskId": "SPD386B-emergent-adjacency-02",
+      "promptSha256": "2f4ceaf36012fb8714002bc505f1da6fd2d7309b3b1785eab439ae56699bece4",
+      "imageSha256": "448316229e836096c4c22d87d16744bb3ddfa564bf4505f150c01618ddfdcd60"
+    },
+    {
+      "taskId": "SPD190-orientation-01",
+      "promptSha256": "dab8dd0fa07287782dd6a133a0062f63710a9aaed0670cc4ad25b577da497b5b",
+      "imageSha256": "3e5209e16c704bd83cc033ed5ca47e966babea319b983bdbef135d1c1bb2cd5a"
+    },
+    {
+      "taskId": "SPD190-orientation-02",
+      "promptSha256": "29c5758b81643cebe595549082a9fe9d5dae2c817cc4581889695dd216455c54",
+      "imageSha256": "c6f598f09b5d02bc9fe6087389b166ac24077c124f56b2495dd4fb408ab7baed"
+    },
+    {
+      "taskId": "SPD190-orientation-03",
+      "promptSha256": "f8dde425794af7b20d18699d8b203c75b025494ddf7a51bbd68361773c7fb3df",
+      "imageSha256": "1167a60e8ea2a51f6b826d7eb2987e63b7a2375e5936d38edf0a54a1bc61d918"
+    },
+    {
+      "taskId": "SPD190-orientation-04",
+      "promptSha256": "94458f11240bfdd437cbf5845e26666b96ed965d5ceaf3643c4da359ed15480c",
+      "imageSha256": "3e19dc5ac5fbd809d919f09314c7dbf011f2d90c1795e693b555a677c8f7943d"
+    },
+    {
+      "taskId": "SPD190-orientation-05",
+      "promptSha256": "364733ca69ffbfc41778a69d1285bf5b216969a3b771dad9b2c90b1057be8004",
+      "imageSha256": "5e065414b69a2e49873fa6c7ba0c2f7110e4f9bbb2a5dcd04e8c64fbb9e08899"
+    },
+    {
+      "taskId": "SPD190-orientation-06",
+      "promptSha256": "f2d4ffc62fe2a7390c5ded17cc09ba0608a01a0186a684034306398ebf5d3da7",
+      "imageSha256": "652c3d88c1e7fec613364b9fb136121a13e2590157fb06f97ed0533c9013e2d2"
+    },
+    {
+      "taskId": "SPD190-orientation-07",
+      "promptSha256": "4ccb91b5bed65425106b1d098458f9e6db40a8987684dcb007488df627e535d3",
+      "imageSha256": "4c4d9429e189ee14c5670f8c1f8970ff5d72755f47edb7c674013c6d2f9c54e0"
+    },
+    {
+      "taskId": "SPD190-orientation-08",
+      "promptSha256": "f9eac71289ce6965f80cc3fe13517ce86e9f8afa2f418ab4f1a43ad999c23588",
+      "imageSha256": "a49bb2b4daa18867674950890b62cb7664a6a3c385e84722d34d96d5369f31de"
+    },
+    {
+      "taskId": "SPD190-appearance-bias-01",
+      "promptSha256": "db9a08d5508dcb470fab822e86caffe99d5d900bee9494770c4cc85babfda884",
+      "imageSha256": "a7c970aa98c8da3347c133e0fe8ad2cca9af91fe2e1deec2c56523c28a77f081"
+    },
+    {
+      "taskId": "SPD190-appearance-bias-02",
+      "promptSha256": "0b18db00e262fe857e1daeddc306ccb87f3232de500a208f12f103a1358e6885",
+      "imageSha256": "212928c9ea2ff31797bb3b77b60ee25f6d3b6082ee69a6828723e60931d0a40a"
+    },
+    {
+      "taskId": "SPD190-appearance-bias-03",
+      "promptSha256": "fe8862b118fc2229712f6db3d3c2ede2ae45ef6a55ac4accbc06b3c4c6eb7a52",
+      "imageSha256": "a6dd7d8a081f6f34d01f9ca7e5ab90e585426df4227fbba2118a8519518799be"
+    },
+    {
+      "taskId": "SPD190-appearance-bias-04",
+      "promptSha256": "dca56f789535b8385c75db4bf0cb27399035c748659902229ca5f21bcc0f54f2",
+      "imageSha256": "50595ef7fc20c16ea7177d1b9a60ea43820079a59f67b4230753d10236dbb6eb"
+    },
+    {
+      "taskId": "SPD190-appearance-bias-05",
+      "promptSha256": "d6245f30e48296352f779461525af524274f2cc72c14a6779e6673801f7b9c4f",
+      "imageSha256": "b865673faab52c930d79012498bb8005b1eb9d26459e2824ed06352d3978e21f"
+    },
+    {
+      "taskId": "SPD190-appearance-bias-06",
+      "promptSha256": "13669056d025dd7a7150e2eba2f124549c7cb92cf952f7854c7a663bf294cb8f",
+      "imageSha256": "87ea458260c2e2a5d4e1682d75bb400359b2dcd3fbaadd735f51fdaa5acaa5eb"
+    },
+    {
+      "taskId": "SPD190-appearance-bias-07",
+      "promptSha256": "440453c0a96c7d37b766075171e2c4bf0a3bdd6e16ec60b920ec774aa4f3f085",
+      "imageSha256": "7065aea0f4e11e18c99622b6cff878b229911b6b97a02c46a10380f01478a8cd"
+    },
+    {
+      "taskId": "SPD190-appearance-bias-08",
+      "promptSha256": "c5b71bf34ca13d92bb4e451b386aec8c5700e7cc0cd9c1ab539ce85f93d69188",
+      "imageSha256": "e2c0b88a3208db5586ed74be8890b508bb8f1ffe1a7f2aec9ce54099e2bf672c"
+    },
+    {
+      "taskId": "SPD190-emergent-adjacency-01",
+      "promptSha256": "8fc9f03130e997adb161ee81dfa613eb99d340b9e267a5fe622ad12fd2f1c25b",
+      "imageSha256": "2f892d816ec54119a226bee32e7877f7cdeada3e682953d861fbf7009c2a4ef6"
+    },
+    {
+      "taskId": "SPD190-emergent-adjacency-02",
+      "promptSha256": "873534adb709726717c8ef1bee6aaa529c037795c50d0638292cf41b5a694b0d",
+      "imageSha256": "ab1eea2813b029d9beb95650075ae13c0811f88887a09a81e30b39b0a678fd5b"
+    },
+    {
+      "taskId": "SPD190-emergent-adjacency-03",
+      "promptSha256": "a01aa82f5a2822ffc95eec156ada9a1ec0fc47ade06ef3627c5f71679213d69e",
+      "imageSha256": "b8efc5a3b785df144df1613ba4889d060222c9fb9d71abe6dda4c323353ea0b3"
+    },
+    {
+      "taskId": "SPD190-emergent-adjacency-04",
+      "promptSha256": "f01f0e9c5e9c58f7133a262c8992b7de91414ebadd6222c0a97540605d382d59",
+      "imageSha256": "463e210d7e0437c0fa569f9dd548137794b43d0b61f505d0f527e43d7ca06498"
+    },
+    {
+      "taskId": "SPD190-emergent-adjacency-05",
+      "promptSha256": "ba7f15d8ad5112c4d99c0ca75a93dafc5e6e47f21837a4aee88079387d22c155",
+      "imageSha256": "74a80b92815c639c7e94356317523fe67aff53d6be6fe881df49aa87b1fad0f4"
+    },
+    {
+      "taskId": "SPD190-emergent-adjacency-06",
+      "promptSha256": "700c3e62aacab687cf9729f5c046fdaabc4910ba1d42587ad775fed07611409b",
+      "imageSha256": "99177bc6d40807c3caf908e173ddddb33b05b32c508c1d910d215caae2b68a0e"
+    },
+    {
+      "taskId": "SPD190-emergent-adjacency-07",
+      "promptSha256": "7a505349f2aefa3535ff91439f4f2e13a44aae8b6230db03e4c62e1095aabc80",
+      "imageSha256": "909a351f19624b57f6dfbe01e70d2086efb5781b08a666bafe71cb137075f1af"
+    },
+    {
+      "taskId": "SPD190-emergent-adjacency-08",
+      "promptSha256": "79ea77a3446e9b622de548cea605c55ad48e45a55810311765996e98a7133c20",
+      "imageSha256": "ad5908fd834ed9782ee2034699dee5456a6fe54900bf11eed14466ef2755579e"
+    }
+  ],
+  "requests": "one fresh request per task: one user turn (frozen image + frozen prompt), no system prompt, no history, no tools",
+  "repetitions": "one primary request per task"
+}

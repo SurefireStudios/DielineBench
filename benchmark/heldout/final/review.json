@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "dielinebench.gate5.final-review/1",
+  "setSha256": "bd6ac188fc911cb081658d819d33cc5b667c48d280ebc4f0d27dad629b87da66",
+  "owner": "Stephen Fitzgerald",
+  "at": "2026-11-06T18:51:05.126Z",
+  "answers": {
+    "H01": "yes",
+    "H02": "yes",
+    "H03": "yes",
+    "H04": "yes",
+    "H05": "yes",
+    "H06": "yes",
+    "H07": "yes",
+    "H08": "yes"
+  },
+  "note": "Reviewed from software pictures; no physical sample was made."
+}

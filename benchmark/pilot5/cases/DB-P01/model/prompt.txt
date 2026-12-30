@@ -1,0 +1,14 @@
+The image shows a flat packaging dieline: the drawing a die-cutter uses, seen flat before folding.
+- Solid black lines are cut lines: the board is cut through there.
+- Dashed black lines are crease lines: the board is folded there but stays connected.
+- The board/material is the area inside each separate piece’s outer solid cut boundary. A dieline may contain more than one separate piece. Everything outside all such boundaries is empty space.
+
+A panel is an area of board bounded by cut and/or crease lines. Two points are on the same panel if you can travel from one to the other over the board without crossing or touching any cut or crease line.
+Two areas are on the same piece if they would stay connected (directly or through other panels across creases) after every cut line has been cut.
+
+1. How many panels are there?
+2. How many separate pieces of board are there?
+3. The magenta arrows labelled X and Y each point at one line. For each arrow, is that line a cut or a crease?
+
+Reply with only the JSON object below, filled in, and nothing else.
+{"panels": <integer>, "pieces": <integer>, "X": "cut" | "crease", "Y": "cut" | "crease"}

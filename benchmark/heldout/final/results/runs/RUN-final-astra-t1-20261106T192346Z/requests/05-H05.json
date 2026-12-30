@@ -1,0 +1,75 @@
+{
+  "runId": "RUN-final-astra-t1-20261106T192346Z",
+  "n": 5,
+  "trial": 1,
+  "taskId": "H05",
+  "model": "astra",
+  "provider": "openai",
+  "requestedModel": "gpt-6-astra",
+  "resolvedModel": "gpt-6-astra",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Responses API, non-streaming, store: false (no server-side conversation state)",
+    "temperature": "not sent: not documented for GPT-6 Astra with reasoning; provider default sampling",
+    "topP": "not sent",
+    "reasoning": "reasoning.effort max (highest documented level for gpt-6-astra); no reasoning summary requested",
+    "effort": "max",
+    "maxOutputTokens": 128000,
+    "maxOutputTokensNote": "documented maximum for gpt-6-astra; caps reasoning and visible output together",
+    "imageResolution": "input_image detail \"original\" (documented for gpt-6-astra as preserving the image's dimensions)",
+    "system": "none (no instructions field)",
+    "transport": "node:https, 60 min timeout, no response-header timeout"
+  },
+  "promptSha256": "7e0ed94f123168e4fbc95bb618f91bf673dcf9ffca334015c2fcf3f347c3d150",
+  "imageSha256": "eabb499e1c11463d51f28a1e90b480fafcae1a11e279b1b8ec99c64373488185",
+  "requestBodySha256": "e3cb085e28f8c7d024dc3fd89b705067769c5a2dfc003a9c15e67e6589861d7b",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "gpt-6-astra",
+      "input_image",
+      "input_text",
+      "max",
+      "original",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-06T19:27:51.025Z",
+  "responseTimestamp": "2026-11-06T19:29:07.035Z",
+  "latencyMs": 76010,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "x-request-id": "req_31e2f77bc1084194bd465e89de490674"
+  },
+  "providerResponseId": "resp_07efbd80328349f6016aee2a37459487d0afd32a6c8b13616b",
+  "finish": "completed",
+  "usage": {
+    "input_tokens": 2167,
+    "input_tokens_details": {
+      "cache_write_tokens": 2164,
+      "cached_tokens": 0
+    },
+    "output_tokens": 2558,
+    "output_tokens_details": {
+      "reasoning_tokens": 2477
+    },
+    "total_tokens": 4725
+  },
+  "rawResponse": {
+    "file": "raw/05-H05.response.raw",
+    "sha256": "fab14a1970017bbb90a8ff3fe2e3030c36697189cc4cba7c7d54c91647f186a6",
+    "bytes": 39711,
+    "json": true
+  },
+  "visibleText": "With P12’s printed side facing down and P23 at the front, the net’s left side becomes the tray’s right side. P14 folds over that wall and down inside.\n\nIts arrow points away from P23, toward the far end of the tray. When you face the inside of the right-hand wall, that direction is to your left.\n\nFinal answer: left",
+  "parsedAnswer": "left",
+  "grade": {
+    "graderVersion": "dielinebench.gate5.grader/2",
+    "answer": "left",
+    "rule": "final-line",
+    "strictFormat": true,
+    "valid": true,
+    "correct": true
+  },
+  "retryHistory": []
+}

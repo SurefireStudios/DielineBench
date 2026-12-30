@@ -1,0 +1,78 @@
+{
+  "runId": "RUN-gate4b-dev-anthropic-20261105T172637Z",
+  "n": 14,
+  "taskId": "SPD082-emergent-adjacency-01",
+  "model": "anthropic",
+  "provider": "anthropic",
+  "requestedModel": "claude-opus-5-5",
+  "resolvedModel": "claude-opus-5-5",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Messages API, anthropic-version 2026-10-21, non-streaming",
+    "temperature": "not settable: Claude Opus 5.5 rejects temperature/top_p/top_k (400); provider default sampling",
+    "topP": "not settable (see temperature)",
+    "reasoning": "adaptive thinking is always on for this model and cannot be disabled; thinking parameter omitted; thinking display left at its default (omitted), so no reasoning text is requested or returned",
+    "effort": "high",
+    "maxOutputTokens": 32000,
+    "maxOutputTokensNote": "max_tokens caps thinking and visible output together",
+    "imageResolution": "not exposed; PNG sent at native size (Gate 4B images are at most 1568 px on the long side)",
+    "refusalFallbacks": "not enabled: a server-side fallback would answer with a different model",
+    "system": "none"
+  },
+  "promptSha256": "23ca4d2758bba5325338f11d95c7961393cdad78b2664028bc773b7fd8e5e120",
+  "imageSha256": "84381081ab7f9e1f080acb4c833535896573c0d459975dffd4937f9a86c7b2c7",
+  "requestBodySha256": "fe8f9c9f201cab8d6e33e2817ec5eef902fa731bfa62fd9df81173c19eceb28b",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "base64",
+      "claude-opus-5-5",
+      "high",
+      "image",
+      "image/png",
+      "text",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-05T17:33:44.463Z",
+  "responseTimestamp": "2026-11-05T17:34:22.342Z",
+  "latencyMs": 37879,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "request-id": "req_011CgkBYiwRVzGgMSq5ykYUY"
+  },
+  "providerResponseId": "msg_011CgkBYjJ14y7J2PBex4ELA",
+  "finish": "end_turn",
+  "usage": {
+    "input_tokens": 2829,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 3310,
+    "output_tokens_details": {
+      "thinking_tokens": 3306
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "rawResponse": {
+    "file": "raw/14-SPD082-emergent-adjacency-01.response.raw",
+    "sha256": "265f9bdb7e773747154dbad2d88724ef4fa41b2c063e21ea75a4b5f3416f02aa",
+    "bytes": 12340,
+    "json": true
+  },
+  "visibleText": "yes",
+  "parsedAnswer": "yes",
+  "grade": {
+    "graderVersion": "dielinebench.gate4b.grader/1",
+    "answer": "yes",
+    "rule": "strict",
+    "strictFormat": true,
+    "correct": true
+  },
+  "retryHistory": []
+}

@@ -1,0 +1,3937 @@
+{
+  "generatedBy": "scripts/gate1/run.ts",
+  "count": 156,
+  "probes": [
+    {
+      "id": "SPD372A-q01",
+      "design": "SPD372A",
+      "category": "interior",
+      "note": "interior point of P03 (area 39382.261)",
+      "point": {
+        "x": 255.572,
+        "y": 254.803
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "panel",
+          "panel": "P03",
+          "piece": "K1"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD372A-q02",
+      "design": "SPD372A",
+      "category": "interior",
+      "note": "interior point of P02 (area 6525.657)",
+      "point": {
+        "x": 367.839,
+        "y": 254.803
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "panel",
+          "panel": "P02",
+          "piece": "K1"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD372A-q03",
+      "design": "SPD372A",
+      "category": "interior",
+      "note": "interior point of P01 (area 6834.445)",
+      "point": {
+        "x": 142.554,
+        "y": 254.803
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "panel",
+          "panel": "P01",
+          "piece": "K1"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD372A-q04",
+      "design": "SPD372A",
+      "category": "near-crease",
+      "note": "1 unit from F01",
+      "point": {
+        "x": 160.262,
+        "y": 254.778
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "ambiguous",
+          "reason": "within 3 of crease F01",
+          "candidates": [
+            "P01",
+            "P03"
+          ],
+          "nearestLine": {
+            "id": "F01",
+            "kind": "crease",
+            "distance": 1
+          }
+        },
+        "lineKind": {
+          "status": "crease",
+          "lines": [
+            "F01"
+          ],
+          "distance": 1
+        }
+      }
+    },
+    {
+      "id": "SPD372A-q05",
+      "design": "SPD372A",
+      "category": "near-crease",
+      "note": "6 units from F01 (side +)",
+      "point": {
+        "x": 165.262,
+        "y": 254.778
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "panel",
+          "panel": "P03",
+          "piece": "K1"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD372A-q06",
+      "design": "SPD372A",
+      "category": "near-crease",
+      "note": "6 units from F01 (side -)",
+      "point": {
+        "x": 153.262,
+        "y": 254.778
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "panel",
+          "panel": "P01",
+          "piece": "K1"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD372A-q07",
+      "design": "SPD372A",
+      "category": "near-crease",
+      "note": "on the shortest fold line F02",
+      "point": {
+        "x": 351.881,
+        "y": 254.589
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "ambiguous",
+          "reason": "within 3 of crease F02",
+          "candidates": [
+            "P02",
+            "P03"
+          ],
+          "nearestLine": {
+            "id": "F02",
+            "kind": "crease",
+            "distance": 0
+          }
+        },
+        "lineKind": {
+          "status": "crease",
+          "lines": [
+            "F02"
+          ],
+          "distance": 0
+        }
+      }
+    },
+    {
+      "id": "SPD372A-q08",
+      "design": "SPD372A",
+      "category": "near-cut",
+      "note": "1 unit from C01",
+      "point": {
+        "x": 254.822,
+        "y": 358.038
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "ambiguous",
+          "reason": "within 3 of cut C01",
+          "candidates": [
+            "P03",
+            "outside"
+          ],
+          "nearestLine": {
+            "id": "C01",
+            "kind": "cut",
+            "distance": 1
+          }
+        },
+        "lineKind": {
+          "status": "cut",
+          "lines": [
+            "C01"
+          ],
+          "distance": 1
+        }
+      }
+    },
+    {
+      "id": "SPD372A-q09",
+      "design": "SPD372A",
+      "category": "near-cut",
+      "note": "6 units from C01 (side +)",
+      "point": {
+        "x": 254.822,
+        "y": 363.038
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "outside"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD372A-q10",
+      "design": "SPD372A",
+      "category": "near-cut",
+      "note": "6 units from C01 (side -)",
+      "point": {
+        "x": 254.822,
+        "y": 351.038
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "panel",
+          "panel": "P03",
+          "piece": "K1"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD372A-q11",
+      "design": "SPD372A",
+      "category": "outside",
+      "note": "10 units beyond the lower-left corner of the geometry",
+      "point": {
+        "x": 115.845,
+        "y": 142.518
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "outside"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD388B-q01",
+      "design": "SPD388B",
+      "category": "interior",
+      "note": "interior point of P02 (area 34268.959)",
+      "point": {
+        "x": 255.563,
+        "y": 255.551
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "panel",
+          "panel": "P02",
+          "piece": "K1"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD388B-q02",
+      "design": "SPD388B",
+      "category": "interior",
+      "note": "interior point of P03 (area 12861.318)",
+      "point": {
+        "x": 386.842,
+        "y": 255.551
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "panel",
+          "panel": "P03",
+          "piece": "K1"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD388B-q03",
+      "design": "SPD388B",
+      "category": "interior",
+      "note": "interior point of P01 (area 13420.418)",
+      "point": {
+        "x": 122.726,
+        "y": 255.551
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "panel",
+          "panel": "P01",
+          "piece": "K1"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD388B-q04",
+      "design": "SPD388B",
+      "category": "near-crease",
+      "note": "1 unit from F02",
+      "point": {
+        "x": 161.108,
+        "y": 255.976
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "ambiguous",
+          "reason": "within 3 of crease F02",
+          "candidates": [
+            "P01",
+            "P02"
+          ],
+          "nearestLine": {
+            "id": "F02",
+            "kind": "crease",
+            "distance": 1
+          }
+        },
+        "lineKind": {
+          "status": "crease",
+          "lines": [
+            "F02"
+          ],
+          "distance": 1
+        }
+      }
+    },
+    {
+      "id": "SPD388B-q05",
+      "design": "SPD388B",
+      "category": "near-crease",
+      "note": "6 units from F02 (side +)",
+      "point": {
+        "x": 166.108,
+        "y": 255.976
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "panel",
+          "panel": "P02",
+          "piece": "K1"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD388B-q06",
+      "design": "SPD388B",
+      "category": "near-crease",
+      "note": "6 units from F02 (side -)",
+      "point": {
+        "x": 154.108,
+        "y": 255.976
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "panel",
+          "panel": "P01",
+          "piece": "K1"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD388B-q07",
+      "design": "SPD388B",
+      "category": "near-crease",
+      "note": "on the shortest fold line F01",
+      "point": {
+        "x": 351.018,
+        "y": 256.198
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "ambiguous",
+          "reason": "within 3 of crease F01",
+          "candidates": [
+            "P02",
+            "P03"
+          ],
+          "nearestLine": {
+            "id": "F01",
+            "kind": "crease",
+            "distance": 0
+          }
+        },
+        "lineKind": {
+          "status": "crease",
+          "lines": [
+            "F01"
+          ],
+          "distance": 0
+        }
+      }
+    },
+    {
+      "id": "SPD388B-q08",
+      "design": "SPD388B",
+      "category": "near-cut",
+      "note": "1 unit from C01",
+      "point": {
+        "x": 254.005,
+        "y": 346.281
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "ambiguous",
+          "reason": "within 3 of cut C01",
+          "candidates": [
+            "P02",
+            "outside"
+          ],
+          "nearestLine": {
+            "id": "C01",
+            "kind": "cut",
+            "distance": 1
+          }
+        },
+        "lineKind": {
+          "status": "cut",
+          "lines": [
+            "C01"
+          ],
+          "distance": 1
+        }
+      }
+    },
+    {
+      "id": "SPD388B-q09",
+      "design": "SPD388B",
+      "category": "near-cut",
+      "note": "6 units from C01 (side +)",
+      "point": {
+        "x": 254.005,
+        "y": 351.281
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "outside"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD388B-q10",
+      "design": "SPD388B",
+      "category": "near-cut",
+      "note": "6 units from C01 (side -)",
+      "point": {
+        "x": 254.005,
+        "y": 339.281
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "panel",
+          "panel": "P02",
+          "piece": "K1"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD388B-q11",
+      "design": "SPD388B",
+      "category": "outside",
+      "note": "10 units beyond the lower-left corner of the geometry",
+      "point": {
+        "x": 75.344,
+        "y": 155.777
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "outside"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD388B-q12",
+      "design": "SPD388B",
+      "category": "tricky",
+      "note": "middle of closed drafting gap G01 (1.338 long)",
+      "point": {
+        "x": 351.018,
+        "y": 166.446
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "ambiguous",
+          "reason": "within 3 of gap-crease G01",
+          "candidates": [
+            "P02",
+            "P03",
+            "outside"
+          ],
+          "nearestLine": {
+            "id": "G01",
+            "kind": "gap-crease",
+            "distance": 0
+          }
+        },
+        "lineKind": {
+          "status": "ambiguous",
+          "reason": "cut and crease both within the band (junction or crease drawn on a cut)",
+          "candidates": [
+            "crease",
+            "cut"
+          ],
+          "lines": [
+            "G01",
+            "C01",
+            "F01"
+          ]
+        }
+      }
+    },
+    {
+      "id": "SPD388B-q13",
+      "design": "SPD388B",
+      "category": "tricky",
+      "note": "middle of closed drafting gap G02 (0.893 long)",
+      "point": {
+        "x": 160.108,
+        "y": 166.224
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "ambiguous",
+          "reason": "within 3 of gap-crease G02",
+          "candidates": [
+            "P01",
+            "P02",
+            "outside"
+          ],
+          "nearestLine": {
+            "id": "G02",
+            "kind": "gap-crease",
+            "distance": 0
+          }
+        },
+        "lineKind": {
+          "status": "ambiguous",
+          "reason": "cut and crease both within the band (junction or crease drawn on a cut)",
+          "candidates": [
+            "crease",
+            "cut"
+          ],
+          "lines": [
+            "G02",
+            "F02",
+            "C01"
+          ]
+        }
+      }
+    },
+    {
+      "id": "SPD384A-q01",
+      "design": "SPD384A",
+      "category": "interior",
+      "note": "interior point of P04 (area 10178.982)",
+      "point": {
+        "x": 411.285,
+        "y": 255.284
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "panel",
+          "panel": "P04",
+          "piece": "K1"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD384A-q02",
+      "design": "SPD384A",
+      "category": "interior",
+      "note": "interior point of P07 (area 3520.146)",
+      "point": {
+        "x": 246.85,
+        "y": 255.237
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "panel",
+          "panel": "P07",
+          "piece": "K1"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD384A-q03",
+      "design": "SPD384A",
+      "category": "interior",
+      "note": "interior point of P01 (area 9059.197)",
+      "point": {
+        "x": 92.082,
+        "y": 255.284
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "panel",
+          "panel": "P01",
+          "piece": "K1"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD384A-q04",
+      "design": "SPD384A",
+      "category": "near-crease",
+      "note": "1 unit from F03",
+      "point": {
+        "x": 371.264,
+        "y": 255.455
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "ambiguous",
+          "reason": "within 3 of crease F03",
+          "candidates": [
+            "P03",
+            "P04"
+          ],
+          "nearestLine": {
+            "id": "F03",
+            "kind": "crease",
+            "distance": 1
+          }
+        },
+        "lineKind": {
+          "status": "crease",
+          "lines": [
+            "F03"
+          ],
+          "distance": 1
+        }
+      }
+    },
+    {
+      "id": "SPD384A-q05",
+      "design": "SPD384A",
+      "category": "near-crease",
+      "note": "6 units from F03 (side +)",
+      "point": {
+        "x": 376.264,
+        "y": 255.455
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "panel",
+          "panel": "P04",
+          "piece": "K1"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD384A-q06",
+      "design": "SPD384A",
+      "category": "near-crease",
+      "note": "6 units from F03 (side -)",
+      "point": {
+        "x": 364.264,
+        "y": 255.455
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "panel",
+          "panel": "P03",
+          "piece": "K1"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD384A-q07",
+      "design": "SPD384A",
+      "category": "near-crease",
+      "note": "on the shortest fold line F05",
+      "point": {
+        "x": 232.666,
+        "y": 255.339
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "ambiguous",
+          "reason": "within 3 of crease F05",
+          "candidates": [
+            "P06",
+            "P07"
+          ],
+          "nearestLine": {
+            "id": "F05",
+            "kind": "crease",
+            "distance": 0
+          }
+        },
+        "lineKind": {
+          "status": "crease",
+          "lines": [
+            "F05"
+          ],
+          "distance": 0
+        }
+      }
+    },
+    {
+      "id": "SPD384A-q08",
+      "design": "SPD384A",
+      "category": "near-cut",
+      "note": "1 unit from C01",
+      "point": {
+        "x": 253.882,
+        "y": 192.211
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "ambiguous",
+          "reason": "within 3 of cut C01",
+          "candidates": [
+            "P07",
+            "outside"
+          ],
+          "nearestLine": {
+            "id": "C01",
+            "kind": "cut",
+            "distance": 1
+          }
+        },
+        "lineKind": {
+          "status": "cut",
+          "lines": [
+            "C01"
+          ],
+          "distance": 1
+        }
+      }
+    },
+    {
+      "id": "SPD384A-q09",
+      "design": "SPD384A",
+      "category": "near-cut",
+      "note": "6 units from C01 (side +)",
+      "point": {
+        "x": 253.882,
+        "y": 187.211
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "outside"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD384A-q10",
+      "design": "SPD384A",
+      "category": "near-cut",
+      "note": "6 units from C01 (side -)",
+      "point": {
+        "x": 253.882,
+        "y": 199.211
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "panel",
+          "panel": "P07",
+          "piece": "K1"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD384A-q11",
+      "design": "SPD384A",
+      "category": "outside",
+      "note": "10 units beyond the lower-left corner of the geometry",
+      "point": {
+        "x": 45.456,
+        "y": 183.164
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "outside"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD404A-q01",
+      "design": "SPD404A",
+      "category": "interior",
+      "note": "interior point of P05 (area 7989.428)",
+      "point": {
+        "x": 255.952,
+        "y": 303.71
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "panel",
+          "panel": "P05",
+          "piece": "K1"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD404A-q02",
+      "design": "SPD404A",
+      "category": "interior",
+      "note": "interior point of P09 (area 7591.043)",
+      "point": {
+        "x": 95.744,
+        "y": 205.498
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "panel",
+          "panel": "P09",
+          "piece": "K1"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD404A-q03",
+      "design": "SPD404A",
+      "category": "interior",
+      "note": "interior point of P07 (area 7807.316)",
+      "point": {
+        "x": 336.317,
+        "y": 205.582
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "panel",
+          "panel": "P07",
+          "piece": "K1"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD404A-q04",
+      "design": "SPD404A",
+      "category": "near-crease",
+      "note": "1 unit from F01",
+      "point": {
+        "x": 135.522,
+        "y": 254.947
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "ambiguous",
+          "reason": "within 3 of cut C03",
+          "candidates": [
+            "P02",
+            "P03",
+            "P09",
+            "P10"
+          ],
+          "nearestLine": {
+            "id": "C03",
+            "kind": "cut",
+            "distance": 0.522
+          }
+        },
+        "lineKind": {
+          "status": "ambiguous",
+          "reason": "cut and crease both within the band (junction or crease drawn on a cut)",
+          "candidates": [
+            "crease",
+            "cut"
+          ],
+          "lines": [
+            "C03",
+            "F01"
+          ]
+        }
+      }
+    },
+    {
+      "id": "SPD404A-q05",
+      "design": "SPD404A",
+      "category": "near-crease",
+      "note": "6 units from F01 (side +)",
+      "point": {
+        "x": 140.522,
+        "y": 254.947
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "ambiguous",
+          "reason": "within 3 of cut C03",
+          "candidates": [
+            "P03",
+            "P10"
+          ],
+          "nearestLine": {
+            "id": "C03",
+            "kind": "cut",
+            "distance": 0.522
+          }
+        },
+        "lineKind": {
+          "status": "cut",
+          "lines": [
+            "C03"
+          ],
+          "distance": 0.522
+        }
+      }
+    },
+    {
+      "id": "SPD404A-q06",
+      "design": "SPD404A",
+      "category": "near-crease",
+      "note": "6 units from F01 (side -)",
+      "point": {
+        "x": 128.522,
+        "y": 254.947
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "ambiguous",
+          "reason": "within 3 of cut C03",
+          "candidates": [
+            "P02",
+            "P09"
+          ],
+          "nearestLine": {
+            "id": "C03",
+            "kind": "cut",
+            "distance": 0.522
+          }
+        },
+        "lineKind": {
+          "status": "cut",
+          "lines": [
+            "C03"
+          ],
+          "distance": 0.522
+        }
+      }
+    },
+    {
+      "id": "SPD404A-q07",
+      "design": "SPD404A",
+      "category": "near-crease",
+      "note": "on the shortest fold line F05",
+      "point": {
+        "x": 255.952,
+        "y": 254.424
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "ambiguous",
+          "reason": "within 3 of crease F05",
+          "candidates": [
+            "P05",
+            "P08"
+          ],
+          "nearestLine": {
+            "id": "F05",
+            "kind": "crease",
+            "distance": 0
+          }
+        },
+        "lineKind": {
+          "status": "crease",
+          "lines": [
+            "F05"
+          ],
+          "distance": 0
+        }
+      }
+    },
+    {
+      "id": "SPD404A-q08",
+      "design": "SPD404A",
+      "category": "near-cut",
+      "note": "1 unit from C01",
+      "point": {
+        "x": 255.216,
+        "y": 353.929
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "ambiguous",
+          "reason": "within 3 of cut C01",
+          "candidates": [
+            "P05",
+            "outside"
+          ],
+          "nearestLine": {
+            "id": "C01",
+            "kind": "cut",
+            "distance": 1
+          }
+        },
+        "lineKind": {
+          "status": "cut",
+          "lines": [
+            "C01"
+          ],
+          "distance": 1
+        }
+      }
+    },
+    {
+      "id": "SPD404A-q09",
+      "design": "SPD404A",
+      "category": "near-cut",
+      "note": "6 units from C01 (side +)",
+      "point": {
+        "x": 255.216,
+        "y": 358.929
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "outside"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD404A-q10",
+      "design": "SPD404A",
+      "category": "near-cut",
+      "note": "6 units from C01 (side -)",
+      "point": {
+        "x": 255.216,
+        "y": 346.929
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "panel",
+          "panel": "P05",
+          "piece": "K1"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD404A-q11",
+      "design": "SPD404A",
+      "category": "outside",
+      "note": "10 units beyond the lower-left corner of the geometry",
+      "point": {
+        "x": 46.791,
+        "y": 146.505
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "outside"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD404A-q12",
+      "design": "SPD404A",
+      "category": "tricky",
+      "note": "middle of closed drafting gap G02 (1.429 long)",
+      "point": {
+        "x": 214.65,
+        "y": 254.425
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "ambiguous",
+          "reason": "within 3 of gap-cut G02",
+          "candidates": [
+            "P03",
+            "P05",
+            "P08",
+            "P10"
+          ],
+          "nearestLine": {
+            "id": "G02",
+            "kind": "gap-cut",
+            "distance": 0
+          }
+        },
+        "lineKind": {
+          "status": "ambiguous",
+          "reason": "cut and crease both within the band (junction or crease drawn on a cut)",
+          "candidates": [
+            "crease",
+            "cut"
+          ],
+          "lines": [
+            "G02",
+            "F05",
+            "C03",
+            "F03"
+          ]
+        }
+      }
+    },
+    {
+      "id": "SPD404A-q13",
+      "design": "SPD404A",
+      "category": "tricky",
+      "note": "middle of closed drafting gap G01 (1.22 long)",
+      "point": {
+        "x": 297.149,
+        "y": 254.634
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "ambiguous",
+          "reason": "within 3 of gap-cut G01",
+          "candidates": [
+            "P04",
+            "P05",
+            "P07",
+            "P08"
+          ],
+          "nearestLine": {
+            "id": "G01",
+            "kind": "gap-cut",
+            "distance": 0
+          }
+        },
+        "lineKind": {
+          "status": "ambiguous",
+          "reason": "cut and crease both within the band (junction or crease drawn on a cut)",
+          "candidates": [
+            "crease",
+            "cut"
+          ],
+          "lines": [
+            "G01",
+            "F05",
+            "C02",
+            "F04"
+          ]
+        }
+      }
+    },
+    {
+      "id": "SPD082-q01",
+      "design": "SPD082",
+      "category": "interior",
+      "note": "interior point of P12 (area 9392.647)",
+      "point": {
+        "x": 42.769,
+        "y": 106.553
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "panel",
+          "panel": "P12",
+          "piece": "K1"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD082-q02",
+      "design": "SPD082",
+      "category": "interior",
+      "note": "interior point of P01 (area 2126.205)",
+      "point": {
+        "x": -56.27,
+        "y": 445.553
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "panel",
+          "panel": "P01",
+          "piece": "K1"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD082-q03",
+      "design": "SPD082",
+      "category": "interior",
+      "note": "interior point of P02 (area 5572.05)",
+      "point": {
+        "x": -142.676,
+        "y": 387.949
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "panel",
+          "panel": "P02",
+          "piece": "K1"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD082-q04",
+      "design": "SPD082",
+      "category": "near-crease",
+      "note": "1 unit from F05",
+      "point": {
+        "x": -106.363,
+        "y": 247.125
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "ambiguous",
+          "reason": "within 3 of cut C02",
+          "candidates": [
+            "P05",
+            "P06",
+            "P07",
+            "P08",
+            "outside"
+          ],
+          "nearestLine": {
+            "id": "C02",
+            "kind": "cut",
+            "distance": 0.155
+          }
+        },
+        "lineKind": {
+          "status": "ambiguous",
+          "reason": "cut and crease both within the band (junction or crease drawn on a cut)",
+          "candidates": [
+            "crease",
+            "cut"
+          ],
+          "lines": [
+            "C02",
+            "F05",
+            "F04"
+          ]
+        }
+      }
+    },
+    {
+      "id": "SPD082-q05",
+      "design": "SPD082",
+      "category": "near-crease",
+      "note": "6 units from F05 (side +)",
+      "point": {
+        "x": -111.363,
+        "y": 247.125
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "ambiguous",
+          "reason": "within 3 of cut C02",
+          "candidates": [
+            "P07",
+            "outside"
+          ],
+          "nearestLine": {
+            "id": "C02",
+            "kind": "cut",
+            "distance": 0.155
+          }
+        },
+        "lineKind": {
+          "status": "cut",
+          "lines": [
+            "C02"
+          ],
+          "distance": 0.155
+        }
+      }
+    },
+    {
+      "id": "SPD082-q06",
+      "design": "SPD082",
+      "category": "near-crease",
+      "note": "6 units from F05 (side -)",
+      "point": {
+        "x": -99.363,
+        "y": 247.125
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "ambiguous",
+          "reason": "within 3 of crease F04",
+          "candidates": [
+            "P06",
+            "P08"
+          ],
+          "nearestLine": {
+            "id": "F04",
+            "kind": "crease",
+            "distance": 0.155
+          }
+        },
+        "lineKind": {
+          "status": "crease",
+          "lines": [
+            "F04"
+          ],
+          "distance": 0.155
+        }
+      }
+    },
+    {
+      "id": "SPD082-q07",
+      "design": "SPD082",
+      "category": "near-crease",
+      "note": "on the shortest fold line F02",
+      "point": {
+        "x": -7.177,
+        "y": 387.852
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "ambiguous",
+          "reason": "within 3 of crease F02",
+          "candidates": [
+            "P03",
+            "P04"
+          ],
+          "nearestLine": {
+            "id": "F02",
+            "kind": "crease",
+            "distance": 0
+          }
+        },
+        "lineKind": {
+          "status": "crease",
+          "lines": [
+            "F02"
+          ],
+          "distance": 0
+        }
+      }
+    },
+    {
+      "id": "SPD082-q08",
+      "design": "SPD082",
+      "category": "near-cut",
+      "note": "1 unit from C02",
+      "point": {
+        "x": -24.693,
+        "y": 60.527
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "ambiguous",
+          "reason": "within 3 of cut C02",
+          "candidates": [
+            "P11",
+            "outside"
+          ],
+          "nearestLine": {
+            "id": "C02",
+            "kind": "cut",
+            "distance": 1
+          }
+        },
+        "lineKind": {
+          "status": "cut",
+          "lines": [
+            "C02"
+          ],
+          "distance": 1
+        }
+      }
+    },
+    {
+      "id": "SPD082-q09",
+      "design": "SPD082",
+      "category": "near-cut",
+      "note": "6 units from C02 (side +)",
+      "point": {
+        "x": -24.693,
+        "y": 65.527
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "panel",
+          "panel": "P11",
+          "piece": "K1"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD082-q10",
+      "design": "SPD082",
+      "category": "near-cut",
+      "note": "6 units from C02 (side -)",
+      "point": {
+        "x": -24.693,
+        "y": 53.527
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "outside"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD082-q11",
+      "design": "SPD082",
+      "category": "outside",
+      "note": "10 units beyond the lower-left corner of the geometry",
+      "point": {
+        "x": -189.989,
+        "y": 49.527
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "outside"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD082-q12",
+      "design": "SPD082",
+      "category": "tricky",
+      "note": "corner where P08 and P11 only touch (0.77 shared)",
+      "point": {
+        "x": -7.947,
+        "y": 153.556
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "ambiguous",
+          "reason": "within 3 of cut C03",
+          "candidates": [
+            "P08",
+            "P09",
+            "P11",
+            "P12"
+          ],
+          "nearestLine": {
+            "id": "C03",
+            "kind": "cut",
+            "distance": 0
+          }
+        },
+        "lineKind": {
+          "status": "ambiguous",
+          "reason": "cut and crease both within the band (junction or crease drawn on a cut)",
+          "candidates": [
+            "crease",
+            "cut"
+          ],
+          "lines": [
+            "C03",
+            "F06",
+            "F07"
+          ]
+        }
+      }
+    },
+    {
+      "id": "SPD134-q01",
+      "design": "SPD134",
+      "category": "interior",
+      "note": "interior point of P12 (area 8844.286)",
+      "point": {
+        "x": 281.056,
+        "y": 127.593
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "panel",
+          "panel": "P12",
+          "piece": "K1"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD134-q02",
+      "design": "SPD134",
+      "category": "interior",
+      "note": "interior point of P15 (area 574.718)",
+      "point": {
+        "x": 221.66,
+        "y": 63.788
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "panel",
+          "panel": "P15",
+          "piece": "K1"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD134-q03",
+      "design": "SPD134",
+      "category": "interior",
+      "note": "interior point of P02 (area 3736.665)",
+      "point": {
+        "x": 217.037,
+        "y": 413.769
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "panel",
+          "panel": "P02",
+          "piece": "K1"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD134-q04",
+      "design": "SPD134",
+      "category": "near-crease",
+      "note": "1 unit from F05",
+      "point": {
+        "x": 192.257,
+        "y": 262.159
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "ambiguous",
+          "reason": "within 3 of cut C01",
+          "candidates": [
+            "P05",
+            "P06",
+            "P07",
+            "P09",
+            "outside"
+          ],
+          "nearestLine": {
+            "id": "C01",
+            "kind": "cut",
+            "distance": 0.694
+          }
+        },
+        "lineKind": {
+          "status": "ambiguous",
+          "reason": "cut and crease both within the band (junction or crease drawn on a cut)",
+          "candidates": [
+            "crease",
+            "cut"
+          ],
+          "lines": [
+            "C01",
+            "F05",
+            "F04"
+          ]
+        }
+      }
+    },
+    {
+      "id": "SPD134-q05",
+      "design": "SPD134",
+      "category": "near-crease",
+      "note": "6 units from F05 (side +)",
+      "point": {
+        "x": 187.257,
+        "y": 262.159
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "ambiguous",
+          "reason": "within 3 of cut C01",
+          "candidates": [
+            "P05",
+            "outside"
+          ],
+          "nearestLine": {
+            "id": "C01",
+            "kind": "cut",
+            "distance": 1.052
+          }
+        },
+        "lineKind": {
+          "status": "cut",
+          "lines": [
+            "C01"
+          ],
+          "distance": 1.052
+        }
+      }
+    },
+    {
+      "id": "SPD134-q06",
+      "design": "SPD134",
+      "category": "near-crease",
+      "note": "6 units from F05 (side -)",
+      "point": {
+        "x": 199.257,
+        "y": 262.159
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "ambiguous",
+          "reason": "within 3 of crease F04",
+          "candidates": [
+            "P06",
+            "P07"
+          ],
+          "nearestLine": {
+            "id": "F04",
+            "kind": "crease",
+            "distance": 0.28
+          }
+        },
+        "lineKind": {
+          "status": "crease",
+          "lines": [
+            "F04"
+          ],
+          "distance": 0.28
+        }
+      }
+    },
+    {
+      "id": "SPD134-q07",
+      "design": "SPD134",
+      "category": "near-crease",
+      "note": "on the shortest fold line F08",
+      "point": {
+        "x": 172.055,
+        "y": 161.704
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "ambiguous",
+          "reason": "within 3 of crease F08",
+          "candidates": [
+            "P10",
+            "P14"
+          ],
+          "nearestLine": {
+            "id": "F08",
+            "kind": "crease",
+            "distance": 0
+          }
+        },
+        "lineKind": {
+          "status": "crease",
+          "lines": [
+            "F08"
+          ],
+          "distance": 0
+        }
+      }
+    },
+    {
+      "id": "SPD134-q08",
+      "design": "SPD134",
+      "category": "near-cut",
+      "note": "1 unit from C01",
+      "point": {
+        "x": 281.076,
+        "y": 182.788
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "ambiguous",
+          "reason": "within 3 of cut C01",
+          "candidates": [
+            "P12",
+            "outside"
+          ],
+          "nearestLine": {
+            "id": "C01",
+            "kind": "cut",
+            "distance": 1
+          }
+        },
+        "lineKind": {
+          "status": "cut",
+          "lines": [
+            "C01"
+          ],
+          "distance": 1
+        }
+      }
+    },
+    {
+      "id": "SPD134-q09",
+      "design": "SPD134",
+      "category": "near-cut",
+      "note": "6 units from C01 (side +)",
+      "point": {
+        "x": 281.076,
+        "y": 177.788
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "panel",
+          "panel": "P12",
+          "piece": "K1"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD134-q10",
+      "design": "SPD134",
+      "category": "near-cut",
+      "note": "6 units from C01 (side -)",
+      "point": {
+        "x": 281.076,
+        "y": 189.788
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "outside"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD134-q11",
+      "design": "SPD134",
+      "category": "outside",
+      "note": "10 units beyond the lower-left corner of the geometry",
+      "point": {
+        "x": 131.374,
+        "y": 46.252
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "outside"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD134-q12",
+      "design": "SPD134",
+      "category": "tricky",
+      "note": "middle of closed drafting gap G04 (1.441 long)",
+      "point": {
+        "x": 187.226,
+        "y": 176.975
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "ambiguous",
+          "reason": "within 3 of gap-crease G04",
+          "candidates": [
+            "P10",
+            "P14",
+            "outside"
+          ],
+          "nearestLine": {
+            "id": "G04",
+            "kind": "gap-crease",
+            "distance": 0
+          }
+        },
+        "lineKind": {
+          "status": "ambiguous",
+          "reason": "cut and crease both within the band (junction or crease drawn on a cut)",
+          "candidates": [
+            "crease",
+            "cut"
+          ],
+          "lines": [
+            "G04",
+            "C01",
+            "F08"
+          ]
+        }
+      }
+    },
+    {
+      "id": "SPD134-q13",
+      "design": "SPD134",
+      "category": "tricky",
+      "note": "middle of closed drafting gap G02 (1.116 long)",
+      "point": {
+        "x": 187.341,
+        "y": 368.628
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "ambiguous",
+          "reason": "within 3 of gap-crease G02",
+          "candidates": [
+            "P04",
+            "P05",
+            "outside"
+          ],
+          "nearestLine": {
+            "id": "G02",
+            "kind": "gap-crease",
+            "distance": 0
+          }
+        },
+        "lineKind": {
+          "status": "ambiguous",
+          "reason": "cut and crease both within the band (junction or crease drawn on a cut)",
+          "candidates": [
+            "crease",
+            "cut"
+          ],
+          "lines": [
+            "G02",
+            "F03",
+            "C01"
+          ]
+        }
+      }
+    },
+    {
+      "id": "SPD134-q14",
+      "design": "SPD134",
+      "category": "tricky",
+      "note": "corner where P01 and P02 only touch (1.126 shared)",
+      "point": {
+        "x": 240.803,
+        "y": 453.086
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "ambiguous",
+          "reason": "within 3 of cut C01",
+          "candidates": [
+            "P01",
+            "P02",
+            "outside"
+          ],
+          "nearestLine": {
+            "id": "C01",
+            "kind": "cut",
+            "distance": 0
+          }
+        },
+        "lineKind": {
+          "status": "ambiguous",
+          "reason": "cut and crease both within the band (junction or crease drawn on a cut)",
+          "candidates": [
+            "crease",
+            "cut"
+          ],
+          "lines": [
+            "C01",
+            "F01"
+          ]
+        }
+      }
+    },
+    {
+      "id": "SPD386B-q01",
+      "design": "SPD386B",
+      "category": "interior",
+      "note": "interior point of P05 (area 10038.53)",
+      "point": {
+        "x": 388.109,
+        "y": 256.258
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "panel",
+          "panel": "P05",
+          "piece": "K1"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD386B-q02",
+      "design": "SPD386B",
+      "category": "interior",
+      "note": "interior point of P08 (area 2470.134)",
+      "point": {
+        "x": 138.159,
+        "y": 256.258
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "panel",
+          "panel": "P08",
+          "piece": "K1"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD386B-q03",
+      "design": "SPD386B",
+      "category": "interior",
+      "note": "interior point of P03 (area 2984.181)",
+      "point": {
+        "x": 441.606,
+        "y": 256.267
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "panel",
+          "panel": "P03",
+          "piece": "K1"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD386B-q04",
+      "design": "SPD386B",
+      "category": "near-crease",
+      "note": "1 unit from F03",
+      "point": {
+        "x": 327.482,
+        "y": 256.289
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "ambiguous",
+          "reason": "within 3 of crease F03",
+          "candidates": [
+            "P02",
+            "P04"
+          ],
+          "nearestLine": {
+            "id": "F03",
+            "kind": "crease",
+            "distance": 1
+          }
+        },
+        "lineKind": {
+          "status": "crease",
+          "lines": [
+            "F03"
+          ],
+          "distance": 1
+        }
+      }
+    },
+    {
+      "id": "SPD386B-q05",
+      "design": "SPD386B",
+      "category": "near-crease",
+      "note": "6 units from F03 (side +)",
+      "point": {
+        "x": 332.482,
+        "y": 256.289
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "panel",
+          "panel": "P04",
+          "piece": "K1"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD386B-q06",
+      "design": "SPD386B",
+      "category": "near-crease",
+      "note": "6 units from F03 (side -)",
+      "point": {
+        "x": 320.482,
+        "y": 256.289
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "panel",
+          "panel": "P02",
+          "piece": "K1"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD386B-q07",
+      "design": "SPD386B",
+      "category": "near-crease",
+      "note": "on the shortest fold line F02",
+      "point": {
+        "x": 223.252,
+        "y": 256.289
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "ambiguous",
+          "reason": "within 3 of crease F02",
+          "candidates": [
+            "P01",
+            "P07"
+          ],
+          "nearestLine": {
+            "id": "F02",
+            "kind": "crease",
+            "distance": 0
+          }
+        },
+        "lineKind": {
+          "status": "crease",
+          "lines": [
+            "F02"
+          ],
+          "distance": 0
+        }
+      }
+    },
+    {
+      "id": "SPD386B-q08",
+      "design": "SPD386B",
+      "category": "near-cut",
+      "note": "1 unit from C01",
+      "point": {
+        "x": 255.441,
+        "y": 318.099
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "ambiguous",
+          "reason": "within 3 of cut C01",
+          "candidates": [
+            "P02",
+            "outside"
+          ],
+          "nearestLine": {
+            "id": "C01",
+            "kind": "cut",
+            "distance": 1
+          }
+        },
+        "lineKind": {
+          "status": "cut",
+          "lines": [
+            "C01"
+          ],
+          "distance": 1
+        }
+      }
+    },
+    {
+      "id": "SPD386B-q09",
+      "design": "SPD386B",
+      "category": "near-cut",
+      "note": "6 units from C01 (side +)",
+      "point": {
+        "x": 255.441,
+        "y": 323.099
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "outside"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD386B-q10",
+      "design": "SPD386B",
+      "category": "near-cut",
+      "note": "6 units from C01 (side -)",
+      "point": {
+        "x": 255.441,
+        "y": 311.099
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "panel",
+          "panel": "P02",
+          "piece": "K1"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD386B-q11",
+      "design": "SPD386B",
+      "category": "outside",
+      "note": "10 units beyond the lower-left corner of the geometry",
+      "point": {
+        "x": 47.016,
+        "y": 185.369
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "outside"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD380B-q01",
+      "design": "SPD380B",
+      "category": "interior",
+      "note": "interior point of P04 (area 14060.805)",
+      "point": {
+        "x": 255.185,
+        "y": 256.101
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "panel",
+          "panel": "P04",
+          "piece": "K1"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD380B-q02",
+      "design": "SPD380B",
+      "category": "interior",
+      "note": "interior point of P11 (area 1629.427)",
+      "point": {
+        "x": 318.248,
+        "y": 256.093
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "panel",
+          "panel": "P11",
+          "piece": "K1"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD380B-q03",
+      "design": "SPD380B",
+      "category": "interior",
+      "note": "interior point of P10 (area 3851.674)",
+      "point": {
+        "x": 72.119,
+        "y": 256.093
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "panel",
+          "panel": "P10",
+          "piece": "K1"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD380B-q04",
+      "design": "SPD380B",
+      "category": "near-crease",
+      "note": "1 unit from F06",
+      "point": {
+        "x": 100.352,
+        "y": 256.118
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "ambiguous",
+          "reason": "within 3 of crease F06",
+          "candidates": [
+            "P03",
+            "P09"
+          ],
+          "nearestLine": {
+            "id": "F06",
+            "kind": "crease",
+            "distance": 1
+          }
+        },
+        "lineKind": {
+          "status": "crease",
+          "lines": [
+            "F06"
+          ],
+          "distance": 1
+        }
+      }
+    },
+    {
+      "id": "SPD380B-q05",
+      "design": "SPD380B",
+      "category": "near-crease",
+      "note": "6 units from F06 (side +)",
+      "point": {
+        "x": 95.352,
+        "y": 256.118
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "panel",
+          "panel": "P03",
+          "piece": "K1"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD380B-q06",
+      "design": "SPD380B",
+      "category": "near-crease",
+      "note": "6 units from F06 (side -)",
+      "point": {
+        "x": 107.352,
+        "y": 256.118
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "panel",
+          "panel": "P09",
+          "piece": "K1"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD380B-q07",
+      "design": "SPD380B",
+      "category": "near-crease",
+      "note": "on the shortest fold line F07",
+      "point": {
+        "x": 324.799,
+        "y": 256.078
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "ambiguous",
+          "reason": "within 3 of crease F07",
+          "candidates": [
+            "P01",
+            "P11"
+          ],
+          "nearestLine": {
+            "id": "F07",
+            "kind": "crease",
+            "distance": 0
+          }
+        },
+        "lineKind": {
+          "status": "crease",
+          "lines": [
+            "F07"
+          ],
+          "distance": 0
+        }
+      }
+    },
+    {
+      "id": "SPD380B-q08",
+      "design": "SPD380B",
+      "category": "near-cut",
+      "note": "1 unit from C01",
+      "point": {
+        "x": 255.022,
+        "y": 319.276
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "ambiguous",
+          "reason": "within 3 of cut C01",
+          "candidates": [
+            "P04",
+            "outside"
+          ],
+          "nearestLine": {
+            "id": "C01",
+            "kind": "cut",
+            "distance": 1
+          }
+        },
+        "lineKind": {
+          "status": "cut",
+          "lines": [
+            "C01"
+          ],
+          "distance": 1
+        }
+      }
+    },
+    {
+      "id": "SPD380B-q09",
+      "design": "SPD380B",
+      "category": "near-cut",
+      "note": "6 units from C01 (side +)",
+      "point": {
+        "x": 255.022,
+        "y": 324.276
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "outside"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD380B-q10",
+      "design": "SPD380B",
+      "category": "near-cut",
+      "note": "6 units from C01 (side -)",
+      "point": {
+        "x": 255.022,
+        "y": 312.276
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "panel",
+          "panel": "P04",
+          "piece": "K1"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD380B-q11",
+      "design": "SPD380B",
+      "category": "outside",
+      "note": "10 units beyond the lower-left corner of the geometry",
+      "point": {
+        "x": 46.597,
+        "y": 183.847
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "outside"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD190-q01",
+      "design": "SPD190",
+      "category": "interior",
+      "note": "interior point of P08 (area 20071.237)",
+      "point": {
+        "x": 176.032,
+        "y": -70.834
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "panel",
+          "panel": "P08",
+          "piece": "K1"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD190-q02",
+      "design": "SPD190",
+      "category": "interior",
+      "note": "interior point of P10 (area 848.607)",
+      "point": {
+        "x": 74.177,
+        "y": -121.204
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "panel",
+          "panel": "P10",
+          "piece": "K1"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD190-q03",
+      "design": "SPD190",
+      "category": "interior",
+      "note": "interior point of P23 (area 1678.828)",
+      "point": {
+        "x": 268.021,
+        "y": -347.223
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "panel",
+          "panel": "P23",
+          "piece": "K1"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD190-q04",
+      "design": "SPD190",
+      "category": "near-crease",
+      "note": "1 unit from F08",
+      "point": {
+        "x": 245.91,
+        "y": -162.99
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "ambiguous",
+          "reason": "within 3 of crease F08",
+          "candidates": [
+            "P11",
+            "P12"
+          ],
+          "nearestLine": {
+            "id": "F08",
+            "kind": "crease",
+            "distance": 1
+          }
+        },
+        "lineKind": {
+          "status": "crease",
+          "lines": [
+            "F08"
+          ],
+          "distance": 1
+        }
+      }
+    },
+    {
+      "id": "SPD190-q05",
+      "design": "SPD190",
+      "category": "near-crease",
+      "note": "6 units from F08 (side +)",
+      "point": {
+        "x": 240.91,
+        "y": -162.99
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "panel",
+          "panel": "P12",
+          "piece": "K1"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD190-q06",
+      "design": "SPD190",
+      "category": "near-crease",
+      "note": "6 units from F08 (side -)",
+      "point": {
+        "x": 252.91,
+        "y": -162.99
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "panel",
+          "panel": "P11",
+          "piece": "K1"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD190-q07",
+      "design": "SPD190",
+      "category": "near-crease",
+      "note": "on the shortest fold line F02",
+      "point": {
+        "x": 84.469,
+        "y": -20.758
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "ambiguous",
+          "reason": "within 3 of crease F02",
+          "candidates": [
+            "P04",
+            "P07"
+          ],
+          "nearestLine": {
+            "id": "F02",
+            "kind": "crease",
+            "distance": 0
+          }
+        },
+        "lineKind": {
+          "status": "crease",
+          "lines": [
+            "F02"
+          ],
+          "distance": 0
+        }
+      }
+    },
+    {
+      "id": "SPD190-q08",
+      "design": "SPD190",
+      "category": "near-cut",
+      "note": "1 unit from C01",
+      "point": {
+        "x": 288.16,
+        "y": -70.807
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "ambiguous",
+          "reason": "within 3 of cut C01",
+          "candidates": [
+            "P06",
+            "outside"
+          ],
+          "nearestLine": {
+            "id": "C01",
+            "kind": "cut",
+            "distance": 1
+          }
+        },
+        "lineKind": {
+          "status": "cut",
+          "lines": [
+            "C01"
+          ],
+          "distance": 1
+        }
+      }
+    },
+    {
+      "id": "SPD190-q09",
+      "design": "SPD190",
+      "category": "near-cut",
+      "note": "6 units from C01 (side +)",
+      "point": {
+        "x": 283.16,
+        "y": -70.807
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "panel",
+          "panel": "P06",
+          "piece": "K1"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD190-q10",
+      "design": "SPD190",
+      "category": "near-cut",
+      "note": "6 units from C01 (side -)",
+      "point": {
+        "x": 295.16,
+        "y": -70.807
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "outside"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD190-q11",
+      "design": "SPD190",
+      "category": "outside",
+      "note": "10 units beyond the lower-left corner of the geometry",
+      "point": {
+        "x": 53.805,
+        "y": -378.497
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "outside"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD256-q01",
+      "design": "SPD256",
+      "category": "interior",
+      "note": "interior point of P12 (area 24185.853)",
+      "point": {
+        "x": 254.694,
+        "y": 255.973
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "panel",
+          "panel": "P12",
+          "piece": "K1"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD256-q02",
+      "design": "SPD256",
+      "category": "interior",
+      "note": "interior point of P18 (area 129.571)",
+      "point": {
+        "x": 159.491,
+        "y": 133.934
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "panel",
+          "panel": "P18",
+          "piece": "K1"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD256-q03",
+      "design": "SPD256",
+      "category": "interior",
+      "note": "interior point of P08 (area 489.107)",
+      "point": {
+        "x": 179.136,
+        "y": 383.642
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "panel",
+          "panel": "P08",
+          "piece": "K1"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD256-q04",
+      "design": "SPD256",
+      "category": "near-crease",
+      "note": "1 unit from F12",
+      "point": {
+        "x": 203.928,
+        "y": 255.642
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "ambiguous",
+          "reason": "within 3 of crease F12",
+          "candidates": [
+            "P12",
+            "P15"
+          ],
+          "nearestLine": {
+            "id": "F12",
+            "kind": "crease",
+            "distance": 1
+          }
+        },
+        "lineKind": {
+          "status": "crease",
+          "lines": [
+            "F12"
+          ],
+          "distance": 1
+        }
+      }
+    },
+    {
+      "id": "SPD256-q05",
+      "design": "SPD256",
+      "category": "near-crease",
+      "note": "6 units from F12 (side +)",
+      "point": {
+        "x": 208.928,
+        "y": 255.642
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "panel",
+          "panel": "P12",
+          "piece": "K1"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD256-q06",
+      "design": "SPD256",
+      "category": "near-crease",
+      "note": "6 units from F12 (side -)",
+      "point": {
+        "x": 196.928,
+        "y": 255.642
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "panel",
+          "panel": "P15",
+          "piece": "K1"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD256-q07",
+      "design": "SPD256",
+      "category": "near-crease",
+      "note": "on the shortest fold line F02",
+      "point": {
+        "x": 202.928,
+        "y": 431.679
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "ambiguous",
+          "reason": "within 3 of crease F02",
+          "candidates": [
+            "P02",
+            "P04"
+          ],
+          "nearestLine": {
+            "id": "F02",
+            "kind": "crease",
+            "distance": 0
+          }
+        },
+        "lineKind": {
+          "status": "crease",
+          "lines": [
+            "F02"
+          ],
+          "distance": 0
+        }
+      }
+    },
+    {
+      "id": "SPD256-q08",
+      "design": "SPD256",
+      "category": "near-cut",
+      "note": "1 unit from C01",
+      "point": {
+        "x": 373.803,
+        "y": 255.642
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "ambiguous",
+          "reason": "within 3 of cut C01",
+          "candidates": [
+            "P16",
+            "outside"
+          ],
+          "nearestLine": {
+            "id": "C01",
+            "kind": "cut",
+            "distance": 1
+          }
+        },
+        "lineKind": {
+          "status": "cut",
+          "lines": [
+            "C01"
+          ],
+          "distance": 1
+        }
+      }
+    },
+    {
+      "id": "SPD256-q09",
+      "design": "SPD256",
+      "category": "near-cut",
+      "note": "6 units from C01 (side +)",
+      "point": {
+        "x": 378.803,
+        "y": 255.642
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "outside"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD256-q10",
+      "design": "SPD256",
+      "category": "near-cut",
+      "note": "6 units from C01 (side -)",
+      "point": {
+        "x": 366.803,
+        "y": 255.642
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "panel",
+          "panel": "P16",
+          "piece": "K1"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD256-q11",
+      "design": "SPD256",
+      "category": "outside",
+      "note": "10 units beyond the lower-left corner of the geometry",
+      "point": {
+        "x": 126.11,
+        "y": 47.217
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "outside"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD256-q12",
+      "design": "SPD256",
+      "category": "tricky",
+      "note": "corner where P06 and P12 only touch (1.893 shared)",
+      "point": {
+        "x": 306.509,
+        "y": 372.611
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "ambiguous",
+          "reason": "within 3 of crease F13",
+          "candidates": [
+            "P05",
+            "P06",
+            "P09",
+            "P12",
+            "P13"
+          ],
+          "nearestLine": {
+            "id": "F13",
+            "kind": "crease",
+            "distance": 0.029
+          }
+        },
+        "lineKind": {
+          "status": "crease",
+          "lines": [
+            "F13",
+            "F07",
+            "F06",
+            "F09"
+          ],
+          "distance": 0.029
+        }
+      }
+    },
+    {
+      "id": "SPD156-q01",
+      "design": "SPD156",
+      "category": "interior",
+      "note": "interior point of P07 (area 31913.525)",
+      "point": {
+        "x": 254.793,
+        "y": 255.694
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "panel",
+          "panel": "P07",
+          "piece": "K1"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD156-q02",
+      "design": "SPD156",
+      "category": "interior",
+      "note": "interior point of P08 (area 2628.187)",
+      "point": {
+        "x": 413.32,
+        "y": 244.184
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "panel",
+          "panel": "P08",
+          "piece": "K1"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD156-q03",
+      "design": "SPD156",
+      "category": "interior",
+      "note": "interior point of P10 (area 10352.845)",
+      "point": {
+        "x": 353.679,
+        "y": 156.42
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "panel",
+          "panel": "P10",
+          "piece": "K1"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD156-q04",
+      "design": "SPD156",
+      "category": "near-crease",
+      "note": "1 unit from F05",
+      "point": {
+        "x": 154.288,
+        "y": 305.114
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "ambiguous",
+          "reason": "within 3 of crease F05",
+          "candidates": [
+            "P04",
+            "P07"
+          ],
+          "nearestLine": {
+            "id": "F05",
+            "kind": "crease",
+            "distance": 1
+          }
+        },
+        "lineKind": {
+          "status": "crease",
+          "lines": [
+            "F05"
+          ],
+          "distance": 1
+        }
+      }
+    },
+    {
+      "id": "SPD156-q05",
+      "design": "SPD156",
+      "category": "near-crease",
+      "note": "6 units from F05 (side +)",
+      "point": {
+        "x": 150.753,
+        "y": 308.65
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "panel",
+          "panel": "P04",
+          "piece": "K1"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD156-q06",
+      "design": "SPD156",
+      "category": "near-crease",
+      "note": "6 units from F05 (side -)",
+      "point": {
+        "x": 159.238,
+        "y": 300.164
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "panel",
+          "panel": "P07",
+          "piece": "K1"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD156-q07",
+      "design": "SPD156",
+      "category": "near-crease",
+      "note": "on the shortest fold line F01",
+      "point": {
+        "x": 259.51,
+        "y": 409.193
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "ambiguous",
+          "reason": "within 3 of crease F01",
+          "candidates": [
+            "P01",
+            "P05"
+          ],
+          "nearestLine": {
+            "id": "F01",
+            "kind": "crease",
+            "distance": 0
+          }
+        },
+        "lineKind": {
+          "status": "crease",
+          "lines": [
+            "F01"
+          ],
+          "distance": 0
+        }
+      }
+    },
+    {
+      "id": "SPD156-q08",
+      "design": "SPD156",
+      "category": "near-cut",
+      "note": "1 unit from C03",
+      "point": {
+        "x": 443.861,
+        "y": 371.091
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "ambiguous",
+          "reason": "within 3 of cut C03",
+          "candidates": [
+            "P03",
+            "outside"
+          ],
+          "nearestLine": {
+            "id": "C03",
+            "kind": "cut",
+            "distance": 1
+          }
+        },
+        "lineKind": {
+          "status": "cut",
+          "lines": [
+            "C03"
+          ],
+          "distance": 1
+        }
+      }
+    },
+    {
+      "id": "SPD156-q09",
+      "design": "SPD156",
+      "category": "near-cut",
+      "note": "6 units from C03 (side +)",
+      "point": {
+        "x": 438.861,
+        "y": 371.091
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "panel",
+          "panel": "P03",
+          "piece": "K1"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD156-q10",
+      "design": "SPD156",
+      "category": "near-cut",
+      "note": "6 units from C03 (side -)",
+      "point": {
+        "x": 450.861,
+        "y": 371.091
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "outside"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD156-q11",
+      "design": "SPD156",
+      "category": "outside",
+      "note": "10 units beyond the lower-left corner of the geometry",
+      "point": {
+        "x": 46.207,
+        "y": 47.229
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "outside"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD156-q12",
+      "design": "SPD156",
+      "category": "tricky",
+      "note": "middle of closed drafting gap G01 (1.339 long)",
+      "point": {
+        "x": 233.693,
+        "y": 383.1
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "ambiguous",
+          "reason": "within 3 of gap-crease G01",
+          "candidates": [
+            "P01",
+            "P04",
+            "P05",
+            "P07",
+            "outside"
+          ],
+          "nearestLine": {
+            "id": "G01",
+            "kind": "gap-crease",
+            "distance": 0
+          }
+        },
+        "lineKind": {
+          "status": "ambiguous",
+          "reason": "cut and crease both within the band (junction or crease drawn on a cut)",
+          "candidates": [
+            "crease",
+            "cut"
+          ],
+          "lines": [
+            "G01",
+            "C03",
+            "F05",
+            "F04",
+            "F01"
+          ]
+        }
+      }
+    },
+    {
+      "id": "SPD156-q13",
+      "design": "SPD156",
+      "category": "tricky",
+      "note": "middle of closed drafting gap G02 (0.887 long)",
+      "point": {
+        "x": 382.806,
+        "y": 234.96
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "ambiguous",
+          "reason": "within 3 of gap-crease G02",
+          "candidates": [
+            "P05",
+            "P07",
+            "P08",
+            "P10",
+            "outside"
+          ],
+          "nearestLine": {
+            "id": "G02",
+            "kind": "gap-crease",
+            "distance": 0.001
+          }
+        },
+        "lineKind": {
+          "status": "ambiguous",
+          "reason": "cut and crease both within the band (junction or crease drawn on a cut)",
+          "candidates": [
+            "crease",
+            "cut"
+          ],
+          "lines": [
+            "G02",
+            "F04",
+            "C03",
+            "F06",
+            "F08"
+          ]
+        }
+      }
+    },
+    {
+      "id": "SPD156-q14",
+      "design": "SPD156",
+      "category": "tricky",
+      "note": "corner where P04 and P05 only touch (0.575 shared)",
+      "point": {
+        "x": 233.759,
+        "y": 383.98
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "ambiguous",
+          "reason": "within 3 of crease F04",
+          "candidates": [
+            "P01",
+            "P04",
+            "P05",
+            "P07",
+            "outside"
+          ],
+          "nearestLine": {
+            "id": "F04",
+            "kind": "crease",
+            "distance": 0.004
+          }
+        },
+        "lineKind": {
+          "status": "ambiguous",
+          "reason": "cut and crease both within the band (junction or crease drawn on a cut)",
+          "candidates": [
+            "crease",
+            "cut"
+          ],
+          "lines": [
+            "F04",
+            "C03",
+            "G01",
+            "F05",
+            "F01"
+          ]
+        }
+      }
+    },
+    {
+      "id": "SPD358A-q01",
+      "design": "SPD358A",
+      "category": "interior",
+      "note": "interior point of P03 (area 4790.926)",
+      "point": {
+        "x": 157.603,
+        "y": 317.974
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "panel",
+          "panel": "P03",
+          "piece": "K1"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD358A-q02",
+      "design": "SPD358A",
+      "category": "interior",
+      "note": "interior point of P11 (area 1647.494)",
+      "point": {
+        "x": 272.275,
+        "y": 184.636
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "panel",
+          "panel": "P11",
+          "piece": "K3"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD358A-q03",
+      "design": "SPD358A",
+      "category": "interior",
+      "note": "interior point of P07 (area 2218.623)",
+      "point": {
+        "x": 219.907,
+        "y": 245.836
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "panel",
+          "panel": "P07",
+          "piece": "K2"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD358A-q04",
+      "design": "SPD358A",
+      "category": "near-crease",
+      "note": "1 unit from F02",
+      "point": {
+        "x": 189.844,
+        "y": 318.073
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "ambiguous",
+          "reason": "within 3 of crease F02",
+          "candidates": [
+            "P01",
+            "P03"
+          ],
+          "nearestLine": {
+            "id": "F02",
+            "kind": "crease",
+            "distance": 1
+          }
+        },
+        "lineKind": {
+          "status": "crease",
+          "lines": [
+            "F02"
+          ],
+          "distance": 1
+        }
+      }
+    },
+    {
+      "id": "SPD358A-q05",
+      "design": "SPD358A",
+      "category": "near-crease",
+      "note": "6 units from F02 (side +)",
+      "point": {
+        "x": 194.844,
+        "y": 318.073
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "panel",
+          "panel": "P01",
+          "piece": "K1"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD358A-q06",
+      "design": "SPD358A",
+      "category": "near-crease",
+      "note": "6 units from F02 (side -)",
+      "point": {
+        "x": 182.844,
+        "y": 318.073
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "panel",
+          "panel": "P03",
+          "piece": "K1"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD358A-q07",
+      "design": "SPD358A",
+      "category": "near-crease",
+      "note": "on the shortest fold line F04",
+      "point": {
+        "x": 255.518,
+        "y": 245.965
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "ambiguous",
+          "reason": "within 3 of crease F04",
+          "candidates": [
+            "P05",
+            "P07"
+          ],
+          "nearestLine": {
+            "id": "F04",
+            "kind": "crease",
+            "distance": 0
+          }
+        },
+        "lineKind": {
+          "status": "crease",
+          "lines": [
+            "F04"
+          ],
+          "distance": 0
+        }
+      }
+    },
+    {
+      "id": "SPD358A-q08",
+      "design": "SPD358A",
+      "category": "near-cut",
+      "note": "1 unit from C02",
+      "point": {
+        "x": 255.398,
+        "y": 229.255
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "ambiguous",
+          "reason": "within 3 of cut C02",
+          "candidates": [
+            "P05",
+            "P07",
+            "outside"
+          ],
+          "nearestLine": {
+            "id": "C02",
+            "kind": "cut",
+            "distance": 1
+          }
+        },
+        "lineKind": {
+          "status": "ambiguous",
+          "reason": "cut and crease both within the band (junction or crease drawn on a cut)",
+          "candidates": [
+            "crease",
+            "cut"
+          ],
+          "lines": [
+            "C02",
+            "F04"
+          ]
+        }
+      }
+    },
+    {
+      "id": "SPD358A-q09",
+      "design": "SPD358A",
+      "category": "near-cut",
+      "note": "6 units from C02 (side +)",
+      "point": {
+        "x": 255.398,
+        "y": 224.255
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "outside"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD358A-q10",
+      "design": "SPD358A",
+      "category": "near-cut",
+      "note": "6 units from C02 (side -)",
+      "point": {
+        "x": 255.398,
+        "y": 236.255
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "ambiguous",
+          "reason": "within 3 of crease F04",
+          "candidates": [
+            "P05",
+            "P07"
+          ],
+          "nearestLine": {
+            "id": "F04",
+            "kind": "crease",
+            "distance": 0.12
+          }
+        },
+        "lineKind": {
+          "status": "crease",
+          "lines": [
+            "F04"
+          ],
+          "distance": 0.12
+        }
+      }
+    },
+    {
+      "id": "SPD358A-q11",
+      "design": "SPD358A",
+      "category": "outside",
+      "note": "10 units beyond the lower-left corner of the geometry",
+      "point": {
+        "x": 116.361,
+        "y": 147.519
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "outside"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD358A-q12",
+      "design": "SPD358A",
+      "category": "tricky",
+      "note": "middle of closed drafting gap G01 (0.775 long)",
+      "point": {
+        "x": 190.281,
+        "y": 157.998
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "ambiguous",
+          "reason": "within 3 of gap-crease G01",
+          "candidates": [
+            "P08",
+            "P09",
+            "outside"
+          ],
+          "nearestLine": {
+            "id": "G01",
+            "kind": "gap-crease",
+            "distance": 0
+          }
+        },
+        "lineKind": {
+          "status": "ambiguous",
+          "reason": "cut and crease both within the band (junction or crease drawn on a cut)",
+          "candidates": [
+            "crease",
+            "cut"
+          ],
+          "lines": [
+            "G01",
+            "F06",
+            "C03"
+          ]
+        }
+      }
+    },
+    {
+      "id": "SPD212-q01",
+      "design": "SPD212",
+      "category": "interior",
+      "note": "interior point of P01 (area 10716.839)",
+      "point": {
+        "x": 254.074,
+        "y": 392.172
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "panel",
+          "panel": "P01",
+          "piece": "K1"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD212-q02",
+      "design": "SPD212",
+      "category": "interior",
+      "note": "interior point of P08 (area 1208.256)",
+      "point": {
+        "x": 334.303,
+        "y": 255.594
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "panel",
+          "panel": "P08",
+          "piece": "K3"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD212-q03",
+      "design": "SPD212",
+      "category": "interior",
+      "note": "interior point of P07 (area 1235.328)",
+      "point": {
+        "x": 172.911,
+        "y": 255.594
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "panel",
+          "panel": "P07",
+          "piece": "K2"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD212-q04",
+      "design": "SPD212",
+      "category": "near-crease",
+      "note": "1 unit from F01",
+      "point": {
+        "x": 254.074,
+        "y": 349.914
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "ambiguous",
+          "reason": "within 3 of crease F01",
+          "candidates": [
+            "P01",
+            "P04"
+          ],
+          "nearestLine": {
+            "id": "F01",
+            "kind": "crease",
+            "distance": 1
+          }
+        },
+        "lineKind": {
+          "status": "crease",
+          "lines": [
+            "F01"
+          ],
+          "distance": 1
+        }
+      }
+    },
+    {
+      "id": "SPD212-q05",
+      "design": "SPD212",
+      "category": "near-crease",
+      "note": "6 units from F01 (side +)",
+      "point": {
+        "x": 254.074,
+        "y": 354.914
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "panel",
+          "panel": "P01",
+          "piece": "K1"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD212-q06",
+      "design": "SPD212",
+      "category": "near-crease",
+      "note": "6 units from F01 (side -)",
+      "point": {
+        "x": 254.074,
+        "y": 342.914
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "panel",
+          "panel": "P04",
+          "piece": "K1"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD212-q07",
+      "design": "SPD212",
+      "category": "near-crease",
+      "note": "on the shortest fold line F08",
+      "point": {
+        "x": 439.624,
+        "y": 255.582
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "ambiguous",
+          "reason": "within 3 of crease F08",
+          "candidates": [
+            "P09",
+            "P10"
+          ],
+          "nearestLine": {
+            "id": "F08",
+            "kind": "crease",
+            "distance": 0
+          }
+        },
+        "lineKind": {
+          "status": "crease",
+          "lines": [
+            "F08"
+          ],
+          "distance": 0
+        }
+      }
+    },
+    {
+      "id": "SPD212-q08",
+      "design": "SPD212",
+      "category": "near-cut",
+      "note": "1 unit from C01",
+      "point": {
+        "x": 317.024,
+        "y": 262.481
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "ambiguous",
+          "reason": "within 3 of cut C01",
+          "candidates": [
+            "P04",
+            "P11",
+            "outside"
+          ],
+          "nearestLine": {
+            "id": "C01",
+            "kind": "cut",
+            "distance": 1
+          }
+        },
+        "lineKind": {
+          "status": "ambiguous",
+          "reason": "cut and crease both within the band (junction or crease drawn on a cut)",
+          "candidates": [
+            "crease",
+            "cut"
+          ],
+          "lines": [
+            "C01",
+            "F04"
+          ]
+        }
+      }
+    },
+    {
+      "id": "SPD212-q09",
+      "design": "SPD212",
+      "category": "near-cut",
+      "note": "6 units from C01 (side +)",
+      "point": {
+        "x": 322.024,
+        "y": 262.481
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "outside"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "id": "SPD212-q10",
+      "design": "SPD212",
+      "category": "near-cut",
+      "note": "6 units from C01 (side -)",
+      "point": {
+        "x": 310.024,
+        "y": 262.481
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "ambiguous",
+          "reason": "within 3 of crease F04",
+          "candidates": [
+            "P04",
+            "P11"
+          ],
+          "nearestLine": {
+            "id": "F04",
+            "kind": "crease",
+            "distance": 0.021
+          }
+        },
+        "lineKind": {
+          "status": "crease",
+          "lines": [
+            "F04"
+          ],
+          "distance": 0.021
+        }
+      }
+    },
+    {
+      "id": "SPD212-q11",
+      "design": "SPD212",
+      "category": "outside",
+      "note": "10 units beyond the lower-left corner of the geometry",
+      "point": {
+        "x": 45.25,
+        "y": 66.826
+      },
+      "oracle": {
+        "panelAt": {
+          "status": "outside"
+        },
+        "lineKind": {
+          "status": "none"
+        }
+      }
+    }
+  ]
+}

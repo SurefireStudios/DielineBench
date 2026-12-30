@@ -1,0 +1,78 @@
+{
+  "runId": "RUN-gate4b-dev-anthropic-20261105T172637Z",
+  "n": 24,
+  "taskId": "SPD190-orientation-01",
+  "model": "anthropic",
+  "provider": "anthropic",
+  "requestedModel": "claude-opus-5-5",
+  "resolvedModel": "claude-opus-5-5",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Messages API, anthropic-version 2026-10-21, non-streaming",
+    "temperature": "not settable: Claude Opus 5.5 rejects temperature/top_p/top_k (400); provider default sampling",
+    "topP": "not settable (see temperature)",
+    "reasoning": "adaptive thinking is always on for this model and cannot be disabled; thinking parameter omitted; thinking display left at its default (omitted), so no reasoning text is requested or returned",
+    "effort": "high",
+    "maxOutputTokens": 32000,
+    "maxOutputTokensNote": "max_tokens caps thinking and visible output together",
+    "imageResolution": "not exposed; PNG sent at native size (Gate 4B images are at most 1568 px on the long side)",
+    "refusalFallbacks": "not enabled: a server-side fallback would answer with a different model",
+    "system": "none"
+  },
+  "promptSha256": "dab8dd0fa07287782dd6a133a0062f63710a9aaed0670cc4ad25b577da497b5b",
+  "imageSha256": "3e5209e16c704bd83cc033ed5ca47e966babea319b983bdbef135d1c1bb2cd5a",
+  "requestBodySha256": "9e231b6562ff224fc80d18765a97be27ed4e7bbc21b38fae395f24b5a9d81e68",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "base64",
+      "claude-opus-5-5",
+      "high",
+      "image",
+      "image/png",
+      "text",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-05T17:39:07.810Z",
+  "responseTimestamp": "2026-11-05T17:39:19.739Z",
+  "latencyMs": 11929,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "request-id": "req_011CgkBxZQMYJM6mZhK7uZrL"
+  },
+  "providerResponseId": "msg_011CgkBxZhioyH6JHtmjhbka",
+  "finish": "end_turn",
+  "usage": {
+    "input_tokens": 2256,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 962,
+    "output_tokens_details": {
+      "thinking_tokens": 657
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "rawResponse": {
+    "file": "raw/24-SPD190-orientation-01.response.raw",
+    "sha256": "86c8fa43e8b62ab06e3fa82bf1f6ba8eade31026fbea9b1dbd8911b2e509613d",
+    "bytes": 4591,
+    "json": true
+  },
+  "visibleText": "**up**\n\n1. **The layout.** The vertical strip of panels alternates short and tall: P02 (short), P08 (tall), short, tall, short. The tall panels carry the side flaps with diagonal creases, and the short panels carry the tapered end flaps. The strip wraps into a box. P08 is one large face, the middle short panel and the tall panel below it form the next faces, and the top and bottom short panels (P02 and the last one) close the loop.\n\n2. **P02's position.** P02 joins P08 along the crease at P02's bottom edge. When P08 is horizontal on top, P02 folds down from that crease and becomes a vertical side wall. The printed side faces outward.\n\n3. **The arrow.** On the flat sheet, the arrow points down, toward that shared crease with P08. In the assembled box, the crease is the top edge of P02, where it meets the top face. So the arrow still points toward the crease, which is now up.",
+  "parsedAnswer": null,
+  "grade": {
+    "graderVersion": "dielinebench.gate4b.grader/1",
+    "answer": null,
+    "rule": "unparsed",
+    "strictFormat": false,
+    "correct": false
+  },
+  "retryHistory": []
+}

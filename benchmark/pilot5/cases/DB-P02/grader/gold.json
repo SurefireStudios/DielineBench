@@ -1,0 +1,440 @@
+{
+  "schemaVersion": "dielinebench.pilot5.gold/1",
+  "caseId": "DB-P02",
+  "sourceDesign": "SPD404A",
+  "capability": "region_crossings",
+  "counterfactualOf": null,
+  "oracle": {
+    "modelFile": "corpus/pool/oracle-models/SPD404A.json",
+    "modelSha256": "770622ff954b077c8bccab7fa2df236103ec55543151df01e729d47490053c23",
+    "tolerances": {
+      "bandPt": 3,
+      "onLinePt": 1.5,
+      "edgeMatchPt": 1,
+      "minSharedPt": 3
+    }
+  },
+  "graderVersion": "dielinebench.pilot5.grader/2",
+  "expectedResponse": {
+    "A": "crease",
+    "B": "cut",
+    "C": "both",
+    "D": "neither"
+  },
+  "requirements": [
+    {
+      "id": "A",
+      "key": "A",
+      "type": "enum",
+      "options": [
+        "cut",
+        "crease",
+        "both",
+        "neither"
+      ],
+      "expected": "crease",
+      "findings": {
+        "cut": [
+          "cut",
+          "both"
+        ],
+        "crease": [
+          "crease",
+          "both"
+        ]
+      }
+    },
+    {
+      "id": "B",
+      "key": "B",
+      "type": "enum",
+      "options": [
+        "cut",
+        "crease",
+        "both",
+        "neither"
+      ],
+      "expected": "cut",
+      "findings": {
+        "cut": [
+          "cut",
+          "both"
+        ],
+        "crease": [
+          "crease",
+          "both"
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "key": "C",
+      "type": "enum",
+      "options": [
+        "cut",
+        "crease",
+        "both",
+        "neither"
+      ],
+      "expected": "both",
+      "findings": {
+        "cut": [
+          "cut",
+          "both"
+        ],
+        "crease": [
+          "crease",
+          "both"
+        ]
+      }
+    },
+    {
+      "id": "D",
+      "key": "D",
+      "type": "enum",
+      "options": [
+        "cut",
+        "crease",
+        "both",
+        "neither"
+      ],
+      "expected": "neither",
+      "findings": {
+        "cut": [
+          "cut",
+          "both"
+        ],
+        "crease": [
+          "crease",
+          "both"
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "object": "A",
+      "oracle": "regionCrossings",
+      "input": [
+        {
+          "x": 241,
+          "y": 242.424
+        },
+        {
+          "x": 271,
+          "y": 242.424
+        },
+        {
+          "x": 271,
+          "y": 266.424
+        },
+        {
+          "x": 241,
+          "y": 266.424
+        }
+      ],
+      "result": {
+        "status": "determinate",
+        "crosses": {
+          "cut": [],
+          "crease": [
+            "F05"
+          ]
+        },
+        "crossesCut": false,
+        "crossesCrease": true,
+        "ambiguousLines": [],
+        "panels": {
+          "overlaps": [
+            "P05",
+            "P08"
+          ],
+          "ambiguous": []
+        },
+        "pieces": {
+          "overlaps": [
+            "K1"
+          ],
+          "ambiguous": []
+        },
+        "extendsOutsideMaterial": false,
+        "reasons": []
+      },
+      "clarity": {
+        "band": 8,
+        "result": {
+          "status": "determinate",
+          "crosses": {
+            "cut": [],
+            "crease": [
+              "F05"
+            ]
+          },
+          "crossesCut": false,
+          "crossesCrease": true,
+          "ambiguousLines": [],
+          "panels": {
+            "overlaps": [
+              "P05",
+              "P08"
+            ],
+            "ambiguous": []
+          },
+          "pieces": {
+            "overlaps": [
+              "K1"
+            ],
+            "ambiguous": []
+          },
+          "extendsOutsideMaterial": false,
+          "reasons": []
+        }
+      },
+      "explanation": "Region A: no cut line runs through it; crease F05 runs through it; it lies entirely on the board; it covers panel(s) P05, P08 of piece(s) K1. Each crossing line runs at least 8 units inside the region, and every other line is more than 8 units away from it."
+    },
+    {
+      "object": "B",
+      "oracle": "regionCrossings",
+      "input": [
+        {
+          "x": 81.235,
+          "y": 242.425
+        },
+        {
+          "x": 111.235,
+          "y": 242.425
+        },
+        {
+          "x": 111.235,
+          "y": 266.425
+        },
+        {
+          "x": 81.235,
+          "y": 266.425
+        }
+      ],
+      "result": {
+        "status": "determinate",
+        "crosses": {
+          "cut": [
+            "C03"
+          ],
+          "crease": []
+        },
+        "crossesCut": true,
+        "crossesCrease": false,
+        "ambiguousLines": [],
+        "panels": {
+          "overlaps": [
+            "P02",
+            "P09"
+          ],
+          "ambiguous": []
+        },
+        "pieces": {
+          "overlaps": [
+            "K1"
+          ],
+          "ambiguous": []
+        },
+        "extendsOutsideMaterial": false,
+        "reasons": []
+      },
+      "clarity": {
+        "band": 8,
+        "result": {
+          "status": "determinate",
+          "crosses": {
+            "cut": [
+              "C03"
+            ],
+            "crease": []
+          },
+          "crossesCut": true,
+          "crossesCrease": false,
+          "ambiguousLines": [],
+          "panels": {
+            "overlaps": [
+              "P02",
+              "P09"
+            ],
+            "ambiguous": []
+          },
+          "pieces": {
+            "overlaps": [
+              "K1"
+            ],
+            "ambiguous": []
+          },
+          "extendsOutsideMaterial": false,
+          "reasons": []
+        }
+      },
+      "explanation": "Region B: cut C03 runs through it; no crease line runs through it; it lies entirely on the board; it covers panel(s) P02, P09 of piece(s) K1. Each crossing line runs at least 8 units inside the region, and every other line is more than 8 units away from it."
+    },
+    {
+      "object": "C",
+      "oracle": "regionCrossings",
+      "input": [
+        {
+          "x": 360,
+          "y": 242
+        },
+        {
+          "x": 392,
+          "y": 242
+        },
+        {
+          "x": 392,
+          "y": 268
+        },
+        {
+          "x": 360,
+          "y": 268
+        }
+      ],
+      "result": {
+        "status": "determinate",
+        "crosses": {
+          "cut": [
+            "C02"
+          ],
+          "crease": [
+            "F02"
+          ]
+        },
+        "crossesCut": true,
+        "crossesCrease": true,
+        "ambiguousLines": [],
+        "panels": {
+          "overlaps": [
+            "P01",
+            "P04",
+            "P06",
+            "P07"
+          ],
+          "ambiguous": []
+        },
+        "pieces": {
+          "overlaps": [
+            "K1"
+          ],
+          "ambiguous": []
+        },
+        "extendsOutsideMaterial": false,
+        "reasons": []
+      },
+      "clarity": {
+        "band": 8,
+        "result": {
+          "status": "determinate",
+          "crosses": {
+            "cut": [
+              "C02"
+            ],
+            "crease": [
+              "F02"
+            ]
+          },
+          "crossesCut": true,
+          "crossesCrease": true,
+          "ambiguousLines": [],
+          "panels": {
+            "overlaps": [
+              "P01",
+              "P04",
+              "P06",
+              "P07"
+            ],
+            "ambiguous": []
+          },
+          "pieces": {
+            "overlaps": [
+              "K1"
+            ],
+            "ambiguous": []
+          },
+          "extendsOutsideMaterial": false,
+          "reasons": []
+        }
+      },
+      "explanation": "Region C: cut C02 runs through it; crease F02 runs through it; it lies entirely on the board; it covers panel(s) P01, P04, P06, P07 of piece(s) K1. Each crossing line runs at least 8 units inside the region, and every other line is more than 8 units away from it."
+    },
+    {
+      "object": "D",
+      "oracle": "regionCrossings",
+      "input": [
+        {
+          "x": 145,
+          "y": 190
+        },
+        {
+          "x": 177,
+          "y": 190
+        },
+        {
+          "x": 177,
+          "y": 214
+        },
+        {
+          "x": 145,
+          "y": 214
+        }
+      ],
+      "result": {
+        "status": "determinate",
+        "crosses": {
+          "cut": [],
+          "crease": []
+        },
+        "crossesCut": false,
+        "crossesCrease": false,
+        "ambiguousLines": [],
+        "panels": {
+          "overlaps": [
+            "P10"
+          ],
+          "ambiguous": []
+        },
+        "pieces": {
+          "overlaps": [
+            "K1"
+          ],
+          "ambiguous": []
+        },
+        "extendsOutsideMaterial": false,
+        "reasons": []
+      },
+      "clarity": {
+        "band": 8,
+        "result": {
+          "status": "determinate",
+          "crosses": {
+            "cut": [],
+            "crease": []
+          },
+          "crossesCut": false,
+          "crossesCrease": false,
+          "ambiguousLines": [],
+          "panels": {
+            "overlaps": [
+              "P10"
+            ],
+            "ambiguous": []
+          },
+          "pieces": {
+            "overlaps": [
+              "K1"
+            ],
+            "ambiguous": []
+          },
+          "extendsOutsideMaterial": false,
+          "reasons": []
+        }
+      },
+      "explanation": "Region D: no cut line runs through it; no crease line runs through it; it lies entirely on the board; it covers panel(s) P10 of piece(s) K1. Each crossing line runs at least 8 units inside the region, and every other line is more than 8 units away from it."
+    }
+  ],
+  "dependencies": [],
+  "humanJudgement": "none in the answer: every expected value is computed by the frozen Gate 1 oracles from the stored artwork coordinates"
+}

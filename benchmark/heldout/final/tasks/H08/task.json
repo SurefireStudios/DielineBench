@@ -1,0 +1,179 @@
+{
+  "schemaVersion": "dielinebench.gate5.task/1",
+  "designId": "SPD256",
+  "type": "appearance-bias",
+  "panel": "P04",
+  "view": "inside",
+  "rotationDeg": 180,
+  "gold": "up",
+  "hingesFromAnchor": 2,
+  "taskId": "H08",
+  "pair": "H07",
+  "flatDirection": "down",
+  "capability": "Physical Orientation Reasoning",
+  "determinacy": "proven",
+  "determinacyEvidence": {
+    "designId": "SPD256",
+    "panel": "P04",
+    "view": "inside",
+    "status": "proven",
+    "reasons": [],
+    "path": [
+      "F07",
+      "F04"
+    ],
+    "searched": {
+      "folds": [
+        "F07",
+        "F16",
+        "F12C",
+        "F13C",
+        "F04"
+      ],
+      "combinations": 4375,
+      "survivors": 3
+    },
+    "directions": {
+      "0": [
+        "down"
+      ],
+      "90": [
+        "left"
+      ],
+      "180": [
+        "up"
+      ],
+      "270": [
+        "right"
+      ]
+    },
+    "survivors": [
+      "F07=M90 F16=M90 F12C=M90 F13C=M90 F04=M180",
+      "F07=M90 F16=M90 F12C=M90 F13C=M90 F04=V180",
+      "F07=M90 F16=M90 F12C=M90 F13C=M90 F04=M154.52"
+    ],
+    "recordAmongSurvivors": true,
+    "gold": {
+      "0": "down",
+      "90": "left",
+      "180": "up",
+      "270": "right"
+    }
+  },
+  "assemblySentence": "The finished object is an open-top tray. The printed side is on the outside of its base and four walls. Any panel beyond a wall folds over that wall's top edge and goes down inside the tray.",
+  "viewingFrame": {
+    "vertical": {
+      "panel": "P12",
+      "face": "bottom"
+    },
+    "front": "P23"
+  },
+  "sources": {
+    "annotationSha256": "40a2d5f150c685e1345264d4975f691534388b966a8c456685fce8c371c55f84",
+    "kitManifestSha256": "10ab5307329ceec01ec17a195391b24ee594f76e95d75750dbbc6f8ea98ac98d",
+    "oracleModelSha256": "fef6b2703df1b96b960f4411f02060352ce713896b253572c1c61f1677c43a2e"
+  },
+  "flatGeometrySha256": "b7fb35d0437f6043088ea95c302f0c159b65ebe0ca442489645bcc1462eb2a25",
+  "artworkSpec": {
+    "kind": "logo",
+    "panel": "P04",
+    "rotationDeg": 180,
+    "center": {
+      "x": 221,
+      "y": 423
+    },
+    "radiusPt": 14
+  },
+  "artworkSpecSha256": "79c0c85a81f0445c7bc90372bdff4cd8190530d964c9f4165fcc973ffff22e8e",
+  "renderSpec": {
+    "schemaVersion": "dielinebench.gate4b.render/1",
+    "geometrySha256": "b7fb35d0437f6043088ea95c302f0c159b65ebe0ca442489645bcc1462eb2a25",
+    "shaded": [
+      "P04",
+      "P12",
+      "P23"
+    ],
+    "labels": [
+      {
+        "panel": "P04",
+        "heightPt": 9,
+        "box": {
+          "x": 237.75,
+          "y": 418.5,
+          "w": 22.5,
+          "h": 9
+        }
+      },
+      {
+        "panel": "P12",
+        "heightPt": 9,
+        "box": {
+          "x": 243.75,
+          "y": 186.5,
+          "w": 22.5,
+          "h": 9
+        }
+      },
+      {
+        "panel": "P23",
+        "heightPt": 9,
+        "box": {
+          "x": 208.75,
+          "y": 118.5,
+          "w": 22.5,
+          "h": 9
+        }
+      }
+    ],
+    "artwork": {
+      "kind": "logo",
+      "panel": "P04",
+      "rotationDeg": 180,
+      "center": {
+        "x": 221,
+        "y": 423
+      },
+      "radiusPt": 14
+    },
+    "page": {
+      "minX": 118.11,
+      "minY": 39.217,
+      "widthPt": 272.693,
+      "heightPt": 432.85,
+      "marginPt": 18,
+      "widthPx": 988,
+      "heightPx": 1568
+    },
+    "style": {
+      "cut": {
+        "color": "#000000",
+        "width": 0.8
+      },
+      "crease": {
+        "color": "#000000",
+        "width": 0.7,
+        "dash": [
+          4,
+          3
+        ]
+      },
+      "shade": "#e6e6e6",
+      "label": "#000000",
+      "artwork": "#333333"
+    }
+  },
+  "renderSpecSha256": "23834e4751057d4c09bb72b8c2469df8faf3e65e63f5283d726b55c01f71adf4",
+  "model": {
+    "prompt": {
+      "path": "benchmark/heldout/final/tasks/H08/model/prompt.txt",
+      "sha256": "4790c958be05dbed12d50ed8680326f295aac4d2b8518d1dd60cc932e5135f7a"
+    },
+    "image": {
+      "path": "benchmark/heldout/final/tasks/H08/model/image.png",
+      "sha256": "724e580832654b93568e8d59014bbcb916e7c3114b3e386eb23816a7722f11b4",
+      "widthPx": 988,
+      "heightPx": 1568,
+      "mediaType": "image/png"
+    }
+  }
+}

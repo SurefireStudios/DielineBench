@@ -1,0 +1,78 @@
+{
+  "runId": "RUN-gate4b-dev-anthropic-20261105T172637Z",
+  "n": 26,
+  "taskId": "SPD190-orientation-03",
+  "model": "anthropic",
+  "provider": "anthropic",
+  "requestedModel": "claude-opus-5-5",
+  "resolvedModel": "claude-opus-5-5",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Messages API, anthropic-version 2026-10-21, non-streaming",
+    "temperature": "not settable: Claude Opus 5.5 rejects temperature/top_p/top_k (400); provider default sampling",
+    "topP": "not settable (see temperature)",
+    "reasoning": "adaptive thinking is always on for this model and cannot be disabled; thinking parameter omitted; thinking display left at its default (omitted), so no reasoning text is requested or returned",
+    "effort": "high",
+    "maxOutputTokens": 32000,
+    "maxOutputTokensNote": "max_tokens caps thinking and visible output together",
+    "imageResolution": "not exposed; PNG sent at native size (Gate 4B images are at most 1568 px on the long side)",
+    "refusalFallbacks": "not enabled: a server-side fallback would answer with a different model",
+    "system": "none"
+  },
+  "promptSha256": "f8dde425794af7b20d18699d8b203c75b025494ddf7a51bbd68361773c7fb3df",
+  "imageSha256": "1167a60e8ea2a51f6b826d7eb2987e63b7a2375e5936d38edf0a54a1bc61d918",
+  "requestBodySha256": "78f806e576de9f1c432767586149ef63076ef8d09c6c12508337c8cea4a71611",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "base64",
+      "claude-opus-5-5",
+      "high",
+      "image",
+      "image/png",
+      "text",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-05T17:40:14.142Z",
+  "responseTimestamp": "2026-11-05T17:41:18.565Z",
+  "latencyMs": 64423,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "request-id": "req_011CgkC3T41StaZxyfSGAxcL"
+  },
+  "providerResponseId": "msg_011CgkC3TnuSmUH5ZdcnzgC6",
+  "finish": "end_turn",
+  "usage": {
+    "input_tokens": 2259,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 5821,
+    "output_tokens_details": {
+      "thinking_tokens": 5319
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "rawResponse": {
+    "file": "raw/26-SPD190-orientation-03.response.raw",
+    "sha256": "f2634e4b55ce5e81fc7edd321871c1d6dc8dc5fcb833e99e53f73cd60cc19b13",
+    "bytes": 22500,
+    "json": true
+  },
+  "visibleText": "**left**\n\nThis assumes P05 folds inward, which the drawing does not state.\n\n1. **Overall shape.** The centre column is a strip, the P08 square, a strip, a second square and a strip. This wraps into a shallow box. P08 is the lid, the second square is the base, and P02 is the front wall. The side flaps fold down to form the end walls.\n\n2. **Orienting the lid.** Put P08 on top with P02 hanging toward you. The sheet's \"up\" direction then points toward you. Seen from above, the sheet is turned 180°, so the sheet's right edge points to your left. P05 sits on P08's right-hand side flap, so it ends up in the end wall on your left.\n\n3. **The end wall.** That flap folds down 90°. The sheet's rightward direction, away from P08, now points straight down. Moving down the sheet, away from P02, now runs toward the back of the box.\n\n4. **The P05 corner.** The diagonal crease lets the P05 triangle fold 180° inward against the inside of the end wall. I am assuming this fold because the crease would otherwise do nothing. Folding over a 45° line swaps the two directions. The arrow, which pointed sheet-right, now points along the sheet's downward direction, which is toward the back of the box. After this fold the printed face points outward, toward the wall.\n\n5. **Viewing from outside.** Stand at the left end and look inward. The back of the box is then on your left, so the arrow points left.\n\nIf P05 instead stayed flat in the end wall, the arrow would point down.",
+  "parsedAnswer": null,
+  "grade": {
+    "graderVersion": "dielinebench.gate4b.grader/1",
+    "answer": null,
+    "rule": "unparsed",
+    "strictFormat": false,
+    "correct": false
+  },
+  "retryHistory": []
+}

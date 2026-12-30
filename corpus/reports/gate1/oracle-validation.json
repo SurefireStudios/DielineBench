@@ -1,0 +1,359 @@
+{
+  "generatedBy": "scripts/gate1/run.ts",
+  "grid": {
+    "stepUnits": 4,
+    "points": 74990,
+    "determinate": 61996,
+    "agree": 61996,
+    "abstain": 0,
+    "disagreements": []
+  },
+  "probesVsRaster": {
+    "determinateProbes": 96,
+    "agree": 96,
+    "rasterAbstain": 0,
+    "disagreements": []
+  },
+  "automatedProbes": {
+    "total": 156,
+    "note": "every generated probe; automated diagnostics, not part of the human exit"
+  },
+  "human": {
+    "precommitted": 52,
+    "labelled": 52,
+    "panel": {
+      "determinate": 30,
+      "determinateAgree": 30,
+      "ambiguous": 22,
+      "ambiguousAccepted": 22
+    },
+    "line": {
+      "determinate": 41,
+      "determinateAgree": 31,
+      "ambiguous": 11,
+      "ambiguousAccepted": 11
+    },
+    "disagreements": 10,
+    "unresolved": 0,
+    "selectionFile": "docs/manual-review/gate1-human-probe-selection.json",
+    "disagreementDetails": [
+      {
+        "probe": "SPD372A-q10",
+        "design": "SPD372A",
+        "slot": "near-cut",
+        "labelled": true,
+        "panelDeterminate": true,
+        "lineDeterminate": true,
+        "panelAgrees": true,
+        "lineAgrees": false,
+        "disagreement": true,
+        "resolved": true,
+        "label": {
+          "design": "SPD372A",
+          "x": 254.822,
+          "y": 351.038,
+          "panel": "P03",
+          "line": "cut",
+          "note": "",
+          "resolution": "Instrument flaw, not an oracle or reviewer error (2026-10-29, accepted by project owner). The probe sits 6 units (about 2 mm) inside P03, clear of cut C01; the review marker's 6-unit tick touched C01, so 'line' was read as the nearest line. Oracle lineKind 'none' stands; panel answer agrees; human label and oracle geometry unchanged; not relabelled after scoring, to avoid bias."
+        },
+        "oracle": {
+          "panelAt": {
+            "status": "panel",
+            "panel": "P03",
+            "piece": "K1"
+          },
+          "lineKind": {
+            "status": "none"
+          }
+        }
+      },
+      {
+        "probe": "SPD388B-q10",
+        "design": "SPD388B",
+        "slot": "near-cut",
+        "labelled": true,
+        "panelDeterminate": true,
+        "lineDeterminate": true,
+        "panelAgrees": true,
+        "lineAgrees": false,
+        "disagreement": true,
+        "resolved": true,
+        "label": {
+          "design": "SPD388B",
+          "x": 254.005,
+          "y": 339.281,
+          "panel": "P02",
+          "line": "cut",
+          "note": "",
+          "resolution": "Instrument flaw, not an oracle or reviewer error (2026-10-29, accepted by project owner). The probe sits 6 units (about 2 mm) inside P02, clear of cut C01; the review marker's 6-unit tick touched C01, so 'line' was read as the nearest line. Oracle lineKind 'none' stands; panel answer agrees; human label and oracle geometry unchanged; not relabelled after scoring, to avoid bias."
+        },
+        "oracle": {
+          "panelAt": {
+            "status": "panel",
+            "panel": "P02",
+            "piece": "K1"
+          },
+          "lineKind": {
+            "status": "none"
+          }
+        }
+      },
+      {
+        "probe": "SPD384A-q10",
+        "design": "SPD384A",
+        "slot": "near-cut",
+        "labelled": true,
+        "panelDeterminate": true,
+        "lineDeterminate": true,
+        "panelAgrees": true,
+        "lineAgrees": false,
+        "disagreement": true,
+        "resolved": true,
+        "label": {
+          "design": "SPD384A",
+          "x": 253.882,
+          "y": 199.211,
+          "panel": "P07",
+          "line": "unsure",
+          "note": "",
+          "resolution": "Instrument flaw, not an oracle or reviewer error (2026-10-29, accepted by project owner). The probe sits 6 units (about 2 mm) inside P07, clear of cut C01; the review marker's 6-unit tick touched C01, so 'line' was read as the nearest line. Oracle lineKind 'none' stands; panel answer agrees; human label and oracle geometry unchanged; not relabelled after scoring, to avoid bias."
+        },
+        "oracle": {
+          "panelAt": {
+            "status": "panel",
+            "panel": "P07",
+            "piece": "K1"
+          },
+          "lineKind": {
+            "status": "none"
+          }
+        }
+      },
+      {
+        "probe": "SPD404A-q10",
+        "design": "SPD404A",
+        "slot": "near-cut",
+        "labelled": true,
+        "panelDeterminate": true,
+        "lineDeterminate": true,
+        "panelAgrees": true,
+        "lineAgrees": false,
+        "disagreement": true,
+        "resolved": true,
+        "label": {
+          "design": "SPD404A",
+          "x": 255.216,
+          "y": 346.929,
+          "panel": "P05",
+          "line": "cut",
+          "note": "",
+          "resolution": "Instrument flaw, not an oracle or reviewer error (2026-10-29, accepted by project owner). The probe sits 6 units (about 2 mm) inside P05, clear of cut C01; the review marker's 6-unit tick touched C01, so 'line' was read as the nearest line. Oracle lineKind 'none' stands; panel answer agrees; human label and oracle geometry unchanged; not relabelled after scoring, to avoid bias."
+        },
+        "oracle": {
+          "panelAt": {
+            "status": "panel",
+            "panel": "P05",
+            "piece": "K1"
+          },
+          "lineKind": {
+            "status": "none"
+          }
+        }
+      },
+      {
+        "probe": "SPD082-q09",
+        "design": "SPD082",
+        "slot": "near-cut",
+        "labelled": true,
+        "panelDeterminate": true,
+        "lineDeterminate": true,
+        "panelAgrees": true,
+        "lineAgrees": false,
+        "disagreement": true,
+        "resolved": true,
+        "label": {
+          "design": "SPD082",
+          "x": -24.693,
+          "y": 65.527,
+          "panel": "P11",
+          "line": "cut",
+          "note": "",
+          "resolution": "Instrument flaw, not an oracle or reviewer error (2026-10-29, accepted by project owner). The probe sits 6 units (about 2 mm) inside P11, clear of cut C02; the review marker's 6-unit tick touched C02, so 'line' was read as the nearest line. Oracle lineKind 'none' stands; panel answer agrees; human label and oracle geometry unchanged; not relabelled after scoring, to avoid bias."
+        },
+        "oracle": {
+          "panelAt": {
+            "status": "panel",
+            "panel": "P11",
+            "piece": "K1"
+          },
+          "lineKind": {
+            "status": "none"
+          }
+        }
+      },
+      {
+        "probe": "SPD134-q09",
+        "design": "SPD134",
+        "slot": "near-cut",
+        "labelled": true,
+        "panelDeterminate": true,
+        "lineDeterminate": true,
+        "panelAgrees": true,
+        "lineAgrees": false,
+        "disagreement": true,
+        "resolved": true,
+        "label": {
+          "design": "SPD134",
+          "x": 281.076,
+          "y": 177.788,
+          "panel": "P12",
+          "line": "cut",
+          "note": "",
+          "resolution": "Instrument flaw, not an oracle or reviewer error (2026-10-29, accepted by project owner). The probe sits 6 units (about 2 mm) inside P12, clear of cut C01; the review marker's 6-unit tick touched C01, so 'line' was read as the nearest line. Oracle lineKind 'none' stands; panel answer agrees; human label and oracle geometry unchanged; not relabelled after scoring, to avoid bias."
+        },
+        "oracle": {
+          "panelAt": {
+            "status": "panel",
+            "panel": "P12",
+            "piece": "K1"
+          },
+          "lineKind": {
+            "status": "none"
+          }
+        }
+      },
+      {
+        "probe": "SPD380B-q10",
+        "design": "SPD380B",
+        "slot": "near-cut",
+        "labelled": true,
+        "panelDeterminate": true,
+        "lineDeterminate": true,
+        "panelAgrees": true,
+        "lineAgrees": false,
+        "disagreement": true,
+        "resolved": true,
+        "label": {
+          "design": "SPD380B",
+          "x": 255.022,
+          "y": 312.276,
+          "panel": "P04",
+          "line": "cut",
+          "note": "",
+          "resolution": "Instrument flaw, not an oracle or reviewer error (2026-10-29, accepted by project owner). The probe sits 6 units (about 2 mm) inside P04, clear of cut C01; the review marker's 6-unit tick touched C01, so 'line' was read as the nearest line. Oracle lineKind 'none' stands; panel answer agrees; human label and oracle geometry unchanged; not relabelled after scoring, to avoid bias."
+        },
+        "oracle": {
+          "panelAt": {
+            "status": "panel",
+            "panel": "P04",
+            "piece": "K1"
+          },
+          "lineKind": {
+            "status": "none"
+          }
+        }
+      },
+      {
+        "probe": "SPD190-q09",
+        "design": "SPD190",
+        "slot": "near-cut",
+        "labelled": true,
+        "panelDeterminate": true,
+        "lineDeterminate": true,
+        "panelAgrees": true,
+        "lineAgrees": false,
+        "disagreement": true,
+        "resolved": true,
+        "label": {
+          "design": "SPD190",
+          "x": 283.16,
+          "y": -70.807,
+          "panel": "P06",
+          "line": "cut",
+          "note": "",
+          "resolution": "Instrument flaw, not an oracle or reviewer error (2026-10-29, accepted by project owner). The probe sits 6 units (about 2 mm) inside P06, clear of cut C01; the review marker's 6-unit tick touched C01, so 'line' was read as the nearest line. Oracle lineKind 'none' stands; panel answer agrees; human label and oracle geometry unchanged; not relabelled after scoring, to avoid bias."
+        },
+        "oracle": {
+          "panelAt": {
+            "status": "panel",
+            "panel": "P06",
+            "piece": "K1"
+          },
+          "lineKind": {
+            "status": "none"
+          }
+        }
+      },
+      {
+        "probe": "SPD256-q10",
+        "design": "SPD256",
+        "slot": "near-cut",
+        "labelled": true,
+        "panelDeterminate": true,
+        "lineDeterminate": true,
+        "panelAgrees": true,
+        "lineAgrees": false,
+        "disagreement": true,
+        "resolved": true,
+        "label": {
+          "design": "SPD256",
+          "x": 366.803,
+          "y": 255.642,
+          "panel": "P16",
+          "line": "cut",
+          "note": "",
+          "resolution": "Instrument flaw, not an oracle or reviewer error (2026-10-29, accepted by project owner). The probe sits 6 units (about 2 mm) inside P16, clear of cut C01; the review marker's 6-unit tick touched C01, so 'line' was read as the nearest line. Oracle lineKind 'none' stands; panel answer agrees; human label and oracle geometry unchanged; not relabelled after scoring, to avoid bias."
+        },
+        "oracle": {
+          "panelAt": {
+            "status": "panel",
+            "panel": "P16",
+            "piece": "K1"
+          },
+          "lineKind": {
+            "status": "none"
+          }
+        }
+      },
+      {
+        "probe": "SPD156-q09",
+        "design": "SPD156",
+        "slot": "near-cut",
+        "labelled": true,
+        "panelDeterminate": true,
+        "lineDeterminate": true,
+        "panelAgrees": true,
+        "lineAgrees": false,
+        "disagreement": true,
+        "resolved": true,
+        "label": {
+          "design": "SPD156",
+          "x": 438.861,
+          "y": 371.091,
+          "panel": "P03",
+          "line": "cut",
+          "note": "",
+          "resolution": "Instrument flaw, not an oracle or reviewer error (2026-10-29, accepted by project owner). The probe sits 6 units (about 2 mm) inside P03, clear of cut C03; the review marker's 6-unit tick touched C03, so 'line' was read as the nearest line. Oracle lineKind 'none' stands; panel answer agrees; human label and oracle geometry unchanged; not relabelled after scoring, to avoid bias."
+        },
+        "oracle": {
+          "panelAt": {
+            "status": "panel",
+            "panel": "P03",
+            "piece": "K1"
+          },
+          "lineKind": {
+            "status": "none"
+          }
+        }
+      }
+    ]
+  },
+  "gate1Exit": {
+    "structureSignedOff": "13/13",
+    "structureAccepted": "13/13",
+    "probesLabelled": "52/52",
+    "unresolvedDisagreements": 0,
+    "ready": true
+  }
+}

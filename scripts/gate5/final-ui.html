@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Final task review</title>
+<style>
+  :root { --ink: #1d2733; --muted: #5b6673; --line: #d5dbe2; --bg: #f5f7f9; --card: #fff; --blue: #1f5fa8; --yes: #1d7a46; --no: #b3261e; --red: #c8321f; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--ink); background: var(--bg); }
+  header { padding: 18px 24px 8px; }
+  h1 { font-size: 20px; margin: 0 0 6px; }
+  header p { margin: 4px 0; color: var(--muted); max-width: 980px; }
+  .tabs { display: flex; gap: 6px; padding: 8px 24px 0; flex-wrap: wrap; }
+  .tab { border: 1px solid var(--line); background: var(--card); padding: 7px 12px; border-radius: 8px 8px 0 0; cursor: pointer; font-weight: 600; }
+  .tab.on { color: var(--blue); border-bottom-color: var(--card); }
+  .tab.yes { background: #e4f3ea; } .tab.no { background: #fae6e4; }
+  main { background: var(--card); border-top: 1px solid var(--line); padding: 16px 24px 32px; }
+  .views { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .pane h3 { font-size: 14px; margin: 0 0 6px; }
+  .box3d { height: 440px; border: 1px solid var(--line); border-radius: 10px; position: relative; background: #fbfcfd; }
+  .box3d .btns { position: absolute; right: 8px; top: 8px; display: flex; gap: 6px; }
+  .box3d .btns button { font-size: 12px; padding: 4px 8px; border: 1px solid var(--line); background: #fff; border-radius: 6px; cursor: pointer; }
+  .box3d .btns button.z { font-size: 16px; line-height: 1; min-width: 30px; font-weight: 700; }
+  .box3d .hint { position: absolute; left: 10px; bottom: 8px; font-size: 12px; color: var(--muted); pointer-events: none; }
+  .box3d .pad { position: absolute; right: 8px; bottom: 8px; display: grid; grid-template-columns: repeat(3, 34px); gap: 4px; }
+  .box3d .pad button { height: 30px; font-size: 16px; line-height: 1; border: 1px solid var(--line); background: #fff; border-radius: 6px; cursor: pointer; }
+  #turnUp { grid-column: 2; } #turnLeft { grid-column: 1; }
+  .flat { height: 440px; border: 1px solid var(--line); border-radius: 10px; background: #fff; display: flex; align-items: center; justify-content: center; }
+  .flat img { max-width: 100%; max-height: 100%; }
+  .gold { font-size: 18px; margin: 14px 0 6px; }
+  .gold b { color: var(--red); }
+  .facts { display: grid; grid-template-columns: 170px 1fr; gap: 3px 12px; margin: 8px 0; }
+  .facts dt { color: var(--muted); }
+  .facts dd { margin: 0; }
+  pre { white-space: pre-wrap; background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 10px; font: 13px/1.4 ui-monospace, Consolas, monospace; }
+  .yn { display: flex; gap: 8px; align-items: center; margin: 14px 0; flex-wrap: wrap; }
+  .yn button { font-size: 15px; padding: 8px 18px; border: 1px solid var(--line); background: #fff; border-radius: 8px; cursor: pointer; }
+  .yn button.yes.on { background: var(--yes); color: #fff; border-color: var(--yes); }
+  .yn button.no.on { background: var(--no); color: #fff; border-color: var(--no); }
+  .save { display: flex; gap: 10px; align-items: center; margin-top: 18px; flex-wrap: wrap; border-top: 1px solid var(--line); padding-top: 14px; }
+  .save input { font-size: 15px; padding: 7px 10px; border: 1px solid var(--line); border-radius: 8px; min-width: 240px; }
+  .save button { font-size: 15px; padding: 8px 18px; border: 0; border-radius: 8px; background: var(--blue); color: #fff; cursor: pointer; }
+  .save button:disabled { background: #9db3cc; cursor: default; }
+  .msg.ok { color: var(--yes); } .msg.err { color: var(--no); }
+  @media (max-width: 900px) { .views { grid-template-columns: 1fr; } .box3d, .flat { height: 360px; } .facts { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Final check: the eight benchmark questions</h1>
+  <p>For each question, the left picture shows the folded box from exactly where the question stands you, with the question's panel in yellow and its artwork as a <b style="color:#c8321f">red arrow</b>. The right picture is the flat sheet the model will see. The stated answer should match the way the red arrow points on the left.</p>
+  <p>Press <b>Yes</b> if the question and answer are right, <b>No</b> if anything is wrong. No model has seen any of this. Please keep it away from every AI assistant.</p>
+</header>
+<div class="tabs" id="tabs"></div>
+<main>
+  <div class="views">
+    <div class="pane"><h3>Folded box, from where the question stands you</h3><div class="box3d" id="v3d"><div class="btns"><button class="z" id="zoomOut" title="Zoom out" aria-label="Zoom out">−</button><button class="z" id="zoomIn" title="Zoom in" aria-label="Zoom in">+</button><button id="whole">Whole box</button><button id="reset">Back to question view</button></div><div class="hint">Drag or use the arrows to turn. Scroll or use − and + to zoom.</div><div class="pad"><button id="turnUp" title="Turn the box up" aria-label="Turn the box up">↑</button><button id="turnLeft" title="Turn the box left" aria-label="Turn the box left">←</button><button id="turnDown" title="Turn the box down" aria-label="Turn the box down">↓</button><button id="turnRight" title="Turn the box right" aria-label="Turn the box right">→</button></div></div></div>
+    <div class="pane"><h3>The flat image the model will see</h3><div class="flat"><img id="flat" alt="model-facing flat dieline"></div></div>
+  </div>
+  <div class="gold" id="gold"></div>
+  <dl class="facts" id="facts"></dl>
+  <details><summary>Full prompt the model will see</summary><pre id="prompt"></pre></details>
+  <div class="yn"><span>Is this question and answer right?</span><button class="yes" id="yes">Yes</button><button class="no" id="no">No</button></div>
+  <div class="save"><input id="owner" placeholder="Your name" autocomplete="name"><button id="saveBtn" disabled>Save my review of all 8</button><span id="msg" class="msg"></span></div>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/TrackballControls.js"></script>
+<script>
+const el = (id) => document.getElementById(id);
+let data, current = 0, scene, camera, renderer, controls, group, cam, cutaway = true;
+const answers = {};
+
+function initThree() {
+  const host = el("v3d");
+  renderer = new THREE.WebGLRenderer({ antialias: true });
+  renderer.setPixelRatio(window.devicePixelRatio);
+  renderer.setClearColor(0xfbfcfd);
+  renderer.localClippingEnabled = true;
+  host.prepend(renderer.domElement);
+  scene = new THREE.Scene();
+  camera = new THREE.PerspectiveCamera(30, 1, 1, 10000);
+  // Trackball, not orbit: the question views look straight along the box's up axis, where an orbit control sticks.
+  controls = new THREE.TrackballControls(camera, renderer.domElement);
+  controls.rotateSpeed = 2.5; controls.zoomSpeed = 1.2; controls.noPan = true; controls.staticMoving = true;
+  controls.addEventListener("change", clip);
+  scene.add(new THREE.AmbientLight(0xffffff, 0.8));
+  const sun = new THREE.DirectionalLight(0xffffff, 0.35); sun.position.set(1, 2, 1.5); scene.add(sun);
+  const resize = () => { const w = host.clientWidth, h = host.clientHeight; renderer.setSize(w, h); camera.aspect = w / h; camera.updateProjectionMatrix(); controls.handleResize(); };
+  window.addEventListener("resize", resize); resize();
+  (function loop() { requestAnimationFrame(loop); controls.update(); renderer.render(scene, camera); })();
+  el("reset").onclick = questionView;
+  el("whole").onclick = wholeBox;
+  el("zoomIn").onclick = () => zoom(0.8);
+  el("zoomOut").onclick = () => zoom(1.25);
+  el("turnLeft").onclick = () => turn("up", 15);
+  el("turnRight").onclick = () => turn("up", -15);
+  el("turnUp").onclick = () => turn("right", 15);
+  el("turnDown").onclick = () => turn("right", -15);
+}
+
+function label(text, on, clip = []) {
+  const c = document.createElement("canvas"); c.width = 128; c.height = 64;
+  const g = c.getContext("2d"); g.fillStyle = on ? "rgba(200,50,31,0.95)" : "rgba(255,255,255,0.9)"; g.fillRect(10, 10, 108, 44);
+  g.font = "bold 34px system-ui, sans-serif"; g.fillStyle = on ? "#fff" : "#1d2733"; g.textAlign = "center"; g.textBaseline = "middle"; g.fillText(text, 64, 33);
+  return new THREE.Mesh(new THREE.PlaneGeometry(14, 7), new THREE.MeshBasicMaterial({ map: new THREE.CanvasTexture(c), transparent: true, side: THREE.FrontSide, polygonOffset: true, polygonOffsetFactor: -2, polygonOffsetUnits: -2, clippingPlanes: clip }));
+}
+
+const TUCK_GAP = 0.6;
+const toWorld = (p, [x, y]) => new THREE.Vector3(p.R[0][0] * x + p.R[1][0] * y + p.t[0], p.R[0][1] * x + p.R[1][1] * y + p.t[1], p.R[0][2] * x + p.R[1][2] * y + p.t[2]);
+
+// Two flaps that tuck into each other lie in one plane, so the fold alone cannot show which is on top. Each flap's
+// deep tongue passes over the other flap on its own side of the centre, and under it on the other side. This changes
+// only the picture: each flap keeps its fold, so no direction moves.
+function tuckParts(d) {
+  const parts = new Map();
+  for (const pair of d.tucks ?? []) {
+    const flaps = pair.map((id) => d.panels.find((p) => p.panel === id));
+    const mean = (p) => p.outer.reduce((s, q) => s.add(toWorld(p, q)), new THREE.Vector3()).divideScalar(p.outer.length);
+    const center = mean(flaps[0]).add(mean(flaps[1])).multiplyScalar(0.5);
+    const edges = (p) => p.outer.map((q, i) => [q, p.outer[(i + 1) % p.outer.length]]);
+    const length = ([a, b]) => Math.hypot(b[0] - a[0], b[1] - a[1]);
+    for (const p of flaps) {
+      const hinge = edges(p).reduce((best, e) => (length(e) > length(best) ? e : best));
+      const along = toWorld(p, hinge[1]).sub(toWorld(p, hinge[0])).normalize();
+      const fromHinge = ([x, y]) => Math.abs((hinge[1][0] - hinge[0][0]) * (y - hinge[0][1]) - (hinge[1][1] - hinge[0][1]) * (x - hinge[0][0]));
+      const deep = p.outer.reduce((best, q) => (fromHinge(q) > fromHinge(best) ? q : best));
+      const side = Math.sign(toWorld(p, deep).sub(center).dot(along));
+      const half = (s) => ({ z: s === side ? TUCK_GAP : -TUCK_GAP, clip: [new THREE.Plane(along.clone().multiplyScalar(s), 1 - s * along.dot(center))] });
+      parts.set(p.panel, [half(1), half(-1)]);
+    }
+  }
+  return parts;
+}
+
+function build(d) {
+  if (group) scene.remove(group);
+  group = new THREE.Group();
+  const tucked = tuckParts(d);
+  for (const p of d.panels) {
+    const shape = new THREE.Shape(p.outer.map(([x, y]) => new THREE.Vector2(x, y)));
+    shape.holes = p.holes.map((h) => new THREE.Path(h.map(([x, y]) => new THREE.Vector2(x, y))));
+    const geo = new THREE.ShapeGeometry(shape);
+    const m = new THREE.Matrix4();
+    const [a, b, c] = p.R;
+    m.set(a[0], b[0], c[0], p.t[0], a[1], b[1], c[1], p.t[1], a[2], b[2], c[2], p.t[2], 0, 0, 0, 1);
+    const on = p.panel === d.target;
+    for (const { z, clip } of tucked.get(p.panel) ?? [{ z: 0, clip: [] }]) {
+      const g = new THREE.Group(); g.matrixAutoUpdate = false; g.matrix.copy(m).multiply(new THREE.Matrix4().makeTranslation(0, 0, z));
+      g.add(new THREE.Mesh(geo, new THREE.MeshLambertMaterial({ color: on ? 0xffe36e : 0xbcd7f2, side: THREE.FrontSide, clippingPlanes: clip })));
+      g.add(new THREE.Mesh(geo, new THREE.MeshLambertMaterial({ color: 0xe3cfa8, side: THREE.BackSide, clippingPlanes: clip })));
+      g.add(new THREE.LineLoop(new THREE.BufferGeometry().setFromPoints(p.outer.map(([x, y]) => new THREE.Vector3(x, y, 0))), new THREE.LineBasicMaterial({ color: 0x2b3440, clippingPlanes: clip })));
+      const s = label(p.panel, on, clip); s.position.set(p.label[0], p.label[1], 0.1); g.add(s);
+      group.add(g);
+    }
+  }
+  const tail = new THREE.Vector3(...d.artwork.tail), tip = new THREE.Vector3(...d.artwork.tip), eye = new THREE.Vector3(...d.camera.eye);
+  const dir = tip.clone().sub(tail), len = dir.length();
+  const lift = eye.clone().multiplyScalar(1.4);
+  const arrow = new THREE.ArrowHelper(dir.normalize(), tail.clone().add(lift), len, 0xc8321f, len * 0.42, len * 0.32);
+  group.add(arrow);
+  scene.add(group);
+  cam = d.camera; cam.center = new THREE.Vector3(...d.artwork.center);
+  const box = new THREE.Box3().setFromObject(group);
+  cam.size = box.getSize(new THREE.Vector3()).length();
+  cam.boxCenter = box.getCenter(new THREE.Vector3());
+  controls.minDistance = cam.size * 0.15; controls.maxDistance = cam.size * 12;
+  camera.far = cam.size * 30;
+  controls.handleResize();
+  questionView();
+}
+
+// In the question view anything nearer than the panel is clipped, so an inner wall can be seen through the wall
+// opposite it. The clip follows the camera, so the panel stays in the picture at any zoom, and it goes once the view is
+// turned away, so the box is whole from every other side.
+function clip() {
+  if (!cam?.boxCenter) return;
+  const dir = camera.position.clone().sub(controls.target).normalize();
+  const facing = dir.dot(new THREE.Vector3(...cam.eye)) > 0.97;
+  const n = cutaway && facing ? Math.max(1, camera.position.clone().sub(cam.center).dot(dir) - 70) : 1;
+  if (n !== camera.near) { camera.near = n; camera.updateProjectionMatrix(); }
+}
+
+// Straight at the printed side, the view's up as the question defines it. The view always turns about the box's centre.
+function place() {
+  const fit = cam.size / 2 / Math.tan(THREE.MathUtils.degToRad(camera.fov / 2)) * 1.05;
+  camera.position.copy(cam.boxCenter.clone().add(new THREE.Vector3(...cam.eye).multiplyScalar(fit)));
+  camera.up.set(...cam.up);
+  controls.target.copy(cam.boxCenter); controls.update(); clip();
+}
+function questionView() { cutaway = true; place(); }
+function wholeBox() { cutaway = false; place(); }
+
+// Turns the box by `degrees` about the view's up or right axis, by moving the camera the other way around it.
+function turn(axis, degrees) {
+  const off = camera.position.clone().sub(controls.target);
+  const about = axis === "up" ? camera.up.clone().normalize() : new THREE.Vector3().crossVectors(camera.up, off).normalize();
+  const a = THREE.MathUtils.degToRad(degrees);
+  off.applyAxisAngle(about, a); camera.up.applyAxisAngle(about, a);
+  camera.position.copy(controls.target).add(off);
+  controls.update(); clip();
+}
+
+function zoom(f) {
+  const d = THREE.MathUtils.clamp(camera.position.distanceTo(controls.target) * f, controls.minDistance, controls.maxDistance);
+  camera.position.copy(controls.target.clone().add(camera.position.clone().sub(controls.target).setLength(d)));
+  controls.update();
+}
+
+const DIR_NOTE = { up: "toward the top of your view", right: "toward the right of your view", down: "toward the bottom of your view", left: "toward the left of your view" };
+const VIEW = { outside: "from outside", below: "from below, nearest edge at the bottom of the view", inside: "from inside the tray, facing the printed side" };
+/** The stated answer in box terms, for a panel on the underside. Only these two answers occur there. */
+const UNDERSIDE = { up: (front) => `forward: away from ${front}, toward the back of the box`, down: (front) => `back: toward ${front}, the front of the box` };
+
+async function show(i) {
+  current = i;
+  const t = data.tasks[i];
+  el("flat").src = `/final-image/${t.taskId}`;
+  el("prompt").textContent = t.prompt;
+  el("gold").innerHTML = `${t.taskId} · panel ${t.panel} · stated answer: <b>${t.gold}</b> (${DIR_NOTE[t.gold]})`;
+  const e = t.determinacyEvidence;
+  const q = /Question: ([\s\S]*?)\n\n/.exec(t.prompt);
+  const facts = [
+    ["Question", q ? q[1] : ""],
+    ["Box", `${t.designId} · ${t.assemblySentence}`],
+    ["Artwork", `${t.type === "orientation" ? "arrow" : "logo"} on ${t.panel}, ${t.flatDirection === "up" ? "upright on the sheet" : `pointing ${t.flatDirection} on the sheet (turned ${t.rotationDeg}°)`}`],
+    ["Viewed", VIEW[t.view]],
+    ...(t.view === "below" ? [["On the box", UNDERSIDE[t.gold](t.viewingFrame.front)]] : []),
+    ["Folds from anchor", `${t.hingesFromAnchor} (path ${e.path.join(" → ")})`],
+    ["Proof", `${t.determinacy}: searched ${e.searched.combinations.toLocaleString()} ways of folding ${e.searched.folds.length} creases; ${e.searched.survivors} fit the stated assembly, and every one gives "${t.gold}"`],
+    ["Photos", "none: no physical sample was made"],
+  ];
+  if (t.pair) facts.push(["Pair", `appearance pair with ${t.pair}, same panel`]);
+  el("facts").innerHTML = facts.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join("");
+  tabs(); marks();
+  const r = await fetch(`/api/final-scene/${t.taskId}`); build(await r.json());
+}
+function tabs() {
+  el("tabs").innerHTML = data.tasks.map((t, i) => `<div class="tab ${i === current ? "on" : ""} ${answers[t.taskId] || ""}" data-i="${i}">${t.taskId}</div>`).join("");
+  el("tabs").querySelectorAll(".tab").forEach((b) => b.onclick = () => show(+b.dataset.i));
+}
+function marks() {
+  const a = answers[data.tasks[current].taskId];
+  el("yes").className = "yes" + (a === "yes" ? " on" : ""); el("no").className = "no" + (a === "no" ? " on" : "");
+  el("saveBtn").disabled = !data.tasks.every((t) => answers[t.taskId]);
+}
+function answer(a) {
+  answers[data.tasks[current].taskId] = a; el("msg").textContent = "";
+  const next = data.tasks.findIndex((t) => !answers[t.taskId]);
+  if (a === "yes" && next >= 0) show(next); else { tabs(); marks(); }
+}
+el("yes").onclick = () => answer("yes");
+el("no").onclick = () => answer("no");
+el("saveBtn").onclick = async () => {
+  const owner = el("owner").value.trim();
+  if (!owner) { el("msg").className = "msg err"; el("msg").textContent = "Please type your name first."; return; }
+  el("msg").className = "msg"; el("msg").textContent = "Saving…";
+  try {
+    const r = await fetch("/api/final-review", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ answers, owner, setSha256: data.setSha256 }) });
+    const j = await r.json();
+    el("msg").className = "msg " + (r.ok ? "ok" : "err");
+    el("msg").textContent = r.ok ? `Saved review of task set ${j.setSha256.slice(0, 8)}${j.allYes ? ": all 8 confirmed." : ": some answered No."}` : j.error;
+  } catch (e) { el("msg").className = "msg err"; el("msg").textContent = "Not saved: the page could not reach the server. Reload and try again."; }
+};
+(async () => {
+  initThree();
+  data = await (await fetch("/api/final")).json();
+  if (data.review) Object.assign(answers, data.review.answers);
+  show(0);
+})();
+</script>
+</body>
+</html>

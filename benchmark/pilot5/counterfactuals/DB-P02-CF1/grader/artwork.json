@@ -1,0 +1,69 @@
+{
+  "schemaVersion": "dielinebench.pilot5.artwork/1",
+  "caseId": "DB-P02-CF1",
+  "sourceDesign": "SPD404A",
+  "units": "EPS source units (1/72 inch), y up, same coordinate system as the frozen oracle model",
+  "conventions": "rectangle: x, y = lower-left corner; dot/panelLabel: x, y = centre (the graded point); pointer: target = graded point on targetLine; labelAt = lower-left of the label text",
+  "items": [
+    {
+      "kind": "region",
+      "id": "REGION_A",
+      "label": "A",
+      "shape": "rectangle",
+      "x": 241,
+      "y": 264.424,
+      "width": 30,
+      "height": 24,
+      "color": "#2563eb",
+      "labelAt": {
+        "x": 241,
+        "y": 290.424
+      }
+    },
+    {
+      "kind": "region",
+      "id": "REGION_B",
+      "label": "B",
+      "shape": "rectangle",
+      "x": 81.235,
+      "y": 242.425,
+      "width": 30,
+      "height": 24,
+      "color": "#ea580c",
+      "labelAt": {
+        "x": 81.235,
+        "y": 268.425
+      }
+    },
+    {
+      "kind": "region",
+      "id": "REGION_C",
+      "label": "C",
+      "shape": "rectangle",
+      "x": 360,
+      "y": 242,
+      "width": 32,
+      "height": 26,
+      "color": "#16a34a",
+      "labelAt": {
+        "x": 360,
+        "y": 270
+      }
+    },
+    {
+      "kind": "region",
+      "id": "REGION_D",
+      "label": "D",
+      "shape": "rectangle",
+      "x": 145,
+      "y": 190,
+      "width": 32,
+      "height": 24,
+      "color": "#9333ea",
+      "labelAt": {
+        "x": 145,
+        "y": 216
+      }
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "runId": "RUN-gate4b-dev-openai-20261105T175256Z",
+  "n": 31,
+  "taskId": "SPD190-orientation-08",
+  "model": "openai",
+  "provider": "openai",
+  "requestedModel": "gpt-5.6-sol",
+  "resolvedModel": "gpt-5.6-sol",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Responses API, non-streaming, store: false (no server-side conversation state)",
+    "temperature": "not sent: not documented as supported for GPT-5.6 Sol with reasoning; provider default sampling",
+    "topP": "not sent",
+    "reasoning": "reasoning.effort high; no reasoning summary requested",
+    "effort": "high",
+    "maxOutputTokens": 32000,
+    "maxOutputTokensNote": "max_output_tokens caps reasoning and visible output together",
+    "imageResolution": "input_image detail \"original\" (full resolution, as documented for GPT-5.6)",
+    "system": "none (no instructions field)"
+  },
+  "promptSha256": "f9eac71289ce6965f80cc3fe13517ce86e9f8afa2f418ab4f1a43ad999c23588",
+  "imageSha256": "a49bb2b4daa18867674950890b62cb7664a6a3c385e84722d34d96d5369f31de",
+  "requestBodySha256": "a17a9365b834995239e42a041138db4e8d000194be834f7d7debc2be3f97ee2a",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "gpt-5.6-sol",
+      "high",
+      "input_image",
+      "input_text",
+      "original",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-05T18:08:41.399Z",
+  "responseTimestamp": "2026-11-05T18:09:04.405Z",
+  "latencyMs": 23006,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "x-request-id": "req_c278fccd971c4d4ba5e8642b9e97f11c"
+  },
+  "providerResponseId": "resp_08fe50c81d515ffe016aecc62977d087d0a690ca69e8afa94b",
+  "finish": "completed",
+  "usage": {
+    "input_tokens": 1980,
+    "input_tokens_details": {
+      "cache_write_tokens": 1977,
+      "cached_tokens": 0
+    },
+    "output_tokens": 1723,
+    "output_tokens_details": {
+      "reasoning_tokens": 1716
+    },
+    "total_tokens": 3703
+  },
+  "rawResponse": {
+    "file": "raw/31-SPD190-orientation-08.response.raw",
+    "sha256": "2217442a9b2bf23bdad0a3c0dcd12a99b5676b03dd0eaf16e1e878be97ebf67f",
+    "bytes": 29756,
+    "json": true
+  },
+  "visibleText": "right",
+  "parsedAnswer": "right",
+  "grade": {
+    "graderVersion": "dielinebench.gate4b.grader/1",
+    "answer": "right",
+    "rule": "strict",
+    "strictFormat": true,
+    "correct": false
+  },
+  "retryHistory": []
+}

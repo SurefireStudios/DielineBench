@@ -1,0 +1,75 @@
+{
+  "runId": "RUN-final-astra-t3-20261106T210101Z",
+  "n": 1,
+  "trial": 3,
+  "taskId": "H01",
+  "model": "astra",
+  "provider": "openai",
+  "requestedModel": "gpt-6-astra",
+  "resolvedModel": "gpt-6-astra",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Responses API, non-streaming, store: false (no server-side conversation state)",
+    "temperature": "not sent: not documented for GPT-6 Astra with reasoning; provider default sampling",
+    "topP": "not sent",
+    "reasoning": "reasoning.effort max (highest documented level for gpt-6-astra); no reasoning summary requested",
+    "effort": "max",
+    "maxOutputTokens": 128000,
+    "maxOutputTokensNote": "documented maximum for gpt-6-astra; caps reasoning and visible output together",
+    "imageResolution": "input_image detail \"original\" (documented for gpt-6-astra as preserving the image's dimensions)",
+    "system": "none (no instructions field)",
+    "transport": "node:https, 60 min timeout, no response-header timeout"
+  },
+  "promptSha256": "e662affc03b26e65ec0ecf089f3c277fa463a0856619b282861e23e4054eb426",
+  "imageSha256": "d7958a754b597e340e0d5a24ff1403868540ad0edcbbbd4e53bd6d27725339c4",
+  "requestBodySha256": "310aeabe3c107ae4fa39af68bb8e1e96937a62b60cd3eaa576792dd36fe85ddc",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "gpt-6-astra",
+      "input_image",
+      "input_text",
+      "max",
+      "original",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-06T21:01:01.413Z",
+  "responseTimestamp": "2026-11-06T21:01:49.689Z",
+  "latencyMs": 48276,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "x-request-id": "req_7b145d6ba79248eb9ac8cdb73d0b8587"
+  },
+  "providerResponseId": "resp_0502f652583143a3016aee400e41c087d0a596dc75a7f2b5ef",
+  "finish": "completed",
+  "usage": {
+    "input_tokens": 2093,
+    "input_tokens_details": {
+      "cache_write_tokens": 2090,
+      "cached_tokens": 0
+    },
+    "output_tokens": 1622,
+    "output_tokens_details": {
+      "reasoning_tokens": 1538
+    },
+    "total_tokens": 3715
+  },
+  "rawResponse": {
+    "file": "raw/01-H01.response.raw",
+    "sha256": "d4ecd2740e050a742f7c639363f1e1b0e7af98f6fccc26e40abb0b1d2f75c903",
+    "bytes": 26482,
+    "json": true
+  },
+  "visibleText": "The central strip wraps into four walls, placing the wall attached to both P12 and P14 opposite P06—at the back of the box.\n\nP14 folds across the bottom, and its arrow points toward its crease with that back wall. So the arrow points toward the back. In the underside view with the front edge at the bottom, that direction is up.\n\nFinal answer: up",
+  "parsedAnswer": "up",
+  "grade": {
+    "graderVersion": "dielinebench.gate5.grader/2",
+    "answer": "up",
+    "rule": "final-line",
+    "strictFormat": true,
+    "valid": true,
+    "correct": true
+  },
+  "retryHistory": []
+}

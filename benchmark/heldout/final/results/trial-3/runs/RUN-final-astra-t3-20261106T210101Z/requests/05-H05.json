@@ -1,0 +1,75 @@
+{
+  "runId": "RUN-final-astra-t3-20261106T210101Z",
+  "n": 5,
+  "trial": 3,
+  "taskId": "H05",
+  "model": "astra",
+  "provider": "openai",
+  "requestedModel": "gpt-6-astra",
+  "resolvedModel": "gpt-6-astra",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Responses API, non-streaming, store: false (no server-side conversation state)",
+    "temperature": "not sent: not documented for GPT-6 Astra with reasoning; provider default sampling",
+    "topP": "not sent",
+    "reasoning": "reasoning.effort max (highest documented level for gpt-6-astra); no reasoning summary requested",
+    "effort": "max",
+    "maxOutputTokens": 128000,
+    "maxOutputTokensNote": "documented maximum for gpt-6-astra; caps reasoning and visible output together",
+    "imageResolution": "input_image detail \"original\" (documented for gpt-6-astra as preserving the image's dimensions)",
+    "system": "none (no instructions field)",
+    "transport": "node:https, 60 min timeout, no response-header timeout"
+  },
+  "promptSha256": "7e0ed94f123168e4fbc95bb618f91bf673dcf9ffca334015c2fcf3f347c3d150",
+  "imageSha256": "eabb499e1c11463d51f28a1e90b480fafcae1a11e279b1b8ec99c64373488185",
+  "requestBodySha256": "e3cb085e28f8c7d024dc3fd89b705067769c5a2dfc003a9c15e67e6589861d7b",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "gpt-6-astra",
+      "input_image",
+      "input_text",
+      "max",
+      "original",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-06T21:05:13.873Z",
+  "responseTimestamp": "2026-11-06T21:06:12.815Z",
+  "latencyMs": 58942,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "x-request-id": "req_df542ca2f1b046458cb04d0394af84d3"
+  },
+  "providerResponseId": "resp_04443b15f799796e016aee410a100887d098f7297fffe27fa8",
+  "finish": "completed",
+  "usage": {
+    "input_tokens": 2167,
+    "input_tokens_details": {
+      "cache_write_tokens": 2164,
+      "cached_tokens": 0
+    },
+    "output_tokens": 2043,
+    "output_tokens_details": {
+      "reasoning_tokens": 1961
+    },
+    "total_tokens": 4210
+  },
+  "rawResponse": {
+    "file": "raw/05-H05.response.raw",
+    "sha256": "f7317255aa45d7d737d6a73c6c46dde1420079e0adfae2c403a9935c97b43e6e",
+    "bytes": 33119,
+    "json": true
+  },
+  "visibleText": "P14 folds over the long wall’s rim to become its inner lining. With P12’s printed side underneath and P23 at the front, this is the tray’s right-hand wall.\n\nThe folds are parallel to the arrow, so it still points away from P23. Looking straight at that wall from inside, away from P23 is to your left.\n\nFinal answer: left",
+  "parsedAnswer": "left",
+  "grade": {
+    "graderVersion": "dielinebench.gate5.grader/2",
+    "answer": "left",
+    "rule": "final-line",
+    "strictFormat": true,
+    "valid": true,
+    "correct": true
+  },
+  "retryHistory": []
+}

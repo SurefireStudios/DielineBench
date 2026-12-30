@@ -1,0 +1,14 @@
+The image shows a flat packaging dieline: the drawing a die-cutter uses, seen flat before folding.
+- Solid black lines are cut lines: the board is cut through there.
+- Dashed black lines are crease lines: the board is folded there but stays connected.
+- The board/material is the area inside each separate piece’s outer solid cut boundary. A dieline may contain more than one separate piece. Everything outside all such boundaries is empty space.
+
+Some panels are labelled with circled magenta letters (A, B, C, D, E, F, G and H). A panel is an area of board bounded by cut and/or crease lines.
+For each pair of labelled panels below, how are the two panels joined in this flat layout?
+- "fold": they share a crease line between them
+- "cut": they touch along a cut line only, so they come apart when the board is cut out
+- "none": they do not touch
+Pairs: A-B, A-C, B-D, E-F, E-G, F-H, C-G.
+
+Reply with only the JSON object below, filled in, and nothing else.
+{"A-B": "fold" | "cut" | "none", "A-C": "fold" | "cut" | "none", "B-D": "fold" | "cut" | "none", "E-F": "fold" | "cut" | "none", "E-G": "fold" | "cut" | "none", "F-H": "fold" | "cut" | "none", "C-G": "fold" | "cut" | "none"}

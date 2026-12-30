@@ -1,0 +1,78 @@
+{
+  "runId": "RUN-gate4b-dev-anthropic-20261105T172637Z",
+  "n": 22,
+  "taskId": "SPD386B-emergent-adjacency-01",
+  "model": "anthropic",
+  "provider": "anthropic",
+  "requestedModel": "claude-opus-5-5",
+  "resolvedModel": "claude-opus-5-5",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Messages API, anthropic-version 2026-10-21, non-streaming",
+    "temperature": "not settable: Claude Opus 5.5 rejects temperature/top_p/top_k (400); provider default sampling",
+    "topP": "not settable (see temperature)",
+    "reasoning": "adaptive thinking is always on for this model and cannot be disabled; thinking parameter omitted; thinking display left at its default (omitted), so no reasoning text is requested or returned",
+    "effort": "high",
+    "maxOutputTokens": 32000,
+    "maxOutputTokensNote": "max_tokens caps thinking and visible output together",
+    "imageResolution": "not exposed; PNG sent at native size (Gate 4B images are at most 1568 px on the long side)",
+    "refusalFallbacks": "not enabled: a server-side fallback would answer with a different model",
+    "system": "none"
+  },
+  "promptSha256": "370e0fd34b567bba2fb8cfd540384a3fabb64215f3e63de15404f803ce16d8d6",
+  "imageSha256": "86225c26acddedfb96567eb1fdc9dfaf24d88f2dfa3a8da02eeed2b18163b750",
+  "requestBodySha256": "1bd389b0c63599551a02c976a7235b921a8dd34cc609c34f249d4340c7697fdc",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "base64",
+      "claude-opus-5-5",
+      "high",
+      "image",
+      "image/png",
+      "text",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-05T17:38:37.731Z",
+  "responseTimestamp": "2026-11-05T17:38:52.150Z",
+  "latencyMs": 14419,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "request-id": "req_011CgkBvLvxr8gDtKwehTatX"
+  },
+  "providerResponseId": "msg_011CgkBvMEaCF9RKXu8xcbN1",
+  "finish": "end_turn",
+  "usage": {
+    "input_tokens": 1541,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1377,
+    "output_tokens_details": {
+      "thinking_tokens": 1163
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "rawResponse": {
+    "file": "raw/22-SPD386B-emergent-adjacency-01.response.raw",
+    "sha256": "ed94937f496ee5429a9764939ab22c7fc5a47f7858026e6daefe519c41751bfc",
+    "bytes": 5443,
+    "json": true
+  },
+  "visibleText": "**no**\n\nThe sheet is a single strip of eight panels in a row, closed into a tube by joining its two outer ends. In that ring, P06 is the first panel and P07 is the fourth. Going round the ring, three creases separate them one way and five the other, so they are never neighbours.\n\nP06's right edge is a crease to a narrow panel. Its left edge closes onto the last panel of the strip. Its top and bottom edges are open ends of the tube. None of these edges meets P07.\n\nThe exact cross-section of the tube is uncertain because the opposite wide panels are not equal in width. This does not change the conclusion, because the panel order around the ring is fixed.",
+  "parsedAnswer": null,
+  "grade": {
+    "graderVersion": "dielinebench.gate4b.grader/1",
+    "answer": null,
+    "rule": "unparsed",
+    "strictFormat": false,
+    "correct": false
+  },
+  "retryHistory": []
+}

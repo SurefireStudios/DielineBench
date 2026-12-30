@@ -1,0 +1,8 @@
+{
+  "taskId": "SPD190-emergent-adjacency-03",
+  "attempt": 3,
+  "requestedAt": "2026-11-05T18:18:51.638Z",
+  "latencyMs": 683,
+  "transient": true,
+  "detail": "HTTP 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"credit_balance_exhausted\"\n  }\n}"
+}

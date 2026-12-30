@@ -1,0 +1,619 @@
+{
+  "schemaVersion": "dielinebench.gate4a.oracles/1",
+  "designId": "SPD386B",
+  "inputs": {
+    "annotationSha256": "0478e50e2c4b1d0047ed8d4ff443637c90c9e76b586f1e96b25162eaa8d60f94",
+    "kitManifestSha256": "ba79c68968c9c1fd723dd0c89a21759481f070cb381d8c73705f97b7f4ebf224",
+    "oracleModelSha256": "d9a7212c6722d1938fc255a6c8c9c51b5feff03d678d3e3a57c6b8fbedc54252"
+  },
+  "acceptedLimits": [],
+  "objectFrame": null,
+  "panels": {
+    "P01": {
+      "finalOrientation": {
+        "0": {
+          "value": "unknown",
+          "basis": "the object's up/front/right are not known from at least two owner-named faces"
+        },
+        "90": {
+          "value": "unknown",
+          "basis": "the object's up/front/right are not known from at least two owner-named faces"
+        },
+        "180": {
+          "value": "unknown",
+          "basis": "the object's up/front/right are not known from at least two owner-named faces"
+        },
+        "270": {
+          "value": "unknown",
+          "basis": "the object's up/front/right are not known from at least two owner-named faces"
+        }
+      },
+      "finalNormal": {
+        "value": {
+          "reference": [
+            0,
+            0,
+            -1
+          ],
+          "object": null,
+          "namedFace": null
+        },
+        "basis": "transform of the owner's folds"
+      },
+      "finalFace": {
+        "value": "unknown",
+        "basis": "the owner did not name P01 as an outer face"
+      },
+      "printedFace": {
+        "value": "unknown",
+        "basis": "C6 did not confirm it: the folded shape is not closed and convex around P03 (left): part of P01 lies 164.8 pt outside it, so inside/outside cannot be judged from the centre"
+      },
+      "visibleAfterAssembly": {
+        "value": "unknown",
+        "basis": "no overlap order was physically recorded for this panel"
+      }
+    },
+    "P02": {
+      "finalOrientation": {
+        "0": {
+          "value": "unknown",
+          "basis": "the object's up/front/right are not known from at least two owner-named faces"
+        },
+        "90": {
+          "value": "unknown",
+          "basis": "the object's up/front/right are not known from at least two owner-named faces"
+        },
+        "180": {
+          "value": "unknown",
+          "basis": "the object's up/front/right are not known from at least two owner-named faces"
+        },
+        "270": {
+          "value": "unknown",
+          "basis": "the object's up/front/right are not known from at least two owner-named faces"
+        }
+      },
+      "finalNormal": {
+        "value": {
+          "reference": [
+            0,
+            0,
+            1
+          ],
+          "object": null,
+          "namedFace": null
+        },
+        "basis": "transform of the owner's folds"
+      },
+      "finalFace": {
+        "value": "unknown",
+        "basis": "the owner did not name P02 as an outer face"
+      },
+      "printedFace": {
+        "value": "unknown",
+        "basis": "C6 did not confirm it: the folded shape is not closed and convex around P03 (left): part of P01 lies 164.8 pt outside it, so inside/outside cannot be judged from the centre"
+      },
+      "visibleAfterAssembly": {
+        "value": "unknown",
+        "basis": "no overlap order was physically recorded for this panel"
+      }
+    },
+    "P03": {
+      "finalOrientation": {
+        "0": {
+          "value": "unknown",
+          "basis": "the object's up/front/right are not known from at least two owner-named faces"
+        },
+        "90": {
+          "value": "unknown",
+          "basis": "the object's up/front/right are not known from at least two owner-named faces"
+        },
+        "180": {
+          "value": "unknown",
+          "basis": "the object's up/front/right are not known from at least two owner-named faces"
+        },
+        "270": {
+          "value": "unknown",
+          "basis": "the object's up/front/right are not known from at least two owner-named faces"
+        }
+      },
+      "finalNormal": {
+        "value": {
+          "reference": [
+            1,
+            0,
+            0
+          ],
+          "object": null,
+          "namedFace": null
+        },
+        "basis": "transform of the owner's folds"
+      },
+      "finalFace": {
+        "value": "unknown",
+        "basis": "the owner named P03 left, but the frame or its printed side is unknown, or the geometry disagrees"
+      },
+      "printedFace": {
+        "value": "unknown",
+        "basis": "C6 did not confirm it: the folded shape is not closed and convex around P03 (left): part of P01 lies 164.8 pt outside it, so inside/outside cannot be judged from the centre"
+      },
+      "visibleAfterAssembly": {
+        "value": "unknown",
+        "basis": "no overlap order was physically recorded for this panel"
+      }
+    },
+    "P04": {
+      "finalOrientation": {
+        "0": {
+          "value": "unknown",
+          "basis": "the object's up/front/right are not known from at least two owner-named faces"
+        },
+        "90": {
+          "value": "unknown",
+          "basis": "the object's up/front/right are not known from at least two owner-named faces"
+        },
+        "180": {
+          "value": "unknown",
+          "basis": "the object's up/front/right are not known from at least two owner-named faces"
+        },
+        "270": {
+          "value": "unknown",
+          "basis": "the object's up/front/right are not known from at least two owner-named faces"
+        }
+      },
+      "finalNormal": {
+        "value": {
+          "reference": [
+            -1,
+            0,
+            0
+          ],
+          "object": null,
+          "namedFace": null
+        },
+        "basis": "transform of the owner's folds"
+      },
+      "finalFace": {
+        "value": "unknown",
+        "basis": "the owner did not name P04 as an outer face"
+      },
+      "printedFace": {
+        "value": "unknown",
+        "basis": "C6 did not confirm it: the folded shape is not closed and convex around P03 (left): part of P01 lies 164.8 pt outside it, so inside/outside cannot be judged from the centre"
+      },
+      "visibleAfterAssembly": {
+        "value": "unknown",
+        "basis": "no overlap order was physically recorded for this panel"
+      }
+    },
+    "P05": {
+      "finalOrientation": {
+        "0": {
+          "value": "unknown",
+          "basis": "the object's up/front/right are not known from at least two owner-named faces"
+        },
+        "90": {
+          "value": "unknown",
+          "basis": "the object's up/front/right are not known from at least two owner-named faces"
+        },
+        "180": {
+          "value": "unknown",
+          "basis": "the object's up/front/right are not known from at least two owner-named faces"
+        },
+        "270": {
+          "value": "unknown",
+          "basis": "the object's up/front/right are not known from at least two owner-named faces"
+        }
+      },
+      "finalNormal": {
+        "value": {
+          "reference": [
+            0,
+            0,
+            1
+          ],
+          "object": null,
+          "namedFace": null
+        },
+        "basis": "transform of the owner's folds"
+      },
+      "finalFace": {
+        "value": "unknown",
+        "basis": "the owner did not name P05 as an outer face"
+      },
+      "printedFace": {
+        "value": "unknown",
+        "basis": "C6 did not confirm it: the folded shape is not closed and convex around P03 (left): part of P01 lies 164.8 pt outside it, so inside/outside cannot be judged from the centre"
+      },
+      "visibleAfterAssembly": {
+        "value": "unknown",
+        "basis": "no overlap order was physically recorded for this panel"
+      }
+    },
+    "P06": {
+      "finalOrientation": {
+        "0": {
+          "value": "unknown",
+          "basis": "the object's up/front/right are not known from at least two owner-named faces"
+        },
+        "90": {
+          "value": "unknown",
+          "basis": "the object's up/front/right are not known from at least two owner-named faces"
+        },
+        "180": {
+          "value": "unknown",
+          "basis": "the object's up/front/right are not known from at least two owner-named faces"
+        },
+        "270": {
+          "value": "unknown",
+          "basis": "the object's up/front/right are not known from at least two owner-named faces"
+        }
+      },
+      "finalNormal": {
+        "value": {
+          "reference": [
+            0,
+            0,
+            1
+          ],
+          "object": null,
+          "namedFace": null
+        },
+        "basis": "transform of the owner's folds"
+      },
+      "finalFace": {
+        "value": "unknown",
+        "basis": "the owner did not name P06 as an outer face"
+      },
+      "printedFace": {
+        "value": "unknown",
+        "basis": "C6 did not confirm it: the folded shape is not closed and convex around P03 (left): part of P01 lies 164.8 pt outside it, so inside/outside cannot be judged from the centre"
+      },
+      "visibleAfterAssembly": {
+        "value": "unknown",
+        "basis": "no overlap order was physically recorded for this panel"
+      }
+    },
+    "P07": {
+      "finalOrientation": {
+        "0": {
+          "value": "unknown",
+          "basis": "the object's up/front/right are not known from at least two owner-named faces"
+        },
+        "90": {
+          "value": "unknown",
+          "basis": "the object's up/front/right are not known from at least two owner-named faces"
+        },
+        "180": {
+          "value": "unknown",
+          "basis": "the object's up/front/right are not known from at least two owner-named faces"
+        },
+        "270": {
+          "value": "unknown",
+          "basis": "the object's up/front/right are not known from at least two owner-named faces"
+        }
+      },
+      "finalNormal": {
+        "value": {
+          "reference": [
+            1,
+            0,
+            0
+          ],
+          "object": null,
+          "namedFace": null
+        },
+        "basis": "transform of the owner's folds"
+      },
+      "finalFace": {
+        "value": "unknown",
+        "basis": "the owner did not name P07 as an outer face"
+      },
+      "printedFace": {
+        "value": "unknown",
+        "basis": "C6 did not confirm it: the folded shape is not closed and convex around P03 (left): part of P01 lies 164.8 pt outside it, so inside/outside cannot be judged from the centre"
+      },
+      "visibleAfterAssembly": {
+        "value": "unknown",
+        "basis": "no overlap order was physically recorded for this panel"
+      }
+    },
+    "P08": {
+      "finalOrientation": {
+        "0": {
+          "value": "unknown",
+          "basis": "the object's up/front/right are not known from at least two owner-named faces"
+        },
+        "90": {
+          "value": "unknown",
+          "basis": "the object's up/front/right are not known from at least two owner-named faces"
+        },
+        "180": {
+          "value": "unknown",
+          "basis": "the object's up/front/right are not known from at least two owner-named faces"
+        },
+        "270": {
+          "value": "unknown",
+          "basis": "the object's up/front/right are not known from at least two owner-named faces"
+        }
+      },
+      "finalNormal": {
+        "value": {
+          "reference": [
+            -1,
+            0,
+            0
+          ],
+          "object": null,
+          "namedFace": null
+        },
+        "basis": "transform of the owner's folds"
+      },
+      "finalFace": {
+        "value": "unknown",
+        "basis": "the owner did not name P08 as an outer face"
+      },
+      "printedFace": {
+        "value": "unknown",
+        "basis": "C6 did not confirm it: the folded shape is not closed and convex around P03 (left): part of P01 lies 164.8 pt outside it, so inside/outside cannot be judged from the centre"
+      },
+      "visibleAfterAssembly": {
+        "value": "unknown",
+        "basis": "no overlap order was physically recorded for this panel"
+      }
+    }
+  },
+  "pairs": [
+    {
+      "a": "P01",
+      "b": "P02",
+      "finalAdjacent": {
+        "value": false,
+        "basis": "no edge comes within 9 pt"
+      },
+      "relativeOrientation": {
+        "value": "unknown",
+        "basis": "the two printed sides do not face the same way after assembly"
+      }
+    },
+    {
+      "a": "P01",
+      "b": "P03",
+      "finalAdjacent": {
+        "value": false,
+        "basis": "no edge comes within 9 pt"
+      },
+      "relativeOrientation": {
+        "value": "unknown",
+        "basis": "the two printed sides do not face the same way after assembly"
+      }
+    },
+    {
+      "a": "P01",
+      "b": "P04",
+      "finalAdjacent": {
+        "value": "unknown",
+        "basis": "edges come close but meet over only 0% within 4.5 pt"
+      },
+      "relativeOrientation": {
+        "value": "unknown",
+        "basis": "the two printed sides do not face the same way after assembly"
+      }
+    },
+    {
+      "a": "P01",
+      "b": "P05",
+      "finalAdjacent": {
+        "value": "unknown",
+        "basis": "edges come close but meet over only 0% within 4.5 pt"
+      },
+      "relativeOrientation": {
+        "value": "unknown",
+        "basis": "the two printed sides do not face the same way after assembly"
+      }
+    },
+    {
+      "a": "P01",
+      "b": "P06",
+      "finalAdjacent": {
+        "value": false,
+        "basis": "no edge comes within 9 pt"
+      },
+      "relativeOrientation": {
+        "value": "unknown",
+        "basis": "the two printed sides do not face the same way after assembly"
+      }
+    },
+    {
+      "a": "P02",
+      "b": "P03",
+      "finalAdjacent": {
+        "value": false,
+        "basis": "no edge comes within 9 pt"
+      },
+      "relativeOrientation": {
+        "value": "unknown",
+        "basis": "the two printed sides do not face the same way after assembly"
+      }
+    },
+    {
+      "a": "P02",
+      "b": "P05",
+      "finalAdjacent": {
+        "value": false,
+        "basis": "no edge comes within 9 pt"
+      },
+      "relativeOrientation": {
+        "value": 0,
+        "basis": "transform of the owner's folds (0.0°)"
+      }
+    },
+    {
+      "a": "P02",
+      "b": "P06",
+      "finalAdjacent": {
+        "value": true,
+        "basis": "edges meet within 4.5 pt over 100% of the shorter edge"
+      },
+      "relativeOrientation": {
+        "value": 0,
+        "basis": "transform of the owner's folds (0.0°)"
+      }
+    },
+    {
+      "a": "P02",
+      "b": "P08",
+      "finalAdjacent": {
+        "value": "unknown",
+        "basis": "edges come close but meet over only 19% within 4.5 pt"
+      },
+      "relativeOrientation": {
+        "value": "unknown",
+        "basis": "the two printed sides do not face the same way after assembly"
+      }
+    },
+    {
+      "a": "P03",
+      "b": "P04",
+      "finalAdjacent": {
+        "value": false,
+        "basis": "no edge comes within 9 pt"
+      },
+      "relativeOrientation": {
+        "value": "unknown",
+        "basis": "the two printed sides do not face the same way after assembly"
+      }
+    },
+    {
+      "a": "P03",
+      "b": "P06",
+      "finalAdjacent": {
+        "value": false,
+        "basis": "no edge comes within 9 pt"
+      },
+      "relativeOrientation": {
+        "value": "unknown",
+        "basis": "the two printed sides do not face the same way after assembly"
+      }
+    },
+    {
+      "a": "P03",
+      "b": "P07",
+      "finalAdjacent": {
+        "value": false,
+        "basis": "no edge comes within 9 pt"
+      },
+      "relativeOrientation": {
+        "value": 0,
+        "basis": "transform of the owner's folds (0.0°)"
+      }
+    },
+    {
+      "a": "P03",
+      "b": "P08",
+      "finalAdjacent": {
+        "value": false,
+        "basis": "no edge comes within 9 pt"
+      },
+      "relativeOrientation": {
+        "value": "unknown",
+        "basis": "the two printed sides do not face the same way after assembly"
+      }
+    },
+    {
+      "a": "P04",
+      "b": "P06",
+      "finalAdjacent": {
+        "value": "unknown",
+        "basis": "edges come close but meet over only 0% within 4.5 pt"
+      },
+      "relativeOrientation": {
+        "value": "unknown",
+        "basis": "the two printed sides do not face the same way after assembly"
+      }
+    },
+    {
+      "a": "P04",
+      "b": "P07",
+      "finalAdjacent": {
+        "value": false,
+        "basis": "no edge comes within 9 pt"
+      },
+      "relativeOrientation": {
+        "value": "unknown",
+        "basis": "the two printed sides do not face the same way after assembly"
+      }
+    },
+    {
+      "a": "P04",
+      "b": "P08",
+      "finalAdjacent": {
+        "value": "unknown",
+        "basis": "edges come close but meet over only 0% within 4.5 pt"
+      },
+      "relativeOrientation": {
+        "value": 0,
+        "basis": "transform of the owner's folds (0.0°)"
+      }
+    },
+    {
+      "a": "P05",
+      "b": "P06",
+      "finalAdjacent": {
+        "value": false,
+        "basis": "no edge comes within 9 pt"
+      },
+      "relativeOrientation": {
+        "value": 0,
+        "basis": "transform of the owner's folds (0.0°)"
+      }
+    },
+    {
+      "a": "P05",
+      "b": "P07",
+      "finalAdjacent": {
+        "value": false,
+        "basis": "no edge comes within 9 pt"
+      },
+      "relativeOrientation": {
+        "value": "unknown",
+        "basis": "the two printed sides do not face the same way after assembly"
+      }
+    },
+    {
+      "a": "P05",
+      "b": "P08",
+      "finalAdjacent": {
+        "value": "unknown",
+        "basis": "edges come close but meet over only 0% within 4.5 pt"
+      },
+      "relativeOrientation": {
+        "value": "unknown",
+        "basis": "the two printed sides do not face the same way after assembly"
+      }
+    },
+    {
+      "a": "P06",
+      "b": "P07",
+      "finalAdjacent": {
+        "value": true,
+        "basis": "edges meet within 4.5 pt over 100% of the shorter edge"
+      },
+      "relativeOrientation": {
+        "value": "unknown",
+        "basis": "the two printed sides do not face the same way after assembly"
+      }
+    },
+    {
+      "a": "P07",
+      "b": "P08",
+      "finalAdjacent": {
+        "value": false,
+        "basis": "no edge comes within 9 pt"
+      },
+      "relativeOrientation": {
+        "value": "unknown",
+        "basis": "the two printed sides do not face the same way after assembly"
+      }
+    }
+  ]
+}

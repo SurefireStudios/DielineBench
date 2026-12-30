@@ -1,0 +1,300 @@
+{
+  "runId": "RUN-gate3b-pilot5-openai-gpt-6-astra-20261102T201835Z",
+  "status": "complete",
+  "experiment": "Gate 3B — GPT-6 Astra Supplemental Frontier Check (after, and separate from, the frozen Gate 3 results)",
+  "provider": "openai",
+  "requestedModel": "gpt-6-astra",
+  "gate2FreezeSha256": "2534b4dfb046ae909df11883de2c9476bec91ba310d4d59a42977c79ab851a46",
+  "gate3FreezeSha256": "84f82c0dd353b2ed1accb267e897eb4d54ce812e19a3dc76c465251ad2133bd1",
+  "artifacts": [
+    {
+      "variantId": "DB-P01",
+      "file": "requests/01-DB-P01.json",
+      "sha256": "c306dcfe0aad86a7db995cc4276e21ebdfd2c57ee2d4cae90d90dc0cf5202b54",
+      "rawFile": "raw/01-DB-P01.response.raw",
+      "rawSha256": "5ac48ee2f17a0ef670a3853340b46ba9cf28b65fe75186a5cb34e7803b41225d"
+    },
+    {
+      "variantId": "DB-P02",
+      "file": "requests/02-DB-P02.json",
+      "sha256": "c59f5fdc9ba98592b6383484cc2dbaed787c67822ebefaa9ff72bb2f45eaa3bd",
+      "rawFile": "raw/02-DB-P02.response.raw",
+      "rawSha256": "145b8a127b9332f64661c190401bb49e15c82268669f12b7538cf4ddbba92041"
+    },
+    {
+      "variantId": "DB-P03",
+      "file": "requests/03-DB-P03.json",
+      "sha256": "e8f0c5187d167fe56d6e95c10626f6c5cbdb98cdb8526939ae6783c9fdffc887",
+      "rawFile": "raw/03-DB-P03.response.raw",
+      "rawSha256": "1d03a9be698d658c3945af73d7b46a2cd265afb6684e72e9b2e416a49715291a"
+    },
+    {
+      "variantId": "DB-P04",
+      "file": "requests/04-DB-P04.json",
+      "sha256": "2c2f61dbe44dfcb16fc8eb5778f7f22a4340f00399ac21b6bdc94d813b2e5ecd",
+      "rawFile": "raw/04-DB-P04.response.raw",
+      "rawSha256": "72ed485d9f70585bbb6609b381813ce2f773954c0d6c61d7a6a23c60f4db5154"
+    },
+    {
+      "variantId": "DB-P05",
+      "file": "requests/05-DB-P05.json",
+      "sha256": "759811869c04746342d3fec5122de39b0fed847df0fd14373f782c39f49eff4d",
+      "rawFile": "raw/05-DB-P05.response.raw",
+      "rawSha256": "5a567d3d2002cd415661187adc64c8090839a993c42f98efe34d8b8e02def2bc"
+    },
+    {
+      "variantId": "DB-P01-CF1",
+      "file": "requests/06-DB-P01-CF1.json",
+      "sha256": "1d591868a7f7c415f937374db0c4a1ac3727b09f1afc01f30d8fea6aa6f0c582",
+      "rawFile": "raw/06-DB-P01-CF1.response.raw",
+      "rawSha256": "e9d907097c2f39959adc586bfb33ba1cf5b0d579d7a053192df5f4776f550ed0"
+    },
+    {
+      "variantId": "DB-P02-CF1",
+      "file": "requests/07-DB-P02-CF1.json",
+      "sha256": "c4e2d56baf46e5e9059dbe390413c02c5f66368515f4cbc59d6ef51cc1d3955d",
+      "rawFile": "raw/07-DB-P02-CF1.response.raw",
+      "rawSha256": "cb42ade4ba09e504b4d73f8ae0b0e32cf3acfbadf3506ba05696702d6bc5c9fb"
+    },
+    {
+      "variantId": "DB-P02-CF2",
+      "file": "requests/08-DB-P02-CF2.json",
+      "sha256": "d46ad8f9ce706cef93c4c93507436a120698184907df6cddc763dfd2666b5172",
+      "rawFile": "raw/08-DB-P02-CF2.response.raw",
+      "rawSha256": "9880d8a44eb26d099b63e25be7f14964250baff36cd2ab63bb3b094c363fb86d"
+    },
+    {
+      "variantId": "DB-P03-CF1",
+      "file": "requests/09-DB-P03-CF1.json",
+      "sha256": "35f56d4136275b2759c480eea8eb15721fc3b14abad0f52038732a7f0c9d1374",
+      "rawFile": "raw/09-DB-P03-CF1.response.raw",
+      "rawSha256": "a529476eb9f765dbeeac82492072f0ac78d43f344a54ad0856aba18c390ed806"
+    },
+    {
+      "variantId": "DB-P04-CF1",
+      "file": "requests/10-DB-P04-CF1.json",
+      "sha256": "798a9f7a08ae2f47755b8e66e3cd72864ec1b32e5a43ae045a2cae455016b04a",
+      "rawFile": "raw/10-DB-P04-CF1.response.raw",
+      "rawSha256": "5a2c325695906cd711cfa33872a96010cc8ab98bf3ef92eca1b31af0fe37f4d8"
+    },
+    {
+      "variantId": "DB-P05-CF1",
+      "file": "requests/11-DB-P05-CF1.json",
+      "sha256": "07626cf2fdaaea582901974b60796dac6bbd5d55e00966f8b24da02e82fc5169",
+      "rawFile": "raw/11-DB-P05-CF1.response.raw",
+      "rawSha256": "d11f46190f44c6c8d7378ef06eee57e02a45172c7ae4b7a4d7319cdc119950d4"
+    }
+  ],
+  "metrics": {
+    "canonical": {
+      "cases": 5,
+      "completeCaseRate": 1,
+      "macroRequirementAccuracy": 1,
+      "microRequirementAccuracy": 1,
+      "requirements": 41,
+      "falseFindingRate": 0,
+      "missRate": 0,
+      "strictFormatComplianceRate": 1,
+      "outcomes": {
+        "correct": 41,
+        "incorrect": 0,
+        "missing": 0,
+        "invalid": 0
+      },
+      "perCase": [
+        {
+          "caseId": "DB-P01",
+          "complete": true,
+          "requirementAccuracy": 1,
+          "correct": 4,
+          "requirements": 4,
+          "strictFormatCompliance": true
+        },
+        {
+          "caseId": "DB-P02",
+          "complete": true,
+          "requirementAccuracy": 1,
+          "correct": 4,
+          "requirements": 4,
+          "strictFormatCompliance": true
+        },
+        {
+          "caseId": "DB-P03",
+          "complete": true,
+          "requirementAccuracy": 1,
+          "correct": 5,
+          "requirements": 5,
+          "strictFormatCompliance": true
+        },
+        {
+          "caseId": "DB-P04",
+          "complete": true,
+          "requirementAccuracy": 1,
+          "correct": 7,
+          "requirements": 7,
+          "strictFormatCompliance": true
+        },
+        {
+          "caseId": "DB-P05",
+          "complete": true,
+          "requirementAccuracy": 1,
+          "correct": 21,
+          "requirements": 21,
+          "strictFormatCompliance": true
+        }
+      ]
+    },
+    "counterfactual": {
+      "pairs": [
+        {
+          "caseId": "DB-P01",
+          "counterfactualId": "DB-P01-CF1",
+          "changedUnits": [
+            "X"
+          ],
+          "followed": 1,
+          "correctFlip": 1,
+          "stability": 1,
+          "pairConsistent": true,
+          "counterfactualAccuracy": 1,
+          "counterfactualComplete": true
+        },
+        {
+          "caseId": "DB-P02",
+          "counterfactualId": "DB-P02-CF1",
+          "changedUnits": [
+            "A"
+          ],
+          "followed": 1,
+          "correctFlip": 1,
+          "stability": 1,
+          "pairConsistent": true,
+          "counterfactualAccuracy": 1,
+          "counterfactualComplete": true
+        },
+        {
+          "caseId": "DB-P02",
+          "counterfactualId": "DB-P02-CF2",
+          "changedUnits": [
+            "D"
+          ],
+          "followed": 1,
+          "correctFlip": 1,
+          "stability": 1,
+          "pairConsistent": true,
+          "counterfactualAccuracy": 1,
+          "counterfactualComplete": true
+        },
+        {
+          "caseId": "DB-P03",
+          "counterfactualId": "DB-P03-CF1",
+          "changedUnits": [
+            "C-D"
+          ],
+          "followed": 1,
+          "correctFlip": 1,
+          "stability": 1,
+          "pairConsistent": true,
+          "counterfactualAccuracy": 1,
+          "counterfactualComplete": true
+        },
+        {
+          "caseId": "DB-P04",
+          "counterfactualId": "DB-P04-CF1",
+          "changedUnits": [
+            "E-G"
+          ],
+          "followed": 1,
+          "correctFlip": 1,
+          "stability": 1,
+          "pairConsistent": true,
+          "counterfactualAccuracy": 1,
+          "counterfactualComplete": true
+        },
+        {
+          "caseId": "DB-P05",
+          "counterfactualId": "DB-P05-CF1",
+          "changedUnits": [
+            "C.crease"
+          ],
+          "followed": 1,
+          "correctFlip": 1,
+          "stability": 1,
+          "pairConsistent": true,
+          "counterfactualAccuracy": 1,
+          "counterfactualComplete": true
+        }
+      ],
+      "pairConsistencyRate": 1,
+      "meanFollowed": 1,
+      "meanCorrectFlip": 1,
+      "meanStability": 1,
+      "counterfactualMetrics": {
+        "cases": 6,
+        "completeCaseRate": 1,
+        "macroRequirementAccuracy": 1,
+        "microRequirementAccuracy": 1,
+        "requirements": 45,
+        "falseFindingRate": 0,
+        "missRate": 0,
+        "strictFormatComplianceRate": 1,
+        "outcomes": {
+          "correct": 45,
+          "incorrect": 0,
+          "missing": 0,
+          "invalid": 0
+        },
+        "perCase": [
+          {
+            "caseId": "DB-P01-CF1",
+            "complete": true,
+            "requirementAccuracy": 1,
+            "correct": 4,
+            "requirements": 4,
+            "strictFormatCompliance": true
+          },
+          {
+            "caseId": "DB-P02-CF1",
+            "complete": true,
+            "requirementAccuracy": 1,
+            "correct": 4,
+            "requirements": 4,
+            "strictFormatCompliance": true
+          },
+          {
+            "caseId": "DB-P02-CF2",
+            "complete": true,
+            "requirementAccuracy": 1,
+            "correct": 4,
+            "requirements": 4,
+            "strictFormatCompliance": true
+          },
+          {
+            "caseId": "DB-P03-CF1",
+            "complete": true,
+            "requirementAccuracy": 1,
+            "correct": 5,
+            "requirements": 5,
+            "strictFormatCompliance": true
+          },
+          {
+            "caseId": "DB-P04-CF1",
+            "complete": true,
+            "requirementAccuracy": 1,
+            "correct": 7,
+            "requirements": 7,
+            "strictFormatCompliance": true
+          },
+          {
+            "caseId": "DB-P05-CF1",
+            "complete": true,
+            "requirementAccuracy": 1,
+            "correct": 21,
+            "requirements": 21,
+            "strictFormatCompliance": true
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "runId": "RUN-gate4b-dev-anthropic-20261105T172637Z",
+  "n": 43,
+  "taskId": "SPD190-emergent-adjacency-04",
+  "model": "anthropic",
+  "provider": "anthropic",
+  "requestedModel": "claude-opus-5-5",
+  "resolvedModel": "claude-opus-5-5",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Messages API, anthropic-version 2026-10-21, non-streaming",
+    "temperature": "not settable: Claude Opus 5.5 rejects temperature/top_p/top_k (400); provider default sampling",
+    "topP": "not settable (see temperature)",
+    "reasoning": "adaptive thinking is always on for this model and cannot be disabled; thinking parameter omitted; thinking display left at its default (omitted), so no reasoning text is requested or returned",
+    "effort": "high",
+    "maxOutputTokens": 32000,
+    "maxOutputTokensNote": "max_tokens caps thinking and visible output together",
+    "imageResolution": "not exposed; PNG sent at native size (Gate 4B images are at most 1568 px on the long side)",
+    "refusalFallbacks": "not enabled: a server-side fallback would answer with a different model",
+    "system": "none"
+  },
+  "promptSha256": "f01f0e9c5e9c58f7133a262c8992b7de91414ebadd6222c0a97540605d382d59",
+  "imageSha256": "463e210d7e0437c0fa569f9dd548137794b43d0b61f505d0f527e43d7ca06498",
+  "requestBodySha256": "7012c300edc4a6b84fc39d32b63d75c5e99eefb0371216ea7581997344a86822",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "base64",
+      "claude-opus-5-5",
+      "high",
+      "image",
+      "image/png",
+      "text",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-05T17:49:39.175Z",
+  "responseTimestamp": "2026-11-05T17:50:05.704Z",
+  "latencyMs": 26529,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "request-id": "req_011CgkCm71AsN3y688zcXdiK"
+  },
+  "providerResponseId": "msg_011CgkCm7MFdyL5CRasKrrua",
+  "finish": "end_turn",
+  "usage": {
+    "input_tokens": 2213,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 2297,
+    "output_tokens_details": {
+      "thinking_tokens": 1970
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "rawResponse": {
+    "file": "raw/43-SPD190-emergent-adjacency-04.response.raw",
+    "sha256": "f107f843bf365e604ba04e9f1d131c566b64f212dfef72afea3bab10c0c67642",
+    "bytes": 9081,
+    "json": true
+  },
+  "visibleText": "**yes**\n\nThis assumes the sheet wraps into a closed tube. My reading of the drawing:\n\n1. **Centre column:** From top to bottom, the centre column is P02 (about 150 tall), a large panel (about 498), a narrow panel (about 158), a second large panel (about 487) and a bottom narrow panel (about 148).\n2. **Wrapping:** These wrap into a tube: wall, top, wall, bottom, wall. The last wall, the bottom row's centre panel, ends up in the same position as P02. So P02 and that bottom panel overlap to form one double-thickness wall.\n3. **Where P21 sits:** P21 is the left flap of that bottom panel. It folds along the left vertical corner of the double wall into the left end of the box.\n4. **Where P02's edge sits:** P02's left edge, its crease to its own end flap, runs along that same vertical corner.\n\nSo an edge of P02 and an edge of P21 lie together along the same corner of the assembled box.",
+  "parsedAnswer": null,
+  "grade": {
+    "graderVersion": "dielinebench.gate4b.grader/1",
+    "answer": null,
+    "rule": "unparsed",
+    "strictFormat": false,
+    "correct": false
+  },
+  "retryHistory": []
+}

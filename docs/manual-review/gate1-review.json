@@ -1,0 +1,137 @@
+{
+  "reviewer": "Stephen Fitzgerald",
+  "role": "project owner, human designer review (not a certified structural-packaging engineer)",
+  "date": "2026-10-29",
+  "designs": {
+    "SPD372A": {
+      "panels": true,
+      "pieces": true,
+      "lineSemantics": true,
+      "neighbours": true,
+      "closedGaps": true,
+      "noMisleadingArtifacts": true,
+      "signedOff": true,
+      "notes": ""
+    },
+    "SPD388B": {
+      "panels": true,
+      "pieces": true,
+      "lineSemantics": true,
+      "neighbours": true,
+      "closedGaps": true,
+      "noMisleadingArtifacts": true,
+      "signedOff": true,
+      "notes": ""
+    },
+    "SPD384A": {
+      "panels": true,
+      "pieces": true,
+      "lineSemantics": true,
+      "neighbours": true,
+      "closedGaps": true,
+      "noMisleadingArtifacts": true,
+      "signedOff": true,
+      "notes": ""
+    },
+    "SPD404A": {
+      "panels": true,
+      "pieces": true,
+      "lineSemantics": true,
+      "neighbours": true,
+      "closedGaps": true,
+      "noMisleadingArtifacts": true,
+      "signedOff": true,
+      "notes": ""
+    },
+    "SPD082": {
+      "panels": true,
+      "pieces": true,
+      "lineSemantics": true,
+      "neighbours": true,
+      "closedGaps": true,
+      "noMisleadingArtifacts": true,
+      "signedOff": true,
+      "notes": ""
+    },
+    "SPD134": {
+      "panels": true,
+      "pieces": true,
+      "lineSemantics": true,
+      "neighbours": true,
+      "closedGaps": true,
+      "noMisleadingArtifacts": true,
+      "signedOff": true,
+      "notes": ""
+    },
+    "SPD386B": {
+      "panels": true,
+      "pieces": true,
+      "lineSemantics": true,
+      "neighbours": true,
+      "closedGaps": true,
+      "noMisleadingArtifacts": true,
+      "signedOff": true,
+      "notes": ""
+    },
+    "SPD380B": {
+      "panels": true,
+      "pieces": true,
+      "lineSemantics": true,
+      "neighbours": true,
+      "closedGaps": true,
+      "noMisleadingArtifacts": true,
+      "signedOff": true,
+      "notes": ""
+    },
+    "SPD190": {
+      "panels": true,
+      "pieces": true,
+      "lineSemantics": true,
+      "neighbours": true,
+      "closedGaps": true,
+      "noMisleadingArtifacts": true,
+      "signedOff": true,
+      "notes": ""
+    },
+    "SPD256": {
+      "panels": true,
+      "pieces": true,
+      "lineSemantics": true,
+      "neighbours": true,
+      "closedGaps": true,
+      "noMisleadingArtifacts": true,
+      "signedOff": true,
+      "notes": ""
+    },
+    "SPD156": {
+      "panels": true,
+      "pieces": true,
+      "lineSemantics": true,
+      "neighbours": true,
+      "closedGaps": true,
+      "noMisleadingArtifacts": true,
+      "signedOff": true,
+      "notes": ""
+    },
+    "SPD358A": {
+      "panels": true,
+      "pieces": true,
+      "lineSemantics": true,
+      "neighbours": true,
+      "closedGaps": true,
+      "noMisleadingArtifacts": true,
+      "signedOff": true,
+      "notes": ""
+    },
+    "SPD212": {
+      "panels": true,
+      "pieces": true,
+      "lineSemantics": true,
+      "neighbours": true,
+      "closedGaps": true,
+      "noMisleadingArtifacts": true,
+      "signedOff": true,
+      "notes": ""
+    }
+  }
+}

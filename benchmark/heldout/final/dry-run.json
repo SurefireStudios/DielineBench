@@ -1,0 +1,659 @@
+{
+  "schemaVersion": "dielinebench.gate5.dry-run/1",
+  "note": "Credential-free dry run: request bodies were built and audited but nothing was sent. No prompt text, image bytes or credential is stored here.",
+  "finalFreeze": {
+    "sha256": "5c0296e5a8c61ffbf6acb8701ecc57b8487a26e11bb003d4997c6914a10614a8",
+    "match": 93,
+    "total": 93
+  },
+  "onlyModelFiles": true,
+  "forbiddenMarkers": [],
+  "plans": [
+    {
+      "model": "astra",
+      "displayName": "OpenAI GPT-6 Astra",
+      "requestedModel": "gpt-6-astra",
+      "credentialVariable": "DIELINEBENCH_OPENAI_API_KEY",
+      "config": {
+        "api": "Responses API, non-streaming, store: false (no server-side conversation state)",
+        "temperature": "not sent: not documented for GPT-6 Astra with reasoning; provider default sampling",
+        "topP": "not sent",
+        "reasoning": "reasoning.effort max (highest documented level for gpt-6-astra); no reasoning summary requested",
+        "effort": "max",
+        "maxOutputTokens": 128000,
+        "maxOutputTokensNote": "documented maximum for gpt-6-astra; caps reasoning and visible output together",
+        "imageResolution": "input_image detail \"original\" (documented for gpt-6-astra as preserving the image's dimensions)",
+        "system": "none (no instructions field)",
+        "transport": "node:https, 60 min timeout, no response-header timeout"
+      },
+      "requests": [
+        {
+          "n": 1,
+          "taskId": "H01",
+          "promptSha256": "e662affc03b26e65ec0ecf089f3c277fa463a0856619b282861e23e4054eb426",
+          "imageSha256": "d7958a754b597e340e0d5a24ff1403868540ad0edcbbbd4e53bd6d27725339c4",
+          "bodySha256": "310aeabe3c107ae4fa39af68bb8e1e96937a62b60cd3eaa576792dd36fe85ddc",
+          "bodyBytes": 65343,
+          "auditOk": true,
+          "protocolStrings": [
+            "gpt-6-astra",
+            "input_image",
+            "input_text",
+            "max",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 2,
+          "taskId": "H02",
+          "promptSha256": "bde38180c62a2cb0d5d70dcfee1af638e4c4c89e949433765b2cd080c89b6a76",
+          "imageSha256": "4ed343eed07f3dcbe56738cc2443643f8df1c6341b989bebc6555e504ffd2c15",
+          "bodySha256": "ce33570776fc6598a6be7fb159f63f2e72bb305b1cf637a019c9fa0962eea58d",
+          "bodyBytes": 65850,
+          "auditOk": true,
+          "protocolStrings": [
+            "gpt-6-astra",
+            "input_image",
+            "input_text",
+            "max",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 3,
+          "taskId": "H03",
+          "promptSha256": "fcd4e780b692f4ee270af0878a7b64cdf4239da1ca9a536f28a5b7a1c77579d4",
+          "imageSha256": "82cb22349f7adefe9671fec2b869444aec26d6658d5a07248b6675076e085b70",
+          "bodySha256": "7122be64431a7df6cdfc75616947c8082fd13abbb5ff04ddff78e7c52f1d6526",
+          "bodyBytes": 64499,
+          "auditOk": true,
+          "protocolStrings": [
+            "gpt-6-astra",
+            "input_image",
+            "input_text",
+            "max",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 4,
+          "taskId": "H04",
+          "promptSha256": "6278b0df944072663e4ce29266b33af09253f0e5bdc95a11f78c41654f832bd5",
+          "imageSha256": "21f3349c334ebe865ac2a241c210701e8877d5ecde74dc9e63f4b953520f4eae",
+          "bodySha256": "e5819de1ac60b36f095ee8a4286858705fdca7d24c6e7fe48fcae4fd48f8f328",
+          "bodyBytes": 66897,
+          "auditOk": true,
+          "protocolStrings": [
+            "gpt-6-astra",
+            "input_image",
+            "input_text",
+            "max",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 5,
+          "taskId": "H05",
+          "promptSha256": "7e0ed94f123168e4fbc95bb618f91bf673dcf9ffca334015c2fcf3f347c3d150",
+          "imageSha256": "eabb499e1c11463d51f28a1e90b480fafcae1a11e279b1b8ec99c64373488185",
+          "bodySha256": "e3cb085e28f8c7d024dc3fd89b705067769c5a2dfc003a9c15e67e6589861d7b",
+          "bodyBytes": 82437,
+          "auditOk": true,
+          "protocolStrings": [
+            "gpt-6-astra",
+            "input_image",
+            "input_text",
+            "max",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 6,
+          "taskId": "H06",
+          "promptSha256": "5cc2f6d8a51dc51a5aa9a3609c9ff6537cf63da1402fbf11202e4933f52b6dbb",
+          "imageSha256": "05cbab007031a90e139a5e1a4346ad6ef3a9e6db0a175698d2c88126ba4e6360",
+          "bodySha256": "fe437f392c98476a17b449be598605d46e529f32a376e313765d2c2b16ef9ab9",
+          "bodyBytes": 82141,
+          "auditOk": true,
+          "protocolStrings": [
+            "gpt-6-astra",
+            "input_image",
+            "input_text",
+            "max",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 7,
+          "taskId": "H07",
+          "promptSha256": "9c5d51fcae560f5fac9637a6ead784a5a55aa64a16b67462d5f393dd0399110b",
+          "imageSha256": "b8d0e4c19bf5b220fe24d7074026bd701eb0cc484e7d81a0ae706264ca3367b5",
+          "bodySha256": "735b45b828704488a58aace15873fc865115519b3f7f172cb04e8d6c1aa37c81",
+          "bodyBytes": 84854,
+          "auditOk": true,
+          "protocolStrings": [
+            "gpt-6-astra",
+            "input_image",
+            "input_text",
+            "max",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 8,
+          "taskId": "H08",
+          "promptSha256": "4790c958be05dbed12d50ed8680326f295aac4d2b8518d1dd60cc932e5135f7a",
+          "imageSha256": "724e580832654b93568e8d59014bbcb916e7c3114b3e386eb23816a7722f11b4",
+          "bodySha256": "b05aa3fc9e2e52d6a0de293c0c90b4c34fff3e5f17ab83cda360867bc91d0248",
+          "bodyBytes": 84624,
+          "auditOk": true,
+          "protocolStrings": [
+            "gpt-6-astra",
+            "input_image",
+            "input_text",
+            "max",
+            "original",
+            "user"
+          ],
+          "problems": []
+        }
+      ]
+    },
+    {
+      "model": "anthropic",
+      "displayName": "Anthropic Claude Opus 5.5",
+      "requestedModel": "claude-opus-5-5",
+      "credentialVariable": "DIELINEBENCH_ANTHROPIC_API_KEY",
+      "config": {
+        "api": "Messages API, anthropic-version 2026-10-21, non-streaming",
+        "temperature": "not settable: Claude Opus 5.5 rejects temperature/top_p/top_k (400); provider default sampling",
+        "topP": "not settable (see temperature)",
+        "reasoning": "adaptive thinking is always on for this model and cannot be disabled; thinking parameter omitted; thinking display left at its default (omitted), so no reasoning text is requested or returned",
+        "effort": "high",
+        "maxOutputTokens": 32000,
+        "maxOutputTokensNote": "max_tokens caps thinking and visible output together",
+        "imageResolution": "not exposed; PNG sent at native size (Gate 4B images are at most 1568 px on the long side)",
+        "refusalFallbacks": "not enabled: a server-side fallback would answer with a different model",
+        "system": "none"
+      },
+      "requests": [
+        {
+          "n": 1,
+          "taskId": "H01",
+          "promptSha256": "e662affc03b26e65ec0ecf089f3c277fa463a0856619b282861e23e4054eb426",
+          "imageSha256": "d7958a754b597e340e0d5a24ff1403868540ad0edcbbbd4e53bd6d27725339c4",
+          "bodySha256": "7842753f51066db4d27c6c8326f98773a5c18648ee70fb78e43b021d1eb88b7a",
+          "bodyBytes": 65326,
+          "auditOk": true,
+          "protocolStrings": [
+            "base64",
+            "claude-opus-5-5",
+            "high",
+            "image",
+            "image/png",
+            "text",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 2,
+          "taskId": "H02",
+          "promptSha256": "bde38180c62a2cb0d5d70dcfee1af638e4c4c89e949433765b2cd080c89b6a76",
+          "imageSha256": "4ed343eed07f3dcbe56738cc2443643f8df1c6341b989bebc6555e504ffd2c15",
+          "bodySha256": "23855891bab8edbb3983688e71b67eaa06a5b43455825d74c8f50c3b86092133",
+          "bodyBytes": 65833,
+          "auditOk": true,
+          "protocolStrings": [
+            "base64",
+            "claude-opus-5-5",
+            "high",
+            "image",
+            "image/png",
+            "text",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 3,
+          "taskId": "H03",
+          "promptSha256": "fcd4e780b692f4ee270af0878a7b64cdf4239da1ca9a536f28a5b7a1c77579d4",
+          "imageSha256": "82cb22349f7adefe9671fec2b869444aec26d6658d5a07248b6675076e085b70",
+          "bodySha256": "c26810df8a5a7eab9db8477ce1c00354c3a982355bd06b4e699895d4c0ae2f60",
+          "bodyBytes": 64482,
+          "auditOk": true,
+          "protocolStrings": [
+            "base64",
+            "claude-opus-5-5",
+            "high",
+            "image",
+            "image/png",
+            "text",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 4,
+          "taskId": "H04",
+          "promptSha256": "6278b0df944072663e4ce29266b33af09253f0e5bdc95a11f78c41654f832bd5",
+          "imageSha256": "21f3349c334ebe865ac2a241c210701e8877d5ecde74dc9e63f4b953520f4eae",
+          "bodySha256": "2273b27cf0233fab50064da7a6b6bba4ad6191ba7bf55aad78f8df5e48069e37",
+          "bodyBytes": 66880,
+          "auditOk": true,
+          "protocolStrings": [
+            "base64",
+            "claude-opus-5-5",
+            "high",
+            "image",
+            "image/png",
+            "text",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 5,
+          "taskId": "H05",
+          "promptSha256": "7e0ed94f123168e4fbc95bb618f91bf673dcf9ffca334015c2fcf3f347c3d150",
+          "imageSha256": "eabb499e1c11463d51f28a1e90b480fafcae1a11e279b1b8ec99c64373488185",
+          "bodySha256": "f15bc634c24acd3a5737aeff45e05506f345b9aa5a4e72f3417f67727a272ad6",
+          "bodyBytes": 82420,
+          "auditOk": true,
+          "protocolStrings": [
+            "base64",
+            "claude-opus-5-5",
+            "high",
+            "image",
+            "image/png",
+            "text",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 6,
+          "taskId": "H06",
+          "promptSha256": "5cc2f6d8a51dc51a5aa9a3609c9ff6537cf63da1402fbf11202e4933f52b6dbb",
+          "imageSha256": "05cbab007031a90e139a5e1a4346ad6ef3a9e6db0a175698d2c88126ba4e6360",
+          "bodySha256": "9283f7f63905bc7330f8a5404c09db6afcd3c44fafc467f5a47a10c483732386",
+          "bodyBytes": 82124,
+          "auditOk": true,
+          "protocolStrings": [
+            "base64",
+            "claude-opus-5-5",
+            "high",
+            "image",
+            "image/png",
+            "text",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 7,
+          "taskId": "H07",
+          "promptSha256": "9c5d51fcae560f5fac9637a6ead784a5a55aa64a16b67462d5f393dd0399110b",
+          "imageSha256": "b8d0e4c19bf5b220fe24d7074026bd701eb0cc484e7d81a0ae706264ca3367b5",
+          "bodySha256": "af354b420f8aab4d26e0a3cef47cb0d5d0ba5f97755e422d3e75d611998dd579",
+          "bodyBytes": 84837,
+          "auditOk": true,
+          "protocolStrings": [
+            "base64",
+            "claude-opus-5-5",
+            "high",
+            "image",
+            "image/png",
+            "text",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 8,
+          "taskId": "H08",
+          "promptSha256": "4790c958be05dbed12d50ed8680326f295aac4d2b8518d1dd60cc932e5135f7a",
+          "imageSha256": "724e580832654b93568e8d59014bbcb916e7c3114b3e386eb23816a7722f11b4",
+          "bodySha256": "54da132fed03ab4f4ef7f9840b0799b3b7281683d781b49e72c89fd3bbc31598",
+          "bodyBytes": 84607,
+          "auditOk": true,
+          "protocolStrings": [
+            "base64",
+            "claude-opus-5-5",
+            "high",
+            "image",
+            "image/png",
+            "text",
+            "user"
+          ],
+          "problems": []
+        }
+      ]
+    },
+    {
+      "model": "openai",
+      "displayName": "OpenAI GPT-5.6 Sol",
+      "requestedModel": "gpt-5.6-sol",
+      "credentialVariable": "DIELINEBENCH_OPENAI_API_KEY",
+      "config": {
+        "api": "Responses API, non-streaming, store: false (no server-side conversation state)",
+        "temperature": "not sent: not documented as supported for GPT-5.6 Sol with reasoning; provider default sampling",
+        "topP": "not sent",
+        "reasoning": "reasoning.effort high; no reasoning summary requested",
+        "effort": "high",
+        "maxOutputTokens": 32000,
+        "maxOutputTokensNote": "max_output_tokens caps reasoning and visible output together",
+        "imageResolution": "input_image detail \"original\" (full resolution, as documented for GPT-5.6)",
+        "system": "none (no instructions field)"
+      },
+      "requests": [
+        {
+          "n": 1,
+          "taskId": "H01",
+          "promptSha256": "e662affc03b26e65ec0ecf089f3c277fa463a0856619b282861e23e4054eb426",
+          "imageSha256": "d7958a754b597e340e0d5a24ff1403868540ad0edcbbbd4e53bd6d27725339c4",
+          "bodySha256": "8842a3be12eadca15f084dca6806c8babfff6b7024f37ecc817e5a5132beae8e",
+          "bodyBytes": 65343,
+          "auditOk": true,
+          "protocolStrings": [
+            "gpt-5.6-sol",
+            "high",
+            "input_image",
+            "input_text",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 2,
+          "taskId": "H02",
+          "promptSha256": "bde38180c62a2cb0d5d70dcfee1af638e4c4c89e949433765b2cd080c89b6a76",
+          "imageSha256": "4ed343eed07f3dcbe56738cc2443643f8df1c6341b989bebc6555e504ffd2c15",
+          "bodySha256": "85c380e606079dc008194f2af2a82c976d3d34a146bd8db330ae457a1dca2f2a",
+          "bodyBytes": 65850,
+          "auditOk": true,
+          "protocolStrings": [
+            "gpt-5.6-sol",
+            "high",
+            "input_image",
+            "input_text",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 3,
+          "taskId": "H03",
+          "promptSha256": "fcd4e780b692f4ee270af0878a7b64cdf4239da1ca9a536f28a5b7a1c77579d4",
+          "imageSha256": "82cb22349f7adefe9671fec2b869444aec26d6658d5a07248b6675076e085b70",
+          "bodySha256": "8d618a7fc935df9f4f93e49d94fb397eeb4bf0e90bcda076359c14058428fa97",
+          "bodyBytes": 64499,
+          "auditOk": true,
+          "protocolStrings": [
+            "gpt-5.6-sol",
+            "high",
+            "input_image",
+            "input_text",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 4,
+          "taskId": "H04",
+          "promptSha256": "6278b0df944072663e4ce29266b33af09253f0e5bdc95a11f78c41654f832bd5",
+          "imageSha256": "21f3349c334ebe865ac2a241c210701e8877d5ecde74dc9e63f4b953520f4eae",
+          "bodySha256": "1a42ca0697405c905451ffe93aef92cf122e4200b9c8fbd935c8b1c85c19e847",
+          "bodyBytes": 66897,
+          "auditOk": true,
+          "protocolStrings": [
+            "gpt-5.6-sol",
+            "high",
+            "input_image",
+            "input_text",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 5,
+          "taskId": "H05",
+          "promptSha256": "7e0ed94f123168e4fbc95bb618f91bf673dcf9ffca334015c2fcf3f347c3d150",
+          "imageSha256": "eabb499e1c11463d51f28a1e90b480fafcae1a11e279b1b8ec99c64373488185",
+          "bodySha256": "625bd5e8e50f52bc545fabd32334d8a65eb396129a44d3023f7921810eb286ba",
+          "bodyBytes": 82437,
+          "auditOk": true,
+          "protocolStrings": [
+            "gpt-5.6-sol",
+            "high",
+            "input_image",
+            "input_text",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 6,
+          "taskId": "H06",
+          "promptSha256": "5cc2f6d8a51dc51a5aa9a3609c9ff6537cf63da1402fbf11202e4933f52b6dbb",
+          "imageSha256": "05cbab007031a90e139a5e1a4346ad6ef3a9e6db0a175698d2c88126ba4e6360",
+          "bodySha256": "8c236496a7687f7efa1d9873bd911245b20469a7cf2f770102a8e437c9888327",
+          "bodyBytes": 82141,
+          "auditOk": true,
+          "protocolStrings": [
+            "gpt-5.6-sol",
+            "high",
+            "input_image",
+            "input_text",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 7,
+          "taskId": "H07",
+          "promptSha256": "9c5d51fcae560f5fac9637a6ead784a5a55aa64a16b67462d5f393dd0399110b",
+          "imageSha256": "b8d0e4c19bf5b220fe24d7074026bd701eb0cc484e7d81a0ae706264ca3367b5",
+          "bodySha256": "d9183bcd5da484775170f46bfdeb06c694acce4548bdd8afbbd3f984c9baf153",
+          "bodyBytes": 84854,
+          "auditOk": true,
+          "protocolStrings": [
+            "gpt-5.6-sol",
+            "high",
+            "input_image",
+            "input_text",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 8,
+          "taskId": "H08",
+          "promptSha256": "4790c958be05dbed12d50ed8680326f295aac4d2b8518d1dd60cc932e5135f7a",
+          "imageSha256": "724e580832654b93568e8d59014bbcb916e7c3114b3e386eb23816a7722f11b4",
+          "bodySha256": "3537f47e96fb565a89c844eecfa07c999a9784f8bec820d2e331e4342ae8656f",
+          "bodyBytes": 84624,
+          "auditOk": true,
+          "protocolStrings": [
+            "gpt-5.6-sol",
+            "high",
+            "input_image",
+            "input_text",
+            "original",
+            "user"
+          ],
+          "problems": []
+        }
+      ]
+    },
+    {
+      "model": "google",
+      "displayName": "Google Gemini 4 Argon",
+      "requestedModel": "gemini-4-argon",
+      "credentialVariable": "DIELINEBENCH_GEMINI_API_KEY",
+      "config": {
+        "api": "Gemini API generateContent (v1beta), non-streaming",
+        "temperature": "not sent: Google says sampling parameters are ignored for Gemini 4 Argon; provider default",
+        "topP": "not sent (ignored by this model)",
+        "reasoning": "thinkingConfig.thinkingLevel high (the highest documented level); includeThoughts false, so no thought summaries are requested",
+        "effort": "high",
+        "maxOutputTokens": 32000,
+        "maxOutputTokensNote": "maxOutputTokens as documented; thinking-token accounting follows the provider",
+        "imageResolution": "per-part mediaResolution.level MEDIA_RESOLUTION_HIGH",
+        "system": "none (no systemInstruction)"
+      },
+      "requests": [
+        {
+          "n": 1,
+          "taskId": "H01",
+          "promptSha256": "e662affc03b26e65ec0ecf089f3c277fa463a0856619b282861e23e4054eb426",
+          "imageSha256": "d7958a754b597e340e0d5a24ff1403868540ad0edcbbbd4e53bd6d27725339c4",
+          "bodySha256": "605d368a006eb3fb95b54f16cc0d90800d3b27315ac466f6b6f1d9a7f2bca1ec",
+          "bodyBytes": 65365,
+          "auditOk": true,
+          "protocolStrings": [
+            "MEDIA_RESOLUTION_HIGH",
+            "high",
+            "image/png",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 2,
+          "taskId": "H02",
+          "promptSha256": "bde38180c62a2cb0d5d70dcfee1af638e4c4c89e949433765b2cd080c89b6a76",
+          "imageSha256": "4ed343eed07f3dcbe56738cc2443643f8df1c6341b989bebc6555e504ffd2c15",
+          "bodySha256": "8fa294fddd8c79fc8ac86cebe58ba93c9fdf30c118456e8a2d9ae308acbde25c",
+          "bodyBytes": 65872,
+          "auditOk": true,
+          "protocolStrings": [
+            "MEDIA_RESOLUTION_HIGH",
+            "high",
+            "image/png",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 3,
+          "taskId": "H03",
+          "promptSha256": "fcd4e780b692f4ee270af0878a7b64cdf4239da1ca9a536f28a5b7a1c77579d4",
+          "imageSha256": "82cb22349f7adefe9671fec2b869444aec26d6658d5a07248b6675076e085b70",
+          "bodySha256": "eaa3589eb3568b7ca8cff6fc37f5bf28ee294ca1c62ac7c27eacf835b8d6c531",
+          "bodyBytes": 64521,
+          "auditOk": true,
+          "protocolStrings": [
+            "MEDIA_RESOLUTION_HIGH",
+            "high",
+            "image/png",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 4,
+          "taskId": "H04",
+          "promptSha256": "6278b0df944072663e4ce29266b33af09253f0e5bdc95a11f78c41654f832bd5",
+          "imageSha256": "21f3349c334ebe865ac2a241c210701e8877d5ecde74dc9e63f4b953520f4eae",
+          "bodySha256": "608f7b2811d875329cb49c0ab13c0c80331e160a1945462c08af49e1ba31f94a",
+          "bodyBytes": 66919,
+          "auditOk": true,
+          "protocolStrings": [
+            "MEDIA_RESOLUTION_HIGH",
+            "high",
+            "image/png",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 5,
+          "taskId": "H05",
+          "promptSha256": "7e0ed94f123168e4fbc95bb618f91bf673dcf9ffca334015c2fcf3f347c3d150",
+          "imageSha256": "eabb499e1c11463d51f28a1e90b480fafcae1a11e279b1b8ec99c64373488185",
+          "bodySha256": "76df565d4c617511a02d2054b5ac12754771da5d4ceb2970c7e8cb654755e3a6",
+          "bodyBytes": 82459,
+          "auditOk": true,
+          "protocolStrings": [
+            "MEDIA_RESOLUTION_HIGH",
+            "high",
+            "image/png",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 6,
+          "taskId": "H06",
+          "promptSha256": "5cc2f6d8a51dc51a5aa9a3609c9ff6537cf63da1402fbf11202e4933f52b6dbb",
+          "imageSha256": "05cbab007031a90e139a5e1a4346ad6ef3a9e6db0a175698d2c88126ba4e6360",
+          "bodySha256": "8df082f09d43820c7557b377b06b5e7f3870804453b1ac5f6131ea0486bd4591",
+          "bodyBytes": 82163,
+          "auditOk": true,
+          "protocolStrings": [
+            "MEDIA_RESOLUTION_HIGH",
+            "high",
+            "image/png",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 7,
+          "taskId": "H07",
+          "promptSha256": "9c5d51fcae560f5fac9637a6ead784a5a55aa64a16b67462d5f393dd0399110b",
+          "imageSha256": "b8d0e4c19bf5b220fe24d7074026bd701eb0cc484e7d81a0ae706264ca3367b5",
+          "bodySha256": "28e09d1719a7569304881b2861e8d8413d697c2d165ebe71d46b13902ba40a57",
+          "bodyBytes": 84876,
+          "auditOk": true,
+          "protocolStrings": [
+            "MEDIA_RESOLUTION_HIGH",
+            "high",
+            "image/png",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 8,
+          "taskId": "H08",
+          "promptSha256": "4790c958be05dbed12d50ed8680326f295aac4d2b8518d1dd60cc932e5135f7a",
+          "imageSha256": "724e580832654b93568e8d59014bbcb916e7c3114b3e386eb23816a7722f11b4",
+          "bodySha256": "00f4ed83901e6049e508a4c1187ca5eb5f6a4b61cae8a72a67903c0a3f51179e",
+          "bodyBytes": 84646,
+          "auditOk": true,
+          "protocolStrings": [
+            "MEDIA_RESOLUTION_HIGH",
+            "high",
+            "image/png",
+            "user"
+          ],
+          "problems": []
+        }
+      ]
+    }
+  ]
+}

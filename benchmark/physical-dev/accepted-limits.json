@@ -1,0 +1,12 @@
+{
+  "note": "Check results the owner accepted as known limits of the rigid, zero-thickness model rather than errors in a record. The result stays in fold-result.json unchanged; the report marks it accepted. Tolerances are never changed to clear a result.",
+  "accepted": [
+    {
+      "designId": "SPD082",
+      "check": "C4",
+      "subject": "P13 tuck P06",
+      "reason": "The lid P12 is 99.9 pt deep from its hinge but the box opening is 93.7 pt, so with rigid flat panels the tuck hinge sits 6.2 pt (2.2 mm) outside the back wall. On paper the lid bows slightly and the tuck goes inside, as the owner observed.",
+      "decision": "Owner, 2026-11-03: \"Yes, known limit\"."
+    }
+  ]
+}

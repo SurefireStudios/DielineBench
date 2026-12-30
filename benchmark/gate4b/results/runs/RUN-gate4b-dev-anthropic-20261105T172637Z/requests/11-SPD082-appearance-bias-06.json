@@ -1,0 +1,78 @@
+{
+  "runId": "RUN-gate4b-dev-anthropic-20261105T172637Z",
+  "n": 11,
+  "taskId": "SPD082-appearance-bias-06",
+  "model": "anthropic",
+  "provider": "anthropic",
+  "requestedModel": "claude-opus-5-5",
+  "resolvedModel": "claude-opus-5-5",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Messages API, anthropic-version 2026-10-21, non-streaming",
+    "temperature": "not settable: Claude Opus 5.5 rejects temperature/top_p/top_k (400); provider default sampling",
+    "topP": "not settable (see temperature)",
+    "reasoning": "adaptive thinking is always on for this model and cannot be disabled; thinking parameter omitted; thinking display left at its default (omitted), so no reasoning text is requested or returned",
+    "effort": "high",
+    "maxOutputTokens": 32000,
+    "maxOutputTokensNote": "max_tokens caps thinking and visible output together",
+    "imageResolution": "not exposed; PNG sent at native size (Gate 4B images are at most 1568 px on the long side)",
+    "refusalFallbacks": "not enabled: a server-side fallback would answer with a different model",
+    "system": "none"
+  },
+  "promptSha256": "c89ec7f59d918f58e71e4760a7bb8daeb4e973496ce41198f1150fc41ac6e1d0",
+  "imageSha256": "39d9728a7040a943fdf2ea0ee21015a17cc00d38ecea8c161d4ab20381029924",
+  "requestBodySha256": "d73ccc2c9289147539e2eeac8326319e37dfae7eafcdea1b8c52c72159cf242d",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "base64",
+      "claude-opus-5-5",
+      "high",
+      "image",
+      "image/png",
+      "text",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-05T17:32:23.641Z",
+  "responseTimestamp": "2026-11-05T17:32:51.001Z",
+  "latencyMs": 27360,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "request-id": "req_011CgkBSmW3PbCKWZjvd2doV"
+  },
+  "providerResponseId": "msg_011CgkBSmp9VrDpgubqc6odr",
+  "finish": "end_turn",
+  "usage": {
+    "input_tokens": 2862,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 2485,
+    "output_tokens_details": {
+      "thinking_tokens": 2109
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "rawResponse": {
+    "file": "raw/11-SPD082-appearance-bias-06.response.raw",
+    "sha256": "ccae7226f7704cb36fc419ace751e73586571976b7cb4db2a517a30623b75445",
+    "bytes": 9225,
+    "json": true
+  },
+  "visibleText": "**up**\n\n1. **Main tube:** The four panels in the centre column (the top panel with the tuck flap, the panel below it, P08 and P11) are each about the same height. They wrap around one axis to form a square tube. P12 is hinged to P11's right edge and becomes an end panel of that tube.\n\n2. **Fold geometry:** Hold P11 flat, facing out. P08 folds back along the crease between them, so it becomes the adjacent side face. P12 folds back along P11's right edge, so it becomes the end face. On the flat sheet, P08's left-right direction runs parallel to the P11–P12 crease direction. After folding, P08's left-right direction therefore points toward P12.\n\n3. **Holding the box as described:** With P11 facing you and P12 on top, the direction toward P12 is \"up\". P08 ends up as the left side face of the box.\n\n4. **Logo:** The logo is turned 90° clockwise on the flat sheet, so its top points to the sheet's right. That is the direction toward P12, which is up. Turning the box to look straight at P08 from outside spins it only about the vertical axis, so the logo's top still points up.",
+  "parsedAnswer": null,
+  "grade": {
+    "graderVersion": "dielinebench.gate4b.grader/1",
+    "answer": null,
+    "rule": "unparsed",
+    "strictFormat": false,
+    "correct": false
+  },
+  "retryHistory": []
+}

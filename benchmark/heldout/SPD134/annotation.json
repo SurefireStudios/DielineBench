@@ -1,0 +1,260 @@
+{
+  "schemaVersion": "dielinebench.gate4a.physical-annotation/1",
+  "designId": "SPD134",
+  "kit": {
+    "manifestSha256": "3d6269bc1e1059b9d53af0e5ffad5106f2e2f21394c9224cec27cf1af6896ec1",
+    "oracleModelSha256": "5f995a00effb4f62917c448f01db97d49e8c99cc8dc9c0c055ec11b025ea91f0"
+  },
+  "status": "in-progress",
+  "annotator": {
+    "name": "Stephen Fitzgerald",
+    "role": "human designer review (not a certified structural-packaging engineer)"
+  },
+  "date": "2026-11-05",
+  "material": {
+    "stock": null,
+    "note": "No physical sample was made (owner decision 2026-11-05). Values come from software proposals the owner confirmed from pictures."
+  },
+  "printScale": {
+    "paper": null,
+    "printedAtActualSize": "unknown",
+    "squareMeasuredMm": null,
+    "barMeasuredMm": null
+  },
+  "folds": {
+    "F01": {
+      "folded": "yes",
+      "direction": "mountain",
+      "angle": "90",
+      "customAngleDeg": null,
+      "confidence": "probable",
+      "note": "S1: software proposal confirmed by the owner from pictures on 2026-11-05; no physical sample was made"
+    },
+    "F02": {
+      "folded": "yes",
+      "direction": "mountain",
+      "angle": "90",
+      "customAngleDeg": null,
+      "confidence": "probable",
+      "note": "S1: software proposal confirmed by the owner from pictures on 2026-11-05; no physical sample was made"
+    },
+    "F03": {
+      "folded": "unknown",
+      "direction": "unknown",
+      "angle": "unknown",
+      "customAngleDeg": null,
+      "confidence": "unknown",
+      "note": "Bottom corner triangles P04 and P10: hidden inside the tucked bottom, and how they fold is not settled. Left unknown; no task uses them."
+    },
+    "F04": {
+      "folded": "yes",
+      "direction": "mountain",
+      "angle": "90",
+      "customAngleDeg": null,
+      "confidence": "probable",
+      "note": "S1: software proposal confirmed by the owner from pictures on 2026-11-05; no physical sample was made"
+    },
+    "F05A": {
+      "folded": "yes",
+      "direction": "mountain",
+      "angle": "90",
+      "customAngleDeg": null,
+      "confidence": "probable",
+      "note": "S1: software proposal confirmed by the owner from pictures on 2026-11-05; no physical sample was made"
+    },
+    "F05B": {
+      "folded": "yes",
+      "direction": "mountain",
+      "angle": "90",
+      "customAngleDeg": null,
+      "confidence": "probable",
+      "note": "S1: software proposal confirmed by the owner from pictures on 2026-11-05; no physical sample was made"
+    },
+    "F05C": {
+      "folded": "yes",
+      "direction": "mountain",
+      "angle": "90",
+      "customAngleDeg": null,
+      "confidence": "probable",
+      "note": "S1: software proposal confirmed by the owner from pictures on 2026-11-05; no physical sample was made"
+    },
+    "F05D": {
+      "folded": "yes",
+      "direction": "mountain",
+      "angle": "90",
+      "customAngleDeg": null,
+      "confidence": "probable",
+      "note": "S1: software proposal confirmed by the owner from pictures on 2026-11-05; no physical sample was made"
+    },
+    "F06": {
+      "folded": "yes",
+      "direction": "mountain",
+      "angle": "90",
+      "customAngleDeg": null,
+      "confidence": "probable",
+      "note": "S1: software proposal confirmed by the owner from pictures on 2026-11-05; no physical sample was made"
+    },
+    "F07A": {
+      "folded": "yes",
+      "direction": "mountain",
+      "angle": "90",
+      "customAngleDeg": null,
+      "confidence": "probable",
+      "note": "S1: software proposal confirmed by the owner from pictures on 2026-11-05; no physical sample was made"
+    },
+    "F07B": {
+      "folded": "yes",
+      "direction": "mountain",
+      "angle": "90",
+      "customAngleDeg": null,
+      "confidence": "probable",
+      "note": "S1: software proposal confirmed by the owner from pictures on 2026-11-05; no physical sample was made"
+    },
+    "F08": {
+      "folded": "unknown",
+      "direction": "unknown",
+      "angle": "unknown",
+      "customAngleDeg": null,
+      "confidence": "unknown",
+      "note": "Bottom corner triangles P04 and P10: hidden inside the tucked bottom, and how they fold is not settled. Left unknown; no task uses them."
+    },
+    "F09": {
+      "folded": "yes",
+      "direction": "mountain",
+      "angle": "90",
+      "customAngleDeg": null,
+      "confidence": "probable",
+      "note": "S1: software proposal confirmed by the owner from pictures on 2026-11-05; no physical sample was made"
+    },
+    "F10": {
+      "folded": "yes",
+      "direction": "mountain",
+      "angle": "90",
+      "customAngleDeg": null,
+      "confidence": "probable",
+      "note": "S1: software proposal confirmed by the owner from pictures on 2026-11-05; no physical sample was made"
+    }
+  },
+  "panels": {
+    "P01": {
+      "printedFace": "unknown",
+      "arrowDirection": "unknown",
+      "finalFace": "unknown",
+      "note": null
+    },
+    "P02": {
+      "printedFace": "unknown",
+      "arrowDirection": "unknown",
+      "finalFace": "unknown",
+      "note": null
+    },
+    "P03": {
+      "printedFace": "unknown",
+      "arrowDirection": "unknown",
+      "finalFace": "unknown",
+      "note": null
+    },
+    "P04": {
+      "printedFace": "unknown",
+      "arrowDirection": "unknown",
+      "finalFace": "unknown",
+      "note": null
+    },
+    "P05": {
+      "printedFace": "exterior",
+      "arrowDirection": "unknown",
+      "finalFace": "bottom",
+      "note": "S3: software proposal confirmed by the owner from pictures on 2026-11-05; no physical sample was made"
+    },
+    "P06": {
+      "printedFace": "exterior",
+      "arrowDirection": "unknown",
+      "finalFace": "front",
+      "note": "S3: software proposal confirmed by the owner from pictures on 2026-11-05; no physical sample was made"
+    },
+    "P07": {
+      "printedFace": "unknown",
+      "arrowDirection": "unknown",
+      "finalFace": "unknown",
+      "note": null
+    },
+    "P08": {
+      "printedFace": "unknown",
+      "arrowDirection": "unknown",
+      "finalFace": "unknown",
+      "note": null
+    },
+    "P09": {
+      "printedFace": "unknown",
+      "arrowDirection": "unknown",
+      "finalFace": "unknown",
+      "note": null
+    },
+    "P10": {
+      "printedFace": "unknown",
+      "arrowDirection": "unknown",
+      "finalFace": "unknown",
+      "note": null
+    },
+    "P11": {
+      "printedFace": "unknown",
+      "arrowDirection": "unknown",
+      "finalFace": "unknown",
+      "note": null
+    },
+    "P12": {
+      "printedFace": "exterior",
+      "arrowDirection": "unknown",
+      "finalFace": "top",
+      "note": "S3: software proposal confirmed by the owner from pictures on 2026-11-05; no physical sample was made"
+    },
+    "P13": {
+      "printedFace": "unknown",
+      "arrowDirection": "unknown",
+      "finalFace": "unknown",
+      "note": null
+    },
+    "P14": {
+      "printedFace": "exterior",
+      "arrowDirection": "unknown",
+      "finalFace": "bottom",
+      "note": "S3: software proposal confirmed by the owner from pictures on 2026-11-05; no physical sample was made"
+    },
+    "P15": {
+      "printedFace": "unknown",
+      "arrowDirection": "unknown",
+      "finalFace": "unknown",
+      "note": null
+    }
+  },
+  "relations": [],
+  "assembly": {
+    "steps": [
+      {
+        "action": "Close the bottom: tuck P05 and P14 into each other (no glue)",
+        "folds": [
+          "F05B",
+          "F05D"
+        ],
+        "panels": [
+          "P05",
+          "P14"
+        ],
+        "joinType": "tuck",
+        "note": "S2: software proposal confirmed by the owner from pictures on 2026-11-05; no physical sample was made"
+      }
+    ]
+  },
+  "photos": {
+    "flatBeforeCutting": [],
+    "cutAndScored": [],
+    "partlyAssembled": [],
+    "assembledFront": [],
+    "assembledBack": [],
+    "assembledTop": [],
+    "assembledBottom": [],
+    "perspective": [],
+    "other": []
+  },
+  "notes": "Proposal v2. Answers: S1 yes, S2 yes, S3 yes."
+}

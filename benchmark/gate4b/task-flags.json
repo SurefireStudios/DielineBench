@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "dielinebench.gate4b.task-flags/1",
+  "decision": {
+    "by": "owner",
+    "date": "2026-11-05",
+    "statement": "Yes, flag and run",
+    "recordedBefore": "any Claude Opus 5.5, GPT-5.6 Sol or Gemini 4 Argon request; after the GPT-6 Astra run (RUN-gate4b-dev-astra-20261104T211813Z)"
+  },
+  "frozenSetUnchanged": "benchmark/gate4b/gate4b-dev-freeze.json sha256 91369a9a9ea4741f204bf45ce9b77ee86173d0f4ab54c187fa02b303a5770b46; every task stays in every run and every frozen metric is reported unchanged",
+  "flags": [
+    {
+      "defect": "D1",
+      "label": "underdetermined",
+      "taskIds": ["SPD386B-emergent-adjacency-01", "SPD386B-emergent-adjacency-02"],
+      "reason": "The gold matches the owner's physical sample, but the flat dieline does not determine it: across the 51 valid closed-tube foldings in the frozen Gate 4A fold sheet, P06/P07 meet in 25 and P05/P07 meet in 27. See defects.md.",
+      "reporting": "Shown as flagged next to every model's answer. Adjacency is also reported with the two flagged tasks set aside (16 tasks: 8 yes, 8 no) as a secondary, clearly labelled view. A miss on a flagged task is not read as a reasoning failure."
+    }
+  ],
+  "secondaryReadings": [
+    {
+      "defect": "D2",
+      "decision": { "by": "owner", "date": "2026-11-05", "statement": "Yes, add it", "recordedBefore": "any GPT-5.6 Sol or Gemini 4 Argon response; during the Claude Opus 5.5 run, with only its first response inspected" },
+      "name": "first-line reading",
+      "rule": "If the frozen grader parsed an answer, keep it. Otherwise take the first non-empty line, normalised exactly as the frozen grader normalises, if it is an answer word; but if any other line normalises to a different answer word, the response stays unparsed.",
+      "applies": "identically to all four models, from the recorded visible text; no model is re-asked",
+      "reporting": "Reported alongside the frozen scores, never in place of them. The frozen grade in every artifact and manifest is unchanged."
+    }
+  ]
+}

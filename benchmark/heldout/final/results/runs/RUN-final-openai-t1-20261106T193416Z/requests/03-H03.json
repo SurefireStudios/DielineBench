@@ -1,0 +1,74 @@
+{
+  "runId": "RUN-final-openai-t1-20261106T193416Z",
+  "n": 3,
+  "trial": 1,
+  "taskId": "H03",
+  "model": "openai",
+  "provider": "openai",
+  "requestedModel": "gpt-5.6-sol",
+  "resolvedModel": "gpt-5.6-sol",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Responses API, non-streaming, store: false (no server-side conversation state)",
+    "temperature": "not sent: not documented as supported for GPT-5.6 Sol with reasoning; provider default sampling",
+    "topP": "not sent",
+    "reasoning": "reasoning.effort high; no reasoning summary requested",
+    "effort": "high",
+    "maxOutputTokens": 32000,
+    "maxOutputTokensNote": "max_output_tokens caps reasoning and visible output together",
+    "imageResolution": "input_image detail \"original\" (full resolution, as documented for GPT-5.6)",
+    "system": "none (no instructions field)"
+  },
+  "promptSha256": "fcd4e780b692f4ee270af0878a7b64cdf4239da1ca9a536f28a5b7a1c77579d4",
+  "imageSha256": "82cb22349f7adefe9671fec2b869444aec26d6658d5a07248b6675076e085b70",
+  "requestBodySha256": "8d618a7fc935df9f4f93e49d94fb397eeb4bf0e90bcda076359c14058428fa97",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "gpt-5.6-sol",
+      "high",
+      "input_image",
+      "input_text",
+      "original",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-06T19:35:33.000Z",
+  "responseTimestamp": "2026-11-06T19:36:02.540Z",
+  "latencyMs": 29540,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "x-request-id": "req_55b650919a804578b7d192bb0b679126"
+  },
+  "providerResponseId": "resp_000f3c91e1278c15016aee2c0535e487d0a167ebbf69f05034",
+  "finish": "completed",
+  "usage": {
+    "input_tokens": 2093,
+    "input_tokens_details": {
+      "cache_write_tokens": 2090,
+      "cached_tokens": 0
+    },
+    "output_tokens": 2333,
+    "output_tokens_details": {
+      "reasoning_tokens": 2254
+    },
+    "total_tokens": 4426
+  },
+  "rawResponse": {
+    "file": "raw/03-H03.response.raw",
+    "sha256": "72c6f9da8e755c59e4ebc0130da366c2ae243c0c3fde743894d167271cc4601f",
+    "bytes": 37936,
+    "json": true
+  },
+  "visibleText": "P05 folds onto the bottom of the box along the crease it shares with P06. In the flat sheet, its arrow points toward that shared crease. With P06 facing you, this crease is the nearest edge of the bottom face. Viewed from below, that nearest edge is at the bottom of the view, so the arrow points downward.\n\nFinal answer: down",
+  "parsedAnswer": "down",
+  "grade": {
+    "graderVersion": "dielinebench.gate5.grader/2",
+    "answer": "down",
+    "rule": "final-line",
+    "strictFormat": true,
+    "valid": true,
+    "correct": true
+  },
+  "retryHistory": []
+}

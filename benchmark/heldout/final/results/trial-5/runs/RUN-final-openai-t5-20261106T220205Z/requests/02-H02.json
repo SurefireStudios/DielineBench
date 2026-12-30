@@ -1,0 +1,74 @@
+{
+  "runId": "RUN-final-openai-t5-20261106T220205Z",
+  "n": 2,
+  "trial": 5,
+  "taskId": "H02",
+  "model": "openai",
+  "provider": "openai",
+  "requestedModel": "gpt-5.6-sol",
+  "resolvedModel": "gpt-5.6-sol",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Responses API, non-streaming, store: false (no server-side conversation state)",
+    "temperature": "not sent: not documented as supported for GPT-5.6 Sol with reasoning; provider default sampling",
+    "topP": "not sent",
+    "reasoning": "reasoning.effort high; no reasoning summary requested",
+    "effort": "high",
+    "maxOutputTokens": 32000,
+    "maxOutputTokensNote": "max_output_tokens caps reasoning and visible output together",
+    "imageResolution": "input_image detail \"original\" (full resolution, as documented for GPT-5.6)",
+    "system": "none (no instructions field)"
+  },
+  "promptSha256": "bde38180c62a2cb0d5d70dcfee1af638e4c4c89e949433765b2cd080c89b6a76",
+  "imageSha256": "4ed343eed07f3dcbe56738cc2443643f8df1c6341b989bebc6555e504ffd2c15",
+  "requestBodySha256": "85c380e606079dc008194f2af2a82c976d3d34a146bd8db330ae457a1dca2f2a",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "gpt-5.6-sol",
+      "high",
+      "input_image",
+      "input_text",
+      "original",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-06T22:02:26.572Z",
+  "responseTimestamp": "2026-11-06T22:03:19.842Z",
+  "latencyMs": 53270,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "x-request-id": "req_30717bbc5b214650bcdd16178bb41a39"
+  },
+  "providerResponseId": "resp_05e9d57fb2e6e051016aee4e72d5c087d0945f102c5f9e9e36",
+  "finish": "completed",
+  "usage": {
+    "input_tokens": 2079,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 2076
+    },
+    "output_tokens": 4242,
+    "output_tokens_details": {
+      "reasoning_tokens": 4142
+    },
+    "total_tokens": 6321
+  },
+  "rawResponse": {
+    "file": "raw/02-H02.response.raw",
+    "sha256": "91615b982738d46ecd5e8893c0fd9659901e4e99a1eb08f007efe7e277f35eb8",
+    "bytes": 65047,
+    "json": true
+  },
+  "visibleText": "Folding the vertical sequence around the box places the panel below P06 on the right, the next panel at the back, and therefore P02 on the left when P12 is on top and P06 faces you.\n\nThe arrow on P02 points away from its crease with P06. That crease is the front-left edge, so the arrow points toward the back of the box. Viewed straight at the left face, toward the back is left.\n\nFinal answer: left",
+  "parsedAnswer": "left",
+  "grade": {
+    "graderVersion": "dielinebench.gate5.grader/2",
+    "answer": "left",
+    "rule": "final-line",
+    "strictFormat": true,
+    "valid": true,
+    "correct": true
+  },
+  "retryHistory": []
+}

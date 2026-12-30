@@ -1,0 +1,75 @@
+{
+  "runId": "RUN-final-astra-t1-20261106T192346Z",
+  "n": 4,
+  "trial": 1,
+  "taskId": "H04",
+  "model": "astra",
+  "provider": "openai",
+  "requestedModel": "gpt-6-astra",
+  "resolvedModel": "gpt-6-astra",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Responses API, non-streaming, store: false (no server-side conversation state)",
+    "temperature": "not sent: not documented for GPT-6 Astra with reasoning; provider default sampling",
+    "topP": "not sent",
+    "reasoning": "reasoning.effort max (highest documented level for gpt-6-astra); no reasoning summary requested",
+    "effort": "max",
+    "maxOutputTokens": 128000,
+    "maxOutputTokensNote": "documented maximum for gpt-6-astra; caps reasoning and visible output together",
+    "imageResolution": "input_image detail \"original\" (documented for gpt-6-astra as preserving the image's dimensions)",
+    "system": "none (no instructions field)",
+    "transport": "node:https, 60 min timeout, no response-header timeout"
+  },
+  "promptSha256": "6278b0df944072663e4ce29266b33af09253f0e5bdc95a11f78c41654f832bd5",
+  "imageSha256": "21f3349c334ebe865ac2a241c210701e8877d5ecde74dc9e63f4b953520f4eae",
+  "requestBodySha256": "e5819de1ac60b36f095ee8a4286858705fdca7d24c6e7fe48fcae4fd48f8f328",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "gpt-6-astra",
+      "input_image",
+      "input_text",
+      "max",
+      "original",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-06T19:26:12.773Z",
+  "responseTimestamp": "2026-11-06T19:27:51.022Z",
+  "latencyMs": 98249,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "x-request-id": "req_878f2e5ba8194de192fde2b37520bceb"
+  },
+  "providerResponseId": "resp_0c6e1d0403b4aeb0016aee29d4ed7c87d081265d2cb95c6d4c",
+  "finish": "completed",
+  "usage": {
+    "input_tokens": 2079,
+    "input_tokens_details": {
+      "cache_write_tokens": 2076,
+      "cached_tokens": 0
+    },
+    "output_tokens": 3171,
+    "output_tokens_details": {
+      "reasoning_tokens": 3106
+    },
+    "total_tokens": 5250
+  },
+  "rawResponse": {
+    "file": "raw/04-H04.response.raw",
+    "sha256": "026345763070a14d18ac0a02a7e7c64b77b5dc8000486b0623be9d7074916a64",
+    "bytes": 47754,
+    "json": true
+  },
+  "visibleText": "P12 folds over from the unlabelled panel below P07, making P07’s right-hand edge in the flat sheet its top edge. Viewed from the printed outside, P07 is therefore rotated a quarter-turn anticlockwise, turning the downward arrow to the right.\n\nFinal answer: right",
+  "parsedAnswer": "right",
+  "grade": {
+    "graderVersion": "dielinebench.gate5.grader/2",
+    "answer": "right",
+    "rule": "final-line",
+    "strictFormat": true,
+    "valid": true,
+    "correct": true
+  },
+  "retryHistory": []
+}

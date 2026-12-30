@@ -1,0 +1,32 @@
+[
+  {
+    "id": "SPD074",
+    "automatedPass": 10,
+    "automatedTotal": 10,
+    "manual": "pass"
+  },
+  {
+    "id": "SPD076",
+    "automatedPass": 10,
+    "automatedTotal": 10,
+    "manual": "pass"
+  },
+  {
+    "id": "SPD078",
+    "automatedPass": 10,
+    "automatedTotal": 10,
+    "manual": "pass"
+  },
+  {
+    "id": "SPD080",
+    "automatedPass": 10,
+    "automatedTotal": 10,
+    "manual": "pass"
+  },
+  {
+    "id": "SPD082",
+    "automatedPass": 10,
+    "automatedTotal": 10,
+    "manual": "pass"
+  }
+]

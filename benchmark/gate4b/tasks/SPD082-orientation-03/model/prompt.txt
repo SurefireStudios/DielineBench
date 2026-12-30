@@ -1,0 +1,10 @@
+The image shows a flat packaging dieline: one sheet of paperboard, cut out and creased but not yet folded, seen from its printed side.
+- Solid lines are cuts: the outer edges of the sheet and any slits.
+- Dashed lines are creases: the sheet folds along them.
+- Labels made of the letter P and two digits name panels, the regions bounded by cuts and creases. Only the panels the question mentions are labelled, and they are lightly shaded grey. The labels and shading mark the drawing only; they are not printed on the sheet.
+- An arrow or logo drawn inside a panel is printed on that panel, on the side shown. The top of the image is the top of the flat sheet.
+The image does not say which way any crease folds or by how much. Fold and assemble the sheet into the finished object it is designed to make, and answer about that assembled object.
+
+Question: Panel P08 has an arrow printed on it, pointing to the left-hand edge of the flat sheet (seen from the printed side). Assemble the structure and hold it with panel P12 on top and panel P11 facing you. Look straight at the outside of panel P08. Which way does the arrow on P08 point?
+
+Answer exactly "up", "right", "down" or "left".

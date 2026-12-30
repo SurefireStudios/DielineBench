@@ -1,0 +1,9 @@
+﻿powershell : Using Node v24.21.0
+At line:1 char:302
++ ... tch {} } }; powershell -ExecutionPolicy Bypass -File scripts\submissi ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Using Node v24.21.0:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+== Write the final freeze (refuses unless all 8 tasks are confirmed)

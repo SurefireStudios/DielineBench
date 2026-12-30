@@ -1,0 +1,1542 @@
+{
+  "schemaVersion": "dielinebench.gate5.results-freeze/2",
+  "status": "frozen",
+  "finalFreezeSha256": "5c0296e5a8c61ffbf6acb8701ecc57b8487a26e11bb003d4997c6914a10614a8",
+  "trials": 5,
+  "runs": {
+    "astra": [
+      "RUN-final-astra-t1-20261106T192346Z",
+      "RUN-final-astra-t2-20261106T201219Z",
+      "RUN-final-astra-t3-20261106T210101Z",
+      "RUN-final-astra-t4-20261106T212824Z",
+      "RUN-final-astra-t5-20261106T215237Z"
+    ],
+    "anthropic": [
+      "RUN-final-anthropic-t1-20261106T193126Z",
+      "RUN-final-anthropic-t2-20261106T201958Z",
+      "RUN-final-anthropic-t3-20261106T210815Z",
+      "RUN-final-anthropic-t4-20261106T213538Z",
+      "RUN-final-anthropic-t5-20261106T215912Z"
+    ],
+    "openai": [
+      "RUN-final-openai-t1-20261106T193416Z",
+      "RUN-final-openai-t2-20261106T202243Z",
+      "RUN-final-openai-t3-20261106T211110Z",
+      "RUN-final-openai-t4-20261106T213825Z",
+      "RUN-final-openai-t5-20261106T220205Z"
+    ],
+    "google": [
+      "RUN-final-google-t1-20261106T193812Z",
+      "RUN-final-google-t2-20261106T202700Z",
+      "RUN-final-google-t3-20261106T211525Z",
+      "RUN-final-google-t4-20261106T214221Z",
+      "RUN-final-google-t5-20261106T220521Z"
+    ]
+  },
+  "files": [
+    {
+      "path": "benchmark/heldout/final/results/primary-runs.json",
+      "sha256": "219436ef526806151d15fc22922edc87ad33f3a5c2a98ec81e0edab1cb45910c"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-anthropic-t1-20261106T193126Z/raw/01-H01.response.raw",
+      "sha256": "93f357579d1789e5f348b2a40416a631aa878e4fd342f48bc502e940a78981a5"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-anthropic-t1-20261106T193126Z/raw/02-H02.response.raw",
+      "sha256": "3ee776cf01307ac4a8ea343feba3db71abbe1bee7072bc306fc6093dbc65e0e7"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-anthropic-t1-20261106T193126Z/raw/03-H03.response.raw",
+      "sha256": "ef86374a080be4188a5c045d597b1c330ed45f99edd234383214fb9b3e39fa17"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-anthropic-t1-20261106T193126Z/raw/04-H04.response.raw",
+      "sha256": "2cab6d0b9c463623300c43a36b61764f8a35b9751b1f70ad8143a34f6c091cdd"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-anthropic-t1-20261106T193126Z/raw/05-H05.response.raw",
+      "sha256": "c7b7651acbcaaff31ac2bcf6d5b22d9ed680e611c19e75960aec9963cd467a5c"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-anthropic-t1-20261106T193126Z/raw/06-H06.response.raw",
+      "sha256": "3fc4af75dc569dd38960ba1908a5da2b50fc020f0f2b409a08415647f258201f"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-anthropic-t1-20261106T193126Z/raw/07-H07.response.raw",
+      "sha256": "eb6b3ccd9fef7602627be34c1c74d31ebf618bc75443f14dc928dbd37cc465f5"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-anthropic-t1-20261106T193126Z/raw/08-H08.response.raw",
+      "sha256": "faebe03ddfcbe26e48685be02250e1fddbc2423872476325db77604b090d800c"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-anthropic-t1-20261106T193126Z/requests/01-H01.json",
+      "sha256": "e0c430398a71f308cbb0a7957971937d03d87f1fff5c50536eb1236f83c708d0"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-anthropic-t1-20261106T193126Z/requests/02-H02.json",
+      "sha256": "ca3f2db13228b5dfd739e474b014b9610e351a893c27c80eebe1329f7dd0f452"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-anthropic-t1-20261106T193126Z/requests/03-H03.json",
+      "sha256": "d5db16b0b0fddbbf4bf251605ea30824d1f747321d17257ebcd47109c71ee910"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-anthropic-t1-20261106T193126Z/requests/04-H04.json",
+      "sha256": "689ae8a21282013b31d12def5b27c6b36949cd80200ed821c246ad7195dfeeb9"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-anthropic-t1-20261106T193126Z/requests/05-H05.json",
+      "sha256": "757827a477f3cee0eb65d2e64d0baf49bbc3aba58bd786f611ca33adde0df0c0"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-anthropic-t1-20261106T193126Z/requests/06-H06.json",
+      "sha256": "5572e6f8302d37de977869e19ddf6b85b4bc01ec87e79eea4a7feab9f298b46b"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-anthropic-t1-20261106T193126Z/requests/07-H07.json",
+      "sha256": "91681f13f9f34f0d769d92055747b9e4871b8a2105fd00b1230ade9dba91c8a5"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-anthropic-t1-20261106T193126Z/requests/08-H08.json",
+      "sha256": "162fa41d8b0011d60a0444c3ad8aa8e229efe73dd7e27873c8c354ce86572dd7"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-anthropic-t1-20261106T193126Z/run-manifest.json",
+      "sha256": "2778aad206f2565a6a33111309321eca6e2b718803c2457635642be84b41cf62"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-anthropic-t1-20261106T193126Z/run.json",
+      "sha256": "e423e4f5176a31e188d211640c9801ab55f260f950bb5c6cc48223c0f82a1c4d"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-astra-t1-20261106T192346Z/raw/01-H01.response.raw",
+      "sha256": "d913faf6042d88154024f7bc10158ad0f018940e355c237fb1466eba650681b1"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-astra-t1-20261106T192346Z/raw/02-H02.response.raw",
+      "sha256": "14be6f47ea59da127f30c4011f9ef35a0b50f9a3585e1462081481f8fb0d04b2"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-astra-t1-20261106T192346Z/raw/03-H03.response.raw",
+      "sha256": "75991d6bbf267623cf5d61096b4739662ee8420675c5dfe6c5a4d637ffd5f56d"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-astra-t1-20261106T192346Z/raw/04-H04.response.raw",
+      "sha256": "026345763070a14d18ac0a02a7e7c64b77b5dc8000486b0623be9d7074916a64"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-astra-t1-20261106T192346Z/raw/05-H05.response.raw",
+      "sha256": "fab14a1970017bbb90a8ff3fe2e3030c36697189cc4cba7c7d54c91647f186a6"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-astra-t1-20261106T192346Z/raw/06-H06.response.raw",
+      "sha256": "84475ff9d3f913e0260f203e82d508e68424fb7983ee2eaa388a2e194ba9dc78"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-astra-t1-20261106T192346Z/raw/07-H07.response.raw",
+      "sha256": "5efa2a7f43604a309fad0877e52a6a414051f6bd758ae7066ab2a0a53eb566f3"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-astra-t1-20261106T192346Z/raw/08-H08.response.raw",
+      "sha256": "c42f2054df12533bbe1e353bc1d77dd7dd5e37576eae1ef723689ad01dac3576"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-astra-t1-20261106T192346Z/requests/01-H01.json",
+      "sha256": "6551403ecf9c7139904af643d0184ee4c0eaf93fab13ffc93e92ca65b22d63d4"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-astra-t1-20261106T192346Z/requests/02-H02.json",
+      "sha256": "fa10a34fb4e339e3beae7b392c355dfa0303358a2de45a30a7e4e2d3b7071528"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-astra-t1-20261106T192346Z/requests/03-H03.json",
+      "sha256": "594278020b651ea0a667254a5485fa73c2c794074ab226ad6a4d85c5aa101f19"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-astra-t1-20261106T192346Z/requests/04-H04.json",
+      "sha256": "b3c12cc0184e7e081f2603ada25b8face28640a7f74f6c73cf360f2a52826167"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-astra-t1-20261106T192346Z/requests/05-H05.json",
+      "sha256": "8f292c06c9eae716253aec0628268f1449f506aa0259d4470b5f182c2a0fd4d0"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-astra-t1-20261106T192346Z/requests/06-H06.json",
+      "sha256": "852d70a25b3037d00ebfc4fa45214abd9da90d852726e5680b03d1aa4352e9a7"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-astra-t1-20261106T192346Z/requests/07-H07.json",
+      "sha256": "1ea86013fc589415183c59dda4683ef58b38499912e87cb411a90316545abdb5"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-astra-t1-20261106T192346Z/requests/08-H08.json",
+      "sha256": "adfb339ba321603181be9a64bec7d161b897f77c2a194bfa1f96d29d5745a05b"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-astra-t1-20261106T192346Z/run-manifest.json",
+      "sha256": "5539e13b0fbbb8bfe331eba2f5a5fae371044448e6123c59fdb232ccd1618784"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-astra-t1-20261106T192346Z/run.json",
+      "sha256": "6369f276a6cb4ca2cc0668c126ab7da06f1642fb6f2f718018b9733e7b0fc64d"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-google-t1-20261106T193812Z/attempts/01-H01-attempt1.json",
+      "sha256": "e3d319ff88497eb47f17e7cd9981e461933a9c391e552ab3409a4f65a8ede6dd"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-google-t1-20261106T193812Z/attempts/05-H05-attempt1.json",
+      "sha256": "c34984694da545c030917bca2b6b89bf81a465c3b7c2ec484d7d6ca00f65e0e1"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-google-t1-20261106T193812Z/attempts/06-H06-attempt1.json",
+      "sha256": "8a22912cd06855066e68afca2be5d52d295dba80bcd116d9ed3cb7feab3005a6"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-google-t1-20261106T193812Z/attempts/06-H06-attempt2.json",
+      "sha256": "425db6dc26b21740ae13264c39738b3f0cea2450b72c310879c10860778d23a8"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-google-t1-20261106T193812Z/attempts/07-H07-attempt1.json",
+      "sha256": "1ca04aa0975ea5b8ceec6c51a2d1dbbd7fa351c2a763bdfbc89d65ed72a04c48"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-google-t1-20261106T193812Z/raw/01-H01.response.raw",
+      "sha256": "f72b3f63423e9a423033aebc846587fd89bd40e8dfe13ddf6005ffb93363fa63"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-google-t1-20261106T193812Z/raw/02-H02.response.raw",
+      "sha256": "1a38079a92a70c91782215636b5a50472982d96703d7d993c6ef0f882d19b702"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-google-t1-20261106T193812Z/raw/03-H03.response.raw",
+      "sha256": "aa5ab4e42bc44337db1ee97b96ba1082c802e81730b90d290daf448581f6be74"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-google-t1-20261106T193812Z/raw/04-H04.response.raw",
+      "sha256": "228ea7f088b19149e0a91c0d5be35454edf9019dd39d06c9374ccb50d09857ca"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-google-t1-20261106T193812Z/raw/05-H05.response.raw",
+      "sha256": "7a9fd4a0f1ace1e12aca42e99a5cb9a409fa0e65c35c933d4f2c9808d37112e4"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-google-t1-20261106T193812Z/raw/06-H06.response.raw",
+      "sha256": "fa12316d76c95ef68108a99c0a5386f11beaa1dda2054e1c1977de5022f051eb"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-google-t1-20261106T193812Z/raw/07-H07.response.raw",
+      "sha256": "a3745f0bca46fff4fa662757293dc1b1b1b3368b27b264f091d8fd6493c17871"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-google-t1-20261106T193812Z/raw/08-H08.response.raw",
+      "sha256": "f80a35e91aaee85bed85e22455fc07f8578792a6f2fc9523bedd46db2c3a5255"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-google-t1-20261106T193812Z/requests/01-H01.json",
+      "sha256": "d9869334be8ad69c496aa6152321b65ff31dc27c2c9ce09e323629935c13098f"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-google-t1-20261106T193812Z/requests/02-H02.json",
+      "sha256": "245e8a9dd84bcc31777c820d6f015f1e53abf52c55198b756d511cf2e197bba8"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-google-t1-20261106T193812Z/requests/03-H03.json",
+      "sha256": "5b5563b844aaeb2392e46dd48fc897282f215437110c96a4782631b29bebbad7"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-google-t1-20261106T193812Z/requests/04-H04.json",
+      "sha256": "49c018c7b742a5d2a26de84cacad84d2dc29a5b8703166329a537ffc097e6d24"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-google-t1-20261106T193812Z/requests/05-H05.json",
+      "sha256": "3cbd2b1077a9847e8fd6ba00a094033f54d144c9a61a3b704bc5426422775e11"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-google-t1-20261106T193812Z/requests/06-H06.json",
+      "sha256": "95e682948137b39d5d9819c5b5cb47c2c28a03a5f72bf21d0310c788180ab24d"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-google-t1-20261106T193812Z/requests/07-H07.json",
+      "sha256": "8a97965b0d7cc5e7a2af99b3af26a99b8164fb8853dd34076a4281498f74255c"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-google-t1-20261106T193812Z/requests/08-H08.json",
+      "sha256": "a6acf778946e4e1c5f708c15459742f863d3d76c94644361696533025954c493"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-google-t1-20261106T193812Z/run-manifest.json",
+      "sha256": "bbecedd45c9df4a69792bbab1a13125956372cb8dfe8c6158453a8a2e2d82e01"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-google-t1-20261106T193812Z/run.json",
+      "sha256": "d294504af16afd823fbd62d6931b282aa0d499e72237c32868cfd4b9e74bf6c9"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-openai-t1-20261106T193416Z/raw/01-H01.response.raw",
+      "sha256": "3c676199903994f88e8a53107702600cabc67c35cdd4006aeb41630904dad543"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-openai-t1-20261106T193416Z/raw/02-H02.response.raw",
+      "sha256": "26408c43992b1668d98073759180d79c18148cf687a09015de1d5a451c3000a3"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-openai-t1-20261106T193416Z/raw/03-H03.response.raw",
+      "sha256": "72c6f9da8e755c59e4ebc0130da366c2ae243c0c3fde743894d167271cc4601f"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-openai-t1-20261106T193416Z/raw/04-H04.response.raw",
+      "sha256": "491414b24faceabec99e7a050f1949c1cf08e89ff8cd89114afd94a9580b085d"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-openai-t1-20261106T193416Z/raw/05-H05.response.raw",
+      "sha256": "92b7bd635383e335c300aedfd2659cda0e6f6e42c97298bb1f08fef8d0adc426"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-openai-t1-20261106T193416Z/raw/06-H06.response.raw",
+      "sha256": "3bc24fb6167d9c847ae2a44eb536a3a24dfa98b5c469ca5bb1f0e36196ca8c26"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-openai-t1-20261106T193416Z/raw/07-H07.response.raw",
+      "sha256": "365c7f8735ca42f5e4439646b455ba2ce8c811fe9e0a2032637030c10022b210"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-openai-t1-20261106T193416Z/raw/08-H08.response.raw",
+      "sha256": "7e5a6d6c401951b3dc11eddb394af899e45107acf4f9e7f413f4ddcda76cd1df"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-openai-t1-20261106T193416Z/requests/01-H01.json",
+      "sha256": "2729c24f3141f6a154cc5bf709b549076c40086a02cc5019560e3b585ff3889a"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-openai-t1-20261106T193416Z/requests/02-H02.json",
+      "sha256": "055ecba0622876d51f6021675528ad8f5535b20d0b45d2d38ff1f2e92bcd3500"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-openai-t1-20261106T193416Z/requests/03-H03.json",
+      "sha256": "976c287fab02d9117f0592a52f7254cab2ea496c16b9d46be2cfc329ed15ff71"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-openai-t1-20261106T193416Z/requests/04-H04.json",
+      "sha256": "ab2f9cd14e9b4cf44da626ae3aff9dd687d318e8b8c619eb2fddd5ed55a99530"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-openai-t1-20261106T193416Z/requests/05-H05.json",
+      "sha256": "7c4bf081a21ebb379cc676f34135de8dfe769730c40eece96a3f31746cf1168d"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-openai-t1-20261106T193416Z/requests/06-H06.json",
+      "sha256": "0cae9124444b466ca3ee277a6eba21fade197643b6c56e15b8840c39bdfb2272"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-openai-t1-20261106T193416Z/requests/07-H07.json",
+      "sha256": "8a0d36f730b2264b9685c7902c1010164719c6bfac936d364f4e4752c490e10a"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-openai-t1-20261106T193416Z/requests/08-H08.json",
+      "sha256": "4237d08adf57565ac58e81c6d530229d9eba79ede8e37d6a24b0fde42205c641"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-openai-t1-20261106T193416Z/run-manifest.json",
+      "sha256": "e71aae84ff8cc6b7e023b602eac61a47fc1733aec4b0e0b22809f15839f38dfb"
+    },
+    {
+      "path": "benchmark/heldout/final/results/runs/RUN-final-openai-t1-20261106T193416Z/run.json",
+      "sha256": "27a6df5918e845a14a0fc2a5a49978d0f0c4445d63c82d316e45332a40e5a0a9"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/primary-runs.json",
+      "sha256": "a2eb0a716c19f297e60880784a8d8b4517a70c4d38cfe4c78d3543d6e704b1bb"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-anthropic-t2-20261106T201958Z/raw/01-H01.response.raw",
+      "sha256": "491191fcddf1e8a31acaccb5631fccad00cf0d46052d38523011aa537d106285"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-anthropic-t2-20261106T201958Z/raw/02-H02.response.raw",
+      "sha256": "7c6b27ada25b15ee406388992caa524fff44f6a428f0a16435586e9fce0c9065"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-anthropic-t2-20261106T201958Z/raw/03-H03.response.raw",
+      "sha256": "5f2d2291f7b60c27858b9146813290c22c62ca21668c4c5ca4a7e892c1a0ad15"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-anthropic-t2-20261106T201958Z/raw/04-H04.response.raw",
+      "sha256": "5f80dcdfc44df5b8f981db73bc1b889393e9e719d4bf9c003b06cccc6c322dc5"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-anthropic-t2-20261106T201958Z/raw/05-H05.response.raw",
+      "sha256": "1386b0590841720a896748347e19d6296a70795b12b574c80d32acbbe99aa27e"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-anthropic-t2-20261106T201958Z/raw/06-H06.response.raw",
+      "sha256": "fbb44c4cbe1b0d13e21f4614eeecf30500a909785a102e89d9e022888675b34c"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-anthropic-t2-20261106T201958Z/raw/07-H07.response.raw",
+      "sha256": "bf4e79e6e46770d08ce0d2e1db7a33b622af921e74a1da1b00168f98d35ee3f0"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-anthropic-t2-20261106T201958Z/raw/08-H08.response.raw",
+      "sha256": "c166acf9f5cb1fbdd34be5098790868a13127f062bb61236e4de2bfe5aea37a5"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-anthropic-t2-20261106T201958Z/requests/01-H01.json",
+      "sha256": "5ba3f4c503194c8d799579ea378b6fe513e322bf2000f19c802a719448778056"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-anthropic-t2-20261106T201958Z/requests/02-H02.json",
+      "sha256": "f72d48288a3cc4285ef7d78b46a8a7b0ef5edc660590384ad9105aec31762283"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-anthropic-t2-20261106T201958Z/requests/03-H03.json",
+      "sha256": "9a7d0175b1b18f78dda6690b207bb53724cb09fcae52360b554bc41d84a34397"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-anthropic-t2-20261106T201958Z/requests/04-H04.json",
+      "sha256": "60f120ad9d94fe58a66d50482511df3cfc7db7c9c74ae4030d08f9d7e7850839"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-anthropic-t2-20261106T201958Z/requests/05-H05.json",
+      "sha256": "0e3dc4a088e45330c75eaf4a3f716b8618ae1776c677bccc8f9cf05fc477a4c9"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-anthropic-t2-20261106T201958Z/requests/06-H06.json",
+      "sha256": "a7d7df5c33cd05417641ff2aadf697f28b7d361a7fe155d4b4e85421732adbcb"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-anthropic-t2-20261106T201958Z/requests/07-H07.json",
+      "sha256": "4d16e9621336617269276b5d0925c66ac172ec47f177e109992ce266b037c7f9"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-anthropic-t2-20261106T201958Z/requests/08-H08.json",
+      "sha256": "221b8adea0f629f8277d8e092b46430d64c1c696c6cdb9d1a05445fa2d03145a"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-anthropic-t2-20261106T201958Z/run-manifest.json",
+      "sha256": "3e1d8b0d9b6aa20c3f4b1ed2ee17b80b6d63a3cfb75e5bcac2bc2d1389a9a80f"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-anthropic-t2-20261106T201958Z/run.json",
+      "sha256": "e9765425327d618bd9c9c7e88a161c813a7f3bfbd5fc5c55999694ec4a3b481e"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-astra-t2-20261106T201219Z/raw/01-H01.response.raw",
+      "sha256": "605be5e0c955eb5f89fdca66d8408266736c704dbd62f7a4c9ce673622085865"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-astra-t2-20261106T201219Z/raw/02-H02.response.raw",
+      "sha256": "04086bb211b3764dbbea20ded7bd1f198b538e9d50d8a72dbb59d5cbb2697a5f"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-astra-t2-20261106T201219Z/raw/03-H03.response.raw",
+      "sha256": "b3222bdfada6be4dffc34a1d2016a21937be8b769361d3481f2995b9ba1973b4"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-astra-t2-20261106T201219Z/raw/04-H04.response.raw",
+      "sha256": "a11e1f4778650067abd6aadb98ee5310ca07be94f7d986d94bd9f41a514c4a01"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-astra-t2-20261106T201219Z/raw/05-H05.response.raw",
+      "sha256": "8996e142d64cd3eb5505fcea0eb856caef322b33b4d74a95f05370358b13ff5a"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-astra-t2-20261106T201219Z/raw/06-H06.response.raw",
+      "sha256": "2f7690860146d9575a73ff6e5f5bcc26aa809fded93912cc7fd383273b8e633d"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-astra-t2-20261106T201219Z/raw/07-H07.response.raw",
+      "sha256": "6af2b3dfa48a8c6e14dcbe09e91a4f13c588ade2589d0511ba79fe0417329783"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-astra-t2-20261106T201219Z/raw/08-H08.response.raw",
+      "sha256": "be3db3b110fd98bb3edc0da8c87b95f2f59a97c1c5b016c64636acdbff74e712"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-astra-t2-20261106T201219Z/requests/01-H01.json",
+      "sha256": "349c39a9a6e202232ef3f933605db3c2131b0391a629c80d4e20e5bff983c6ee"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-astra-t2-20261106T201219Z/requests/02-H02.json",
+      "sha256": "d3a7efa55cb8e6bdfac5a279f8e63fb33c3db709b7424f6b4a4effd068dd4f24"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-astra-t2-20261106T201219Z/requests/03-H03.json",
+      "sha256": "4b4255b0d4a8f846df63875cdfa02bfe65b8f6fc9aaf7c84cf18aacc4210481e"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-astra-t2-20261106T201219Z/requests/04-H04.json",
+      "sha256": "311141052826f97079ff1e8075c31ee997378300f61fb2ccb63199260ac74851"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-astra-t2-20261106T201219Z/requests/05-H05.json",
+      "sha256": "308dd88e0d22e867061d6a7372de6dddd8f82d7cdf8f039f855679caf762bbb2"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-astra-t2-20261106T201219Z/requests/06-H06.json",
+      "sha256": "e28f6eaea26d73a6300a2a08abf7d0e585c5c27ca3e0941b152e60f8289ea8fe"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-astra-t2-20261106T201219Z/requests/07-H07.json",
+      "sha256": "48fa8cfa99641fc06636eed873c8fd5be437f394901189992649c8db60983f17"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-astra-t2-20261106T201219Z/requests/08-H08.json",
+      "sha256": "74161f1ff43fac209c65c354c1a94f5f36afee40e2260523d14f42349c8a6dfd"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-astra-t2-20261106T201219Z/run-manifest.json",
+      "sha256": "3da8046a99cef8c9cd3fb1c0f0ef4b134a4287b47fe2da9609fa4369d9ed2b4b"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-astra-t2-20261106T201219Z/run.json",
+      "sha256": "8fe65856f79d312d4bd72bb4b7b359a22316de83741c26b5f263b88ffe21ce8e"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-google-t2-20261106T202700Z/attempts/04-H04-attempt1.json",
+      "sha256": "77a3db2d35640645675252510d4cd1068cfc5ccedc6fb88057e23cf960520ed5"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-google-t2-20261106T202700Z/attempts/08-H08-attempt1.json",
+      "sha256": "76d35d889246612e5e30cafd91fb6023eb623ef565ef50976c8f980ae620afb8"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-google-t2-20261106T202700Z/raw/01-H01.response.raw",
+      "sha256": "383dd27bd029e7833da42568192d355dff7a75b15b03f0f5e82d51647415fa1a"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-google-t2-20261106T202700Z/raw/02-H02.response.raw",
+      "sha256": "cc9750718b229dde66617b6e627ac6c181b7186bc8b7317c172b4ed8a8c0774b"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-google-t2-20261106T202700Z/raw/03-H03.response.raw",
+      "sha256": "ddb4723bc6f786e066a5d710fbcff13b2e9db80ce52824b7ff9c74bb3e56c6ba"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-google-t2-20261106T202700Z/raw/04-H04.response.raw",
+      "sha256": "7ffde3e60cb8ffb6d33f0210b45fb415c3452e3e0759647a49a8532210619a38"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-google-t2-20261106T202700Z/raw/05-H05.response.raw",
+      "sha256": "5f6bafa2c6ae642e5002e4e1c3a7defd1de543393e0d442e758baaf6617c9308"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-google-t2-20261106T202700Z/raw/06-H06.response.raw",
+      "sha256": "fa5a1b14275b029e2ba35b6edc38873f5c9752c0f2e7b946a2c6b038cecde3e6"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-google-t2-20261106T202700Z/raw/07-H07.response.raw",
+      "sha256": "464e26e259cfdb70fc2d8591526e4437dac8715a07c561084d98b41d30035f22"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-google-t2-20261106T202700Z/raw/08-H08.response.raw",
+      "sha256": "c74896982be46a9f8b3d59e87fdf57aa9e87a53e8116ad00b72f53ab21f71a89"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-google-t2-20261106T202700Z/requests/01-H01.json",
+      "sha256": "fd880787c24324c8b1632f3a398882a3be76f11007bb83d478c76191451ffc56"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-google-t2-20261106T202700Z/requests/02-H02.json",
+      "sha256": "a50c5b0356e004b63af13d9d029a7c475e39d9b0fd0e17c3c76caf405e18d8ca"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-google-t2-20261106T202700Z/requests/03-H03.json",
+      "sha256": "44d9f23fbf538f337375767a05c66499e646ae996abae2f329e0c380092a023c"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-google-t2-20261106T202700Z/requests/04-H04.json",
+      "sha256": "eb370498343ade060e8b43991d8ee93a006d18cf12203bb391053f4ad8896309"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-google-t2-20261106T202700Z/requests/05-H05.json",
+      "sha256": "86daaa176b199deb763c67e319340e5e6e59f7f50300ae2e0f54f56b5aa1ea39"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-google-t2-20261106T202700Z/requests/06-H06.json",
+      "sha256": "03774159fd8533f93894bf4367c2da0d54ba763d7c9972537d23bb4deccd9c09"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-google-t2-20261106T202700Z/requests/07-H07.json",
+      "sha256": "d8a4b37987a6a9c69d815526e63cc147de80a322f1751825ce8be9241f4cd072"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-google-t2-20261106T202700Z/requests/08-H08.json",
+      "sha256": "dff61b724b88c7f7b9fc4fc609d6eb54d550928b2dd0450c59c33be44968dc54"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-google-t2-20261106T202700Z/run-manifest.json",
+      "sha256": "7fce56ffc3be6828811f008a9112c140d7b8a2208c57e55e5eba553697050a3f"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-google-t2-20261106T202700Z/run.json",
+      "sha256": "aac3f7c70419dec442ec1a23ee3db6156732da51d2b1ddd25982844945c51d22"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-openai-t2-20261106T202243Z/raw/01-H01.response.raw",
+      "sha256": "e8a5f527c9b328314e1af3b17743b80b182280b43f3474d38f8804ce8f6d3bc1"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-openai-t2-20261106T202243Z/raw/02-H02.response.raw",
+      "sha256": "2b92c3b99b263604f8cd5b39f4b01afc6213e63c7bba482c62a4d6f05d306b7f"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-openai-t2-20261106T202243Z/raw/03-H03.response.raw",
+      "sha256": "8501d845286a2a81bc904135fa02e244ea85e948a662f5c917109c412577d4d5"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-openai-t2-20261106T202243Z/raw/04-H04.response.raw",
+      "sha256": "049fe82760a11c385fad4a198f6a8591719eb6b1f39d0e2bac174e8b1517c84b"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-openai-t2-20261106T202243Z/raw/05-H05.response.raw",
+      "sha256": "04cf8559280ac6afa662120655e151f5a5dc7cf36e80c9d53eeb3287432a19f4"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-openai-t2-20261106T202243Z/raw/06-H06.response.raw",
+      "sha256": "18e840ac152ac415b98adc36161a9959b07172b84bec6f48d26212919b98585b"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-openai-t2-20261106T202243Z/raw/07-H07.response.raw",
+      "sha256": "b91dc82f21bf350ed42d9dc26cabb6b64b2f67f79b156aa25c8b52e470f2e77b"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-openai-t2-20261106T202243Z/raw/08-H08.response.raw",
+      "sha256": "17527a5c4cbdfc0c4096e9ef4a31286ca680fa08aca38441a23092d6ebf35c5e"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-openai-t2-20261106T202243Z/requests/01-H01.json",
+      "sha256": "7c843e890b5d5b28580cbc3c7df6be1e120d6ab05df685c5355e537fba2d074e"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-openai-t2-20261106T202243Z/requests/02-H02.json",
+      "sha256": "1697748dcb4bba315f2d6093290ba724bca316b356562fb00d5d385866f05cf6"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-openai-t2-20261106T202243Z/requests/03-H03.json",
+      "sha256": "500730e433b87d4cf9cd817494acd30d11540476aeb9139ea532b2a1251676a2"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-openai-t2-20261106T202243Z/requests/04-H04.json",
+      "sha256": "07f0e60d80263b11bb658b841b35269e2a179f6abba55057b984aa8fef774f07"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-openai-t2-20261106T202243Z/requests/05-H05.json",
+      "sha256": "0ee1ea8b97f5c7a0a7fc719c968d3957637b5165fa508563b725e90e904d7d24"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-openai-t2-20261106T202243Z/requests/06-H06.json",
+      "sha256": "ef9859d54ec76e030f2b2430b70212cf749926019c8c44dd92b447bf933771bf"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-openai-t2-20261106T202243Z/requests/07-H07.json",
+      "sha256": "c1ef40f5cedd0a26426664e90b79326d20a908c92875a4decc4bb064df7de3d9"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-openai-t2-20261106T202243Z/requests/08-H08.json",
+      "sha256": "fca73ef0a8636d701d479fe0d0198f1b90f830cfccecd59b8ee2880fd551a286"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-openai-t2-20261106T202243Z/run-manifest.json",
+      "sha256": "f8dc66d2cd607498b696afb60dec46a4a3a387133cd2a840fc5356b0e3dfe281"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-2/runs/RUN-final-openai-t2-20261106T202243Z/run.json",
+      "sha256": "a0763f1820e31872d364f3791bf957852714a56ca109fc4fd1a6cf9e08a44227"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/primary-runs.json",
+      "sha256": "fa89545de95a870a653f406a9a7300da2640288ab66fcef647f3869ab0c10851"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/runs/RUN-final-anthropic-t3-20261106T210815Z/raw/01-H01.response.raw",
+      "sha256": "ef6a29de14c30da2d72cac07c941af74e6d90d6597dca0d17ffcbffbdd0e4706"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/runs/RUN-final-anthropic-t3-20261106T210815Z/raw/02-H02.response.raw",
+      "sha256": "5cfa7a950a472fd101b505177fccc4b7cca7c1cc4a03abd27135e2a846def82f"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/runs/RUN-final-anthropic-t3-20261106T210815Z/raw/03-H03.response.raw",
+      "sha256": "2adc13b9790d276edeb2817b58ce54ed94395488d938a0e99a14407ad0eb4136"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/runs/RUN-final-anthropic-t3-20261106T210815Z/raw/04-H04.response.raw",
+      "sha256": "776995c4784aab846abde90f3a626c8dae4bf2dc5aedc0a76bd23111a202fc27"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/runs/RUN-final-anthropic-t3-20261106T210815Z/raw/05-H05.response.raw",
+      "sha256": "24d10312ede632a7d9c65d1f6e350c7ba371d02eec34c77e37338e8578d61c12"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/runs/RUN-final-anthropic-t3-20261106T210815Z/raw/06-H06.response.raw",
+      "sha256": "4dbf93c551bc16ab1f8eeffd1a836b3f28a63b6193317c00a98c870287149755"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/runs/RUN-final-anthropic-t3-20261106T210815Z/raw/07-H07.response.raw",
+      "sha256": "5579a24854500ac773d8d703841838d62bb24b652c49052fa2b77c25c5982d61"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/runs/RUN-final-anthropic-t3-20261106T210815Z/raw/08-H08.response.raw",
+      "sha256": "0910395cca850e9099330c2c8a0aca3693fed114b9481a44b19bcf2b946cf9a6"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/runs/RUN-final-anthropic-t3-20261106T210815Z/requests/01-H01.json",
+      "sha256": "e4f772e3d7146bda1fc19f8495d676c74559dec4e706a7caafd16b2e937b9724"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/runs/RUN-final-anthropic-t3-20261106T210815Z/requests/02-H02.json",
+      "sha256": "5b03c09ec46ecbe4acc0b3c7b7e95d5228c73fe69d2b05bb991c20b48a580bb8"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/runs/RUN-final-anthropic-t3-20261106T210815Z/requests/03-H03.json",
+      "sha256": "c42c5d6af30008ae1f808174bb24e9b654729319647aa6041da5b5af013f8502"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/runs/RUN-final-anthropic-t3-20261106T210815Z/requests/04-H04.json",
+      "sha256": "f4a47f6aad6bbbf0c4377f2ac2925b50c55c27a9c3428d5988e744a8bbefb267"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/runs/RUN-final-anthropic-t3-20261106T210815Z/requests/05-H05.json",
+      "sha256": "c83e8df9ff0bd778c50154349fc76773040a37ba1d5ffa0baf9068dfede3178e"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/runs/RUN-final-anthropic-t3-20261106T210815Z/requests/06-H06.json",
+      "sha256": "d45fce28a47a2fc1ca94f69741eeb1f403a5c50713631e415ddb83e5a129a302"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/runs/RUN-final-anthropic-t3-20261106T210815Z/requests/07-H07.json",
+      "sha256": "989829cde941eaae8d34988f45f4c9f4ec067fa165bb190f7a93b2eef4492607"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/runs/RUN-final-anthropic-t3-20261106T210815Z/requests/08-H08.json",
+      "sha256": "97c65758aaf1ad5273f1797e67460abc75831b4ecbf5af5d5a5af63eb80efe93"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/runs/RUN-final-anthropic-t3-20261106T210815Z/run-manifest.json",
+      "sha256": "dabf3819af97c2a36d599e76b9b125aa7c39395433fd6c42cab21cd95b6ef33f"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/runs/RUN-final-anthropic-t3-20261106T210815Z/run.json",
+      "sha256": "bc5b7d62cb242144c52af020892859d93c8bb55bb65af86ffc7485cb2c85ee08"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/runs/RUN-final-astra-t3-20261106T210101Z/raw/01-H01.response.raw",
+      "sha256": "d4ecd2740e050a742f7c639363f1e1b0e7af98f6fccc26e40abb0b1d2f75c903"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/runs/RUN-final-astra-t3-20261106T210101Z/raw/02-H02.response.raw",
+      "sha256": "1c3d505ca6844e384e3e016d584a413a6d2d65c72b65f53db786f18042951dcc"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/runs/RUN-final-astra-t3-20261106T210101Z/raw/03-H03.response.raw",
+      "sha256": "2901f36f1444fc1f7a5621029da3b285e046ac12563ef2abae990a3bdeb22f1b"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/runs/RUN-final-astra-t3-20261106T210101Z/raw/04-H04.response.raw",
+      "sha256": "44dda6b67ae9865a82b1f3a5e42e5cae808760ff45f68edcfa71303d95b50cff"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/runs/RUN-final-astra-t3-20261106T210101Z/raw/05-H05.response.raw",
+      "sha256": "f7317255aa45d7d737d6a73c6c46dde1420079e0adfae2c403a9935c97b43e6e"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/runs/RUN-final-astra-t3-20261106T210101Z/raw/06-H06.response.raw",
+      "sha256": "899aa0f5694b39734a729e6c11998984b14f0a4354c813c8f09bc46fda299c21"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/runs/RUN-final-astra-t3-20261106T210101Z/raw/07-H07.response.raw",
+      "sha256": "57e60538e1f51dd85e86c93350e4f47157ab9fa4826bf38a9e4db9787e42c232"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/runs/RUN-final-astra-t3-20261106T210101Z/raw/08-H08.response.raw",
+      "sha256": "9126fad5a94cb62913819e13fc51671d1d4bbeb9e7809aea881c46d618ae556e"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/runs/RUN-final-astra-t3-20261106T210101Z/requests/01-H01.json",
+      "sha256": "5078d0521cc83b6d1a162caf26b87ac96a666740d34686cb90631c225bf94958"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/runs/RUN-final-astra-t3-20261106T210101Z/requests/02-H02.json",
+      "sha256": "339194fbd9aa84ed6e3e7b91ee039f820dbc1180e91a4f49cfcf735ab52e7a5d"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/runs/RUN-final-astra-t3-20261106T210101Z/requests/03-H03.json",
+      "sha256": "0d357f7827b347f1fd0469d743cf46aa336b132358bfcaecbdc70fbf148def11"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/runs/RUN-final-astra-t3-20261106T210101Z/requests/04-H04.json",
+      "sha256": "4da404e6ec2761459c6ffdf217a1b1bd6ad1b8f6d135faacfb1e4e1300f1451b"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/runs/RUN-final-astra-t3-20261106T210101Z/requests/05-H05.json",
+      "sha256": "9a1a415678c3377eba5f8dde4bd4a360ed98883411b3036b545c65474543de74"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/runs/RUN-final-astra-t3-20261106T210101Z/requests/06-H06.json",
+      "sha256": "99b6906675b8dd814a8c95ca09b93b5bf2631e3b917fa880f9172660eff8f89c"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/runs/RUN-final-astra-t3-20261106T210101Z/requests/07-H07.json",
+      "sha256": "2cb6057ade714ad7469ec13d0bac7c01924071c58d48fa4152024c0d13584318"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/runs/RUN-final-astra-t3-20261106T210101Z/requests/08-H08.json",
+      "sha256": "c57b4030a74d0fc4d2c43eb7ced768dd4942727f78f52c9889537d4dca296dc1"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/runs/RUN-final-astra-t3-20261106T210101Z/run-manifest.json",
+      "sha256": "f77d04127fcb555a90cea668953dffcf7adbdd5102b1de9e2c9ef42e622f94c3"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/runs/RUN-final-astra-t3-20261106T210101Z/run.json",
+      "sha256": "453d5c05ecac5abce4096eec152fd7d77e6187f94b10687720b47509beb1c9d0"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/runs/RUN-final-google-t3-20261106T211525Z/attempts/01-H01-attempt1.json",
+      "sha256": "c1d3acb5d47ea8dc3c9da571d5519c962eda16bf20d82a53d45ca89f1f08390e"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/runs/RUN-final-google-t3-20261106T211525Z/raw/01-H01.response.raw",
+      "sha256": "28ab93e3f74a1e7a55b4cbbe5151c85dc2af5a3d6c7f1dbfa5a2160357269f6a"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/runs/RUN-final-google-t3-20261106T211525Z/raw/02-H02.response.raw",
+      "sha256": "1fe3f9768bced467b5014b139aa39e69e2f00f9e34e41fc8625f16f081f6ba58"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/runs/RUN-final-google-t3-20261106T211525Z/raw/03-H03.response.raw",
+      "sha256": "5d22298b4864227c65f9d8d30bdfb1372728729be39ae475deed74713b7cfc39"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/runs/RUN-final-google-t3-20261106T211525Z/raw/04-H04.response.raw",
+      "sha256": "d53553e818733fc63e12cbf714fe72a36d7cc265f3814e57a33da070c0909a49"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/runs/RUN-final-google-t3-20261106T211525Z/raw/05-H05.response.raw",
+      "sha256": "c9a5900cf5f8bde951e942add9f84c319d4052a5ed1e089ae70f9d24aa6330c1"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/runs/RUN-final-google-t3-20261106T211525Z/raw/06-H06.response.raw",
+      "sha256": "d148cbe3c43a7119526b41ed5a124d9c2593c9ba47cf0ce4efd9be87edb8e18c"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/runs/RUN-final-google-t3-20261106T211525Z/raw/07-H07.response.raw",
+      "sha256": "fcc85fb841c6a0e83a53d3e82ae501cfa6e58db0a863952e0c09e13f04406c5c"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/runs/RUN-final-google-t3-20261106T211525Z/raw/08-H08.response.raw",
+      "sha256": "f2914c4bd2296ab8d7ce6c88061495c0f4395ae28f767e2aabc175f2199499d9"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/runs/RUN-final-google-t3-20261106T211525Z/requests/01-H01.json",
+      "sha256": "2a853acf4b6aad30240e4731cfce9faffdcb74c721717405b7a3c7ed483fd6fe"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/runs/RUN-final-google-t3-20261106T211525Z/requests/02-H02.json",
+      "sha256": "bd59a954d6f7cbc776332614878285633b3534f06be8bea4c86aee1af5792ff0"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/runs/RUN-final-google-t3-20261106T211525Z/requests/03-H03.json",
+      "sha256": "cd326cd77f7037872a47a93daf74304c1e800e898c2f568566d6435a3ba2d149"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/runs/RUN-final-google-t3-20261106T211525Z/requests/04-H04.json",
+      "sha256": "b910c3f6742e544661f4a8fb7648e39523f679328c4af900e4f532e0ee45671f"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/runs/RUN-final-google-t3-20261106T211525Z/requests/05-H05.json",
+      "sha256": "7e2cf97b789db6463d5d6641016943cefb099e1da0a825de9ef2c7f115f3bad2"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/runs/RUN-final-google-t3-20261106T211525Z/requests/06-H06.json",
+      "sha256": "4762a959212d4a52f65c707ae98a66692857ce8e6f617af084b0812090746abc"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/runs/RUN-final-google-t3-20261106T211525Z/requests/07-H07.json",
+      "sha256": "a5ac30f468231f4106a469bc63713b6f98abbcc348eb7e1af6d89bdc9a9f0fed"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/runs/RUN-final-google-t3-20261106T211525Z/requests/08-H08.json",
+      "sha256": "88eab3022241de0adfccd97beebca02f39db04d67dad99dd9edc6334c740b2d3"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/runs/RUN-final-google-t3-20261106T211525Z/run-manifest.json",
+      "sha256": "57a132035eeb82e7beab5a83da8b3533f8f6d3049304d0b4c0fb0e62f1543684"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/runs/RUN-final-google-t3-20261106T211525Z/run.json",
+      "sha256": "fb723d5f73c98c68a299b5d8cec15be7d787d07fffc025e54fff2db553eb07af"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/runs/RUN-final-openai-t3-20261106T211110Z/raw/01-H01.response.raw",
+      "sha256": "645c685fac5202cbd0013d0ebd4fb7e5453d2c0b511e625691354bcecd093233"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/runs/RUN-final-openai-t3-20261106T211110Z/raw/02-H02.response.raw",
+      "sha256": "4bd3b76eebce9930f4525f4a957c32e96f084615801ff28627465f65715a7a03"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/runs/RUN-final-openai-t3-20261106T211110Z/raw/03-H03.response.raw",
+      "sha256": "7176aa33a5dd7b91e6bbd79cd5703b52dca8b8c46c9761b2f30f9ecd3e358cf2"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/runs/RUN-final-openai-t3-20261106T211110Z/raw/04-H04.response.raw",
+      "sha256": "ec72bddcacf1ebe41dda25bcb45fff8d6a4769037f3107cc36a222fd53015cfb"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/runs/RUN-final-openai-t3-20261106T211110Z/raw/05-H05.response.raw",
+      "sha256": "f3231571f966113e99831a23db410196b89a577b78dab7ee177c95f9e84dee60"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/runs/RUN-final-openai-t3-20261106T211110Z/raw/06-H06.response.raw",
+      "sha256": "a62f457cd667be8f7467affeeea5659feb6ccb422a3c8f7d5839822e48d37a4d"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/runs/RUN-final-openai-t3-20261106T211110Z/raw/07-H07.response.raw",
+      "sha256": "1106792927cd567852ef65cce4dd7e19f512b1fb1bef1d90cca7b0e93a9604ae"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/runs/RUN-final-openai-t3-20261106T211110Z/raw/08-H08.response.raw",
+      "sha256": "48fce862a8e1b7211cf369d8e2d177a1e7a11694464cdf50a4775f689a110760"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/runs/RUN-final-openai-t3-20261106T211110Z/requests/01-H01.json",
+      "sha256": "687c7ef12d4e5b5a5ab1090130c3292c6c86605806da82a268dfaa6fa3f4ffb5"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/runs/RUN-final-openai-t3-20261106T211110Z/requests/02-H02.json",
+      "sha256": "13817aa301929a49853bdeb751d2e12eeae068efe5d127289fa40d5a61991908"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/runs/RUN-final-openai-t3-20261106T211110Z/requests/03-H03.json",
+      "sha256": "2dfa9db2c49e2d06c16cf8ffcfe2de2bddd90ace916298be35e9cb20c4865571"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/runs/RUN-final-openai-t3-20261106T211110Z/requests/04-H04.json",
+      "sha256": "367afaa19d063c3f78e75bb9d22d9d7b801219ec98f4a21259b61f81e9514e07"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/runs/RUN-final-openai-t3-20261106T211110Z/requests/05-H05.json",
+      "sha256": "3f6b1b886ba5c43101e785c2e9cec811637e3624cef16f12db071cb590e354ec"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/runs/RUN-final-openai-t3-20261106T211110Z/requests/06-H06.json",
+      "sha256": "eee9a2511f6c8f0a4bd9ced257e1b5497649fde5abe3c48e1c75aaa9c383e116"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/runs/RUN-final-openai-t3-20261106T211110Z/requests/07-H07.json",
+      "sha256": "ed80cf627f051bb555ae15cc0b5c52de630df3d554f1131d955a39b2dec8adb0"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/runs/RUN-final-openai-t3-20261106T211110Z/requests/08-H08.json",
+      "sha256": "c8042cc7602709dd77bbabed464adfa4c8f367923a1e3e7ad4f8b49a11c58ae1"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/runs/RUN-final-openai-t3-20261106T211110Z/run-manifest.json",
+      "sha256": "5e4c7bbe548fd4ed1f853213697d50cbb4381def46ff007cbbfa1b082b333b3c"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-3/runs/RUN-final-openai-t3-20261106T211110Z/run.json",
+      "sha256": "e1ac1272f48c423652136205301cfa465aa942fdecb77c21936825f0699511b2"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-4/primary-runs.json",
+      "sha256": "ead35fc1c9d0485c167ec2ecaec9dafad868050739cc494f4392941e01c5400d"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-4/runs/RUN-final-anthropic-t4-20261106T213538Z/raw/01-H01.response.raw",
+      "sha256": "107dd37ea177300f4e5b3bd0cb3707490812b7510965bf68cd30790052f12d0b"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-4/runs/RUN-final-anthropic-t4-20261106T213538Z/raw/02-H02.response.raw",
+      "sha256": "e7b3fd4fe351490916569dae0fe07c0de2cf322065d8e6882880930c3a4b9f89"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-4/runs/RUN-final-anthropic-t4-20261106T213538Z/raw/03-H03.response.raw",
+      "sha256": "5de5cebb8f6be14dd6d6bcf70fa00f44885370513e44196ba72d53f6f89ed00f"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-4/runs/RUN-final-anthropic-t4-20261106T213538Z/raw/04-H04.response.raw",
+      "sha256": "3d622e4f0a35b0ccd0c09fff8c8c570032ee1adc8b545aaec9db28f5c61bd7ce"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-4/runs/RUN-final-anthropic-t4-20261106T213538Z/raw/05-H05.response.raw",
+      "sha256": "c52dc1479032c8efa22216117c2bb513d4ca286fcdb65c292c36f41dbca80521"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-4/runs/RUN-final-anthropic-t4-20261106T213538Z/raw/06-H06.response.raw",
+      "sha256": "e334d2019ef20ef58aa1c92f215e2494c27262f41af493d0a10cef936da1399f"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-4/runs/RUN-final-anthropic-t4-20261106T213538Z/raw/07-H07.response.raw",
+      "sha256": "f0ed6caa99960fe3ba3fabf2b7e8ec7b75cbaf6bd0425535085c681f3dc6022d"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-4/runs/RUN-final-anthropic-t4-20261106T213538Z/raw/08-H08.response.raw",
+      "sha256": "46cca1ec73c4b3c2dca7de849123cd3aee11c67a4e56820f657088c915744386"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-4/runs/RUN-final-anthropic-t4-20261106T213538Z/requests/01-H01.json",
+      "sha256": "d49294c3fbcf28b50c5abaa2526f1034b37e2bfdfbb8dd599a360fe57c40ecdb"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-4/runs/RUN-final-anthropic-t4-20261106T213538Z/requests/02-H02.json",
+      "sha256": "6c00908cbc18a69e4a5f384add44902a0208ceb8c63d161318a0bd5c9b795b5c"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-4/runs/RUN-final-anthropic-t4-20261106T213538Z/requests/03-H03.json",
+      "sha256": "4105f89566591449dd727a74068743e16ccbf7aab5b7c9716117f3453351a820"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-4/runs/RUN-final-anthropic-t4-20261106T213538Z/requests/04-H04.json",
+      "sha256": "f32d9369403265c097520eda64c4dca0ef0c0ddde73e681eda17cb053ca174c3"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-4/runs/RUN-final-anthropic-t4-20261106T213538Z/requests/05-H05.json",
+      "sha256": "3e7fab53b7686788743673226496c3de1826d285dcaea26a1441949c0cf570cc"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-4/runs/RUN-final-anthropic-t4-20261106T213538Z/requests/06-H06.json",
+      "sha256": "342eb16a438171bb510f11f969aa1ae12dbd31b92ccb2435f9417a41712e4366"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-4/runs/RUN-final-anthropic-t4-20261106T213538Z/requests/07-H07.json",
+      "sha256": "8c350664b4f59b45f84a2ad3e7c3e9928ad91958ef4f02dbae3673e6b22eed98"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-4/runs/RUN-final-anthropic-t4-20261106T213538Z/requests/08-H08.json",
+      "sha256": "c2c6ae106f9e49b2832d286a158b198551d37e4085aa6fb6024ba46426742fb4"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-4/runs/RUN-final-anthropic-t4-20261106T213538Z/run-manifest.json",
+      "sha256": "d693d5acb26a0bbb32f6786f00ff1c7a85301b486150e5dd5279efda08bd29fc"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-4/runs/RUN-final-anthropic-t4-20261106T213538Z/run.json",
+      "sha256": "c70bb2a80564dde02255f30af9dea52baf40123f4e4a0d4823572b9d545e2a81"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-4/runs/RUN-final-astra-t4-20261106T212824Z/raw/01-H01.response.raw",
+      "sha256": "b4b42f95b91114438235e340a8e7bcfd8ecbc93d9676a7e3eb2a6a0ad2c58491"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-4/runs/RUN-final-astra-t4-20261106T212824Z/raw/02-H02.response.raw",
+      "sha256": "ca16ddea85624f3a07c6133a394ece69ece80c97be4d144d3b913aaa2af0e1df"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-4/runs/RUN-final-astra-t4-20261106T212824Z/raw/03-H03.response.raw",
+      "sha256": "49fa683db1e9bc81b360cad1ed4ad11437ce969cb73da2dc6a10e4b031297364"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-4/runs/RUN-final-astra-t4-20261106T212824Z/raw/04-H04.response.raw",
+      "sha256": "415b10427a74cc9730101f700af57405538a0acb1d51dd6e5eb818b7eed89e33"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-4/runs/RUN-final-astra-t4-20261106T212824Z/raw/05-H05.response.raw",
+      "sha256": "f81185f2241329238b1b13983c34ebc42e377e553b474756c5e0479add6d84ed"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-4/runs/RUN-final-astra-t4-20261106T212824Z/raw/06-H06.response.raw",
+      "sha256": "809f477b8b7b51cb85339d68e993d6235a1f0f3fbd51a9925c0d8da1f718bd90"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-4/runs/RUN-final-astra-t4-20261106T212824Z/raw/07-H07.response.raw",
+      "sha256": "2fb9ef8d3235c53b20999a3179497ce9a6113dfc6a13eb89d2d50dca107441ef"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-4/runs/RUN-final-astra-t4-20261106T212824Z/raw/08-H08.response.raw",
+      "sha256": "81834a14fd03331bf04ea33d6cc9f1bd8b0faad35acb0260eded4e485b0ede65"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-4/runs/RUN-final-astra-t4-20261106T212824Z/requests/01-H01.json",
+      "sha256": "803c796da7d617898c895b6134cdfb6d7347807680eceb153545238a664acfcf"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-4/runs/RUN-final-astra-t4-20261106T212824Z/requests/02-H02.json",
+      "sha256": "d83b7108c7964e38a41a48cdcf5a9deca5e659149c6ee326b816e28fc7ad483a"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-4/runs/RUN-final-astra-t4-20261106T212824Z/requests/03-H03.json",
+      "sha256": "09fe0d394c458de8f5eb1ed94f611ded52e9aae319ee791f60e1779e8c1d798a"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-4/runs/RUN-final-astra-t4-20261106T212824Z/requests/04-H04.json",
+      "sha256": "d20180c8843762239afbbb80a1db4097e5ef9d76f1619f908fd6e4777b5eac34"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-4/runs/RUN-final-astra-t4-20261106T212824Z/requests/05-H05.json",
+      "sha256": "9a8b17d7a6b17245b2250647343bc4078dd1008f1bb1d302b7036a4dddf94bc7"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-4/runs/RUN-final-astra-t4-20261106T212824Z/requests/06-H06.json",
+      "sha256": "fdbe19b027d54f46396042b051cb9125a4b7c5652d28a838b32a59d0f9e49fb0"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-4/runs/RUN-final-astra-t4-20261106T212824Z/requests/07-H07.json",
+      "sha256": "b4bceb490cffe1dd7c936b52bbf6ba73ac5fd3fb2ae329d4c0faf7602d215207"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-4/runs/RUN-final-astra-t4-20261106T212824Z/requests/08-H08.json",
+      "sha256": "b7597d025bdcf2fa33320def76051be2a12b38f081845fe1fcdb01034d7342fd"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-4/runs/RUN-final-astra-t4-20261106T212824Z/run-manifest.json",
+      "sha256": "6d451194f6f76aa6bab39a34ac31ab3324333a8f4b8a2da4c6a6a575d08e2001"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-4/runs/RUN-final-astra-t4-20261106T212824Z/run.json",
+      "sha256": "50ed515830e10fa88c3a99359be212fc34e0c653bc57fe116c4acbbda863a0e2"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-4/runs/RUN-final-google-t4-20261106T214221Z/raw/01-H01.response.raw",
+      "sha256": "1e0980bf9fdc48db601b03582897a2d298bffd32afae6e47b75fb3ce9e1f14d6"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-4/runs/RUN-final-google-t4-20261106T214221Z/raw/02-H02.response.raw",
+      "sha256": "9b567f3e8c4a52af0c54a34732bb98c2e2f623bbcf8677d10f982bb1b91df18d"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-4/runs/RUN-final-google-t4-20261106T214221Z/raw/03-H03.response.raw",
+      "sha256": "5eb1113202aad0dda0bdb2c591a5eb2aa83cb257f66efde3c999f1cc25a067f7"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-4/runs/RUN-final-google-t4-20261106T214221Z/raw/04-H04.response.raw",
+      "sha256": "2a27a2e53e849111d1c599c8ddc731467dea34b055e5462e91e15b69d499f637"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-4/runs/RUN-final-google-t4-20261106T214221Z/raw/05-H05.response.raw",
+      "sha256": "9fedb6e1bb33dd09cc85e20a1602a4dcf89cd74354b75022c299f0bd9d1bba37"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-4/runs/RUN-final-google-t4-20261106T214221Z/raw/06-H06.response.raw",
+      "sha256": "59aa35329b3ea9355d80bf367468c9a718632860d505483ebfd3ef7417cad3fe"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-4/runs/RUN-final-google-t4-20261106T214221Z/raw/07-H07.response.raw",
+      "sha256": "5f5d4ddd80e1a0b89721365fd9cd3348219eaed8d1ee74a24b98a440932f693e"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-4/runs/RUN-final-google-t4-20261106T214221Z/raw/08-H08.response.raw",
+      "sha256": "0f0de24eb6a8e97f8dabf931fd9a68732debea87b287b5b6220725b7f7dfbdf5"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-4/runs/RUN-final-google-t4-20261106T214221Z/requests/01-H01.json",
+      "sha256": "9b29271291fcf25298526c295365f6a903ebffa57ed102b85b4b1a6a9c73c748"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-4/runs/RUN-final-google-t4-20261106T214221Z/requests/02-H02.json",
+      "sha256": "28a554341d938852334624d3b316e4a0cb8028ab15fc32ce49ae18c85d2199c4"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-4/runs/RUN-final-google-t4-20261106T214221Z/requests/03-H03.json",
+      "sha256": "30a5fcd7bf258b8bbe6e0d0c9a91851d34da20ac277901de6036fae9a9049670"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-4/runs/RUN-final-google-t4-20261106T214221Z/requests/04-H04.json",
+      "sha256": "f3a7e98ad8e4d383f30525c2da1ea443b4cc01f832482e77f546bd56931f54f9"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-4/runs/RUN-final-google-t4-20261106T214221Z/requests/05-H05.json",
+      "sha256": "3a98491bea1abe7aebd98cff8df6c35f11342deea204f3b69b110645fd7a195f"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-4/runs/RUN-final-google-t4-20261106T214221Z/requests/06-H06.json",
+      "sha256": "e35d1cb365fe23660f73e8971d13316da3f176aff01f2f35b404902c6c73d7fa"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-4/runs/RUN-final-google-t4-20261106T214221Z/requests/07-H07.json",
+      "sha256": "72e665b69309c1b569b9955722e587d087964a5af6dd79ba54a37a979203efcd"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-4/runs/RUN-final-google-t4-20261106T214221Z/requests/08-H08.json",
+      "sha256": "ee11c28de2c3636030ef6641d7f22babab909f7a377b19e914f60b28fc2435de"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-4/runs/RUN-final-google-t4-20261106T214221Z/run-manifest.json",
+      "sha256": "2339528d66d376481a356345b9d1d36ba9d5b80b74fb3c25e8056a6b6177703c"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-4/runs/RUN-final-google-t4-20261106T214221Z/run.json",
+      "sha256": "0fc1b0949ece1ece8cb80c4448a4a58211b750db3f6e58270dcdf2ca7187e73d"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-4/runs/RUN-final-openai-t4-20261106T213825Z/raw/01-H01.response.raw",
+      "sha256": "c5a9e72a0793894bc133c279ce49d72315e7a4c980fb4f96eb731558f0bbd178"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-4/runs/RUN-final-openai-t4-20261106T213825Z/raw/02-H02.response.raw",
+      "sha256": "fade0d98d2ab16a51fa8d1fae007a4e80904c674f5c48a3800013b1264fc62d2"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-4/runs/RUN-final-openai-t4-20261106T213825Z/raw/03-H03.response.raw",
+      "sha256": "f22b23bb80785792eb8ae7bc62d671892bb48b50ce688e20cb5e7f62ee0cd5a1"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-4/runs/RUN-final-openai-t4-20261106T213825Z/raw/04-H04.response.raw",
+      "sha256": "b67d657c30aeef10ebffbd4c49b5b3c5a0af2e125c910d3f2c041f6bc0df502f"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-4/runs/RUN-final-openai-t4-20261106T213825Z/raw/05-H05.response.raw",
+      "sha256": "c2a2b07359cdc6874b5dd02fa74dc3caed2f6d25265f8cb053b0069f7778efa1"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-4/runs/RUN-final-openai-t4-20261106T213825Z/raw/06-H06.response.raw",
+      "sha256": "ec856ebaf968ae21deb8325387ea5646b1c86da56611867d6ae2199f5349b1a4"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-4/runs/RUN-final-openai-t4-20261106T213825Z/raw/07-H07.response.raw",
+      "sha256": "f5ff8eac2c3743843fb8b4c765ed4063caad3fe05c6b19ac9e35693e8db14b29"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-4/runs/RUN-final-openai-t4-20261106T213825Z/raw/08-H08.response.raw",
+      "sha256": "6ef748e48ca0f6cc54e2f5d876042c1d07195e041f6b9054019f4edcc4f2482d"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-4/runs/RUN-final-openai-t4-20261106T213825Z/requests/01-H01.json",
+      "sha256": "a41d84d4e32cfbc9de2be7723a79f53d1a0512c88d1e59d421fa6135d4bd3341"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-4/runs/RUN-final-openai-t4-20261106T213825Z/requests/02-H02.json",
+      "sha256": "be10c0c38ce65f010a887351a2b741ea11c911839b4ef3663d0792eb113f8df7"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-4/runs/RUN-final-openai-t4-20261106T213825Z/requests/03-H03.json",
+      "sha256": "d8033c36d92207602413f2901142c4d7317666be429aff7984b24869ee525fa5"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-4/runs/RUN-final-openai-t4-20261106T213825Z/requests/04-H04.json",
+      "sha256": "a08bd0a5f88ed4bbcb6dbe15e17d1810d4b5332458f946c6027b12fe77cb1e7c"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-4/runs/RUN-final-openai-t4-20261106T213825Z/requests/05-H05.json",
+      "sha256": "b16c018aed72ce67ae2d1424fd5f48433b51c23d1ee54ee1909c5d01ea078471"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-4/runs/RUN-final-openai-t4-20261106T213825Z/requests/06-H06.json",
+      "sha256": "57175058c8eded86a2b7225cb99a1bfa3f249af17ab31c579e80442576044f73"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-4/runs/RUN-final-openai-t4-20261106T213825Z/requests/07-H07.json",
+      "sha256": "c28ae83d94eda741b478f8ab5565e8feb54a8b01becc357f032c419d4d92663c"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-4/runs/RUN-final-openai-t4-20261106T213825Z/requests/08-H08.json",
+      "sha256": "95c9f40f2fa048f6ef265d3b6c47d022f1ef64f63f793a179253370116d841b1"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-4/runs/RUN-final-openai-t4-20261106T213825Z/run-manifest.json",
+      "sha256": "abc1a87cb80c41e67c9fbbe2cd66f01a2ed4e608d8c5f8da51e3f7c91427960e"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-4/runs/RUN-final-openai-t4-20261106T213825Z/run.json",
+      "sha256": "261595e497e8cfb99e20196c7fc85e5292be6cdb3af5bea6e49bfb25e7842f05"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-5/primary-runs.json",
+      "sha256": "4b27ad056a8ff78c6851e02ef69e69ee7fc526d33124ffc552e313a6a69e2815"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-5/runs/RUN-final-anthropic-t5-20261106T215912Z/raw/01-H01.response.raw",
+      "sha256": "555db453aa1b87a07feeaeaab6881792fccc119186bc11d1b4b595a1895eb684"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-5/runs/RUN-final-anthropic-t5-20261106T215912Z/raw/02-H02.response.raw",
+      "sha256": "98f0e911d99dbb1d169557172a11118797ee7ea6e5624b3e7da4542a14b61bc8"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-5/runs/RUN-final-anthropic-t5-20261106T215912Z/raw/03-H03.response.raw",
+      "sha256": "83cc66b544f0dae19628416937a883a0429a5a16171f236af925446c6d068cc5"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-5/runs/RUN-final-anthropic-t5-20261106T215912Z/raw/04-H04.response.raw",
+      "sha256": "27e73eda3107cec780e18edc942d25ee471e82dccc3dec474c59f0edbac23111"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-5/runs/RUN-final-anthropic-t5-20261106T215912Z/raw/05-H05.response.raw",
+      "sha256": "f99fa42ebe381e930be96ece34dafbc702a9572fe07c90982b2db8051db880c3"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-5/runs/RUN-final-anthropic-t5-20261106T215912Z/raw/06-H06.response.raw",
+      "sha256": "9fe5ea9147727cf414d87a406be575424d47a0f83557da6f2f7d216f25137155"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-5/runs/RUN-final-anthropic-t5-20261106T215912Z/raw/07-H07.response.raw",
+      "sha256": "67c101ebc897c7982c0ba432b338368dc9c2841633f697bdfcd9dd1a51af4572"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-5/runs/RUN-final-anthropic-t5-20261106T215912Z/raw/08-H08.response.raw",
+      "sha256": "3a3049ecfd8ade60e341f2ab7053ecbfa64cabf920e78209c76c1bea98c93c6e"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-5/runs/RUN-final-anthropic-t5-20261106T215912Z/requests/01-H01.json",
+      "sha256": "d9130f861a286941af904afd144dbf4f26f269fde5461497f46f503b5577b411"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-5/runs/RUN-final-anthropic-t5-20261106T215912Z/requests/02-H02.json",
+      "sha256": "25d6e8da10b318d4790ef01d7e1ac07dfd624119c81e696d07a3bfab788ca62e"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-5/runs/RUN-final-anthropic-t5-20261106T215912Z/requests/03-H03.json",
+      "sha256": "e60345b195aebf35ecd8e32cff650659e9923b176d7f1af4e63df7badd07eb21"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-5/runs/RUN-final-anthropic-t5-20261106T215912Z/requests/04-H04.json",
+      "sha256": "7e9c67c2bb353c356a46de105d81b522ef98cd70476ab824a05bac745e18fec2"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-5/runs/RUN-final-anthropic-t5-20261106T215912Z/requests/05-H05.json",
+      "sha256": "f02df76ba64929978955371ceda72766f986019d9ae8bbdb4ef906a4e11fe749"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-5/runs/RUN-final-anthropic-t5-20261106T215912Z/requests/06-H06.json",
+      "sha256": "d063882bb2cb8079b4a6c1bc6d2ecdb5303fd5274458b6d2986b80a819234715"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-5/runs/RUN-final-anthropic-t5-20261106T215912Z/requests/07-H07.json",
+      "sha256": "5cbad8bcf4768e33ee654b036a0fbb2c66cfd297ffb0f23cc921706ebbf6187a"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-5/runs/RUN-final-anthropic-t5-20261106T215912Z/requests/08-H08.json",
+      "sha256": "7278d3bdf7f863daba408c61b7203cfdae749f8c8ebbf5f2884739465828b59b"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-5/runs/RUN-final-anthropic-t5-20261106T215912Z/run-manifest.json",
+      "sha256": "db12edaa692cf8eeeb889e8967cb72f6f10618f3fbe7fbcdd889cffec5f04b77"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-5/runs/RUN-final-anthropic-t5-20261106T215912Z/run.json",
+      "sha256": "f983287d8a57c2a23d07694ac6fbad2f8764255e4910abad945a29f17e50a0f4"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-5/runs/RUN-final-astra-t5-20261106T215237Z/raw/01-H01.response.raw",
+      "sha256": "3051e3cfdf049b671db4aba9a2f23a7a788c12309e1dda4e10992af475da5762"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-5/runs/RUN-final-astra-t5-20261106T215237Z/raw/02-H02.response.raw",
+      "sha256": "eb22fa75fe763a76364c232f4590fd60d2457b287282b4e18a096dcbc8ce78c4"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-5/runs/RUN-final-astra-t5-20261106T215237Z/raw/03-H03.response.raw",
+      "sha256": "10b4342309e8c9e2755c1162ee1d2c22b65e738a83ac153d93443db0d99aa779"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-5/runs/RUN-final-astra-t5-20261106T215237Z/raw/04-H04.response.raw",
+      "sha256": "1370db4ff0f9549326b026c9501933a65ae763c5c451ede001c4071505942f04"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-5/runs/RUN-final-astra-t5-20261106T215237Z/raw/05-H05.response.raw",
+      "sha256": "19f7e3580473eb72beb8a39f51e270890e0803f09d18a577ef76ff0f35d6ccd1"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-5/runs/RUN-final-astra-t5-20261106T215237Z/raw/06-H06.response.raw",
+      "sha256": "68b233b1d3da38528e6ad4ae6062df1edbec59a078a22d2dc18d6607d20f677e"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-5/runs/RUN-final-astra-t5-20261106T215237Z/raw/07-H07.response.raw",
+      "sha256": "2737db028c77d26b78d42faa4543cc2bf62498a96979213ecd3e1ce5e2211ae8"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-5/runs/RUN-final-astra-t5-20261106T215237Z/raw/08-H08.response.raw",
+      "sha256": "358aaf85610e91fbed7b440f70565cf5f599918fe18573538beafbc3494e2d27"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-5/runs/RUN-final-astra-t5-20261106T215237Z/requests/01-H01.json",
+      "sha256": "2b59d60f61b884e23a4d799bfa24b6464f08cdf417c1598ad835fff2b5bad74b"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-5/runs/RUN-final-astra-t5-20261106T215237Z/requests/02-H02.json",
+      "sha256": "21644b63c6d94a7419e54f1979cf8f34bb713b274ced840f6eb51807cfc3522f"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-5/runs/RUN-final-astra-t5-20261106T215237Z/requests/03-H03.json",
+      "sha256": "8f8e452b557f9bb870e20310ce518191478da0e8a8dde05c711ce2f831063b98"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-5/runs/RUN-final-astra-t5-20261106T215237Z/requests/04-H04.json",
+      "sha256": "ca0e6e620868275bff7961191b23df454d661a722367fdd977bcb0f0e35d382f"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-5/runs/RUN-final-astra-t5-20261106T215237Z/requests/05-H05.json",
+      "sha256": "3dddf63ede3e0248532d9220bd6a7aa1b716bdb0d35d8874275ab0453ec368e9"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-5/runs/RUN-final-astra-t5-20261106T215237Z/requests/06-H06.json",
+      "sha256": "e3b671d59dc0304b301fca3b7ea6a026757fa92603a11b49dbbb1ed7340e8518"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-5/runs/RUN-final-astra-t5-20261106T215237Z/requests/07-H07.json",
+      "sha256": "0ae2d04dc0b2ca86d32f54784be7b5a91f93db7df35cb2b509f3d69887d7c455"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-5/runs/RUN-final-astra-t5-20261106T215237Z/requests/08-H08.json",
+      "sha256": "8fe1709227f75c4472cdfe28d4c17a0a51f407222ea1f7a63d4fddff1c12d9f6"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-5/runs/RUN-final-astra-t5-20261106T215237Z/run-manifest.json",
+      "sha256": "8be54f68885d7f6e1b355d14b2ce377615e276d3076916bf23460b390045d329"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-5/runs/RUN-final-astra-t5-20261106T215237Z/run.json",
+      "sha256": "028001825028bdb83f00a01d3b3120fede37c1a8807551531e1aabd467072069"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-5/runs/RUN-final-google-t5-20261106T220521Z/raw/01-H01.response.raw",
+      "sha256": "9d57e4f4aefca95ee40dce41e10b9bc9fa2b50dbfe1a6e26a5eff1b3d4bf76fa"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-5/runs/RUN-final-google-t5-20261106T220521Z/raw/02-H02.response.raw",
+      "sha256": "469cdbe53697343d9f347aa3e914d866fac550c395786e1e45e123698deb46cc"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-5/runs/RUN-final-google-t5-20261106T220521Z/raw/03-H03.response.raw",
+      "sha256": "9150044923fcaad66155e30968fa5e720da2baf93d4de6b35d2cc269012986d2"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-5/runs/RUN-final-google-t5-20261106T220521Z/raw/04-H04.response.raw",
+      "sha256": "49733f70f8c3915de875826c0566dc924945031d0bbebf78e51eaf3584e7047d"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-5/runs/RUN-final-google-t5-20261106T220521Z/raw/05-H05.response.raw",
+      "sha256": "6fe95e9ddb7e8d44a60db51319369e240cae65c57716f03ef7a38a6e8cee763f"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-5/runs/RUN-final-google-t5-20261106T220521Z/raw/06-H06.response.raw",
+      "sha256": "238b4dd83c4317e7473be68385280d98eeff7a28328c1e46222b0a633230c3ff"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-5/runs/RUN-final-google-t5-20261106T220521Z/raw/07-H07.response.raw",
+      "sha256": "13791a3e08f11e8d1598aba93870f122f5f25c4285a91a04b01c42fd55cce740"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-5/runs/RUN-final-google-t5-20261106T220521Z/raw/08-H08.response.raw",
+      "sha256": "c1ae91121881343389436ab9deb00fc80f36302dfd21d9150275277082c20a24"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-5/runs/RUN-final-google-t5-20261106T220521Z/requests/01-H01.json",
+      "sha256": "d1b4810eeb4872d7fad76e94be0434f9ac50f62c1e84c7a77f34dd47cf725822"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-5/runs/RUN-final-google-t5-20261106T220521Z/requests/02-H02.json",
+      "sha256": "1fa9d50e999db218fe5f6fb8c76e84db63534b9009f7698911b22a8f41118835"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-5/runs/RUN-final-google-t5-20261106T220521Z/requests/03-H03.json",
+      "sha256": "11bae78273563bc26c8d62990169377c0525d7725862e0fa73edc56e451268f4"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-5/runs/RUN-final-google-t5-20261106T220521Z/requests/04-H04.json",
+      "sha256": "24eeb6816ba1072843910618acc8d9dce0cf82127ae2209df85b18d9fe77e711"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-5/runs/RUN-final-google-t5-20261106T220521Z/requests/05-H05.json",
+      "sha256": "98ca57661333971be6e5a60feaab3dbe7b51d13c55e6adcd6525c0440e573ef1"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-5/runs/RUN-final-google-t5-20261106T220521Z/requests/06-H06.json",
+      "sha256": "6f71fbc4eba7bf4190a38407165278f2e0ba08279339f829bfa1c8f4864b9c6c"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-5/runs/RUN-final-google-t5-20261106T220521Z/requests/07-H07.json",
+      "sha256": "ed5355dbf971469260e0e7b8d9b84ccef6ad84c11cc3bbbb7d0c7dc11bb63e79"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-5/runs/RUN-final-google-t5-20261106T220521Z/requests/08-H08.json",
+      "sha256": "7b80f3a4131ba7cd681b491e904afdeadaf6c7d4e0814d7176725cf7d32a6728"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-5/runs/RUN-final-google-t5-20261106T220521Z/run-manifest.json",
+      "sha256": "72ea9ca723a9c5b6ecd93de44e70a7badbe3c106ffecfb5b299253462f3ff900"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-5/runs/RUN-final-google-t5-20261106T220521Z/run.json",
+      "sha256": "87de2d6112f49a8a7bdbf8289a79e4bab7c5c06a92ba606a7e150ea0bba7c570"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-5/runs/RUN-final-openai-t5-20261106T220205Z/raw/01-H01.response.raw",
+      "sha256": "45b02b2e212fa3b963bac5c287085affa1fdfffda9fa5cf304d862a2f3591fce"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-5/runs/RUN-final-openai-t5-20261106T220205Z/raw/02-H02.response.raw",
+      "sha256": "91615b982738d46ecd5e8893c0fd9659901e4e99a1eb08f007efe7e277f35eb8"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-5/runs/RUN-final-openai-t5-20261106T220205Z/raw/03-H03.response.raw",
+      "sha256": "92acd1e27ac4d509f21d77519e30b1e9ed439b091316bbe9e096cd4ad77bbeff"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-5/runs/RUN-final-openai-t5-20261106T220205Z/raw/04-H04.response.raw",
+      "sha256": "c78f68c53e87343a084fbc5540250758f15546d467893804cd15430d8e137992"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-5/runs/RUN-final-openai-t5-20261106T220205Z/raw/05-H05.response.raw",
+      "sha256": "ee263a02c73951b65a5706c6ac4c6d93adb8401706c17a3155e298a5aaadde79"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-5/runs/RUN-final-openai-t5-20261106T220205Z/raw/06-H06.response.raw",
+      "sha256": "fe13024167b09c6d4729c72eabc76f3e8a5c28eab5858e1c16a3593b60f41f61"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-5/runs/RUN-final-openai-t5-20261106T220205Z/raw/07-H07.response.raw",
+      "sha256": "58798fdcbc7a7589b29b18747fa690fa525853c6951c2bb725cb9aae95461cc2"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-5/runs/RUN-final-openai-t5-20261106T220205Z/raw/08-H08.response.raw",
+      "sha256": "7e16550d5bdac37a19d946ba70ce47211a1fb3a056a46ecac0d7d2970b759436"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-5/runs/RUN-final-openai-t5-20261106T220205Z/requests/01-H01.json",
+      "sha256": "4276d65d4b975992eb58c8abb435e1444ecfe19d58b6e2bdecfcd1bdde04a082"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-5/runs/RUN-final-openai-t5-20261106T220205Z/requests/02-H02.json",
+      "sha256": "5d02cfbd382831e73e34c12c36d84320a6ba00c7a876c0a67ac44fed310d2304"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-5/runs/RUN-final-openai-t5-20261106T220205Z/requests/03-H03.json",
+      "sha256": "9ec793ff6500bc1a176e1c4d4ef1f7d55538464e2c78537e4f99c4f9c67e70f0"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-5/runs/RUN-final-openai-t5-20261106T220205Z/requests/04-H04.json",
+      "sha256": "d90ef6728db2d420b7c5b41ddb021c3a149880eadbf19f60ff7caaec37232153"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-5/runs/RUN-final-openai-t5-20261106T220205Z/requests/05-H05.json",
+      "sha256": "6cbe74140f6a70524819b8728b7a8ada4e35aadf343660ab74b50d4ac081d993"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-5/runs/RUN-final-openai-t5-20261106T220205Z/requests/06-H06.json",
+      "sha256": "d7cfe48a831809ba960bbc1a6ba79a082ce34b8878f30415841d602c8ab73ec6"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-5/runs/RUN-final-openai-t5-20261106T220205Z/requests/07-H07.json",
+      "sha256": "79fac591a9706849ce32563bf62f81b2268bd812498abc3124173766099e2968"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-5/runs/RUN-final-openai-t5-20261106T220205Z/requests/08-H08.json",
+      "sha256": "0ff1cc7960845acb91bd0f6e863896b027c8dcd5808e46155c3019334db584f6"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-5/runs/RUN-final-openai-t5-20261106T220205Z/run-manifest.json",
+      "sha256": "197975acfa6060c54aca9b3c90b52090ff0977eb251ad581dfe395e088c8ff04"
+    },
+    {
+      "path": "benchmark/heldout/final/results/trial-5/runs/RUN-final-openai-t5-20261106T220205Z/run.json",
+      "sha256": "4e7f834f096b49ae90055e83158c3e242166cd6798306dc4cbccb774c2e3296b"
+    },
+    {
+      "path": "benchmark/heldout/final/final-results.json",
+      "sha256": "15495740ad3c654de7c4ca6a0e5f9710c5f4c9e7d20f9e6723a1b1bc5108511a"
+    },
+    {
+      "path": "benchmark/heldout/final/final-results.md",
+      "sha256": "67ca38a3796555c37b72087c353376cf657f385cba7e1bdb50164de1ad239f1b"
+    },
+    {
+      "path": "benchmark/heldout/final/final-transcripts.md",
+      "sha256": "2df2ea66009404fe8850f5b8963218c55ab7848a16165718387569a8e722b58c"
+    }
+  ]
+}

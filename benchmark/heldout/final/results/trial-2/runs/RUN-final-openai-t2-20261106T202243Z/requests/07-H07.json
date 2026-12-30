@@ -1,0 +1,74 @@
+{
+  "runId": "RUN-final-openai-t2-20261106T202243Z",
+  "n": 7,
+  "trial": 2,
+  "taskId": "H07",
+  "model": "openai",
+  "provider": "openai",
+  "requestedModel": "gpt-5.6-sol",
+  "resolvedModel": "gpt-5.6-sol",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Responses API, non-streaming, store: false (no server-side conversation state)",
+    "temperature": "not sent: not documented as supported for GPT-5.6 Sol with reasoning; provider default sampling",
+    "topP": "not sent",
+    "reasoning": "reasoning.effort high; no reasoning summary requested",
+    "effort": "high",
+    "maxOutputTokens": 32000,
+    "maxOutputTokensNote": "max_output_tokens caps reasoning and visible output together",
+    "imageResolution": "input_image detail \"original\" (full resolution, as documented for GPT-5.6)",
+    "system": "none (no instructions field)"
+  },
+  "promptSha256": "9c5d51fcae560f5fac9637a6ead784a5a55aa64a16b67462d5f393dd0399110b",
+  "imageSha256": "b8d0e4c19bf5b220fe24d7074026bd701eb0cc484e7d81a0ae706264ca3367b5",
+  "requestBodySha256": "d9183bcd5da484775170f46bfdeb06c694acce4548bdd8afbbd3f984c9baf153",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "gpt-5.6-sol",
+      "high",
+      "input_image",
+      "input_text",
+      "original",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-06T20:26:37.451Z",
+  "responseTimestamp": "2026-11-06T20:26:50.931Z",
+  "latencyMs": 13480,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "x-request-id": "req_7cb307be36f749e8a2b9a2b792c2ec82"
+  },
+  "providerResponseId": "resp_0cb5e8a8fc00e4b5016aee37fd87a887d095aed7d3647f3b98",
+  "finish": "completed",
+  "usage": {
+    "input_tokens": 2163,
+    "input_tokens_details": {
+      "cache_write_tokens": 2160,
+      "cached_tokens": 0
+    },
+    "output_tokens": 952,
+    "output_tokens_details": {
+      "reasoning_tokens": 887
+    },
+    "total_tokens": 3115
+  },
+  "rawResponse": {
+    "file": "raw/07-H07.response.raw",
+    "sha256": "b91dc82f21bf350ed42d9dc26cabb6b64b2f67f79b156aa25c8b52e470f2e77b",
+    "bytes": 16653,
+    "json": true
+  },
+  "visibleText": "P23 is the front wall, so P04 lies beyond the opposite wall. That opposite wall folds upward, and P04 then folds over its top edge and downward inside the tray. Thus the flat sheet’s upward direction on P04 becomes physically downward when viewed from inside.\n\nFinal answer: down",
+  "parsedAnswer": "down",
+  "grade": {
+    "graderVersion": "dielinebench.gate5.grader/2",
+    "answer": "down",
+    "rule": "final-line",
+    "strictFormat": true,
+    "valid": true,
+    "correct": true
+  },
+  "retryHistory": []
+}

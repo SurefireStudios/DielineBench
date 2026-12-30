@@ -1,0 +1,74 @@
+{
+  "runId": "RUN-final-openai-t2-20261106T202243Z",
+  "n": 3,
+  "trial": 2,
+  "taskId": "H03",
+  "model": "openai",
+  "provider": "openai",
+  "requestedModel": "gpt-5.6-sol",
+  "resolvedModel": "gpt-5.6-sol",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Responses API, non-streaming, store: false (no server-side conversation state)",
+    "temperature": "not sent: not documented as supported for GPT-5.6 Sol with reasoning; provider default sampling",
+    "topP": "not sent",
+    "reasoning": "reasoning.effort high; no reasoning summary requested",
+    "effort": "high",
+    "maxOutputTokens": 32000,
+    "maxOutputTokensNote": "max_output_tokens caps reasoning and visible output together",
+    "imageResolution": "input_image detail \"original\" (full resolution, as documented for GPT-5.6)",
+    "system": "none (no instructions field)"
+  },
+  "promptSha256": "fcd4e780b692f4ee270af0878a7b64cdf4239da1ca9a536f28a5b7a1c77579d4",
+  "imageSha256": "82cb22349f7adefe9671fec2b869444aec26d6658d5a07248b6675076e085b70",
+  "requestBodySha256": "8d618a7fc935df9f4f93e49d94fb397eeb4bf0e90bcda076359c14058428fa97",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "gpt-5.6-sol",
+      "high",
+      "input_image",
+      "input_text",
+      "original",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-06T20:24:40.644Z",
+  "responseTimestamp": "2026-11-06T20:25:04.993Z",
+  "latencyMs": 24349,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "x-request-id": "req_360bac5060394f0a9afc8196b72d6a53"
+  },
+  "providerResponseId": "resp_091b71fae39bf12e016aee3788ba5087d091a519fd5cec290c",
+  "finish": "completed",
+  "usage": {
+    "input_tokens": 2093,
+    "input_tokens_details": {
+      "cache_write_tokens": 2090,
+      "cached_tokens": 0
+    },
+    "output_tokens": 2148,
+    "output_tokens_details": {
+      "reasoning_tokens": 2070
+    },
+    "total_tokens": 4241
+  },
+  "rawResponse": {
+    "file": "raw/03-H03.response.raw",
+    "sha256": "8501d845286a2a81bc904135fa02e244ea85e948a662f5c917109c412577d4d5",
+    "bytes": 33818,
+    "json": true
+  },
+  "visibleText": "P05 and P12 form opposite end faces of the box. P05 is hinged directly to P06 along P05’s right-hand edge, so its arrow points toward the P05–P06 edge. With P06 facing you, that is the edge nearest you; in the specified underside view, this edge is at the bottom.\n\nFinal answer: down",
+  "parsedAnswer": "down",
+  "grade": {
+    "graderVersion": "dielinebench.gate5.grader/2",
+    "answer": "down",
+    "rule": "final-line",
+    "strictFormat": true,
+    "valid": true,
+    "correct": true
+  },
+  "retryHistory": []
+}

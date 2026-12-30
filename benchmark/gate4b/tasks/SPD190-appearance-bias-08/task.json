@@ -1,0 +1,166 @@
+{
+  "schemaVersion": "dielinebench.gate4b.task/1",
+  "taskId": "SPD190-appearance-bias-08",
+  "candidateId": "SPD190-appearance-bias-08",
+  "designId": "SPD190",
+  "type": "appearance-bias",
+  "gate4aFreezeSha256": "4cfef51faf980e6d9c677c6fad96526990a288a3f4da640bf20ab511caac7d9f",
+  "sources": {
+    "taskCandidates": {
+      "path": "benchmark/physical-dev/task-candidates.json",
+      "sha256": "00d5216ac1075cb46913ac3eb3afe341cfd48572c5516021b5becd129466f625"
+    },
+    "oracleModel": {
+      "path": "corpus/pool/oracle-models/SPD190.json",
+      "sha256": "6cf8fa25c54d0b85a200ede35c0e4a97836347962582441a5598d54d2daed358"
+    },
+    "kitManifest": {
+      "path": "benchmark/physical-dev/SPD190/kit-manifest.json",
+      "sha256": "54f4b28e836c0e21ce3404fae51157899e5d0fb9f5468f476dfd7cbbbe24a815"
+    },
+    "oracleAnswers": {
+      "path": "benchmark/physical-dev/SPD190/oracle-answers.json",
+      "sha256": "6be8736cfcede415cee2f376c2bb7cdcb7d77cf7cf66c5e7a466c1e34b9d4e22"
+    }
+  },
+  "flatGeometrySha256": "4a2a2e2085cbce841627b5fb1e6da1b88b454f2ddd14b1f4d98a238a63f96860",
+  "artworkSpec": {
+    "kind": "logo",
+    "panel": "P06",
+    "rotationDeg": 270,
+    "center": {
+      "x": 268,
+      "y": -90
+    },
+    "radiusPt": 16
+  },
+  "artworkSpecSha256": "6608a2ebcb4795b99847b7af18b387b470adde4717262def9f0685c11b1be959",
+  "renderSpec": {
+    "schemaVersion": "dielinebench.gate4b.render/1",
+    "geometrySha256": "4a2a2e2085cbce841627b5fb1e6da1b88b454f2ddd14b1f4d98a238a63f96860",
+    "shaded": [
+      "P06",
+      "P08",
+      "P02"
+    ],
+    "labels": [
+      {
+        "panel": "P06",
+        "heightPt": 9,
+        "box": {
+          "x": 256.75,
+          "y": -71.5,
+          "w": 22.5,
+          "h": 9
+        }
+      },
+      {
+        "panel": "P08",
+        "heightPt": 9,
+        "box": {
+          "x": 164.75,
+          "y": -75.5,
+          "w": 22.5,
+          "h": 9
+        }
+      },
+      {
+        "panel": "P02",
+        "heightPt": 9,
+        "box": {
+          "x": 115.75,
+          "y": 16.5,
+          "w": 22.5,
+          "h": 9
+        }
+      }
+    ],
+    "artwork": {
+      "kind": "logo",
+      "panel": "P06",
+      "rotationDeg": 270,
+      "center": {
+        "x": 268,
+        "y": -90
+      },
+      "radiusPt": 16
+    },
+    "page": {
+      "minX": 45.152,
+      "minY": -386.504,
+      "widthPt": 262.298,
+      "heightPt": 447.028,
+      "marginPt": 18,
+      "widthPx": 920,
+      "heightPx": 1568
+    },
+    "style": {
+      "cut": {
+        "color": "#000000",
+        "width": 0.8
+      },
+      "crease": {
+        "color": "#000000",
+        "width": 0.7,
+        "dash": [
+          4,
+          3
+        ]
+      },
+      "shade": "#e6e6e6",
+      "label": "#000000",
+      "artwork": "#333333"
+    }
+  },
+  "renderSpecSha256": "115a88bde721adf56dc9c302b72e86d383ef770b0f37d15f086a637a1dd65b24",
+  "model": {
+    "prompt": {
+      "path": "benchmark/gate4b/tasks/SPD190-appearance-bias-08/model/prompt.txt",
+      "sha256": "c5b71bf34ca13d92bb4e451b386aec8c5700e7cc0cd9c1ab539ce85f93d69188"
+    },
+    "image": {
+      "path": "benchmark/gate4b/tasks/SPD190-appearance-bias-08/model/image.png",
+      "sha256": "e2c0b88a3208db5586ed74be8890b508bb8f1ffe1a7f2aec9ce54099e2bf672c",
+      "widthPx": 920,
+      "heightPx": 1568,
+      "mediaType": "image/png"
+    }
+  },
+  "answerKind": "direction",
+  "presentedChoices": "none: the prompt asks for an exact answer word; no ordered choice list is shown",
+  "gold": "up",
+  "choicesUnordered": [
+    "down",
+    "left",
+    "right",
+    "up"
+  ],
+  "pair": "SPD190-appearance-bias-07",
+  "flatDirection": "left",
+  "oracleEvidence": [
+    {
+      "call": "finalOrientation(P06, 270)",
+      "basis": "transform of the owner's folds; view rule C7; 0.0° off up"
+    }
+  ],
+  "frozenCandidate": {
+    "id": "SPD190-appearance-bias-08",
+    "designId": "SPD190",
+    "type": "appearance-bias",
+    "question": "A logo is printed on panel P06, turned 270° clockwise from upright on the flat sheet. Assemble the structure and hold it with panel P08 on top and panel P02 facing you. Look straight at the outside of panel P06. Which way does the top of the logo point?",
+    "choices": [
+      "up",
+      "right",
+      "down",
+      "left"
+    ],
+    "gold": "up",
+    "oracle": [
+      {
+        "call": "finalOrientation(P06, 270)",
+        "basis": "transform of the owner's folds; view rule C7; 0.0° off up"
+      }
+    ],
+    "pair": "SPD190-appearance-bias-07"
+  }
+}

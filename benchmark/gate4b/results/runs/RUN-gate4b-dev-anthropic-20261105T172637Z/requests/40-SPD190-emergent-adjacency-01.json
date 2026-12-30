@@ -1,0 +1,78 @@
+{
+  "runId": "RUN-gate4b-dev-anthropic-20261105T172637Z",
+  "n": 40,
+  "taskId": "SPD190-emergent-adjacency-01",
+  "model": "anthropic",
+  "provider": "anthropic",
+  "requestedModel": "claude-opus-5-5",
+  "resolvedModel": "claude-opus-5-5",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Messages API, anthropic-version 2026-10-21, non-streaming",
+    "temperature": "not settable: Claude Opus 5.5 rejects temperature/top_p/top_k (400); provider default sampling",
+    "topP": "not settable (see temperature)",
+    "reasoning": "adaptive thinking is always on for this model and cannot be disabled; thinking parameter omitted; thinking display left at its default (omitted), so no reasoning text is requested or returned",
+    "effort": "high",
+    "maxOutputTokens": 32000,
+    "maxOutputTokensNote": "max_tokens caps thinking and visible output together",
+    "imageResolution": "not exposed; PNG sent at native size (Gate 4B images are at most 1568 px on the long side)",
+    "refusalFallbacks": "not enabled: a server-side fallback would answer with a different model",
+    "system": "none"
+  },
+  "promptSha256": "8fc9f03130e997adb161ee81dfa613eb99d340b9e267a5fe622ad12fd2f1c25b",
+  "imageSha256": "2f892d816ec54119a226bee32e7877f7cdeada3e682953d861fbf7009c2a4ef6",
+  "requestBodySha256": "1c6942182781683a4b31666c782d6580bdb648a7fe618f5ba5d912f58f38cbdc",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "base64",
+      "claude-opus-5-5",
+      "high",
+      "image",
+      "image/png",
+      "text",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-05T17:47:54.181Z",
+  "responseTimestamp": "2026-11-05T17:48:28.985Z",
+  "latencyMs": 34804,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "request-id": "req_011CgkCdNJCSth53cvYcJWsh"
+  },
+  "providerResponseId": "msg_011CgkCdNkVkb9enhhx5bUeY",
+  "finish": "end_turn",
+  "usage": {
+    "input_tokens": 2213,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 2985,
+    "output_tokens_details": {
+      "thinking_tokens": 2675
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "rawResponse": {
+    "file": "raw/40-SPD190-emergent-adjacency-01.response.raw",
+    "sha256": "119703ffeb557b09c87db89d6dc873cd767492b9995521ac9c469ef68e56aa2c",
+    "bytes": 11710,
+    "json": true
+  },
+  "visibleText": "**yes**\n\nThis depends on my reading of the fold layout, which the drawing does not state.\n\n1. **Centre column.** It folds around the box from top to bottom of the sheet:\n   - the top-end panel (which carries P03),\n   - a large panel,\n   - a narrow side panel,\n   - a second large panel,\n   - P22.\n   This reads as lid, back wall, base and front wall (P22). The top-end panel then becomes a tuck flap that goes inside the front wall.\n\n2. **Tuck flap position.** Once tucked, the tuck flap lies flat against the inside of P22. Its right-hand crease falls on the same line as P22's right-hand edge, which is the front corner of the box.\n\n3. **P03.** P03 is the small flap hinged on that tuck-flap crease. It folds 90° inward to lie along the side wall. Its creased edge therefore runs along that front corner, alongside P22's edge, ignoring board thickness.",
+  "parsedAnswer": null,
+  "grade": {
+    "graderVersion": "dielinebench.gate4b.grader/1",
+    "answer": null,
+    "rule": "unparsed",
+    "strictFormat": false,
+    "correct": false
+  },
+  "retryHistory": []
+}

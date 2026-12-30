@@ -1,0 +1,126 @@
+{
+  "runId": "RUN-gate3-pilot5-anthropic-20261102T191407Z",
+  "n": 3,
+  "caseId": "DB-P03",
+  "counterfactual": false,
+  "provider": "anthropic",
+  "requestedModel": "claude-opus-5-5",
+  "resolvedModel": "claude-opus-5-5",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Messages API, anthropic-version 2026-10-21, non-streaming",
+    "temperature": "not settable: Claude Opus 5.5 rejects temperature/top_p/top_k (400); provider default sampling",
+    "topP": "not settable (see temperature)",
+    "reasoning": "adaptive thinking is always on for this model and cannot be disabled; thinking parameter omitted; thinking display left at its default (omitted), so no reasoning text is requested or returned",
+    "effort": "high",
+    "maxOutputTokens": 32000,
+    "maxOutputTokensNote": "max_tokens caps thinking and visible output together",
+    "imageResolution": "not exposed; PNG sent at native size (largest frozen image 1311x1332 px)",
+    "refusalFallbacks": "not enabled: a server-side fallback would answer with a different model",
+    "system": "none"
+  },
+  "promptSha256": "7427745dca8f7ef4ee1719f57515ee1ed81449c7f690ed3d9d138142f72efae3",
+  "imageSha256": "ce55df1cc5965dbf2054b825f5baf00cfe5d9764655a9e2824aaa51be5a4c846",
+  "requestBodySha256": "1c5fa3ef45990bc2df9eb5aa69d5886a9c36a8e6edafa781a4f95274c36a98d3",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "base64",
+      "claude-opus-5-5",
+      "high",
+      "image",
+      "image/png",
+      "text",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-02T19:14:14.406Z",
+  "responseTimestamp": "2026-11-02T19:14:32.074Z",
+  "latencyMs": 17668,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "request-id": "req_011CgednUfL5tSYBn2rWdgZu"
+  },
+  "providerResponseId": "msg_011CgednV2ASJDtH8eexSkYw",
+  "finish": "end_turn",
+  "usage": {
+    "input_tokens": 2575,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1361,
+    "output_tokens_details": {
+      "thinking_tokens": 1317
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "rawResponse": {
+    "file": "raw/03-DB-P03.response.raw",
+    "sha256": "99c46ff68b8ebd41333b29687be8f8358e5a422a4c30bc2abf4c6ff8dca8476f",
+    "bytes": 5630,
+    "json": true
+  },
+  "visibleText": "{\"A-B\": \"same\", \"C-D\": \"different\", \"E-F\": \"same\", \"G-H\": \"same\", \"I-J\": \"different\"}",
+  "parsedAnswer": {
+    "A-B": "same",
+    "C-D": "different",
+    "E-F": "same",
+    "G-H": "same",
+    "I-J": "different"
+  },
+  "grade": {
+    "caseId": "DB-P03",
+    "graderVersion": "dielinebench.pilot5.grader/2",
+    "responseStatus": "ok",
+    "parseMode": "raw",
+    "strictFormatCompliance": true,
+    "requirements": [
+      {
+        "id": "A-B",
+        "outcome": "correct",
+        "expected": "same",
+        "given": "same"
+      },
+      {
+        "id": "C-D",
+        "outcome": "correct",
+        "expected": "different",
+        "given": "different"
+      },
+      {
+        "id": "E-F",
+        "outcome": "correct",
+        "expected": "same",
+        "given": "same"
+      },
+      {
+        "id": "G-H",
+        "outcome": "correct",
+        "expected": "same",
+        "given": "same"
+      },
+      {
+        "id": "I-J",
+        "outcome": "correct",
+        "expected": "different",
+        "given": "different"
+      }
+    ],
+    "extraKeys": [],
+    "counts": {
+      "correct": 5,
+      "incorrect": 0,
+      "missing": 0,
+      "invalid": 0
+    },
+    "requirementAccuracy": 1,
+    "complete": true,
+    "findings": []
+  },
+  "strictFormatCompliance": true
+}

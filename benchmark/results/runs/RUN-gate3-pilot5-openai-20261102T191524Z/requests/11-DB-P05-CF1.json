@@ -1,0 +1,336 @@
+{
+  "runId": "RUN-gate3-pilot5-openai-20261102T191524Z",
+  "n": 11,
+  "caseId": "DB-P05-CF1",
+  "counterfactual": true,
+  "provider": "openai",
+  "requestedModel": "gpt-5.6-sol",
+  "resolvedModel": "gpt-5.6-sol",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Responses API, non-streaming, store: false (no server-side conversation state)",
+    "temperature": "not sent: not documented as supported for GPT-5.6 Sol with reasoning; provider default sampling",
+    "topP": "not sent",
+    "reasoning": "reasoning.effort high; no reasoning summary requested",
+    "effort": "high",
+    "maxOutputTokens": 32000,
+    "maxOutputTokensNote": "max_output_tokens caps reasoning and visible output together",
+    "imageResolution": "input_image detail \"original\" (full resolution, as documented for GPT-5.6)",
+    "system": "none (no instructions field)"
+  },
+  "promptSha256": "424e7f2d4cbf369ce7d48a4233b8ad7f1b27036644522c6c7e6f4867de21e3ff",
+  "imageSha256": "ad548e6d6ec5536d1617f85f33704c74f61bfa52a6dff39433475b1afcd66dbb",
+  "requestBodySha256": "c4946ee0cf95261b29725881bbbd02d718a93e159b36576f422b94ed83f48dbc",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "gpt-5.6-sol",
+      "high",
+      "input_image",
+      "input_text",
+      "original",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-02T19:17:45.403Z",
+  "responseTimestamp": "2026-11-02T19:17:53.248Z",
+  "latencyMs": 7845,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "x-request-id": "req_141e792dbd68405299df3ec0be30c6ae"
+  },
+  "providerResponseId": "resp_07212a9788806387016ae8e1d9859887d0b4439bb307fba817",
+  "finish": "completed",
+  "usage": {
+    "input_tokens": 2410,
+    "input_tokens_details": {
+      "cache_write_tokens": 2407,
+      "cached_tokens": 0
+    },
+    "output_tokens": 511,
+    "output_tokens_details": {
+      "reasoning_tokens": 459
+    },
+    "total_tokens": 2921
+  },
+  "rawResponse": {
+    "file": "raw/11-DB-P05-CF1.response.raw",
+    "sha256": "006936a06f736d40029cf5d05093cabd3ff26a2d8ff58dafe4192bd7e22abfbd",
+    "bytes": 9411,
+    "json": true
+  },
+  "visibleText": "{\"A\":[\"crease\"],\"B\":[\"cut\",\"off_material\"],\"C\":[\"crease\"],\"D\":[],\"E\":[\"off_material\"],\"F\":[\"cut\",\"crease\",\"off_material\"],\"different_piece_from_A\":[\"D\"]}",
+  "parsedAnswer": {
+    "A": [
+      "crease"
+    ],
+    "B": [
+      "cut",
+      "off_material"
+    ],
+    "C": [
+      "crease"
+    ],
+    "D": [],
+    "E": [
+      "off_material"
+    ],
+    "F": [
+      "cut",
+      "crease",
+      "off_material"
+    ],
+    "different_piece_from_A": [
+      "D"
+    ]
+  },
+  "grade": {
+    "caseId": "DB-P05-CF1",
+    "graderVersion": "dielinebench.pilot5.grader/2",
+    "responseStatus": "ok",
+    "parseMode": "raw",
+    "strictFormatCompliance": true,
+    "requirements": [
+      {
+        "id": "A.crease",
+        "outcome": "correct",
+        "expected": true,
+        "given": true
+      },
+      {
+        "id": "A.cut",
+        "outcome": "correct",
+        "expected": false,
+        "given": false
+      },
+      {
+        "id": "A.off_material",
+        "outcome": "correct",
+        "expected": false,
+        "given": false
+      },
+      {
+        "id": "B.crease",
+        "outcome": "correct",
+        "expected": false,
+        "given": false
+      },
+      {
+        "id": "B.cut+off_material",
+        "outcome": "correct",
+        "expected": true,
+        "given": {
+          "cut": true,
+          "off_material": true
+        }
+      },
+      {
+        "id": "C.crease",
+        "outcome": "correct",
+        "expected": true,
+        "given": true
+      },
+      {
+        "id": "C.cut",
+        "outcome": "correct",
+        "expected": false,
+        "given": false
+      },
+      {
+        "id": "C.off_material",
+        "outcome": "correct",
+        "expected": false,
+        "given": false
+      },
+      {
+        "id": "D.crease",
+        "outcome": "correct",
+        "expected": false,
+        "given": false
+      },
+      {
+        "id": "D.cut",
+        "outcome": "correct",
+        "expected": false,
+        "given": false
+      },
+      {
+        "id": "D.off_material",
+        "outcome": "correct",
+        "expected": false,
+        "given": false
+      },
+      {
+        "id": "E.crease",
+        "outcome": "correct",
+        "expected": false,
+        "given": false
+      },
+      {
+        "id": "E.cut",
+        "outcome": "correct",
+        "expected": false,
+        "given": false
+      },
+      {
+        "id": "E.off_material",
+        "outcome": "correct",
+        "expected": true,
+        "given": true
+      },
+      {
+        "id": "F.crease",
+        "outcome": "correct",
+        "expected": true,
+        "given": true
+      },
+      {
+        "id": "F.cut+off_material",
+        "outcome": "correct",
+        "expected": true,
+        "given": {
+          "cut": true,
+          "off_material": true
+        }
+      },
+      {
+        "id": "different_piece_from_A.B",
+        "outcome": "correct",
+        "expected": false,
+        "given": false
+      },
+      {
+        "id": "different_piece_from_A.C",
+        "outcome": "correct",
+        "expected": false,
+        "given": false
+      },
+      {
+        "id": "different_piece_from_A.D",
+        "outcome": "correct",
+        "expected": true,
+        "given": true
+      },
+      {
+        "id": "different_piece_from_A.E",
+        "outcome": "correct",
+        "expected": false,
+        "given": false
+      },
+      {
+        "id": "different_piece_from_A.F",
+        "outcome": "correct",
+        "expected": false,
+        "given": false
+      }
+    ],
+    "extraKeys": [],
+    "counts": {
+      "correct": 21,
+      "incorrect": 0,
+      "missing": 0,
+      "invalid": 0
+    },
+    "requirementAccuracy": 1,
+    "complete": true,
+    "findings": [
+      {
+        "requirement": "A.crease",
+        "condition": "crease",
+        "truth": true,
+        "asserted": true
+      },
+      {
+        "requirement": "A.cut",
+        "condition": "cut",
+        "truth": false,
+        "asserted": false
+      },
+      {
+        "requirement": "A.off_material",
+        "condition": "off_material",
+        "truth": false,
+        "asserted": false
+      },
+      {
+        "requirement": "B.crease",
+        "condition": "crease",
+        "truth": false,
+        "asserted": false
+      },
+      {
+        "requirement": "B.cut+off_material",
+        "condition": "cut+off_material",
+        "truth": true,
+        "asserted": true
+      },
+      {
+        "requirement": "C.crease",
+        "condition": "crease",
+        "truth": true,
+        "asserted": true
+      },
+      {
+        "requirement": "C.cut",
+        "condition": "cut",
+        "truth": false,
+        "asserted": false
+      },
+      {
+        "requirement": "C.off_material",
+        "condition": "off_material",
+        "truth": false,
+        "asserted": false
+      },
+      {
+        "requirement": "D.crease",
+        "condition": "crease",
+        "truth": false,
+        "asserted": false
+      },
+      {
+        "requirement": "D.cut",
+        "condition": "cut",
+        "truth": false,
+        "asserted": false
+      },
+      {
+        "requirement": "D.off_material",
+        "condition": "off_material",
+        "truth": false,
+        "asserted": false
+      },
+      {
+        "requirement": "E.crease",
+        "condition": "crease",
+        "truth": false,
+        "asserted": false
+      },
+      {
+        "requirement": "E.cut",
+        "condition": "cut",
+        "truth": false,
+        "asserted": false
+      },
+      {
+        "requirement": "E.off_material",
+        "condition": "off_material",
+        "truth": true,
+        "asserted": true
+      },
+      {
+        "requirement": "F.crease",
+        "condition": "crease",
+        "truth": true,
+        "asserted": true
+      },
+      {
+        "requirement": "F.cut+off_material",
+        "condition": "cut+off_material",
+        "truth": true,
+        "asserted": true
+      }
+    ]
+  },
+  "strictFormatCompliance": true
+}

@@ -1,0 +1,75 @@
+{
+  "runId": "RUN-final-astra-t2-20261106T201219Z",
+  "n": 6,
+  "trial": 2,
+  "taskId": "H06",
+  "model": "astra",
+  "provider": "openai",
+  "requestedModel": "gpt-6-astra",
+  "resolvedModel": "gpt-6-astra",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Responses API, non-streaming, store: false (no server-side conversation state)",
+    "temperature": "not sent: not documented for GPT-6 Astra with reasoning; provider default sampling",
+    "topP": "not sent",
+    "reasoning": "reasoning.effort max (highest documented level for gpt-6-astra); no reasoning summary requested",
+    "effort": "max",
+    "maxOutputTokens": 128000,
+    "maxOutputTokensNote": "documented maximum for gpt-6-astra; caps reasoning and visible output together",
+    "imageResolution": "input_image detail \"original\" (documented for gpt-6-astra as preserving the image's dimensions)",
+    "system": "none (no instructions field)",
+    "transport": "node:https, 60 min timeout, no response-header timeout"
+  },
+  "promptSha256": "5cc2f6d8a51dc51a5aa9a3609c9ff6537cf63da1402fbf11202e4933f52b6dbb",
+  "imageSha256": "05cbab007031a90e139a5e1a4346ad6ef3a9e6db0a175698d2c88126ba4e6360",
+  "requestBodySha256": "fe437f392c98476a17b449be598605d46e529f32a376e313765d2c2b16ef9ab9",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "gpt-6-astra",
+      "input_image",
+      "input_text",
+      "max",
+      "original",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-06T20:18:04.793Z",
+  "responseTimestamp": "2026-11-06T20:19:04.463Z",
+  "latencyMs": 59670,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "x-request-id": "req_5cb764e3d703405191df8027e09d34e5"
+  },
+  "providerResponseId": "resp_097202f526d2a556016aee35fd1ac087d098a4cd0cf3593b15",
+  "finish": "completed",
+  "usage": {
+    "input_tokens": 2167,
+    "input_tokens_details": {
+      "cache_write_tokens": 2164,
+      "cached_tokens": 0
+    },
+    "output_tokens": 2134,
+    "output_tokens_details": {
+      "reasoning_tokens": 2070
+    },
+    "total_tokens": 4301
+  },
+  "rawResponse": {
+    "file": "raw/06-H06.response.raw",
+    "sha256": "2f7690860146d9575a73ff6e5f5bcc26aa809fded93912cc7fd383273b8e633d",
+    "bytes": 33683,
+    "json": true
+  },
+  "visibleText": "P16 folds over the adjacent wall’s top and down inside the tray. Its left-hand crease in the flat sheet therefore becomes its upper edge. Viewed from the printed side, this is a 90° clockwise rotation of its flat appearance, so the arrow points right.\n\nFinal answer: right",
+  "parsedAnswer": "right",
+  "grade": {
+    "graderVersion": "dielinebench.gate5.grader/2",
+    "answer": "right",
+    "rule": "final-line",
+    "strictFormat": true,
+    "valid": true,
+    "correct": true
+  },
+  "retryHistory": []
+}

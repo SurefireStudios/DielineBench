@@ -1,0 +1,176 @@
+{
+  "schemaVersion": "dielinebench.gate5.task/1",
+  "designId": "SPD134",
+  "type": "orientation",
+  "panel": "P07",
+  "view": "outside",
+  "rotationDeg": 180,
+  "gold": "right",
+  "hingesFromAnchor": 1,
+  "taskId": "H04",
+  "pair": null,
+  "flatDirection": "down",
+  "capability": "Physical Orientation Reasoning",
+  "determinacy": "proven",
+  "determinacyEvidence": {
+    "designId": "SPD134",
+    "panel": "P07",
+    "view": "outside",
+    "status": "proven",
+    "reasons": [],
+    "path": [
+      "F07B",
+      "F06"
+    ],
+    "searched": {
+      "folds": [
+        "F02",
+        "F04",
+        "F06",
+        "F07B"
+      ],
+      "combinations": 625,
+      "survivors": 1
+    },
+    "directions": {
+      "0": [
+        "left"
+      ],
+      "90": [
+        "up"
+      ],
+      "180": [
+        "right"
+      ],
+      "270": [
+        "down"
+      ]
+    },
+    "survivors": [
+      "F02=M90 F04=M90 F06=M90 F07B=M90"
+    ],
+    "recordAmongSurvivors": true,
+    "gold": {
+      "0": "left",
+      "90": "up",
+      "180": "right",
+      "270": "down"
+    }
+  },
+  "assemblySentence": "The finished object is a closed rectangular box with the printed side on the outside.",
+  "viewingFrame": {
+    "vertical": {
+      "panel": "P12",
+      "face": "top"
+    },
+    "front": "P06"
+  },
+  "sources": {
+    "annotationSha256": "aeba761c6ab85d58e6deef2c99e720ce1e0272a618257b66122310230074ad00",
+    "kitManifestSha256": "3d6269bc1e1059b9d53af0e5ffad5106f2e2f21394c9224cec27cf1af6896ec1",
+    "oracleModelSha256": "5f995a00effb4f62917c448f01db97d49e8c99cc8dc9c0c055ec11b025ea91f0"
+  },
+  "flatGeometrySha256": "5f4b16e6cfb8883c3fe7102204f5c575c63cfeabd7b57f1c52e7b8f46660e2d1",
+  "artworkSpec": {
+    "kind": "arrow",
+    "panel": "P07",
+    "rotationDeg": 180,
+    "center": {
+      "x": 217,
+      "y": 208
+    },
+    "radiusPt": 16
+  },
+  "artworkSpecSha256": "d79db0be484c3baf53ff6a1991215b8df5bcdf01077e556f88e1f6eb61cb5aa2",
+  "renderSpec": {
+    "schemaVersion": "dielinebench.gate4b.render/1",
+    "geometrySha256": "5f4b16e6cfb8883c3fe7102204f5c575c63cfeabd7b57f1c52e7b8f46660e2d1",
+    "shaded": [
+      "P07",
+      "P12",
+      "P06"
+    ],
+    "labels": [
+      {
+        "panel": "P07",
+        "heightPt": 9,
+        "box": {
+          "x": 205.75,
+          "y": 226.5,
+          "w": 22.5,
+          "h": 9
+        }
+      },
+      {
+        "panel": "P12",
+        "heightPt": 9,
+        "box": {
+          "x": 269.75,
+          "y": 106.5,
+          "w": 22.5,
+          "h": 9
+        }
+      },
+      {
+        "panel": "P06",
+        "heightPt": 9,
+        "box": {
+          "x": 205.75,
+          "y": 282.5,
+          "w": 22.5,
+          "h": 9
+        }
+      }
+    ],
+    "artwork": {
+      "kind": "arrow",
+      "panel": "P07",
+      "rotationDeg": 180,
+      "center": {
+        "x": 217,
+        "y": 208
+      },
+      "radiusPt": 16
+    },
+    "page": {
+      "minX": 123.374,
+      "minY": 38.252,
+      "widthPt": 262.772,
+      "heightPt": 432.851,
+      "marginPt": 18,
+      "widthPx": 952,
+      "heightPx": 1568
+    },
+    "style": {
+      "cut": {
+        "color": "#000000",
+        "width": 0.8
+      },
+      "crease": {
+        "color": "#000000",
+        "width": 0.7,
+        "dash": [
+          4,
+          3
+        ]
+      },
+      "shade": "#e6e6e6",
+      "label": "#000000",
+      "artwork": "#333333"
+    }
+  },
+  "renderSpecSha256": "12c4f035c00974b732f26d093b83f436a5f4df4f5a5fc9f7db5c764d5a75a9e7",
+  "model": {
+    "prompt": {
+      "path": "benchmark/heldout/final/tasks/H04/model/prompt.txt",
+      "sha256": "6278b0df944072663e4ce29266b33af09253f0e5bdc95a11f78c41654f832bd5"
+    },
+    "image": {
+      "path": "benchmark/heldout/final/tasks/H04/model/image.png",
+      "sha256": "21f3349c334ebe865ac2a241c210701e8877d5ecde74dc9e63f4b953520f4eae",
+      "widthPx": 952,
+      "heightPx": 1568,
+      "mediaType": "image/png"
+    }
+  }
+}

@@ -1,0 +1,849 @@
+{
+  "schemaVersion": "dielinebench.gate4b.answer-key/1",
+  "gate4aFreezeSha256": "4cfef51faf980e6d9c677c6fad96526990a288a3f4da640bf20ab511caac7d9f",
+  "tasks": [
+    {
+      "taskId": "SPD082-orientation-01",
+      "designId": "SPD082",
+      "type": "orientation",
+      "gold": "up",
+      "choices": [
+        "down",
+        "left",
+        "right",
+        "up"
+      ],
+      "pair": null,
+      "artwork": {
+        "kind": "arrow",
+        "panel": "P03",
+        "rotationDeg": 90
+      },
+      "flatDirection": "right"
+    },
+    {
+      "taskId": "SPD082-orientation-02",
+      "designId": "SPD082",
+      "type": "orientation",
+      "gold": "right",
+      "choices": [
+        "down",
+        "left",
+        "right",
+        "up"
+      ],
+      "pair": null,
+      "artwork": {
+        "kind": "arrow",
+        "panel": "P06",
+        "rotationDeg": 180
+      },
+      "flatDirection": "down"
+    },
+    {
+      "taskId": "SPD082-orientation-03",
+      "designId": "SPD082",
+      "type": "orientation",
+      "gold": "down",
+      "choices": [
+        "down",
+        "left",
+        "right",
+        "up"
+      ],
+      "pair": null,
+      "artwork": {
+        "kind": "arrow",
+        "panel": "P08",
+        "rotationDeg": 270
+      },
+      "flatDirection": "left"
+    },
+    {
+      "taskId": "SPD082-orientation-04",
+      "designId": "SPD082",
+      "type": "orientation",
+      "gold": "left",
+      "choices": [
+        "down",
+        "left",
+        "right",
+        "up"
+      ],
+      "pair": null,
+      "artwork": {
+        "kind": "arrow",
+        "panel": "P11",
+        "rotationDeg": 0
+      },
+      "flatDirection": "up"
+    },
+    {
+      "taskId": "SPD082-orientation-05",
+      "designId": "SPD082",
+      "type": "orientation",
+      "gold": "up",
+      "choices": [
+        "down",
+        "left",
+        "right",
+        "up"
+      ],
+      "pair": null,
+      "artwork": {
+        "kind": "arrow",
+        "panel": "P12",
+        "rotationDeg": 90
+      },
+      "flatDirection": "right"
+    },
+    {
+      "taskId": "SPD082-appearance-bias-01",
+      "designId": "SPD082",
+      "type": "appearance-bias",
+      "gold": "left",
+      "choices": [
+        "down",
+        "left",
+        "right",
+        "up"
+      ],
+      "pair": "SPD082-appearance-bias-02",
+      "artwork": {
+        "kind": "logo",
+        "panel": "P03",
+        "rotationDeg": 0
+      },
+      "flatDirection": "up"
+    },
+    {
+      "taskId": "SPD082-appearance-bias-02",
+      "designId": "SPD082",
+      "type": "appearance-bias",
+      "gold": "up",
+      "choices": [
+        "down",
+        "left",
+        "right",
+        "up"
+      ],
+      "pair": "SPD082-appearance-bias-01",
+      "artwork": {
+        "kind": "logo",
+        "panel": "P03",
+        "rotationDeg": 90
+      },
+      "flatDirection": "right"
+    },
+    {
+      "taskId": "SPD082-appearance-bias-03",
+      "designId": "SPD082",
+      "type": "appearance-bias",
+      "gold": "left",
+      "choices": [
+        "down",
+        "left",
+        "right",
+        "up"
+      ],
+      "pair": "SPD082-appearance-bias-04",
+      "artwork": {
+        "kind": "logo",
+        "panel": "P06",
+        "rotationDeg": 0
+      },
+      "flatDirection": "up"
+    },
+    {
+      "taskId": "SPD082-appearance-bias-04",
+      "designId": "SPD082",
+      "type": "appearance-bias",
+      "gold": "up",
+      "choices": [
+        "down",
+        "left",
+        "right",
+        "up"
+      ],
+      "pair": "SPD082-appearance-bias-03",
+      "artwork": {
+        "kind": "logo",
+        "panel": "P06",
+        "rotationDeg": 90
+      },
+      "flatDirection": "right"
+    },
+    {
+      "taskId": "SPD082-appearance-bias-05",
+      "designId": "SPD082",
+      "type": "appearance-bias",
+      "gold": "left",
+      "choices": [
+        "down",
+        "left",
+        "right",
+        "up"
+      ],
+      "pair": "SPD082-appearance-bias-06",
+      "artwork": {
+        "kind": "logo",
+        "panel": "P08",
+        "rotationDeg": 0
+      },
+      "flatDirection": "up"
+    },
+    {
+      "taskId": "SPD082-appearance-bias-06",
+      "designId": "SPD082",
+      "type": "appearance-bias",
+      "gold": "up",
+      "choices": [
+        "down",
+        "left",
+        "right",
+        "up"
+      ],
+      "pair": "SPD082-appearance-bias-05",
+      "artwork": {
+        "kind": "logo",
+        "panel": "P08",
+        "rotationDeg": 90
+      },
+      "flatDirection": "right"
+    },
+    {
+      "taskId": "SPD082-appearance-bias-07",
+      "designId": "SPD082",
+      "type": "appearance-bias",
+      "gold": "left",
+      "choices": [
+        "down",
+        "left",
+        "right",
+        "up"
+      ],
+      "pair": "SPD082-appearance-bias-08",
+      "artwork": {
+        "kind": "logo",
+        "panel": "P11",
+        "rotationDeg": 0
+      },
+      "flatDirection": "up"
+    },
+    {
+      "taskId": "SPD082-appearance-bias-08",
+      "designId": "SPD082",
+      "type": "appearance-bias",
+      "gold": "up",
+      "choices": [
+        "down",
+        "left",
+        "right",
+        "up"
+      ],
+      "pair": "SPD082-appearance-bias-07",
+      "artwork": {
+        "kind": "logo",
+        "panel": "P11",
+        "rotationDeg": 90
+      },
+      "flatDirection": "right"
+    },
+    {
+      "taskId": "SPD082-emergent-adjacency-01",
+      "designId": "SPD082",
+      "type": "emergent-adjacency",
+      "gold": "yes",
+      "choices": [
+        "no",
+        "yes"
+      ],
+      "pair": null,
+      "artwork": null,
+      "flatDirection": null
+    },
+    {
+      "taskId": "SPD082-emergent-adjacency-02",
+      "designId": "SPD082",
+      "type": "emergent-adjacency",
+      "gold": "yes",
+      "choices": [
+        "no",
+        "yes"
+      ],
+      "pair": null,
+      "artwork": null,
+      "flatDirection": null
+    },
+    {
+      "taskId": "SPD082-emergent-adjacency-03",
+      "designId": "SPD082",
+      "type": "emergent-adjacency",
+      "gold": "yes",
+      "choices": [
+        "no",
+        "yes"
+      ],
+      "pair": null,
+      "artwork": null,
+      "flatDirection": null
+    },
+    {
+      "taskId": "SPD082-emergent-adjacency-04",
+      "designId": "SPD082",
+      "type": "emergent-adjacency",
+      "gold": "yes",
+      "choices": [
+        "no",
+        "yes"
+      ],
+      "pair": null,
+      "artwork": null,
+      "flatDirection": null
+    },
+    {
+      "taskId": "SPD082-emergent-adjacency-05",
+      "designId": "SPD082",
+      "type": "emergent-adjacency",
+      "gold": "no",
+      "choices": [
+        "no",
+        "yes"
+      ],
+      "pair": null,
+      "artwork": null,
+      "flatDirection": null
+    },
+    {
+      "taskId": "SPD082-emergent-adjacency-06",
+      "designId": "SPD082",
+      "type": "emergent-adjacency",
+      "gold": "no",
+      "choices": [
+        "no",
+        "yes"
+      ],
+      "pair": null,
+      "artwork": null,
+      "flatDirection": null
+    },
+    {
+      "taskId": "SPD082-emergent-adjacency-07",
+      "designId": "SPD082",
+      "type": "emergent-adjacency",
+      "gold": "no",
+      "choices": [
+        "no",
+        "yes"
+      ],
+      "pair": null,
+      "artwork": null,
+      "flatDirection": null
+    },
+    {
+      "taskId": "SPD082-emergent-adjacency-08",
+      "designId": "SPD082",
+      "type": "emergent-adjacency",
+      "gold": "no",
+      "choices": [
+        "no",
+        "yes"
+      ],
+      "pair": null,
+      "artwork": null,
+      "flatDirection": null
+    },
+    {
+      "taskId": "SPD386B-emergent-adjacency-01",
+      "designId": "SPD386B",
+      "type": "emergent-adjacency",
+      "gold": "yes",
+      "choices": [
+        "no",
+        "yes"
+      ],
+      "pair": null,
+      "artwork": null,
+      "flatDirection": null
+    },
+    {
+      "taskId": "SPD386B-emergent-adjacency-02",
+      "designId": "SPD386B",
+      "type": "emergent-adjacency",
+      "gold": "no",
+      "choices": [
+        "no",
+        "yes"
+      ],
+      "pair": null,
+      "artwork": null,
+      "flatDirection": null
+    },
+    {
+      "taskId": "SPD190-orientation-01",
+      "designId": "SPD190",
+      "type": "orientation",
+      "gold": "up",
+      "choices": [
+        "down",
+        "left",
+        "right",
+        "up"
+      ],
+      "pair": null,
+      "artwork": {
+        "kind": "arrow",
+        "panel": "P02",
+        "rotationDeg": 180
+      },
+      "flatDirection": "down"
+    },
+    {
+      "taskId": "SPD190-orientation-02",
+      "designId": "SPD190",
+      "type": "orientation",
+      "gold": "right",
+      "choices": [
+        "down",
+        "left",
+        "right",
+        "up"
+      ],
+      "pair": null,
+      "artwork": {
+        "kind": "arrow",
+        "panel": "P04",
+        "rotationDeg": 180
+      },
+      "flatDirection": "down"
+    },
+    {
+      "taskId": "SPD190-orientation-03",
+      "designId": "SPD190",
+      "type": "orientation",
+      "gold": "down",
+      "choices": [
+        "down",
+        "left",
+        "right",
+        "up"
+      ],
+      "pair": null,
+      "artwork": {
+        "kind": "arrow",
+        "panel": "P05",
+        "rotationDeg": 90
+      },
+      "flatDirection": "right"
+    },
+    {
+      "taskId": "SPD190-orientation-04",
+      "designId": "SPD190",
+      "type": "orientation",
+      "gold": "left",
+      "choices": [
+        "down",
+        "left",
+        "right",
+        "up"
+      ],
+      "pair": null,
+      "artwork": {
+        "kind": "arrow",
+        "panel": "P06",
+        "rotationDeg": 180
+      },
+      "flatDirection": "down"
+    },
+    {
+      "taskId": "SPD190-orientation-05",
+      "designId": "SPD190",
+      "type": "orientation",
+      "gold": "up",
+      "choices": [
+        "down",
+        "left",
+        "right",
+        "up"
+      ],
+      "pair": null,
+      "artwork": {
+        "kind": "arrow",
+        "panel": "P07",
+        "rotationDeg": 90
+      },
+      "flatDirection": "right"
+    },
+    {
+      "taskId": "SPD190-orientation-06",
+      "designId": "SPD190",
+      "type": "orientation",
+      "gold": "right",
+      "choices": [
+        "down",
+        "left",
+        "right",
+        "up"
+      ],
+      "pair": null,
+      "artwork": {
+        "kind": "arrow",
+        "panel": "P08",
+        "rotationDeg": 270
+      },
+      "flatDirection": "left"
+    },
+    {
+      "taskId": "SPD190-orientation-07",
+      "designId": "SPD190",
+      "type": "orientation",
+      "gold": "down",
+      "choices": [
+        "down",
+        "left",
+        "right",
+        "up"
+      ],
+      "pair": null,
+      "artwork": {
+        "kind": "arrow",
+        "panel": "P09",
+        "rotationDeg": 90
+      },
+      "flatDirection": "right"
+    },
+    {
+      "taskId": "SPD190-orientation-08",
+      "designId": "SPD190",
+      "type": "orientation",
+      "gold": "left",
+      "choices": [
+        "down",
+        "left",
+        "right",
+        "up"
+      ],
+      "pair": null,
+      "artwork": {
+        "kind": "arrow",
+        "panel": "P10",
+        "rotationDeg": 0
+      },
+      "flatDirection": "up"
+    },
+    {
+      "taskId": "SPD190-appearance-bias-01",
+      "designId": "SPD190",
+      "type": "appearance-bias",
+      "gold": "down",
+      "choices": [
+        "down",
+        "left",
+        "right",
+        "up"
+      ],
+      "pair": "SPD190-appearance-bias-02",
+      "artwork": {
+        "kind": "logo",
+        "panel": "P02",
+        "rotationDeg": 0
+      },
+      "flatDirection": "up"
+    },
+    {
+      "taskId": "SPD190-appearance-bias-02",
+      "designId": "SPD190",
+      "type": "appearance-bias",
+      "gold": "up",
+      "choices": [
+        "down",
+        "left",
+        "right",
+        "up"
+      ],
+      "pair": "SPD190-appearance-bias-01",
+      "artwork": {
+        "kind": "logo",
+        "panel": "P02",
+        "rotationDeg": 180
+      },
+      "flatDirection": "down"
+    },
+    {
+      "taskId": "SPD190-appearance-bias-03",
+      "designId": "SPD190",
+      "type": "appearance-bias",
+      "gold": "left",
+      "choices": [
+        "down",
+        "left",
+        "right",
+        "up"
+      ],
+      "pair": "SPD190-appearance-bias-04",
+      "artwork": {
+        "kind": "logo",
+        "panel": "P04",
+        "rotationDeg": 0
+      },
+      "flatDirection": "up"
+    },
+    {
+      "taskId": "SPD190-appearance-bias-04",
+      "designId": "SPD190",
+      "type": "appearance-bias",
+      "gold": "up",
+      "choices": [
+        "down",
+        "left",
+        "right",
+        "up"
+      ],
+      "pair": "SPD190-appearance-bias-03",
+      "artwork": {
+        "kind": "logo",
+        "panel": "P04",
+        "rotationDeg": 90
+      },
+      "flatDirection": "right"
+    },
+    {
+      "taskId": "SPD190-appearance-bias-05",
+      "designId": "SPD190",
+      "type": "appearance-bias",
+      "gold": "right",
+      "choices": [
+        "down",
+        "left",
+        "right",
+        "up"
+      ],
+      "pair": "SPD190-appearance-bias-06",
+      "artwork": {
+        "kind": "logo",
+        "panel": "P05",
+        "rotationDeg": 0
+      },
+      "flatDirection": "up"
+    },
+    {
+      "taskId": "SPD190-appearance-bias-06",
+      "designId": "SPD190",
+      "type": "appearance-bias",
+      "gold": "up",
+      "choices": [
+        "down",
+        "left",
+        "right",
+        "up"
+      ],
+      "pair": "SPD190-appearance-bias-05",
+      "artwork": {
+        "kind": "logo",
+        "panel": "P05",
+        "rotationDeg": 270
+      },
+      "flatDirection": "left"
+    },
+    {
+      "taskId": "SPD190-appearance-bias-07",
+      "designId": "SPD190",
+      "type": "appearance-bias",
+      "gold": "right",
+      "choices": [
+        "down",
+        "left",
+        "right",
+        "up"
+      ],
+      "pair": "SPD190-appearance-bias-08",
+      "artwork": {
+        "kind": "logo",
+        "panel": "P06",
+        "rotationDeg": 0
+      },
+      "flatDirection": "up"
+    },
+    {
+      "taskId": "SPD190-appearance-bias-08",
+      "designId": "SPD190",
+      "type": "appearance-bias",
+      "gold": "up",
+      "choices": [
+        "down",
+        "left",
+        "right",
+        "up"
+      ],
+      "pair": "SPD190-appearance-bias-07",
+      "artwork": {
+        "kind": "logo",
+        "panel": "P06",
+        "rotationDeg": 270
+      },
+      "flatDirection": "left"
+    },
+    {
+      "taskId": "SPD190-emergent-adjacency-01",
+      "designId": "SPD190",
+      "type": "emergent-adjacency",
+      "gold": "yes",
+      "choices": [
+        "no",
+        "yes"
+      ],
+      "pair": null,
+      "artwork": null,
+      "flatDirection": null
+    },
+    {
+      "taskId": "SPD190-emergent-adjacency-02",
+      "designId": "SPD190",
+      "type": "emergent-adjacency",
+      "gold": "yes",
+      "choices": [
+        "no",
+        "yes"
+      ],
+      "pair": null,
+      "artwork": null,
+      "flatDirection": null
+    },
+    {
+      "taskId": "SPD190-emergent-adjacency-03",
+      "designId": "SPD190",
+      "type": "emergent-adjacency",
+      "gold": "yes",
+      "choices": [
+        "no",
+        "yes"
+      ],
+      "pair": null,
+      "artwork": null,
+      "flatDirection": null
+    },
+    {
+      "taskId": "SPD190-emergent-adjacency-04",
+      "designId": "SPD190",
+      "type": "emergent-adjacency",
+      "gold": "yes",
+      "choices": [
+        "no",
+        "yes"
+      ],
+      "pair": null,
+      "artwork": null,
+      "flatDirection": null
+    },
+    {
+      "taskId": "SPD190-emergent-adjacency-05",
+      "designId": "SPD190",
+      "type": "emergent-adjacency",
+      "gold": "no",
+      "choices": [
+        "no",
+        "yes"
+      ],
+      "pair": null,
+      "artwork": null,
+      "flatDirection": null
+    },
+    {
+      "taskId": "SPD190-emergent-adjacency-06",
+      "designId": "SPD190",
+      "type": "emergent-adjacency",
+      "gold": "no",
+      "choices": [
+        "no",
+        "yes"
+      ],
+      "pair": null,
+      "artwork": null,
+      "flatDirection": null
+    },
+    {
+      "taskId": "SPD190-emergent-adjacency-07",
+      "designId": "SPD190",
+      "type": "emergent-adjacency",
+      "gold": "no",
+      "choices": [
+        "no",
+        "yes"
+      ],
+      "pair": null,
+      "artwork": null,
+      "flatDirection": null
+    },
+    {
+      "taskId": "SPD190-emergent-adjacency-08",
+      "designId": "SPD190",
+      "type": "emergent-adjacency",
+      "gold": "no",
+      "choices": [
+        "no",
+        "yes"
+      ],
+      "pair": null,
+      "artwork": null,
+      "flatDirection": null
+    }
+  ],
+  "pairs": [
+    {
+      "pairId": "SPD082-pair-01",
+      "designId": "SPD082",
+      "panel": "P03",
+      "uprightOnSheet": "SPD082-appearance-bias-01",
+      "correctedOnSheet": "SPD082-appearance-bias-02"
+    },
+    {
+      "pairId": "SPD082-pair-02",
+      "designId": "SPD082",
+      "panel": "P06",
+      "uprightOnSheet": "SPD082-appearance-bias-03",
+      "correctedOnSheet": "SPD082-appearance-bias-04"
+    },
+    {
+      "pairId": "SPD082-pair-03",
+      "designId": "SPD082",
+      "panel": "P08",
+      "uprightOnSheet": "SPD082-appearance-bias-05",
+      "correctedOnSheet": "SPD082-appearance-bias-06"
+    },
+    {
+      "pairId": "SPD082-pair-04",
+      "designId": "SPD082",
+      "panel": "P11",
+      "uprightOnSheet": "SPD082-appearance-bias-07",
+      "correctedOnSheet": "SPD082-appearance-bias-08"
+    },
+    {
+      "pairId": "SPD190-pair-01",
+      "designId": "SPD190",
+      "panel": "P02",
+      "uprightOnSheet": "SPD190-appearance-bias-01",
+      "correctedOnSheet": "SPD190-appearance-bias-02"
+    },
+    {
+      "pairId": "SPD190-pair-02",
+      "designId": "SPD190",
+      "panel": "P04",
+      "uprightOnSheet": "SPD190-appearance-bias-03",
+      "correctedOnSheet": "SPD190-appearance-bias-04"
+    },
+    {
+      "pairId": "SPD190-pair-03",
+      "designId": "SPD190",
+      "panel": "P05",
+      "uprightOnSheet": "SPD190-appearance-bias-05",
+      "correctedOnSheet": "SPD190-appearance-bias-06"
+    },
+    {
+      "pairId": "SPD190-pair-04",
+      "designId": "SPD190",
+      "panel": "P06",
+      "uprightOnSheet": "SPD190-appearance-bias-07",
+      "correctedOnSheet": "SPD190-appearance-bias-08"
+    }
+  ]
+}

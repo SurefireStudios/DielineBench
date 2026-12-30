@@ -1,0 +1,78 @@
+{
+  "runId": "RUN-gate4b-dev-anthropic-20261105T172637Z",
+  "n": 5,
+  "taskId": "SPD082-orientation-05",
+  "model": "anthropic",
+  "provider": "anthropic",
+  "requestedModel": "claude-opus-5-5",
+  "resolvedModel": "claude-opus-5-5",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Messages API, anthropic-version 2026-10-21, non-streaming",
+    "temperature": "not settable: Claude Opus 5.5 rejects temperature/top_p/top_k (400); provider default sampling",
+    "topP": "not settable (see temperature)",
+    "reasoning": "adaptive thinking is always on for this model and cannot be disabled; thinking parameter omitted; thinking display left at its default (omitted), so no reasoning text is requested or returned",
+    "effort": "high",
+    "maxOutputTokens": 32000,
+    "maxOutputTokensNote": "max_tokens caps thinking and visible output together",
+    "imageResolution": "not exposed; PNG sent at native size (Gate 4B images are at most 1568 px on the long side)",
+    "refusalFallbacks": "not enabled: a server-side fallback would answer with a different model",
+    "system": "none"
+  },
+  "promptSha256": "6a450c7ce516b47a0ad6479cb234c1c0c0292ef5e61f2a663f0d75b39fe571b6",
+  "imageSha256": "0e3a9b5f65a68eef4521fa91dd9b61522196ea3dbecd5bd7445d27dc676af2ee",
+  "requestBodySha256": "350aec79473154f5aee13694a9d36543686e0967bdfca0ddc1d43152e7cf9823",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "base64",
+      "claude-opus-5-5",
+      "high",
+      "image",
+      "image/png",
+      "text",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-05T17:29:02.887Z",
+  "responseTimestamp": "2026-11-05T17:29:28.203Z",
+  "latencyMs": 25316,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "request-id": "req_011CgkBByBqmw9jjE1zVMWMK"
+  },
+  "providerResponseId": "msg_011CgkBByuziWD4SZ3E5FCEr",
+  "finish": "end_turn",
+  "usage": {
+    "input_tokens": 2889,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 2218,
+    "output_tokens_details": {
+      "thinking_tokens": 1874
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "rawResponse": {
+    "file": "raw/05-SPD082-orientation-05.response.raw",
+    "sha256": "47418c395c8db1aa6a2bbe1ec5521b3adfc7cd3ef730f2a5fb3be6de6807a915",
+    "bytes": 8702,
+    "json": true
+  },
+  "visibleText": "**up**\n\n1. **Identify the walls.** The four stacked panels in the centre column (the top panel, the panel below it, the panel above P11, and P11 itself) wrap into a tube. The narrow strip at the very top glues to P11's bottom edge to close the tube.\n2. **Identify the ends.** The tube's axis runs left to right on the flat sheet. The left end closes with the interlocking side flaps. The right end closes with P12, which is a full end panel. Its rounded flap tucks in along the edge that has the thumb notch.\n3. **Orient the box.** With P12 on top, the sheet's rightward direction points straight up. With P11 facing you, P11's printed side faces you.\n4. **Fold P12 over.** P12 hinges off the edge of P11 that is now at the top. It folds back over the top of the box, with the printed side staying outward. Its \"rightward\" direction, away from P11, now points away from you.\n5. **Look down.** Viewed from above with the edge nearest you at the bottom, \"away from you\" is up the view.",
+  "parsedAnswer": null,
+  "grade": {
+    "graderVersion": "dielinebench.gate4b.grader/1",
+    "answer": null,
+    "rule": "unparsed",
+    "strictFormat": false,
+    "correct": false
+  },
+  "retryHistory": []
+}

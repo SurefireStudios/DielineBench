@@ -1,0 +1,75 @@
+{
+  "runId": "RUN-final-astra-t4-20261106T212824Z",
+  "n": 6,
+  "trial": 4,
+  "taskId": "H06",
+  "model": "astra",
+  "provider": "openai",
+  "requestedModel": "gpt-6-astra",
+  "resolvedModel": "gpt-6-astra",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Responses API, non-streaming, store: false (no server-side conversation state)",
+    "temperature": "not sent: not documented for GPT-6 Astra with reasoning; provider default sampling",
+    "topP": "not sent",
+    "reasoning": "reasoning.effort max (highest documented level for gpt-6-astra); no reasoning summary requested",
+    "effort": "max",
+    "maxOutputTokens": 128000,
+    "maxOutputTokensNote": "documented maximum for gpt-6-astra; caps reasoning and visible output together",
+    "imageResolution": "input_image detail \"original\" (documented for gpt-6-astra as preserving the image's dimensions)",
+    "system": "none (no instructions field)",
+    "transport": "node:https, 60 min timeout, no response-header timeout"
+  },
+  "promptSha256": "5cc2f6d8a51dc51a5aa9a3609c9ff6537cf63da1402fbf11202e4933f52b6dbb",
+  "imageSha256": "05cbab007031a90e139a5e1a4346ad6ef3a9e6db0a175698d2c88126ba4e6360",
+  "requestBodySha256": "fe437f392c98476a17b449be598605d46e529f32a376e313765d2c2b16ef9ab9",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "gpt-6-astra",
+      "input_image",
+      "input_text",
+      "max",
+      "original",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-06T21:33:28.117Z",
+  "responseTimestamp": "2026-11-06T21:34:34.625Z",
+  "latencyMs": 66508,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "x-request-id": "req_1e1aa7c091244c408881add74f2778e7"
+  },
+  "providerResponseId": "resp_0e9af95c102eaa8f016aee47a88d9487d0a9d26ff7bfe6371a",
+  "finish": "completed",
+  "usage": {
+    "input_tokens": 2167,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 2164
+    },
+    "output_tokens": 2450,
+    "output_tokens_details": {
+      "reasoning_tokens": 2384
+    },
+    "total_tokens": 4617
+  },
+  "rawResponse": {
+    "file": "raw/06-H06.response.raw",
+    "sha256": "809f477b8b7b51cb85339d68e993d6235a1f0f3fbd51a9925c0d8da1f718bd90",
+    "bytes": 40591,
+    "json": true
+  },
+  "visibleText": "P16 folds over the side wall’s rim and hangs down inside. Its left edge in the flat sheet becomes its top edge, while its original rightward direction becomes downward. Viewed from its printed side, that is a clockwise quarter-turn, so the upward arrow becomes rightward.\n\nFinal answer: right",
+  "parsedAnswer": "right",
+  "grade": {
+    "graderVersion": "dielinebench.gate5.grader/2",
+    "answer": "right",
+    "rule": "final-line",
+    "strictFormat": true,
+    "valid": true,
+    "correct": true
+  },
+  "retryHistory": []
+}

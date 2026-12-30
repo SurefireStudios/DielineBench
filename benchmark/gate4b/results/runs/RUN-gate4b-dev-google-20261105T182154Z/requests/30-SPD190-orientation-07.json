@@ -1,0 +1,78 @@
+{
+  "runId": "RUN-gate4b-dev-google-20261105T182154Z",
+  "n": 30,
+  "taskId": "SPD190-orientation-07",
+  "model": "google",
+  "provider": "google",
+  "requestedModel": "gemini-4-argon",
+  "resolvedModel": "gemini-4-argon",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Gemini API generateContent (v1beta), non-streaming",
+    "temperature": "not sent: Google says sampling parameters are ignored for Gemini 4 Argon; provider default",
+    "topP": "not sent (ignored by this model)",
+    "reasoning": "thinkingConfig.thinkingLevel high (the highest documented level); includeThoughts false, so no thought summaries are requested",
+    "effort": "high",
+    "maxOutputTokens": 32000,
+    "maxOutputTokensNote": "maxOutputTokens as documented; thinking-token accounting follows the provider",
+    "imageResolution": "per-part mediaResolution.level MEDIA_RESOLUTION_HIGH",
+    "system": "none (no systemInstruction)"
+  },
+  "promptSha256": "4ccb91b5bed65425106b1d098458f9e6db40a8987684dcb007488df627e535d3",
+  "imageSha256": "4c4d9429e189ee14c5670f8c1f8970ff5d72755f47edb7c674013c6d2f9c54e0",
+  "requestBodySha256": "844c7d97a8f05938e4da6d0fe897c80da2db80c204cd0363d455726c4df914f5",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "MEDIA_RESOLUTION_HIGH",
+      "high",
+      "image/png",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-05T18:43:25.137Z",
+  "responseTimestamp": "2026-11-05T18:47:08.217Z",
+  "latencyMs": 223080,
+  "httpStatus": 200,
+  "providerRequestId": {},
+  "providerResponseId": "Tc7sauGSEfyUmtkPxc2s4Ak",
+  "finish": "STOP",
+  "usage": {
+    "promptTokenCount": 1387,
+    "candidatesTokenCount": 5,
+    "totalTokenCount": 7250,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 312
+      },
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1075
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 5
+      }
+    ],
+    "thoughtsTokenCount": 5858
+  },
+  "rawResponse": {
+    "file": "raw/30-SPD190-orientation-07.response.raw",
+    "sha256": "c0829725c24c6966e00d6702279b74f07e775a2059ae420126627b922560954e",
+    "bytes": 29487,
+    "json": true
+  },
+  "visibleText": "down",
+  "parsedAnswer": "down",
+  "grade": {
+    "graderVersion": "dielinebench.gate4b.grader/1",
+    "answer": "down",
+    "rule": "strict",
+    "strictFormat": true,
+    "correct": true
+  },
+  "retryHistory": []
+}

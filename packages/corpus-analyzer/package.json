@@ -1,0 +1,14 @@
+{
+  "name": "@dielinebench/corpus-analyzer",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": { ".": "./src/index.ts" },
+  "dependencies": {
+    "@dielinebench/eps-parser": "workspace:*",
+    "@dielinebench/geometry": "workspace:*",
+    "@resvg/resvg-js": "2.6.2",
+    "fflate": "0.8.2",
+    "jpeg-js": "0.4.4"
+  }
+}

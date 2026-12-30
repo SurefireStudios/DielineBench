@@ -1,0 +1,77 @@
+{
+  "schemaVersion": "dielinebench.gate5.answer-key/1",
+  "tasks": [
+    {
+      "taskId": "H01",
+      "designId": "SPD134",
+      "type": "orientation",
+      "panel": "P14",
+      "gold": "up",
+      "flatDirection": "right",
+      "pair": null
+    },
+    {
+      "taskId": "H02",
+      "designId": "SPD134",
+      "type": "orientation",
+      "panel": "P02",
+      "gold": "left",
+      "flatDirection": "up",
+      "pair": null
+    },
+    {
+      "taskId": "H03",
+      "designId": "SPD134",
+      "type": "orientation",
+      "panel": "P05",
+      "gold": "down",
+      "flatDirection": "right",
+      "pair": null
+    },
+    {
+      "taskId": "H04",
+      "designId": "SPD134",
+      "type": "orientation",
+      "panel": "P07",
+      "gold": "right",
+      "flatDirection": "down",
+      "pair": null
+    },
+    {
+      "taskId": "H05",
+      "designId": "SPD256",
+      "type": "orientation",
+      "panel": "P14",
+      "gold": "left",
+      "flatDirection": "up",
+      "pair": null
+    },
+    {
+      "taskId": "H06",
+      "designId": "SPD256",
+      "type": "orientation",
+      "panel": "P16",
+      "gold": "right",
+      "flatDirection": "up",
+      "pair": null
+    },
+    {
+      "taskId": "H07",
+      "designId": "SPD256",
+      "type": "appearance-bias",
+      "panel": "P04",
+      "gold": "down",
+      "flatDirection": "up",
+      "pair": "H08"
+    },
+    {
+      "taskId": "H08",
+      "designId": "SPD256",
+      "type": "appearance-bias",
+      "panel": "P04",
+      "gold": "up",
+      "flatDirection": "down",
+      "pair": "H07"
+    }
+  ]
+}

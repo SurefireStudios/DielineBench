@@ -1,0 +1,114 @@
+{
+  "runId": "RUN-gate3b-pilot5-openai-gpt-6-astra-20261102T201835Z",
+  "n": 1,
+  "caseId": "DB-P01",
+  "counterfactual": false,
+  "provider": "openai",
+  "requestedModel": "gpt-6-astra",
+  "resolvedModel": "gpt-6-astra",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Responses API, non-streaming, store: false (no server-side conversation state)",
+    "temperature": "not sent: not documented for GPT-6 Astra with reasoning; provider default sampling",
+    "topP": "not sent",
+    "reasoning": "reasoning.effort max (highest documented level for gpt-6-astra); no reasoning summary requested",
+    "effort": "max",
+    "maxOutputTokens": 128000,
+    "maxOutputTokensNote": "documented maximum for gpt-6-astra; caps reasoning and visible output together",
+    "imageResolution": "input_image detail \"original\" (documented for gpt-6-astra as preserving the image's dimensions)",
+    "system": "none (no instructions field)",
+    "transport": "node:https, 60 min timeout, no response-header timeout"
+  },
+  "promptSha256": "79e0b3a6152aa791b352114a2568de47069eb9bfa4b4f0be73a89f4218ef171c",
+  "imageSha256": "28ba05948cdcb9511fb7debe11ab0417bfa2176d3311d053cf62a1955f8a8817",
+  "requestBodySha256": "a405ce51c5cebf4e20088b607d8a41e47f418e2d01095d2264533c0c33d9bc0e",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "gpt-6-astra",
+      "input_image",
+      "input_text",
+      "max",
+      "original",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-02T20:18:35.755Z",
+  "responseTimestamp": "2026-11-02T20:18:40.681Z",
+  "latencyMs": 4926,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "x-request-id": "req_24aaeea612224e3abf98a6c60ef6204c"
+  },
+  "providerResponseId": "resp_0ba953ea71262736016ae8f01c918c87d0acac5f66ff847ed7",
+  "finish": "completed",
+  "usage": {
+    "input_tokens": 1306,
+    "input_tokens_details": {
+      "cache_write_tokens": 1303,
+      "cached_tokens": 0
+    },
+    "output_tokens": 90,
+    "output_tokens_details": {
+      "reasoning_tokens": 66
+    },
+    "total_tokens": 1396
+  },
+  "rawResponse": {
+    "file": "raw/01-DB-P01.response.raw",
+    "sha256": "5ac48ee2f17a0ef670a3853340b46ba9cf28b65fe75186a5cb34e7803b41225d",
+    "bytes": 4570,
+    "json": true
+  },
+  "visibleText": "{\"panels\":3,\"pieces\":1,\"X\":\"crease\",\"Y\":\"cut\"}",
+  "parsedAnswer": {
+    "panels": 3,
+    "pieces": 1,
+    "X": "crease",
+    "Y": "cut"
+  },
+  "grade": {
+    "caseId": "DB-P01",
+    "graderVersion": "dielinebench.pilot5.grader/2",
+    "responseStatus": "ok",
+    "parseMode": "raw",
+    "strictFormatCompliance": true,
+    "requirements": [
+      {
+        "id": "panels",
+        "outcome": "correct",
+        "expected": 3,
+        "given": 3
+      },
+      {
+        "id": "pieces",
+        "outcome": "correct",
+        "expected": 1,
+        "given": 1
+      },
+      {
+        "id": "X",
+        "outcome": "correct",
+        "expected": "crease",
+        "given": "crease"
+      },
+      {
+        "id": "Y",
+        "outcome": "correct",
+        "expected": "cut",
+        "given": "cut"
+      }
+    ],
+    "extraKeys": [],
+    "counts": {
+      "correct": 4,
+      "incorrect": 0,
+      "missing": 0,
+      "invalid": 0
+    },
+    "requirementAccuracy": 1,
+    "complete": true,
+    "findings": []
+  },
+  "strictFormatCompliance": true
+}

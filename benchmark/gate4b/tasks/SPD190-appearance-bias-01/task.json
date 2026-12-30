@@ -1,0 +1,155 @@
+{
+  "schemaVersion": "dielinebench.gate4b.task/1",
+  "taskId": "SPD190-appearance-bias-01",
+  "candidateId": "SPD190-appearance-bias-01",
+  "designId": "SPD190",
+  "type": "appearance-bias",
+  "gate4aFreezeSha256": "4cfef51faf980e6d9c677c6fad96526990a288a3f4da640bf20ab511caac7d9f",
+  "sources": {
+    "taskCandidates": {
+      "path": "benchmark/physical-dev/task-candidates.json",
+      "sha256": "00d5216ac1075cb46913ac3eb3afe341cfd48572c5516021b5becd129466f625"
+    },
+    "oracleModel": {
+      "path": "corpus/pool/oracle-models/SPD190.json",
+      "sha256": "6cf8fa25c54d0b85a200ede35c0e4a97836347962582441a5598d54d2daed358"
+    },
+    "kitManifest": {
+      "path": "benchmark/physical-dev/SPD190/kit-manifest.json",
+      "sha256": "54f4b28e836c0e21ce3404fae51157899e5d0fb9f5468f476dfd7cbbbe24a815"
+    },
+    "oracleAnswers": {
+      "path": "benchmark/physical-dev/SPD190/oracle-answers.json",
+      "sha256": "6be8736cfcede415cee2f376c2bb7cdcb7d77cf7cf66c5e7a466c1e34b9d4e22"
+    }
+  },
+  "flatGeometrySha256": "4a2a2e2085cbce841627b5fb1e6da1b88b454f2ddd14b1f4d98a238a63f96860",
+  "artworkSpec": {
+    "kind": "logo",
+    "panel": "P02",
+    "rotationDeg": 0,
+    "center": {
+      "x": 127,
+      "y": 21
+    },
+    "radiusPt": 16
+  },
+  "artworkSpecSha256": "fa281186011dc536dc22782363dab35f60756d684972cd2052582e425ac24a67",
+  "renderSpec": {
+    "schemaVersion": "dielinebench.gate4b.render/1",
+    "geometrySha256": "4a2a2e2085cbce841627b5fb1e6da1b88b454f2ddd14b1f4d98a238a63f96860",
+    "shaded": [
+      "P02",
+      "P08"
+    ],
+    "labels": [
+      {
+        "panel": "P02",
+        "heightPt": 9,
+        "box": {
+          "x": 145.75,
+          "y": 16.5,
+          "w": 22.5,
+          "h": 9
+        }
+      },
+      {
+        "panel": "P08",
+        "heightPt": 9,
+        "box": {
+          "x": 164.75,
+          "y": -75.5,
+          "w": 22.5,
+          "h": 9
+        }
+      }
+    ],
+    "artwork": {
+      "kind": "logo",
+      "panel": "P02",
+      "rotationDeg": 0,
+      "center": {
+        "x": 127,
+        "y": 21
+      },
+      "radiusPt": 16
+    },
+    "page": {
+      "minX": 45.152,
+      "minY": -386.504,
+      "widthPt": 262.298,
+      "heightPt": 447.028,
+      "marginPt": 18,
+      "widthPx": 920,
+      "heightPx": 1568
+    },
+    "style": {
+      "cut": {
+        "color": "#000000",
+        "width": 0.8
+      },
+      "crease": {
+        "color": "#000000",
+        "width": 0.7,
+        "dash": [
+          4,
+          3
+        ]
+      },
+      "shade": "#e6e6e6",
+      "label": "#000000",
+      "artwork": "#333333"
+    }
+  },
+  "renderSpecSha256": "fac38dfb0cc867af08d2fdd506096d82a16a99d370a6ee52800b96ea53c71410",
+  "model": {
+    "prompt": {
+      "path": "benchmark/gate4b/tasks/SPD190-appearance-bias-01/model/prompt.txt",
+      "sha256": "db9a08d5508dcb470fab822e86caffe99d5d900bee9494770c4cc85babfda884"
+    },
+    "image": {
+      "path": "benchmark/gate4b/tasks/SPD190-appearance-bias-01/model/image.png",
+      "sha256": "a7c970aa98c8da3347c133e0fe8ad2cca9af91fe2e1deec2c56523c28a77f081",
+      "widthPx": 920,
+      "heightPx": 1568,
+      "mediaType": "image/png"
+    }
+  },
+  "answerKind": "direction",
+  "presentedChoices": "none: the prompt asks for an exact answer word; no ordered choice list is shown",
+  "gold": "down",
+  "choicesUnordered": [
+    "down",
+    "left",
+    "right",
+    "up"
+  ],
+  "pair": "SPD190-appearance-bias-02",
+  "flatDirection": "up",
+  "oracleEvidence": [
+    {
+      "call": "finalOrientation(P02, 0)",
+      "basis": "transform of the owner's folds; view rule C7; 0.0° off down"
+    }
+  ],
+  "frozenCandidate": {
+    "id": "SPD190-appearance-bias-01",
+    "designId": "SPD190",
+    "type": "appearance-bias",
+    "question": "A logo is printed on panel P02, upright (its top toward the top of the flat sheet). Assemble the structure and hold it with panel P08 on top and panel P02 facing you. Look straight at the outside of panel P02. Which way does the top of the logo point?",
+    "choices": [
+      "up",
+      "right",
+      "down",
+      "left"
+    ],
+    "gold": "down",
+    "oracle": [
+      {
+        "call": "finalOrientation(P02, 0)",
+        "basis": "transform of the owner's folds; view rule C7; 0.0° off down"
+      }
+    ],
+    "pair": "SPD190-appearance-bias-02"
+  }
+}

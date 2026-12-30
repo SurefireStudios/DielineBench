@@ -1,0 +1,78 @@
+{
+  "runId": "RUN-gate4b-dev-anthropic-20261105T172637Z",
+  "n": 28,
+  "taskId": "SPD190-orientation-05",
+  "model": "anthropic",
+  "provider": "anthropic",
+  "requestedModel": "claude-opus-5-5",
+  "resolvedModel": "claude-opus-5-5",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Messages API, anthropic-version 2026-10-21, non-streaming",
+    "temperature": "not settable: Claude Opus 5.5 rejects temperature/top_p/top_k (400); provider default sampling",
+    "topP": "not settable (see temperature)",
+    "reasoning": "adaptive thinking is always on for this model and cannot be disabled; thinking parameter omitted; thinking display left at its default (omitted), so no reasoning text is requested or returned",
+    "effort": "high",
+    "maxOutputTokens": 32000,
+    "maxOutputTokensNote": "max_tokens caps thinking and visible output together",
+    "imageResolution": "not exposed; PNG sent at native size (Gate 4B images are at most 1568 px on the long side)",
+    "refusalFallbacks": "not enabled: a server-side fallback would answer with a different model",
+    "system": "none"
+  },
+  "promptSha256": "364733ca69ffbfc41778a69d1285bf5b216969a3b771dad9b2c90b1057be8004",
+  "imageSha256": "5e065414b69a2e49873fa6c7ba0c2f7110e4f9bbb2a5dcd04e8c64fbb9e08899",
+  "requestBodySha256": "bd7f5fc914eed64b478889063c7a166ab32357662d8665852a5c8912e86f5246",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "base64",
+      "claude-opus-5-5",
+      "high",
+      "image",
+      "image/png",
+      "text",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-05T17:41:42.789Z",
+  "responseTimestamp": "2026-11-05T17:42:04.552Z",
+  "latencyMs": 21763,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "request-id": "req_011CgkC9z3zh8ZG7RZqCEYh4"
+  },
+  "providerResponseId": "msg_011CgkC9zXGQNVSbmcfYLAtj",
+  "finish": "end_turn",
+  "usage": {
+    "input_tokens": 2259,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1905,
+    "output_tokens_details": {
+      "thinking_tokens": 1553
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "rawResponse": {
+    "file": "raw/28-SPD190-orientation-05.response.raw",
+    "sha256": "da212fec2e6f9bc3a145234fa9c317992a9b0d75f422334ab390a52286c780a1",
+    "bytes": 7847,
+    "json": true
+  },
+  "visibleText": "**up**\n\n1. **Read the net.** The centre column is a wrap of panels: P02 (a narrow strip), then P08 (large), then a strip, then a large panel, then a strip. The strips form the side walls and the two large panels form the top and bottom. P07 is the side flap hinged to P08's left edge, and it folds down to become an end wall.\n\n2. **Place the box.** P08 is on top, printed side out. P02 is hinged to P08's top edge and folds down to face you. So the sheet's \"up\" direction on P08 points toward you. Seen from above with the sheet's top nearest you, the sheet is turned 180°. That means the sheet's left edge of P08 is on your right, so P07 hangs down as the right-hand end wall.\n\n3. **Follow the arrow.** On the flat sheet the arrow points right, toward the crease joining P07 to P08. After folding, that crease is the top edge of the right end wall. Looking straight at the outside of P07, the arrow therefore points toward the top edge.\n\nThis assumes the printed side ends up on the outside of the box.",
+  "parsedAnswer": null,
+  "grade": {
+    "graderVersion": "dielinebench.gate4b.grader/1",
+    "answer": null,
+    "rule": "unparsed",
+    "strictFormat": false,
+    "correct": false
+  },
+  "retryHistory": []
+}

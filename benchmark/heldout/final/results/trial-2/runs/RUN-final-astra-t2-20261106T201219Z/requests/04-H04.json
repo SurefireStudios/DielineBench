@@ -1,0 +1,75 @@
+{
+  "runId": "RUN-final-astra-t2-20261106T201219Z",
+  "n": 4,
+  "trial": 2,
+  "taskId": "H04",
+  "model": "astra",
+  "provider": "openai",
+  "requestedModel": "gpt-6-astra",
+  "resolvedModel": "gpt-6-astra",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Responses API, non-streaming, store: false (no server-side conversation state)",
+    "temperature": "not sent: not documented for GPT-6 Astra with reasoning; provider default sampling",
+    "topP": "not sent",
+    "reasoning": "reasoning.effort max (highest documented level for gpt-6-astra); no reasoning summary requested",
+    "effort": "max",
+    "maxOutputTokens": 128000,
+    "maxOutputTokensNote": "documented maximum for gpt-6-astra; caps reasoning and visible output together",
+    "imageResolution": "input_image detail \"original\" (documented for gpt-6-astra as preserving the image's dimensions)",
+    "system": "none (no instructions field)",
+    "transport": "node:https, 60 min timeout, no response-header timeout"
+  },
+  "promptSha256": "6278b0df944072663e4ce29266b33af09253f0e5bdc95a11f78c41654f832bd5",
+  "imageSha256": "21f3349c334ebe865ac2a241c210701e8877d5ecde74dc9e63f4b953520f4eae",
+  "requestBodySha256": "e5819de1ac60b36f095ee8a4286858705fdca7d24c6e7fe48fcae4fd48f8f328",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "gpt-6-astra",
+      "input_image",
+      "input_text",
+      "max",
+      "original",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-06T20:15:17.325Z",
+  "responseTimestamp": "2026-11-06T20:16:33.948Z",
+  "latencyMs": 76623,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "x-request-id": "req_fbb636a04224440ebbf7ccb33fe2a47e"
+  },
+  "providerResponseId": "resp_0b1c4162c5d6f089016aee35556ad887d089b75fbb78a9cad9",
+  "finish": "completed",
+  "usage": {
+    "input_tokens": 2079,
+    "input_tokens_details": {
+      "cache_write_tokens": 2076,
+      "cached_tokens": 0
+    },
+    "output_tokens": 2360,
+    "output_tokens_details": {
+      "reasoning_tokens": 2279
+    },
+    "total_tokens": 4439
+  },
+  "rawResponse": {
+    "file": "raw/04-H04.response.raw",
+    "sha256": "a11e1f4778650067abd6aadb98ee5310ca07be94f7d986d94bd9f41a514c4a01",
+    "bytes": 35243,
+    "json": true
+  },
+  "visibleText": "The unlabelled panel below P07 becomes the back, opposite P06, with P12 folding over it as the top. With the printed side outward, P07 becomes the right-hand side of the box.\n\nIts arrow points from the P06 edge toward the back. Viewed straight at the outside of that right-hand side, this is rightward.\n\nFinal answer: right",
+  "parsedAnswer": "right",
+  "grade": {
+    "graderVersion": "dielinebench.gate5.grader/2",
+    "answer": "right",
+    "rule": "final-line",
+    "strictFormat": true,
+    "valid": true,
+    "correct": true
+  },
+  "retryHistory": []
+}

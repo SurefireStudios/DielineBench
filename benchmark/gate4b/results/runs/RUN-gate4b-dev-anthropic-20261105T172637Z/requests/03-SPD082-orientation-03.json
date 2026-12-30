@@ -1,0 +1,78 @@
+{
+  "runId": "RUN-gate4b-dev-anthropic-20261105T172637Z",
+  "n": 3,
+  "taskId": "SPD082-orientation-03",
+  "model": "anthropic",
+  "provider": "anthropic",
+  "requestedModel": "claude-opus-5-5",
+  "resolvedModel": "claude-opus-5-5",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Messages API, anthropic-version 2026-10-21, non-streaming",
+    "temperature": "not settable: Claude Opus 5.5 rejects temperature/top_p/top_k (400); provider default sampling",
+    "topP": "not settable (see temperature)",
+    "reasoning": "adaptive thinking is always on for this model and cannot be disabled; thinking parameter omitted; thinking display left at its default (omitted), so no reasoning text is requested or returned",
+    "effort": "high",
+    "maxOutputTokens": 32000,
+    "maxOutputTokensNote": "max_tokens caps thinking and visible output together",
+    "imageResolution": "not exposed; PNG sent at native size (Gate 4B images are at most 1568 px on the long side)",
+    "refusalFallbacks": "not enabled: a server-side fallback would answer with a different model",
+    "system": "none"
+  },
+  "promptSha256": "6a4cf530a17fccf2f7d9a2b82989219e240be264d1ea974e0514492f3e33fe50",
+  "imageSha256": "7cc2119ee36a633a358c8c298ad9f5590c683e5b5affdc8b20a837906c8a7c9e",
+  "requestBodySha256": "f9b28f193b7a4d943d944d611f130c12face4300ced5fa4552e76848ceb3bad7",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "base64",
+      "claude-opus-5-5",
+      "high",
+      "image",
+      "image/png",
+      "text",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-05T17:28:02.076Z",
+  "responseTimestamp": "2026-11-05T17:28:37.520Z",
+  "latencyMs": 35444,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "request-id": "req_011CgkB7VCybTeGvYaFJohdT"
+  },
+  "providerResponseId": "msg_011CgkB7VWbF6pRScbjUBBZ2",
+  "finish": "end_turn",
+  "usage": {
+    "input_tokens": 2875,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 2975,
+    "output_tokens_details": {
+      "thinking_tokens": 2562
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "rawResponse": {
+    "file": "raw/03-SPD082-orientation-03.response.raw",
+    "sha256": "b3abef19d1c84c260594d81cc239bfae21414cf68b14e87b3006792f15c48bb6",
+    "bytes": 10787,
+    "json": true
+  },
+  "visibleText": "**down**\n\n1. **Box form.** P11, P08 and the two panels above P08 form a four-sided tube around a horizontal axis. The tuck flap at the very top closes the tube against P11. P12 folds up from P11's right edge to close one end. Its rounded tuck flap slides into the tube, and the thumb notch lets you pull it out.\n\n2. **Folding with the print outside.** Keep P11 flat with its printed side toward you, and fold everything else away from you.\n   - P08 folds back along its bottom edge (the crease it shares with P11). It becomes the face whose outside points toward the top of the original sheet.\n   - P12 folds back along its left edge. It becomes the face whose outside points toward the sheet's right.\n   - P08's crease with P11 runs left–right, so folding P08 does not turn its arrow. The arrow still points toward the sheet's left.\n\n3. **Reorienting.** Turn the box so P11 faces you and P12 is on top. The sheet's \"right\" direction now points up. The sheet's \"up\" direction (which P08 faces) now points to your left, so P08 is the left face. The sheet's \"left\" direction, which the arrow follows, now points down.\n\nSo, looking straight at the outside of P08, the arrow points **down**.",
+  "parsedAnswer": null,
+  "grade": {
+    "graderVersion": "dielinebench.gate4b.grader/1",
+    "answer": null,
+    "rule": "unparsed",
+    "strictFormat": false,
+    "correct": false
+  },
+  "retryHistory": []
+}

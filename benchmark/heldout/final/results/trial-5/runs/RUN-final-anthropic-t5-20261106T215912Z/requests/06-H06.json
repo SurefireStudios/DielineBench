@@ -1,0 +1,80 @@
+{
+  "runId": "RUN-final-anthropic-t5-20261106T215912Z",
+  "n": 6,
+  "trial": 5,
+  "taskId": "H06",
+  "model": "anthropic",
+  "provider": "anthropic",
+  "requestedModel": "claude-opus-5-5",
+  "resolvedModel": "claude-opus-5-5",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Messages API, anthropic-version 2026-10-21, non-streaming",
+    "temperature": "not settable: Claude Opus 5.5 rejects temperature/top_p/top_k (400); provider default sampling",
+    "topP": "not settable (see temperature)",
+    "reasoning": "adaptive thinking is always on for this model and cannot be disabled; thinking parameter omitted; thinking display left at its default (omitted), so no reasoning text is requested or returned",
+    "effort": "high",
+    "maxOutputTokens": 32000,
+    "maxOutputTokensNote": "max_tokens caps thinking and visible output together",
+    "imageResolution": "not exposed; PNG sent at native size (Gate 4B images are at most 1568 px on the long side)",
+    "refusalFallbacks": "not enabled: a server-side fallback would answer with a different model",
+    "system": "none"
+  },
+  "promptSha256": "5cc2f6d8a51dc51a5aa9a3609c9ff6537cf63da1402fbf11202e4933f52b6dbb",
+  "imageSha256": "05cbab007031a90e139a5e1a4346ad6ef3a9e6db0a175698d2c88126ba4e6360",
+  "requestBodySha256": "9283f7f63905bc7330f8a5404c09db6afcd3c44fafc467f5a47a10c483732386",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "base64",
+      "claude-opus-5-5",
+      "high",
+      "image",
+      "image/png",
+      "text",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-06T22:01:10.818Z",
+  "responseTimestamp": "2026-11-06T22:01:30.570Z",
+  "latencyMs": 19752,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "request-id": "req_011CgnRkVGNSZWZtYrSn51Qx"
+  },
+  "providerResponseId": "msg_011CgnRkVZjAfSmfbGg3atvk",
+  "finish": "end_turn",
+  "usage": {
+    "input_tokens": 2529,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1747,
+    "output_tokens_details": {
+      "thinking_tokens": 1333
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "rawResponse": {
+    "file": "raw/06-H06.response.raw",
+    "sha256": "9fe5ea9147727cf414d87a406be575424d47a0f83557da6f2f7d216f25137155",
+    "bytes": 7032,
+    "json": true
+  },
+  "visibleText": "**Answer: the arrow points right.**\n\n**Setting up the fold.**\n- P12 is the base. Its printed side faces down, so all four walls fold up, away from the printed side.\n- The strip between P12 and P16 is the right-hand wall.\n- P16 folds over that wall's top edge and hangs down inside the tray. Its printed side therefore faces into the tray, where you can see it from inside.\n- The fold lines run vertically on the sheet. So the sheet's \"toward the top\" direction stays horizontal on P16, running along the wall. It points toward the end of the tray that is at the top of the sheet.\n\n**Viewer orientation.**\n- P23 is the wall at the bottom-of-sheet end, and it faces you. So you stand at that end, looking along the tray toward the top-of-sheet end.\n- Because the base's printed side is now underneath, left and right are mirrored compared with the flat drawing. P16, which was on the right of the drawing, is on your left.\n\n**Looking at P16.**\n- You turn to face P16, the left wall's inner flap, from inside the tray.\n- The direction away from you, toward the far top-of-sheet end, now appears on your right.\n- The arrow runs along the wall toward that far end, so it points right.\n\nFinal answer: right",
+  "parsedAnswer": "right",
+  "grade": {
+    "graderVersion": "dielinebench.gate5.grader/2",
+    "answer": "right",
+    "rule": "final-line",
+    "strictFormat": true,
+    "valid": true,
+    "correct": true
+  },
+  "retryHistory": []
+}

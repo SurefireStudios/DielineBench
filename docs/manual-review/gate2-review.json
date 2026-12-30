@@ -1,0 +1,166 @@
+{
+  "reviewer": "Stephen Fitzgerald",
+  "role": "project owner, human designer review (not a certified structural-packaging engineer)",
+  "date": "2026-10-30",
+  "cases": {
+    "DB-P01": {
+      "signedOff": true,
+      "notes": "",
+      "blindAnswer": {
+        "answer": {
+          "panels": 3,
+          "pieces": 1,
+          "X": "crease",
+          "Y": "cut"
+        },
+        "submittedOn": "2026-10-30",
+        "agreed": 4,
+        "total": 4,
+        "differences": []
+      },
+      "placementMatches": true,
+      "goldMakesSense": true,
+      "noAmbiguousPoint": true,
+      "wordingDoesNotLeak": true,
+      "testsIntendedCapability": true
+    },
+    "DB-P02": {
+      "signedOff": true,
+      "notes": "",
+      "blindAnswer": {
+        "answer": {
+          "A": "crease",
+          "B": "cut",
+          "C": "both",
+          "D": "neither"
+        },
+        "submittedOn": "2026-10-30",
+        "agreed": 4,
+        "total": 4,
+        "differences": []
+      },
+      "placementMatches": true,
+      "goldMakesSense": true,
+      "noAmbiguousPoint": true,
+      "wordingDoesNotLeak": true,
+      "testsIntendedCapability": true
+    },
+    "DB-P03": {
+      "signedOff": true,
+      "notes": "",
+      "blindAnswer": {
+        "answer": {
+          "A-B": "same",
+          "C-D": "different",
+          "E-F": "same",
+          "G-H": "same",
+          "I-J": "different"
+        },
+        "submittedOn": "2026-10-30",
+        "agreed": 5,
+        "total": 5,
+        "differences": []
+      },
+      "placementMatches": true,
+      "goldMakesSense": true,
+      "noAmbiguousPoint": true,
+      "wordingDoesNotLeak": true,
+      "testsIntendedCapability": true
+    },
+    "DB-P04": {
+      "signedOff": true,
+      "notes": "",
+      "blindAnswer": {
+        "answer": {
+          "A-B": "cut",
+          "A-C": "fold",
+          "B-D": "fold",
+          "E-F": "cut",
+          "E-G": "fold",
+          "F-H": "fold",
+          "C-G": "none"
+        },
+        "submittedOn": "2026-10-30",
+        "agreed": 7,
+        "total": 7,
+        "differences": []
+      },
+      "placementMatches": true,
+      "goldMakesSense": true,
+      "noAmbiguousPoint": true,
+      "wordingDoesNotLeak": true,
+      "testsIntendedCapability": true
+    },
+    "DB-P05": {
+      "signedOff": true,
+      "notes": "N/A",
+      "blindAnswer": {
+        "answer": {
+          "A": [
+            "crease"
+          ],
+          "B": [
+            "cut"
+          ],
+          "C": [],
+          "D": [],
+          "E": [
+            "off_material"
+          ],
+          "F": [
+            "crease",
+            "cut"
+          ],
+          "different_piece_from_A": []
+        },
+        "submittedOn": "2026-10-30",
+        "agreed": 18,
+        "total": 21,
+        "differences": [
+          {
+            "id": "B.cut+off_material",
+            "yours": {
+              "cut": true,
+              "off_material": false
+            },
+            "expected": true,
+            "outcome": "incorrect"
+          },
+          {
+            "id": "F.cut+off_material",
+            "yours": {
+              "cut": true,
+              "off_material": false
+            },
+            "expected": true,
+            "outcome": "incorrect"
+          },
+          {
+            "id": "different_piece_from_A.D",
+            "yours": false,
+            "expected": true,
+            "outcome": "incorrect"
+          }
+        ]
+      },
+      "placementMatches": true,
+      "goldMakesSense": true,
+      "noAmbiguousPoint": true,
+      "wordingDoesNotLeak": true,
+      "testsIntendedCapability": true
+    }
+  },
+  "rechecks": {
+    "DB-P05": {
+      "promptSha256": "424e7f2d4cbf369ce7d48a4233b8ad7f1b27036644522c6c7e6f4867de21e3ff",
+      "signedOff": true,
+      "notes": "The revised wording is clear. In my original blind review, I interpreted “problems” from a packaging-design perspective, where artwork extending beyond a cut edge can be normal bleed, so I did not mark B and F as off_material. I also missed that D is on a separate piece from A.\n\nThe new prompt asks only for neutral structural conditions and explicitly defines each label. With that wording, B and F clearly require cut + off_material, and D clearly belongs under different_piece_from_A. The geometry, image, placements and expected answers remain unchanged. This re-check is not blind because I had already seen the expected answers after the original review.\n\n(Recorded by Claude Code on the reviewer's instruction in chat, 2026-10-30.)",
+      "date": "2026-10-30",
+      "placementMatches": true,
+      "goldMakesSense": true,
+      "noAmbiguousPoint": true,
+      "wordingDoesNotLeak": true,
+      "testsIntendedCapability": true
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "runId": "RUN-final-anthropic-t4-20261106T213538Z",
+  "n": 3,
+  "trial": 4,
+  "taskId": "H03",
+  "model": "anthropic",
+  "provider": "anthropic",
+  "requestedModel": "claude-opus-5-5",
+  "resolvedModel": "claude-opus-5-5",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Messages API, anthropic-version 2026-10-21, non-streaming",
+    "temperature": "not settable: Claude Opus 5.5 rejects temperature/top_p/top_k (400); provider default sampling",
+    "topP": "not settable (see temperature)",
+    "reasoning": "adaptive thinking is always on for this model and cannot be disabled; thinking parameter omitted; thinking display left at its default (omitted), so no reasoning text is requested or returned",
+    "effort": "high",
+    "maxOutputTokens": 32000,
+    "maxOutputTokensNote": "max_tokens caps thinking and visible output together",
+    "imageResolution": "not exposed; PNG sent at native size (Gate 4B images are at most 1568 px on the long side)",
+    "refusalFallbacks": "not enabled: a server-side fallback would answer with a different model",
+    "system": "none"
+  },
+  "promptSha256": "fcd4e780b692f4ee270af0878a7b64cdf4239da1ca9a536f28a5b7a1c77579d4",
+  "imageSha256": "82cb22349f7adefe9671fec2b869444aec26d6658d5a07248b6675076e085b70",
+  "requestBodySha256": "c26810df8a5a7eab9db8477ce1c00354c3a982355bd06b4e699895d4c0ae2f60",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "base64",
+      "claude-opus-5-5",
+      "high",
+      "image",
+      "image/png",
+      "text",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-06T21:36:32.076Z",
+  "responseTimestamp": "2026-11-06T21:36:54.135Z",
+  "latencyMs": 22059,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "request-id": "req_011CgnPsV5vX5hSUnvPFGPS9"
+  },
+  "providerResponseId": "msg_011CgnPsVPGpumJ2gmgdNczZ",
+  "finish": "end_turn",
+  "usage": {
+    "input_tokens": 2394,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1947,
+    "output_tokens_details": {
+      "thinking_tokens": 1576
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "rawResponse": {
+    "file": "raw/03-H03.response.raw",
+    "sha256": "5de5cebb8f6be14dd6d6bcf70fa00f44885370513e44196ba72d53f6f89ed00f",
+    "bytes": 7758,
+    "json": true
+  },
+  "visibleText": "**Box layout.** The central column of four panels wraps around to form a tube whose axis runs left to right on the flat sheet.\n- P06 is one large wall. Below it are the bottom wall and the back wall. The panel at the very top of the column becomes the top wall.\n- P12 hangs off the right edge of the back wall. It folds over to close the right end of the tube, and its tuck flap slides in under the thumb-notched edge of P06.\n- P05 hangs off the left edge of P06. It folds back to form the left end of the box.\n\n**Where the arrow goes.** On the flat sheet, the arrow on P05 points right, toward the crease it shares with P06. After folding, P05 stands at the left end with that crease along its edge next to P06. So the arrow points toward the P06 face.\n\n**Viewing position.** With P12 on top, the old right end of the sheet points up and P05 becomes the bottom face. With P06 facing you, the bottom face's edge nearest you is the one it shares with P06. Looking up at P05 with that near edge at the bottom of your view, the arrow points toward the bottom of the view.\n\nFinal answer: down",
+  "parsedAnswer": "down",
+  "grade": {
+    "graderVersion": "dielinebench.gate5.grader/2",
+    "answer": "down",
+    "rule": "final-line",
+    "strictFormat": true,
+    "valid": true,
+    "correct": true
+  },
+  "retryHistory": []
+}

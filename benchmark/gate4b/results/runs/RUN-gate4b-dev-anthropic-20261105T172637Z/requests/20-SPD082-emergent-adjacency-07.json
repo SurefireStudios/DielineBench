@@ -1,0 +1,78 @@
+{
+  "runId": "RUN-gate4b-dev-anthropic-20261105T172637Z",
+  "n": 20,
+  "taskId": "SPD082-emergent-adjacency-07",
+  "model": "anthropic",
+  "provider": "anthropic",
+  "requestedModel": "claude-opus-5-5",
+  "resolvedModel": "claude-opus-5-5",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Messages API, anthropic-version 2026-10-21, non-streaming",
+    "temperature": "not settable: Claude Opus 5.5 rejects temperature/top_p/top_k (400); provider default sampling",
+    "topP": "not settable (see temperature)",
+    "reasoning": "adaptive thinking is always on for this model and cannot be disabled; thinking parameter omitted; thinking display left at its default (omitted), so no reasoning text is requested or returned",
+    "effort": "high",
+    "maxOutputTokens": 32000,
+    "maxOutputTokensNote": "max_tokens caps thinking and visible output together",
+    "imageResolution": "not exposed; PNG sent at native size (Gate 4B images are at most 1568 px on the long side)",
+    "refusalFallbacks": "not enabled: a server-side fallback would answer with a different model",
+    "system": "none"
+  },
+  "promptSha256": "503b6205f19c0ca678c906932511530c1327394c0fec558937afd869032b4c45",
+  "imageSha256": "e8579858f7b655ef1626d5e358ab2aa408ece2c3719024b3c45d854bc2499047",
+  "requestBodySha256": "a5a6e544ffda19172251cf27f1a45ac49826cf5206a860a53b9c830ed015ae7f",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "base64",
+      "claude-opus-5-5",
+      "high",
+      "image",
+      "image/png",
+      "text",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-05T17:37:31.829Z",
+  "responseTimestamp": "2026-11-05T17:38:01.917Z",
+  "latencyMs": 30088,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "request-id": "req_011CgkBqV7wQyaDpYdSfpgiw"
+  },
+  "providerResponseId": "msg_011CgkBqVWzhXonatWYzpRgv",
+  "finish": "end_turn",
+  "usage": {
+    "input_tokens": 2829,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 2757,
+    "output_tokens_details": {
+      "thinking_tokens": 2423
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "rawResponse": {
+    "file": "raw/20-SPD082-emergent-adjacency-07.response.raw",
+    "sha256": "aab37e5d5fe7e7c9db02deb17823871476972ad29ace0d1a2a22e21cd36b4987",
+    "bytes": 9944,
+    "json": true
+  },
+  "visibleText": "**no**\n\nThe sheet folds into a tuck-end carton whose four walls are P03 and the three panels below it.\n\n- **Ends of the tube:** The tube runs left to right. Its ends are at the creases at x ≈ 335 and x ≈ 690.\n- **Opposite walls:** In the wrap order (P03, next panel, P09's parent panel, bottom panel), P09's parent panel sits directly opposite P03.\n- **What P09 is:** P09 is a dust flap hinged on the right end of that opposite panel. It is about 176 units wide, roughly half of the ~340-unit end face.\n- **Where its edges end up:** When folded in, P09's two side edges meet the end edges of the two neighbouring walls. Its free edge stops near the middle of the end face.\n- **Why it misses P03:** P03's end edge lies on the far side of that face, about 340 units from P09's hinge. P09 never reaches it.\n- **Other edges:** The other edges of P09 do not reach P03 either.",
+  "parsedAnswer": null,
+  "grade": {
+    "graderVersion": "dielinebench.gate4b.grader/1",
+    "answer": null,
+    "rule": "unparsed",
+    "strictFormat": false,
+    "correct": false
+  },
+  "retryHistory": []
+}

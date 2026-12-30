@@ -1,0 +1,78 @@
+{
+  "runId": "RUN-gate4b-dev-anthropic-20261105T172637Z",
+  "n": 15,
+  "taskId": "SPD082-emergent-adjacency-02",
+  "model": "anthropic",
+  "provider": "anthropic",
+  "requestedModel": "claude-opus-5-5",
+  "resolvedModel": "claude-opus-5-5",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Messages API, anthropic-version 2026-10-21, non-streaming",
+    "temperature": "not settable: Claude Opus 5.5 rejects temperature/top_p/top_k (400); provider default sampling",
+    "topP": "not settable (see temperature)",
+    "reasoning": "adaptive thinking is always on for this model and cannot be disabled; thinking parameter omitted; thinking display left at its default (omitted), so no reasoning text is requested or returned",
+    "effort": "high",
+    "maxOutputTokens": 32000,
+    "maxOutputTokensNote": "max_tokens caps thinking and visible output together",
+    "imageResolution": "not exposed; PNG sent at native size (Gate 4B images are at most 1568 px on the long side)",
+    "refusalFallbacks": "not enabled: a server-side fallback would answer with a different model",
+    "system": "none"
+  },
+  "promptSha256": "44dab8c1e62d0cc54072b61e6402e0c306e472c94891fca172b6a5686b078802",
+  "imageSha256": "a4b3c1dd54bbb7e60f922e765285bf93f996d1e3a1a7cc4019cf66e1b2e4b001",
+  "requestBodySha256": "b751b7a3afdaf534c39eca67e00ac4796034f445153ca51ab4be6709b4bbfb97",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "base64",
+      "claude-opus-5-5",
+      "high",
+      "image",
+      "image/png",
+      "text",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-05T17:34:22.344Z",
+  "responseTimestamp": "2026-11-05T17:34:49.388Z",
+  "latencyMs": 27044,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "request-id": "req_011CgkBbX1QRAomYiMYQ9VvU"
+  },
+  "providerResponseId": "msg_011CgkBbXMFDMYyzG92ZvouC",
+  "finish": "end_turn",
+  "usage": {
+    "input_tokens": 2829,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 2220,
+    "output_tokens_details": {
+      "thinking_tokens": 1901
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "rawResponse": {
+    "file": "raw/15-SPD082-emergent-adjacency-02.response.raw",
+    "sha256": "ec0779ea82af5478dbd65c556225cdd542ab521f0fa562149045f7704bceb7dd",
+    "bytes": 8683,
+    "json": true
+  },
+  "visibleText": "**Yes**\n\nThis answer depends on my reading of how the box assembles. The image does not state fold directions.\n\n1. **The tube:** The four stacked centre panels fold into a tube with a square cross-section. P01 is a narrow glue tab on the top edge of the uppermost centre panel. It wraps around and is glued inside the bottom centre panel, along that panel's bottom edge. So P01 runs along the inside of the tube's length, right at one long corner.\n2. **The end panel:** P12 hinges off the right edge of the bottom centre panel and folds in to close the right end of the tube. Its rounded flap tucks inside, where the thumb notch on the second panel gives finger access.\n3. **Where they meet:** P01 runs the full length of the tube, so its short right edge reaches the right end. That edge lies on part of the crease joining the bottom panel to P12. When P12 folds closed, part of its hinged edge coincides with P01's edge at that corner of the box.",
+  "parsedAnswer": null,
+  "grade": {
+    "graderVersion": "dielinebench.gate4b.grader/1",
+    "answer": null,
+    "rule": "unparsed",
+    "strictFormat": false,
+    "correct": false
+  },
+  "retryHistory": []
+}

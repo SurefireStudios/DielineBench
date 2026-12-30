@@ -1,0 +1,78 @@
+{
+  "runId": "RUN-gate4b-dev-anthropic-20261105T172637Z",
+  "n": 38,
+  "taskId": "SPD190-appearance-bias-07",
+  "model": "anthropic",
+  "provider": "anthropic",
+  "requestedModel": "claude-opus-5-5",
+  "resolvedModel": "claude-opus-5-5",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Messages API, anthropic-version 2026-10-21, non-streaming",
+    "temperature": "not settable: Claude Opus 5.5 rejects temperature/top_p/top_k (400); provider default sampling",
+    "topP": "not settable (see temperature)",
+    "reasoning": "adaptive thinking is always on for this model and cannot be disabled; thinking parameter omitted; thinking display left at its default (omitted), so no reasoning text is requested or returned",
+    "effort": "high",
+    "maxOutputTokens": 32000,
+    "maxOutputTokensNote": "max_tokens caps thinking and visible output together",
+    "imageResolution": "not exposed; PNG sent at native size (Gate 4B images are at most 1568 px on the long side)",
+    "refusalFallbacks": "not enabled: a server-side fallback would answer with a different model",
+    "system": "none"
+  },
+  "promptSha256": "440453c0a96c7d37b766075171e2c4bf0a3bdd6e16ec60b920ec774aa4f3f085",
+  "imageSha256": "7065aea0f4e11e18c99622b6cff878b229911b6b97a02c46a10380f01478a8cd",
+  "requestBodySha256": "f096b41c8ef4a8839b766e8ba9b7631f641ac21a1c796da7e0d8721bad6142b2",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "base64",
+      "claude-opus-5-5",
+      "high",
+      "image",
+      "image/png",
+      "text",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-05T17:47:12.770Z",
+  "responseTimestamp": "2026-11-05T17:47:35.841Z",
+  "latencyMs": 23071,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "request-id": "req_011CgkCaJuyUnG3w8tnKwvX8"
+  },
+  "providerResponseId": "msg_011CgkCaKHoDyZLiigrzq3AM",
+  "finish": "end_turn",
+  "usage": {
+    "input_tokens": 2243,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1951,
+    "output_tokens_details": {
+      "thinking_tokens": 1511
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "rawResponse": {
+    "file": "raw/38-SPD190-appearance-bias-07.response.raw",
+    "sha256": "f0c96ca845c0ba7403c46e1493fe6fd9522fe541aa13be2caa471a6264f80708",
+    "bytes": 8250,
+    "json": true
+  },
+  "visibleText": "**right**\n\nThis assumes the sheet folds into a lidded box. The dieline isn't fully conclusive, but the layout fits that reading.\n\n1. **How the box goes together.** The centre column wraps into the box. P02 is a strip of side-wall height, then P08, then a strip, then the large bottom panel, then a final strip. With P08 as the lid on top, the middle strip becomes the back wall and the last strip becomes the front wall. P02 folds down from the lid's front edge and overlaps the front wall, so P02 faces you. P06 is the flap on P08's right edge in the drawing, and it folds down to form a side wall.\n\n2. **Where P06 ends up.** P08 lies printed side up on top, with the sheet's top edge (the P02 edge) pointing toward you. That is the drawing turned 180° on the table. So the drawing's right side is on your left, and P06 hangs down as the left wall.\n\n3. **Which way the logo points.** The logo's top points toward the sheet's top edge. That direction runs along the fold line between P08 and P06, so folding P06 down doesn't change it. On the box, the logo's top therefore points horizontally toward the front, toward you.\n\n4. **Looking at P06.** Stand on the box's left side and look straight at P06's outside. The front of the box is now on your right. So the logo's top points right.",
+  "parsedAnswer": null,
+  "grade": {
+    "graderVersion": "dielinebench.gate4b.grader/1",
+    "answer": null,
+    "rule": "unparsed",
+    "strictFormat": false,
+    "correct": false
+  },
+  "retryHistory": []
+}

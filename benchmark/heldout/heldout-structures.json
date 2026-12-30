@@ -1,0 +1,158 @@
+{
+  "schemaVersion": "dielinebench.gate5.heldout-structures/1",
+  "status": "held-out",
+  "decision": {
+    "by": "owner",
+    "date": "2026-11-05",
+    "statement": "Use exactly SPD134 and SPD256. If either structure was exposed, stop; do not substitute another structure."
+  },
+  "role": "Final held-out physical structures for the Gate 5 benchmark. They are never development structures, and no evaluated model may see them before the final benchmark freeze.",
+  "heldoutStructures": [
+    {
+      "id": "SPD134",
+      "oracleModel": {
+        "file": "corpus/pool/oracle-models/SPD134.json",
+        "sha256": "5f995a00effb4f62917c448f01db97d49e8c99cc8dc9c0c055ec11b025ea91f0"
+      },
+      "epsSha256": "8bc66b2a200a98a3b50c2510ddd160b4354ea73c03d5a7215e943b0e82b5ea01"
+    },
+    {
+      "id": "SPD256",
+      "oracleModel": {
+        "file": "corpus/pool/oracle-models/SPD256.json",
+        "sha256": "fef6b2703df1b96b960f4411f02060352ce713896b253572c1c61f1677c43a2e"
+      },
+      "epsSha256": "6669f1012ea7c34f009b452e291ee9c3c63fb6510e359fd0797cdf05c10d6838"
+    }
+  ],
+  "frozenReferences": {
+    "gate1": {
+      "file": "corpus/pool/gate1-freeze.json",
+      "sha256": "eb0faa4c1a2e76aaf076749bd675553ec8643533c5e0a34061651ab32f83c242",
+      "match": 19,
+      "total": 19
+    },
+    "gate2": {
+      "file": "benchmark/pilot5/pilot5-freeze.json",
+      "sha256": "2534b4dfb046ae909df11883de2c9476bec91ba310d4d59a42977c79ab851a46",
+      "match": 78,
+      "total": 78
+    },
+    "gate3": {
+      "file": "benchmark/results/gate3-freeze.json",
+      "sha256": "84f82c0dd353b2ed1accb267e897eb4d54ce812e19a3dc76c465251ad2133bd1",
+      "total": 101,
+      "match": 101
+    },
+    "gate4a": {
+      "file": "benchmark/physical-dev/gate4a-freeze.json",
+      "sha256": "4cfef51faf980e6d9c677c6fad96526990a288a3f4da640bf20ab511caac7d9f",
+      "match": 92,
+      "total": 92
+    },
+    "gate4bDev": {
+      "file": "benchmark/gate4b/gate4b-dev-freeze.json",
+      "sha256": "91369a9a9ea4741f204bf45ce9b77ee86173d0f4ab54c187fa02b303a5770b46",
+      "match": 163,
+      "total": 163
+    },
+    "gate4bResults": {
+      "file": "benchmark/gate4b/gate4b-results-freeze.json",
+      "sha256": "d339a1ecdb5f7093ce50ebc147813234b86717aea40552346baf3261604430f4",
+      "match": 407,
+      "total": 407
+    }
+  },
+  "exposureProof": {
+    "heldoutDesigns": [
+      "SPD134",
+      "SPD256"
+    ],
+    "verdict": "clean",
+    "scope": "Every request recorded for an evaluated model in Gate 3, Gate 3B and Gate 4B (request artifacts and failed attempts), every requests/ or attempts/ folder under benchmark/, every Pilot-5 and Gate 4B model-facing image and prompt, and every repository file whose path names a held-out structure.",
+    "modelFacingInputs": {
+      "pilot5": 11,
+      "gate4b": 47,
+      "designs": [
+        "SPD082",
+        "SPD156",
+        "SPD190",
+        "SPD212",
+        "SPD372A",
+        "SPD386B",
+        "SPD404A"
+      ],
+      "filesMatchRecordedHashes": true
+    },
+    "evaluations": [
+      {
+        "evaluation": "Gate 3 (Pilot-5)",
+        "runs": [
+          "RUN-gate3-pilot5-anthropic-20261102T191407Z",
+          "RUN-gate3-pilot5-google-20261102T191803Z",
+          "RUN-gate3-pilot5-google-20261102T192754Z",
+          "RUN-gate3-pilot5-openai-20261102T191524Z"
+        ],
+        "requestArtifacts": 33,
+        "failedAttempts": 13,
+        "distinctImages": 11,
+        "designsSent": [
+          "SPD082",
+          "SPD156",
+          "SPD212",
+          "SPD372A",
+          "SPD404A"
+        ]
+      },
+      {
+        "evaluation": "Gate 3B (Pilot-5, GPT-6 Astra)",
+        "runs": [
+          "RUN-gate3b-pilot5-openai-gpt-6-astra-20261102T201835Z"
+        ],
+        "requestArtifacts": 11,
+        "failedAttempts": 0,
+        "distinctImages": 11,
+        "designsSent": [
+          "SPD082",
+          "SPD156",
+          "SPD212",
+          "SPD372A",
+          "SPD404A"
+        ]
+      },
+      {
+        "evaluation": "Gate 4B (development)",
+        "runs": [
+          "RUN-gate4b-dev-anthropic-20261105T172637Z",
+          "RUN-gate4b-dev-astra-20261104T211813Z",
+          "RUN-gate4b-dev-google-20261105T182154Z",
+          "RUN-gate4b-dev-openai-20261105T175256Z"
+        ],
+        "requestArtifacts": 188,
+        "failedAttempts": 4,
+        "distinctImages": 47,
+        "designsSent": [
+          "SPD082",
+          "SPD190",
+          "SPD386B"
+        ]
+      }
+    ],
+    "designsEverSent": [
+      "SPD082",
+      "SPD156",
+      "SPD190",
+      "SPD212",
+      "SPD372A",
+      "SPD386B",
+      "SPD404A"
+    ],
+    "heldoutExposed": [],
+    "derivedFiles": {
+      "checked": 29,
+      "matchingAnySentOrModelFacingHash": []
+    },
+    "promptsNamingHeldout": [],
+    "problems": []
+  }
+}

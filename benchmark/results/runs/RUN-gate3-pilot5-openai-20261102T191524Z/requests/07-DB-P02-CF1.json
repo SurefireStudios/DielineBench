@@ -1,0 +1,162 @@
+{
+  "runId": "RUN-gate3-pilot5-openai-20261102T191524Z",
+  "n": 7,
+  "caseId": "DB-P02-CF1",
+  "counterfactual": true,
+  "provider": "openai",
+  "requestedModel": "gpt-5.6-sol",
+  "resolvedModel": "gpt-5.6-sol",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Responses API, non-streaming, store: false (no server-side conversation state)",
+    "temperature": "not sent: not documented as supported for GPT-5.6 Sol with reasoning; provider default sampling",
+    "topP": "not sent",
+    "reasoning": "reasoning.effort high; no reasoning summary requested",
+    "effort": "high",
+    "maxOutputTokens": 32000,
+    "maxOutputTokensNote": "max_output_tokens caps reasoning and visible output together",
+    "imageResolution": "input_image detail \"original\" (full resolution, as documented for GPT-5.6)",
+    "system": "none (no instructions field)"
+  },
+  "promptSha256": "a404f7a79092906e98f23030a220aa382ec83cd1d502320fa3e1266cbdd7bcc0",
+  "imageSha256": "7908e92e325cc62e6d7b1210ca7085ea2e506d091d08a65f100628d33b868c61",
+  "requestBodySha256": "82d40fd16f7c57bbcec2fe556fd80c61b1078b43b9eb0736e5992a1cbbfbdf8f",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "gpt-5.6-sol",
+      "high",
+      "input_image",
+      "input_text",
+      "original",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-02T19:16:16.178Z",
+  "responseTimestamp": "2026-11-02T19:16:19.995Z",
+  "latencyMs": 3817,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "x-request-id": "req_3f87241986a54a97a6aa23557ff5fa96"
+  },
+  "providerResponseId": "resp_0a4877f2e72ce62a016ae8e1805b0c87d0b06d318be4a203aa",
+  "finish": "completed",
+  "usage": {
+    "input_tokens": 1413,
+    "input_tokens_details": {
+      "cache_write_tokens": 1410,
+      "cached_tokens": 0
+    },
+    "output_tokens": 145,
+    "output_tokens_details": {
+      "reasoning_tokens": 120
+    },
+    "total_tokens": 1558
+  },
+  "rawResponse": {
+    "file": "raw/07-DB-P02-CF1.response.raw",
+    "sha256": "b032ebb0adceefd00ad8cac328b3e43288f7cda0881585127aef9b0153558541",
+    "bytes": 5068,
+    "json": true
+  },
+  "visibleText": "{\"A\":\"neither\",\"B\":\"cut\",\"C\":\"both\",\"D\":\"neither\"}",
+  "parsedAnswer": {
+    "A": "neither",
+    "B": "cut",
+    "C": "both",
+    "D": "neither"
+  },
+  "grade": {
+    "caseId": "DB-P02-CF1",
+    "graderVersion": "dielinebench.pilot5.grader/2",
+    "responseStatus": "ok",
+    "parseMode": "raw",
+    "strictFormatCompliance": true,
+    "requirements": [
+      {
+        "id": "A",
+        "outcome": "correct",
+        "expected": "neither",
+        "given": "neither"
+      },
+      {
+        "id": "B",
+        "outcome": "correct",
+        "expected": "cut",
+        "given": "cut"
+      },
+      {
+        "id": "C",
+        "outcome": "correct",
+        "expected": "both",
+        "given": "both"
+      },
+      {
+        "id": "D",
+        "outcome": "correct",
+        "expected": "neither",
+        "given": "neither"
+      }
+    ],
+    "extraKeys": [],
+    "counts": {
+      "correct": 4,
+      "incorrect": 0,
+      "missing": 0,
+      "invalid": 0
+    },
+    "requirementAccuracy": 1,
+    "complete": true,
+    "findings": [
+      {
+        "requirement": "A",
+        "condition": "cut",
+        "truth": false,
+        "asserted": false
+      },
+      {
+        "requirement": "A",
+        "condition": "crease",
+        "truth": false,
+        "asserted": false
+      },
+      {
+        "requirement": "B",
+        "condition": "cut",
+        "truth": true,
+        "asserted": true
+      },
+      {
+        "requirement": "B",
+        "condition": "crease",
+        "truth": false,
+        "asserted": false
+      },
+      {
+        "requirement": "C",
+        "condition": "cut",
+        "truth": true,
+        "asserted": true
+      },
+      {
+        "requirement": "C",
+        "condition": "crease",
+        "truth": true,
+        "asserted": true
+      },
+      {
+        "requirement": "D",
+        "condition": "cut",
+        "truth": false,
+        "asserted": false
+      },
+      {
+        "requirement": "D",
+        "condition": "crease",
+        "truth": false,
+        "asserted": false
+      }
+    ]
+  },
+  "strictFormatCompliance": true
+}

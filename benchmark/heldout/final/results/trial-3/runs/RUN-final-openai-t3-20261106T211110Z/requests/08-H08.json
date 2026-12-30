@@ -1,0 +1,74 @@
+{
+  "runId": "RUN-final-openai-t3-20261106T211110Z",
+  "n": 8,
+  "trial": 3,
+  "taskId": "H08",
+  "model": "openai",
+  "provider": "openai",
+  "requestedModel": "gpt-5.6-sol",
+  "resolvedModel": "gpt-5.6-sol",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Responses API, non-streaming, store: false (no server-side conversation state)",
+    "temperature": "not sent: not documented as supported for GPT-5.6 Sol with reasoning; provider default sampling",
+    "topP": "not sent",
+    "reasoning": "reasoning.effort high; no reasoning summary requested",
+    "effort": "high",
+    "maxOutputTokens": 32000,
+    "maxOutputTokensNote": "max_output_tokens caps reasoning and visible output together",
+    "imageResolution": "input_image detail \"original\" (full resolution, as documented for GPT-5.6)",
+    "system": "none (no instructions field)"
+  },
+  "promptSha256": "4790c958be05dbed12d50ed8680326f295aac4d2b8518d1dd60cc932e5135f7a",
+  "imageSha256": "724e580832654b93568e8d59014bbcb916e7c3114b3e386eb23816a7722f11b4",
+  "requestBodySha256": "3537f47e96fb565a89c844eecfa07c999a9784f8bec820d2e331e4342ae8656f",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "gpt-5.6-sol",
+      "high",
+      "input_image",
+      "input_text",
+      "original",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-06T21:15:07.207Z",
+  "responseTimestamp": "2026-11-06T21:15:23.968Z",
+  "latencyMs": 16761,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "x-request-id": "req_c51d8feaf0f545a1afbf51840d5a4982"
+  },
+  "providerResponseId": "resp_0aeb1c7b235b2699016aee435b676087d09631bac5b0f90919",
+  "finish": "completed",
+  "usage": {
+    "input_tokens": 2163,
+    "input_tokens_details": {
+      "cache_write_tokens": 2160,
+      "cached_tokens": 0
+    },
+    "output_tokens": 1105,
+    "output_tokens_details": {
+      "reasoning_tokens": 1034
+    },
+    "total_tokens": 3268
+  },
+  "rawResponse": {
+    "file": "raw/08-H08.response.raw",
+    "sha256": "48fce862a8e1b7211cf369d8e2d177a1e7a11694464cdf50a4775f689a110760",
+    "bytes": 19293,
+    "json": true
+  },
+  "visibleText": "Panel P04 folds over the top edge of the wall opposite P23 and down inside the tray. Its flat-sheet bottom edge becomes the wall’s physical top edge. Since the rotated logo’s top points toward the bottom of the flat sheet, it points toward that top edge after folding—therefore upward.\n\nFinal answer: up",
+  "parsedAnswer": "up",
+  "grade": {
+    "graderVersion": "dielinebench.gate5.grader/2",
+    "answer": "up",
+    "rule": "final-line",
+    "strictFormat": true,
+    "valid": true,
+    "correct": true
+  },
+  "retryHistory": []
+}

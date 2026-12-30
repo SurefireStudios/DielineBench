@@ -1,0 +1,74 @@
+{
+  "runId": "RUN-final-openai-t3-20261106T211110Z",
+  "n": 5,
+  "trial": 3,
+  "taskId": "H05",
+  "model": "openai",
+  "provider": "openai",
+  "requestedModel": "gpt-5.6-sol",
+  "resolvedModel": "gpt-5.6-sol",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Responses API, non-streaming, store: false (no server-side conversation state)",
+    "temperature": "not sent: not documented as supported for GPT-5.6 Sol with reasoning; provider default sampling",
+    "topP": "not sent",
+    "reasoning": "reasoning.effort high; no reasoning summary requested",
+    "effort": "high",
+    "maxOutputTokens": 32000,
+    "maxOutputTokensNote": "max_output_tokens caps reasoning and visible output together",
+    "imageResolution": "input_image detail \"original\" (full resolution, as documented for GPT-5.6)",
+    "system": "none (no instructions field)"
+  },
+  "promptSha256": "7e0ed94f123168e4fbc95bb618f91bf673dcf9ffca334015c2fcf3f347c3d150",
+  "imageSha256": "eabb499e1c11463d51f28a1e90b480fafcae1a11e279b1b8ec99c64373488185",
+  "requestBodySha256": "625bd5e8e50f52bc545fabd32334d8a65eb396129a44d3023f7921810eb286ba",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "gpt-5.6-sol",
+      "high",
+      "input_image",
+      "input_text",
+      "original",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-06T21:13:27.307Z",
+  "responseTimestamp": "2026-11-06T21:14:11.653Z",
+  "latencyMs": 44346,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "x-request-id": "req_fbc6f7d8e89c4d18a769de2458a27390"
+  },
+  "providerResponseId": "resp_0ded6b36c9bf4ca6016aee42f77b2c87d09b53d1141035e0ba",
+  "finish": "completed",
+  "usage": {
+    "input_tokens": 2167,
+    "input_tokens_details": {
+      "cache_write_tokens": 2164,
+      "cached_tokens": 0
+    },
+    "output_tokens": 3177,
+    "output_tokens_details": {
+      "reasoning_tokens": 3091
+    },
+    "total_tokens": 5344
+  },
+  "rawResponse": {
+    "file": "raw/05-H05.response.raw",
+    "sha256": "f3231571f966113e99831a23db410196b89a577b78dab7ee177c95f9e84dee60",
+    "bytes": 50882,
+    "json": true
+  },
+  "visibleText": "With P23 as the front wall, the top of the flat sheet corresponds to the back of the tray. Since P12’s printed face is underneath, P14—drawn left of P12—folds over to line the tray’s right wall. Its arrow still points toward the back. Viewed straight at that right wall from inside, the back is to the left.\n\nFinal answer: left",
+  "parsedAnswer": "left",
+  "grade": {
+    "graderVersion": "dielinebench.gate5.grader/2",
+    "answer": "left",
+    "rule": "final-line",
+    "strictFormat": true,
+    "valid": true,
+    "correct": true
+  },
+  "retryHistory": []
+}

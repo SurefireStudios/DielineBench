@@ -1,0 +1,140 @@
+{
+  "runId": "RUN-gate3-pilot5-anthropic-20261102T191407Z",
+  "n": 4,
+  "caseId": "DB-P04",
+  "counterfactual": false,
+  "provider": "anthropic",
+  "requestedModel": "claude-opus-5-5",
+  "resolvedModel": "claude-opus-5-5",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Messages API, anthropic-version 2026-10-21, non-streaming",
+    "temperature": "not settable: Claude Opus 5.5 rejects temperature/top_p/top_k (400); provider default sampling",
+    "topP": "not settable (see temperature)",
+    "reasoning": "adaptive thinking is always on for this model and cannot be disabled; thinking parameter omitted; thinking display left at its default (omitted), so no reasoning text is requested or returned",
+    "effort": "high",
+    "maxOutputTokens": 32000,
+    "maxOutputTokensNote": "max_tokens caps thinking and visible output together",
+    "imageResolution": "not exposed; PNG sent at native size (largest frozen image 1311x1332 px)",
+    "refusalFallbacks": "not enabled: a server-side fallback would answer with a different model",
+    "system": "none"
+  },
+  "promptSha256": "0b10b9a371e5576001d7610d158e717e846ded68c458c35986b3fe4718f111d4",
+  "imageSha256": "56a52f709e4324839faf1b61d193c19b07e1e0f81d3440e058ca3f04e2b94dfc",
+  "requestBodySha256": "a19a002226f731a913405d941ab60a05ce3d1279d972595f6974b2217430c445",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "base64",
+      "claude-opus-5-5",
+      "high",
+      "image",
+      "image/png",
+      "text",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-02T19:14:32.077Z",
+  "responseTimestamp": "2026-11-02T19:14:38.359Z",
+  "latencyMs": 6282,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "request-id": "req_011Cgedon9KmFRUcCcyEqYkE"
+  },
+  "providerResponseId": "msg_011CgedonVAXQ377H7W14KW6",
+  "finish": "end_turn",
+  "usage": {
+    "input_tokens": 2215,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 364,
+    "output_tokens_details": {
+      "thinking_tokens": 298
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "rawResponse": {
+    "file": "raw/04-DB-P04.response.raw",
+    "sha256": "90f3ed0491f765eae0f9118be5b01fad134085efb1c822efdd7bd01256dc4bd8",
+    "bytes": 2414,
+    "json": true
+  },
+  "visibleText": "{\"A-B\": \"cut\", \"A-C\": \"fold\", \"B-D\": \"fold\", \"E-F\": \"cut\", \"E-G\": \"fold\", \"F-H\": \"fold\", \"C-G\": \"none\"}",
+  "parsedAnswer": {
+    "A-B": "cut",
+    "A-C": "fold",
+    "B-D": "fold",
+    "E-F": "cut",
+    "E-G": "fold",
+    "F-H": "fold",
+    "C-G": "none"
+  },
+  "grade": {
+    "caseId": "DB-P04",
+    "graderVersion": "dielinebench.pilot5.grader/2",
+    "responseStatus": "ok",
+    "parseMode": "raw",
+    "strictFormatCompliance": true,
+    "requirements": [
+      {
+        "id": "A-B",
+        "outcome": "correct",
+        "expected": "cut",
+        "given": "cut"
+      },
+      {
+        "id": "A-C",
+        "outcome": "correct",
+        "expected": "fold",
+        "given": "fold"
+      },
+      {
+        "id": "B-D",
+        "outcome": "correct",
+        "expected": "fold",
+        "given": "fold"
+      },
+      {
+        "id": "E-F",
+        "outcome": "correct",
+        "expected": "cut",
+        "given": "cut"
+      },
+      {
+        "id": "E-G",
+        "outcome": "correct",
+        "expected": "fold",
+        "given": "fold"
+      },
+      {
+        "id": "F-H",
+        "outcome": "correct",
+        "expected": "fold",
+        "given": "fold"
+      },
+      {
+        "id": "C-G",
+        "outcome": "correct",
+        "expected": "none",
+        "given": "none"
+      }
+    ],
+    "extraKeys": [],
+    "counts": {
+      "correct": 7,
+      "incorrect": 0,
+      "missing": 0,
+      "invalid": 0
+    },
+    "requirementAccuracy": 1,
+    "complete": true,
+    "findings": []
+  },
+  "strictFormatCompliance": true
+}

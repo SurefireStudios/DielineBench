@@ -1,0 +1,301 @@
+{
+  "schemaVersion": "dielinebench.pilot5.gold/1",
+  "caseId": "DB-P03",
+  "sourceDesign": "SPD156",
+  "capability": "panel_membership",
+  "counterfactualOf": null,
+  "oracle": {
+    "modelFile": "corpus/pool/oracle-models/SPD156.json",
+    "modelSha256": "1ff3bfb8a42988e84e86d93a19da3cce7db51c468e78275126e95edbd436c917",
+    "tolerances": {
+      "bandPt": 3,
+      "onLinePt": 1.5,
+      "edgeMatchPt": 1,
+      "minSharedPt": 3
+    }
+  },
+  "graderVersion": "dielinebench.pilot5.grader/2",
+  "expectedResponse": {
+    "A-B": "same",
+    "C-D": "different",
+    "E-F": "same",
+    "G-H": "same",
+    "I-J": "different"
+  },
+  "requirements": [
+    {
+      "id": "A-B",
+      "key": "A-B",
+      "type": "enum",
+      "options": [
+        "same",
+        "different"
+      ],
+      "expected": "same"
+    },
+    {
+      "id": "C-D",
+      "key": "C-D",
+      "type": "enum",
+      "options": [
+        "same",
+        "different"
+      ],
+      "expected": "different"
+    },
+    {
+      "id": "E-F",
+      "key": "E-F",
+      "type": "enum",
+      "options": [
+        "same",
+        "different"
+      ],
+      "expected": "same"
+    },
+    {
+      "id": "G-H",
+      "key": "G-H",
+      "type": "enum",
+      "options": [
+        "same",
+        "different"
+      ],
+      "expected": "same"
+    },
+    {
+      "id": "I-J",
+      "key": "I-J",
+      "type": "enum",
+      "options": [
+        "same",
+        "different"
+      ],
+      "expected": "different"
+    }
+  ],
+  "evidence": [
+    {
+      "object": "A",
+      "oracle": "panelAt",
+      "input": {
+        "x": 186.137,
+        "y": 385.221
+      },
+      "result": {
+        "status": "panel",
+        "panel": "P04",
+        "piece": "K1"
+      },
+      "clarity": {
+        "band": 8,
+        "result": {
+          "status": "panel",
+          "panel": "P04",
+          "piece": "K1"
+        }
+      },
+      "explanation": "Dot A lies on P04, at least 8 units from every line (nearest 10.0)."
+    },
+    {
+      "object": "B",
+      "oracle": "panelAt",
+      "input": {
+        "x": 188.757,
+        "y": 405.048
+      },
+      "result": {
+        "status": "panel",
+        "panel": "P04",
+        "piece": "K1"
+      },
+      "clarity": {
+        "band": 8,
+        "result": {
+          "status": "panel",
+          "panel": "P04",
+          "piece": "K1"
+        }
+      },
+      "explanation": "Dot B lies on P04, at least 8 units from every line (nearest 10.0)."
+    },
+    {
+      "object": "C",
+      "oracle": "panelAt",
+      "input": {
+        "x": 316.561,
+        "y": 318.156
+      },
+      "result": {
+        "status": "panel",
+        "panel": "P05",
+        "piece": "K1"
+      },
+      "clarity": {
+        "band": 8,
+        "result": {
+          "status": "panel",
+          "panel": "P05",
+          "piece": "K1"
+        }
+      },
+      "explanation": "Dot C lies on P05, at least 8 units from every line (nearest 12.0)."
+    },
+    {
+      "object": "D",
+      "oracle": "panelAt",
+      "input": {
+        "x": 299.59,
+        "y": 301.186
+      },
+      "result": {
+        "status": "panel",
+        "panel": "P07",
+        "piece": "K1"
+      },
+      "clarity": {
+        "band": 8,
+        "result": {
+          "status": "panel",
+          "panel": "P07",
+          "piece": "K1"
+        }
+      },
+      "explanation": "Dot D lies on P07, at least 8 units from every line (nearest 12.0)."
+    },
+    {
+      "object": "E",
+      "oracle": "panelAt",
+      "input": {
+        "x": 200,
+        "y": 265
+      },
+      "result": {
+        "status": "panel",
+        "panel": "P07",
+        "piece": "K1"
+      },
+      "clarity": {
+        "band": 8,
+        "result": {
+          "status": "panel",
+          "panel": "P07",
+          "piece": "K1"
+        }
+      },
+      "explanation": "Dot E lies on P07, at least 8 units from every line (nearest 43.7)."
+    },
+    {
+      "object": "F",
+      "oracle": "panelAt",
+      "input": {
+        "x": 305,
+        "y": 245
+      },
+      "result": {
+        "status": "panel",
+        "panel": "P07",
+        "piece": "K1"
+      },
+      "clarity": {
+        "band": 8,
+        "result": {
+          "status": "panel",
+          "panel": "P07",
+          "piece": "K1"
+        }
+      },
+      "explanation": "Dot F lies on P07, at least 8 units from every line (nearest 47.9)."
+    },
+    {
+      "object": "G",
+      "oracle": "panelAt",
+      "input": {
+        "x": 323.721,
+        "y": 126.024
+      },
+      "result": {
+        "status": "panel",
+        "panel": "P10",
+        "piece": "K1"
+      },
+      "clarity": {
+        "band": 8,
+        "result": {
+          "status": "panel",
+          "panel": "P10",
+          "piece": "K1"
+        }
+      },
+      "explanation": "Dot G lies on P10, at least 8 units from every line (nearest 10.0)."
+    },
+    {
+      "object": "H",
+      "oracle": "panelAt",
+      "input": {
+        "x": 322.146,
+        "y": 106.086
+      },
+      "result": {
+        "status": "panel",
+        "panel": "P10",
+        "piece": "K1"
+      },
+      "clarity": {
+        "band": 8,
+        "result": {
+          "status": "panel",
+          "panel": "P10",
+          "piece": "K1"
+        }
+      },
+      "explanation": "Dot H lies on P10, at least 8 units from every line (nearest 10.0)."
+    },
+    {
+      "object": "I",
+      "oracle": "panelAt",
+      "input": {
+        "x": 252.491,
+        "y": 416.316
+      },
+      "result": {
+        "status": "panel",
+        "panel": "P01",
+        "piece": "K1"
+      },
+      "clarity": {
+        "band": 8,
+        "result": {
+          "status": "panel",
+          "panel": "P01",
+          "piece": "K1"
+        }
+      },
+      "explanation": "Dot I lies on P01, at least 8 units from every line (nearest 10.0)."
+    },
+    {
+      "object": "J",
+      "oracle": "panelAt",
+      "input": {
+        "x": 266.528,
+        "y": 402.07
+      },
+      "result": {
+        "status": "panel",
+        "panel": "P05",
+        "piece": "K1"
+      },
+      "clarity": {
+        "band": 8,
+        "result": {
+          "status": "panel",
+          "panel": "P05",
+          "piece": "K1"
+        }
+      },
+      "explanation": "Dot J lies on P05, at least 8 units from every line (nearest 10.0)."
+    }
+  ],
+  "dependencies": [],
+  "humanJudgement": "none in the answer: every expected value is computed by the frozen Gate 1 oracles from the stored artwork coordinates"
+}

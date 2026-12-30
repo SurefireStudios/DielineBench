@@ -1,0 +1,73 @@
+{
+  "runId": "RUN-gate4b-dev-astra-20261104T211813Z",
+  "n": 8,
+  "taskId": "SPD082-appearance-bias-03",
+  "model": "astra",
+  "provider": "openai",
+  "requestedModel": "gpt-6-astra",
+  "resolvedModel": "gpt-6-astra",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Responses API, non-streaming, store: false (no server-side conversation state)",
+    "temperature": "not sent: not documented for GPT-6 Astra with reasoning; provider default sampling",
+    "topP": "not sent",
+    "reasoning": "reasoning.effort max (highest documented level for gpt-6-astra); no reasoning summary requested",
+    "effort": "max",
+    "maxOutputTokens": 128000,
+    "maxOutputTokensNote": "documented maximum for gpt-6-astra; caps reasoning and visible output together",
+    "imageResolution": "input_image detail \"original\" (documented for gpt-6-astra as preserving the image's dimensions)",
+    "system": "none (no instructions field)",
+    "transport": "node:https, 60 min timeout, no response-header timeout"
+  },
+  "promptSha256": "c4e918fe93368b7cf222d10f0232793c9508faca57664fa3f6fa8d3014abfe83",
+  "imageSha256": "05eb8fa36b5f6d54243a97649d2d1cff5b18e58bec695bfd8d1998374a3bc6ff",
+  "requestBodySha256": "32d9952558cf706ef0546fbe6b1c84f39e95250200edd285a9f2ce377710d726",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "gpt-6-astra",
+      "input_image",
+      "input_text",
+      "max",
+      "original",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-04T21:21:44.963Z",
+  "responseTimestamp": "2026-11-04T21:22:27.724Z",
+  "latencyMs": 42761,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "x-request-id": "req_ee93d90cdf4049319d4be848d2cbb30c"
+  },
+  "providerResponseId": "resp_07a7b24bebe28f67016aeba1e91ba487d0b1a79e7793def930",
+  "finish": "completed",
+  "usage": {
+    "input_tokens": 2505,
+    "input_tokens_details": {
+      "cache_write_tokens": 2502,
+      "cached_tokens": 0
+    },
+    "output_tokens": 1439,
+    "output_tokens_details": {
+      "reasoning_tokens": 1432
+    },
+    "total_tokens": 3944
+  },
+  "rawResponse": {
+    "file": "raw/08-SPD082-appearance-bias-03.response.raw",
+    "sha256": "50cc7f6e73959beb61afb79af683ddcdac77115dcf64e083cabf54a7e2ba1fc6",
+    "bytes": 24098,
+    "json": true
+  },
+  "visibleText": "left",
+  "parsedAnswer": "left",
+  "grade": {
+    "graderVersion": "dielinebench.gate4b.grader/1",
+    "answer": "left",
+    "rule": "strict",
+    "strictFormat": true,
+    "correct": true
+  },
+  "retryHistory": []
+}

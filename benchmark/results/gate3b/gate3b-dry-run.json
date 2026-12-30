@@ -1,0 +1,316 @@
+{
+  "note": "Dry run only: no network request, no credential used.",
+  "frozen": {
+    "gate1": {
+      "file": "corpus/pool/gate1-freeze.json",
+      "sha256": "eb0faa4c1a2e76aaf076749bd675553ec8643533c5e0a34061651ab32f83c242",
+      "match": 19,
+      "total": 19
+    },
+    "gate2": {
+      "file": "benchmark/pilot5/pilot5-freeze.json",
+      "sha256": "2534b4dfb046ae909df11883de2c9476bec91ba310d4d59a42977c79ab851a46",
+      "match": 78,
+      "total": 78
+    },
+    "gate3": {
+      "file": "benchmark/results/gate3-freeze.json",
+      "sha256": "84f82c0dd353b2ed1accb267e897eb4d54ce812e19a3dc76c465251ad2133bd1",
+      "total": 101,
+      "match": 101
+    }
+  },
+  "filesRead": [
+    "benchmark/pilot5/cases/DB-P01/model/prompt.txt",
+    "benchmark/pilot5/cases/DB-P01/model/image.png",
+    "benchmark/pilot5/cases/DB-P02/model/prompt.txt",
+    "benchmark/pilot5/cases/DB-P02/model/image.png",
+    "benchmark/pilot5/cases/DB-P03/model/prompt.txt",
+    "benchmark/pilot5/cases/DB-P03/model/image.png",
+    "benchmark/pilot5/cases/DB-P04/model/prompt.txt",
+    "benchmark/pilot5/cases/DB-P04/model/image.png",
+    "benchmark/pilot5/cases/DB-P05/model/prompt.txt",
+    "benchmark/pilot5/cases/DB-P05/model/image.png",
+    "benchmark/pilot5/counterfactuals/DB-P01-CF1/model/prompt.txt",
+    "benchmark/pilot5/counterfactuals/DB-P01-CF1/model/image.png",
+    "benchmark/pilot5/counterfactuals/DB-P02-CF1/model/prompt.txt",
+    "benchmark/pilot5/counterfactuals/DB-P02-CF1/model/image.png",
+    "benchmark/pilot5/counterfactuals/DB-P02-CF2/model/prompt.txt",
+    "benchmark/pilot5/counterfactuals/DB-P02-CF2/model/image.png",
+    "benchmark/pilot5/counterfactuals/DB-P03-CF1/model/prompt.txt",
+    "benchmark/pilot5/counterfactuals/DB-P03-CF1/model/image.png",
+    "benchmark/pilot5/counterfactuals/DB-P04-CF1/model/prompt.txt",
+    "benchmark/pilot5/counterfactuals/DB-P04-CF1/model/image.png",
+    "benchmark/pilot5/counterfactuals/DB-P05-CF1/model/prompt.txt",
+    "benchmark/pilot5/counterfactuals/DB-P05-CF1/model/image.png"
+  ],
+  "model": "gpt-6-astra",
+  "endpoint": "https://api.openai.com/v1/responses",
+  "config": {
+    "api": "Responses API, non-streaming, store: false (no server-side conversation state)",
+    "temperature": "not sent: not documented for GPT-6 Astra with reasoning; provider default sampling",
+    "topP": "not sent",
+    "reasoning": "reasoning.effort max (highest documented level for gpt-6-astra); no reasoning summary requested",
+    "effort": "max",
+    "maxOutputTokens": 128000,
+    "maxOutputTokensNote": "documented maximum for gpt-6-astra; caps reasoning and visible output together",
+    "imageResolution": "input_image detail \"original\" (documented for gpt-6-astra as preserving the image's dimensions)",
+    "system": "none (no instructions field)",
+    "transport": "node:https, 60 min timeout, no response-header timeout"
+  },
+  "requests": [
+    {
+      "n": 1,
+      "variantId": "DB-P01",
+      "phase": "canonical",
+      "promptSha256": "79e0b3a6152aa791b352114a2568de47069eb9bfa4b4f0be73a89f4218ef171c",
+      "imageSha256": "28ba05948cdcb9511fb7debe11ab0417bfa2176d3311d053cf62a1955f8a8817",
+      "bodySha256": "a405ce51c5cebf4e20088b607d8a41e47f418e2d01095d2264533c0c33d9bc0e",
+      "bodyBytes": 24844,
+      "audit": {
+        "ok": true,
+        "problems": [],
+        "promptMatches": true,
+        "imageMatches": true,
+        "otherStrings": [
+          "gpt-6-astra",
+          "input_image",
+          "input_text",
+          "max",
+          "original",
+          "user"
+        ]
+      }
+    },
+    {
+      "n": 2,
+      "variantId": "DB-P02",
+      "phase": "canonical",
+      "promptSha256": "a404f7a79092906e98f23030a220aa382ec83cd1d502320fa3e1266cbdd7bcc0",
+      "imageSha256": "c7f9aa93c59b3b652bdd82e1b31a622dbe281e8e458a835e6e0d5d89afb741f6",
+      "bodySha256": "a48f5ef72c01a7c8faa030fbf96981eb015eb538dc2c1aa3c6fbf3e18827ec1c",
+      "bodyBytes": 35070,
+      "audit": {
+        "ok": true,
+        "problems": [],
+        "promptMatches": true,
+        "imageMatches": true,
+        "otherStrings": [
+          "gpt-6-astra",
+          "input_image",
+          "input_text",
+          "max",
+          "original",
+          "user"
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "variantId": "DB-P03",
+      "phase": "canonical",
+      "promptSha256": "7427745dca8f7ef4ee1719f57515ee1ed81449c7f690ed3d9d138142f72efae3",
+      "imageSha256": "ce55df1cc5965dbf2054b825f5baf00cfe5d9764655a9e2824aaa51be5a4c846",
+      "bodySha256": "6233d50aa3ec2abd6699b1e9024693928a4d473d801318d7293d04c61a05bfc2",
+      "bodyBytes": 103430,
+      "audit": {
+        "ok": true,
+        "problems": [],
+        "promptMatches": true,
+        "imageMatches": true,
+        "otherStrings": [
+          "gpt-6-astra",
+          "input_image",
+          "input_text",
+          "max",
+          "original",
+          "user"
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "variantId": "DB-P04",
+      "phase": "canonical",
+      "promptSha256": "0b10b9a371e5576001d7610d158e717e846ded68c458c35986b3fe4718f111d4",
+      "imageSha256": "56a52f709e4324839faf1b61d193c19b07e1e0f81d3440e058ca3f04e2b94dfc",
+      "bodySha256": "af3e74f532f3199c1a987bb552df3d2232aeacde61b92b3fb44f23c9da4a6ab8",
+      "bodyBytes": 58777,
+      "audit": {
+        "ok": true,
+        "problems": [],
+        "promptMatches": true,
+        "imageMatches": true,
+        "otherStrings": [
+          "gpt-6-astra",
+          "input_image",
+          "input_text",
+          "max",
+          "original",
+          "user"
+        ]
+      }
+    },
+    {
+      "n": 5,
+      "variantId": "DB-P05",
+      "phase": "canonical",
+      "promptSha256": "424e7f2d4cbf369ce7d48a4233b8ad7f1b27036644522c6c7e6f4867de21e3ff",
+      "imageSha256": "7373706f8ddcc07f02e599c4b8a840b1960eec601177a18b802d12717ed6475f",
+      "bodySha256": "b6783c19945112af7e155472faa78656671123f23c6f65d94474be71572c14c2",
+      "bodyBytes": 57186,
+      "audit": {
+        "ok": true,
+        "problems": [],
+        "promptMatches": true,
+        "imageMatches": true,
+        "otherStrings": [
+          "gpt-6-astra",
+          "input_image",
+          "input_text",
+          "max",
+          "original",
+          "user"
+        ]
+      }
+    },
+    {
+      "n": 6,
+      "variantId": "DB-P01-CF1",
+      "phase": "counterfactual",
+      "promptSha256": "79e0b3a6152aa791b352114a2568de47069eb9bfa4b4f0be73a89f4218ef171c",
+      "imageSha256": "fa1fe7535ae29cb022daab4f6d46a8d681bdaf01e3ab34be8525d926c04e1a2a",
+      "bodySha256": "1b000dee9993fe7db8848d2542db0023c42bb8265445745dfc35638ed7e05c3d",
+      "bodyBytes": 24788,
+      "audit": {
+        "ok": true,
+        "problems": [],
+        "promptMatches": true,
+        "imageMatches": true,
+        "otherStrings": [
+          "gpt-6-astra",
+          "input_image",
+          "input_text",
+          "max",
+          "original",
+          "user"
+        ]
+      }
+    },
+    {
+      "n": 7,
+      "variantId": "DB-P02-CF1",
+      "phase": "counterfactual",
+      "promptSha256": "a404f7a79092906e98f23030a220aa382ec83cd1d502320fa3e1266cbdd7bcc0",
+      "imageSha256": "7908e92e325cc62e6d7b1210ca7085ea2e506d091d08a65f100628d33b868c61",
+      "bodySha256": "00c0deac21c9ee315a5c183afdc656f068f739c6dab0ac27ee96ab0552a5fbf3",
+      "bodyBytes": 34930,
+      "audit": {
+        "ok": true,
+        "problems": [],
+        "promptMatches": true,
+        "imageMatches": true,
+        "otherStrings": [
+          "gpt-6-astra",
+          "input_image",
+          "input_text",
+          "max",
+          "original",
+          "user"
+        ]
+      }
+    },
+    {
+      "n": 8,
+      "variantId": "DB-P02-CF2",
+      "phase": "counterfactual",
+      "promptSha256": "a404f7a79092906e98f23030a220aa382ec83cd1d502320fa3e1266cbdd7bcc0",
+      "imageSha256": "562071c846d0e06e469d9db3424dc1a707c47a7de4ab1a71ad2b936b45b9c489",
+      "bodySha256": "8f9b1e1570b4ab6a41edfdcb136a892ab64643cd87dd4cdab4419259a0e72cff",
+      "bodyBytes": 34982,
+      "audit": {
+        "ok": true,
+        "problems": [],
+        "promptMatches": true,
+        "imageMatches": true,
+        "otherStrings": [
+          "gpt-6-astra",
+          "input_image",
+          "input_text",
+          "max",
+          "original",
+          "user"
+        ]
+      }
+    },
+    {
+      "n": 9,
+      "variantId": "DB-P03-CF1",
+      "phase": "counterfactual",
+      "promptSha256": "7427745dca8f7ef4ee1719f57515ee1ed81449c7f690ed3d9d138142f72efae3",
+      "imageSha256": "add38c0110b70f09923fcddc798e3186767ad2fee643b13015041936cd64b4fb",
+      "bodySha256": "fd78d261677d3a270cc4207f2628687def74bae3a5906962bc4904f7688d2f1a",
+      "bodyBytes": 103454,
+      "audit": {
+        "ok": true,
+        "problems": [],
+        "promptMatches": true,
+        "imageMatches": true,
+        "otherStrings": [
+          "gpt-6-astra",
+          "input_image",
+          "input_text",
+          "max",
+          "original",
+          "user"
+        ]
+      }
+    },
+    {
+      "n": 10,
+      "variantId": "DB-P04-CF1",
+      "phase": "counterfactual",
+      "promptSha256": "0b10b9a371e5576001d7610d158e717e846ded68c458c35986b3fe4718f111d4",
+      "imageSha256": "3c91275ba8469e898988f2d1c1a40008c2a8628a80fe9bf477a1cf187c772526",
+      "bodySha256": "8ebeb97b3fe2ca39aac41d971f36dbc1507ae76cafec4e3d5bb9a1fbb631719f",
+      "bodyBytes": 57361,
+      "audit": {
+        "ok": true,
+        "problems": [],
+        "promptMatches": true,
+        "imageMatches": true,
+        "otherStrings": [
+          "gpt-6-astra",
+          "input_image",
+          "input_text",
+          "max",
+          "original",
+          "user"
+        ]
+      }
+    },
+    {
+      "n": 11,
+      "variantId": "DB-P05-CF1",
+      "phase": "counterfactual",
+      "promptSha256": "424e7f2d4cbf369ce7d48a4233b8ad7f1b27036644522c6c7e6f4867de21e3ff",
+      "imageSha256": "ad548e6d6ec5536d1617f85f33704c74f61bfa52a6dff39433475b1afcd66dbb",
+      "bodySha256": "3c21fd88f393dad994db8687ac9f666f72bdcdc639a2712502c30231ebee65f8",
+      "bodyBytes": 57426,
+      "audit": {
+        "ok": true,
+        "problems": [],
+        "promptMatches": true,
+        "imageMatches": true,
+        "otherStrings": [
+          "gpt-6-astra",
+          "input_image",
+          "input_text",
+          "max",
+          "original",
+          "user"
+        ]
+      }
+    }
+  ]
+}

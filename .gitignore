@@ -1,0 +1,34 @@
+node_modules/
+# Licensed source corpus: local-only, never committed or redistributed.
+corpus/raw/
+*.zip
+# Parsed geometry reproduces the licensed designs more exactly than any render
+# does: cutPaths and creasePaths are enough to redraw a dieline. Regenerate with
+# `pnpm gate0` from the licensed archives; nothing here is lost to an owner of
+# the corpus, and nothing is handed to someone who is not.
+corpus/normalized/
+corpus/pool/
+corpus/reports/candidate-rankings.json
+corpus/reports/candidate-shortlist.json
+corpus/reports/classification-summary.json
+corpus/reports/dataset-index.json
+corpus/reports/gate1/structure-checks.json
+# Derived renders reproduce the licensed designs; keep local until redistribution rights are confirmed.
+corpus/previews/
+corpus/reports/manual-validation/img/
+corpus/reports/contact-sheets/
+.DS_Store
+# Gate 1 review packet embeds renders of the private corpus (decision D6).
+corpus/reports/gate1/review-packet/
+# Pilot-5 renders and review material reproduce the licensed designs (decision D6); hashes are in the manifest and freeze.
+benchmark/pilot5/**/*.png
+benchmark/pilot5/**/*.svg
+benchmark/pilot5/review-packet/
+benchmark/feasibility-3d/**/*.svg
+benchmark/feasibility-3d/**/*.png
+# Credentials never enter the repository.
+.env
+.env*
+!.env.example
+# Built submission bundle.
+dist/

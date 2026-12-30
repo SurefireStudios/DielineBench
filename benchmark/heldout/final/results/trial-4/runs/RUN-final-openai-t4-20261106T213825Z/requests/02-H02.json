@@ -1,0 +1,74 @@
+{
+  "runId": "RUN-final-openai-t4-20261106T213825Z",
+  "n": 2,
+  "trial": 4,
+  "taskId": "H02",
+  "model": "openai",
+  "provider": "openai",
+  "requestedModel": "gpt-5.6-sol",
+  "resolvedModel": "gpt-5.6-sol",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Responses API, non-streaming, store: false (no server-side conversation state)",
+    "temperature": "not sent: not documented as supported for GPT-5.6 Sol with reasoning; provider default sampling",
+    "topP": "not sent",
+    "reasoning": "reasoning.effort high; no reasoning summary requested",
+    "effort": "high",
+    "maxOutputTokens": 32000,
+    "maxOutputTokensNote": "max_output_tokens caps reasoning and visible output together",
+    "imageResolution": "input_image detail \"original\" (full resolution, as documented for GPT-5.6)",
+    "system": "none (no instructions field)"
+  },
+  "promptSha256": "bde38180c62a2cb0d5d70dcfee1af638e4c4c89e949433765b2cd080c89b6a76",
+  "imageSha256": "4ed343eed07f3dcbe56738cc2443643f8df1c6341b989bebc6555e504ffd2c15",
+  "requestBodySha256": "85c380e606079dc008194f2af2a82c976d3d34a146bd8db330ae457a1dca2f2a",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "gpt-5.6-sol",
+      "high",
+      "input_image",
+      "input_text",
+      "original",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-06T21:39:03.581Z",
+  "responseTimestamp": "2026-11-06T21:39:59.497Z",
+  "latencyMs": 55916,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "x-request-id": "req_3eee01e16ca54a7a8b65d92285750a91"
+  },
+  "providerResponseId": "resp_06aae358946ac330016aee48f7ad7887d088bf9c73e0da95a5",
+  "finish": "completed",
+  "usage": {
+    "input_tokens": 2079,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 2076
+    },
+    "output_tokens": 4758,
+    "output_tokens_details": {
+      "reasoning_tokens": 4660
+    },
+    "total_tokens": 6837
+  },
+  "rawResponse": {
+    "file": "raw/02-H02.response.raw",
+    "sha256": "fade0d98d2ab16a51fa8d1fae007a4e80904c674f5c48a3800013b1264fc62d2",
+    "bytes": 73455,
+    "json": true
+  },
+  "visibleText": "The central strip wraps around the box, while P12 closes its right-hand end. Holding P12 on top makes the strip’s flat-sheet rightward direction point upward.\n\nWith P06 facing forward, P02 folds onto the box’s left side. Its arrow points away from the P02–P06 crease, which is from the front toward the back of the assembled box. Viewed straight at the left side, that direction appears left.\n\nFinal answer: left",
+  "parsedAnswer": "left",
+  "grade": {
+    "graderVersion": "dielinebench.gate5.grader/2",
+    "answer": "left",
+    "rule": "final-line",
+    "strictFormat": true,
+    "valid": true,
+    "correct": true
+  },
+  "retryHistory": []
+}

@@ -1,0 +1,78 @@
+{
+  "runId": "RUN-gate4b-dev-anthropic-20261105T172637Z",
+  "n": 47,
+  "taskId": "SPD190-emergent-adjacency-08",
+  "model": "anthropic",
+  "provider": "anthropic",
+  "requestedModel": "claude-opus-5-5",
+  "resolvedModel": "claude-opus-5-5",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Messages API, anthropic-version 2026-10-21, non-streaming",
+    "temperature": "not settable: Claude Opus 5.5 rejects temperature/top_p/top_k (400); provider default sampling",
+    "topP": "not settable (see temperature)",
+    "reasoning": "adaptive thinking is always on for this model and cannot be disabled; thinking parameter omitted; thinking display left at its default (omitted), so no reasoning text is requested or returned",
+    "effort": "high",
+    "maxOutputTokens": 32000,
+    "maxOutputTokensNote": "max_tokens caps thinking and visible output together",
+    "imageResolution": "not exposed; PNG sent at native size (Gate 4B images are at most 1568 px on the long side)",
+    "refusalFallbacks": "not enabled: a server-side fallback would answer with a different model",
+    "system": "none"
+  },
+  "promptSha256": "79ea77a3446e9b622de548cea605c55ad48e45a55810311765996e98a7133c20",
+  "imageSha256": "ad5908fd834ed9782ee2034699dee5456a6fe54900bf11eed14466ef2755579e",
+  "requestBodySha256": "373e4622b3a6068529ce59db27fcb8d86e92ff50157da7d112d1ee8a118a8545",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "base64",
+      "claude-opus-5-5",
+      "high",
+      "image",
+      "image/png",
+      "text",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-05T17:52:20.022Z",
+  "responseTimestamp": "2026-11-05T17:52:54.420Z",
+  "latencyMs": 34398,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "request-id": "req_011CgkCxxakUJntXvcz74XYw"
+  },
+  "providerResponseId": "msg_011CgkCxxyoZtdS8qezAB3Pu",
+  "finish": "end_turn",
+  "usage": {
+    "input_tokens": 2213,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 2897,
+    "output_tokens_details": {
+      "thinking_tokens": 2517
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "rawResponse": {
+    "file": "raw/47-SPD190-emergent-adjacency-08.response.raw",
+    "sha256": "b8878aaf3fcd15a935cd2e7536f13ddb229f3cdf3648234fbe521a349b5ce3d1",
+    "bytes": 11681,
+    "json": true
+  },
+  "visibleText": "**no**\n\nThis reading is my best interpretation of the dieline; the folding was not modelled in detail.\n\n1. **Layout.** The centre column runs: top strip, large panel, P12, large panel, bottom strip. The side flaps are about 148 wide, matching the strip depths of about 150. So this assembles as a shallow box with a hinged lid.\n   - The lower large panel is the base.\n   - P12 is the back wall, which hinges the base to the lid (the upper large panel).\n   - The bottom strip is the base's front wall.\n   - The top strip is the lid's front flap.\n   - The flaps on the long sides of the large panels are the side walls.\n\n2. **Where P19 ends up.** P19 is the corner triangle of the base's right side wall, at the end next to the bottom strip. That places it at the front-right corner of the base. The small flap on the end of the bottom strip folds against this corner, so it lies face-to-face with P19 rather than meeting it edge to edge.\n\n3. **Comparison.** P12 is at the back of the box, while P19 is at the front, the full length of the side wall (about 487 units) away. No edge of P12 reaches P19.",
+  "parsedAnswer": null,
+  "grade": {
+    "graderVersion": "dielinebench.gate4b.grader/1",
+    "answer": null,
+    "rule": "unparsed",
+    "strictFormat": false,
+    "correct": false
+  },
+  "retryHistory": []
+}

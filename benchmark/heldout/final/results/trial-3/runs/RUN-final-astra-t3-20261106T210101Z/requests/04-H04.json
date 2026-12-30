@@ -1,0 +1,75 @@
+{
+  "runId": "RUN-final-astra-t3-20261106T210101Z",
+  "n": 4,
+  "trial": 3,
+  "taskId": "H04",
+  "model": "astra",
+  "provider": "openai",
+  "requestedModel": "gpt-6-astra",
+  "resolvedModel": "gpt-6-astra",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Responses API, non-streaming, store: false (no server-side conversation state)",
+    "temperature": "not sent: not documented for GPT-6 Astra with reasoning; provider default sampling",
+    "topP": "not sent",
+    "reasoning": "reasoning.effort max (highest documented level for gpt-6-astra); no reasoning summary requested",
+    "effort": "max",
+    "maxOutputTokens": 128000,
+    "maxOutputTokensNote": "documented maximum for gpt-6-astra; caps reasoning and visible output together",
+    "imageResolution": "input_image detail \"original\" (documented for gpt-6-astra as preserving the image's dimensions)",
+    "system": "none (no instructions field)",
+    "transport": "node:https, 60 min timeout, no response-header timeout"
+  },
+  "promptSha256": "6278b0df944072663e4ce29266b33af09253f0e5bdc95a11f78c41654f832bd5",
+  "imageSha256": "21f3349c334ebe865ac2a241c210701e8877d5ecde74dc9e63f4b953520f4eae",
+  "requestBodySha256": "e5819de1ac60b36f095ee8a4286858705fdca7d24c6e7fe48fcae4fd48f8f328",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "gpt-6-astra",
+      "input_image",
+      "input_text",
+      "max",
+      "original",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-06T21:03:39.612Z",
+  "responseTimestamp": "2026-11-06T21:05:13.870Z",
+  "latencyMs": 94258,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "x-request-id": "req_fd55e21fab654f5e9dcc17c3bbaca206"
+  },
+  "providerResponseId": "resp_0f3aa5c4e46146a3016aee40ac29cc87d084aa9459b2f4aefc",
+  "finish": "completed",
+  "usage": {
+    "input_tokens": 2079,
+    "input_tokens_details": {
+      "cache_write_tokens": 2076,
+      "cached_tokens": 0
+    },
+    "output_tokens": 3047,
+    "output_tokens_details": {
+      "reasoning_tokens": 2982
+    },
+    "total_tokens": 5126
+  },
+  "rawResponse": {
+    "file": "raw/04-H04.response.raw",
+    "sha256": "44dda6b67ae9865a82b1f3a5e42e5cae808760ff45f68edcfa71303d95b50cff",
+    "bytes": 46755,
+    "json": true
+  },
+  "visibleText": "With P12 on top and P06 at the front, P07 forms the right-hand side wall. Its arrow points from the edge shared with P06 toward the back of the box. Looking straight at the outside of that right wall, the back is to your right.\n\nFinal answer: right",
+  "parsedAnswer": "right",
+  "grade": {
+    "graderVersion": "dielinebench.gate5.grader/2",
+    "answer": "right",
+    "rule": "final-line",
+    "strictFormat": true,
+    "valid": true,
+    "correct": true
+  },
+  "retryHistory": []
+}

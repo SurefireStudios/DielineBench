@@ -1,0 +1,165 @@
+{
+  "schemaVersion": "dielinebench.gate4b.task/1",
+  "taskId": "SPD190-orientation-05",
+  "candidateId": "SPD190-orientation-05",
+  "designId": "SPD190",
+  "type": "orientation",
+  "gate4aFreezeSha256": "4cfef51faf980e6d9c677c6fad96526990a288a3f4da640bf20ab511caac7d9f",
+  "sources": {
+    "taskCandidates": {
+      "path": "benchmark/physical-dev/task-candidates.json",
+      "sha256": "00d5216ac1075cb46913ac3eb3afe341cfd48572c5516021b5becd129466f625"
+    },
+    "oracleModel": {
+      "path": "corpus/pool/oracle-models/SPD190.json",
+      "sha256": "6cf8fa25c54d0b85a200ede35c0e4a97836347962582441a5598d54d2daed358"
+    },
+    "kitManifest": {
+      "path": "benchmark/physical-dev/SPD190/kit-manifest.json",
+      "sha256": "54f4b28e836c0e21ce3404fae51157899e5d0fb9f5468f476dfd7cbbbe24a815"
+    },
+    "oracleAnswers": {
+      "path": "benchmark/physical-dev/SPD190/oracle-answers.json",
+      "sha256": "6be8736cfcede415cee2f376c2bb7cdcb7d77cf7cf66c5e7a466c1e34b9d4e22"
+    }
+  },
+  "flatGeometrySha256": "4a2a2e2085cbce841627b5fb1e6da1b88b454f2ddd14b1f4d98a238a63f96860",
+  "artworkSpec": {
+    "kind": "arrow",
+    "panel": "P07",
+    "rotationDeg": 90,
+    "center": {
+      "x": 84,
+      "y": -92
+    },
+    "radiusPt": 16
+  },
+  "artworkSpecSha256": "5cb1de4e35fd126898d3b044f6bc8de6e8836c0017d3387b1ec80f44ec6bab88",
+  "renderSpec": {
+    "schemaVersion": "dielinebench.gate4b.render/1",
+    "geometrySha256": "4a2a2e2085cbce841627b5fb1e6da1b88b454f2ddd14b1f4d98a238a63f96860",
+    "shaded": [
+      "P07",
+      "P08",
+      "P02"
+    ],
+    "labels": [
+      {
+        "panel": "P07",
+        "heightPt": 9,
+        "box": {
+          "x": 72.75,
+          "y": -73.5,
+          "w": 22.5,
+          "h": 9
+        }
+      },
+      {
+        "panel": "P08",
+        "heightPt": 9,
+        "box": {
+          "x": 164.75,
+          "y": -75.5,
+          "w": 22.5,
+          "h": 9
+        }
+      },
+      {
+        "panel": "P02",
+        "heightPt": 9,
+        "box": {
+          "x": 115.75,
+          "y": 16.5,
+          "w": 22.5,
+          "h": 9
+        }
+      }
+    ],
+    "artwork": {
+      "kind": "arrow",
+      "panel": "P07",
+      "rotationDeg": 90,
+      "center": {
+        "x": 84,
+        "y": -92
+      },
+      "radiusPt": 16
+    },
+    "page": {
+      "minX": 45.152,
+      "minY": -386.504,
+      "widthPt": 262.298,
+      "heightPt": 447.028,
+      "marginPt": 18,
+      "widthPx": 920,
+      "heightPx": 1568
+    },
+    "style": {
+      "cut": {
+        "color": "#000000",
+        "width": 0.8
+      },
+      "crease": {
+        "color": "#000000",
+        "width": 0.7,
+        "dash": [
+          4,
+          3
+        ]
+      },
+      "shade": "#e6e6e6",
+      "label": "#000000",
+      "artwork": "#333333"
+    }
+  },
+  "renderSpecSha256": "abda03ba1edc87e783c6e9da09cc3c6a01371d318f7448502e377793a16910bb",
+  "model": {
+    "prompt": {
+      "path": "benchmark/gate4b/tasks/SPD190-orientation-05/model/prompt.txt",
+      "sha256": "364733ca69ffbfc41778a69d1285bf5b216969a3b771dad9b2c90b1057be8004"
+    },
+    "image": {
+      "path": "benchmark/gate4b/tasks/SPD190-orientation-05/model/image.png",
+      "sha256": "5e065414b69a2e49873fa6c7ba0c2f7110e4f9bbb2a5dcd04e8c64fbb9e08899",
+      "widthPx": 920,
+      "heightPx": 1568,
+      "mediaType": "image/png"
+    }
+  },
+  "answerKind": "direction",
+  "presentedChoices": "none: the prompt asks for an exact answer word; no ordered choice list is shown",
+  "gold": "up",
+  "choicesUnordered": [
+    "down",
+    "left",
+    "right",
+    "up"
+  ],
+  "pair": null,
+  "flatDirection": "right",
+  "oracleEvidence": [
+    {
+      "call": "finalOrientation(P07, 90)",
+      "basis": "transform of the owner's folds; view rule C7; 0.0° off up"
+    }
+  ],
+  "frozenCandidate": {
+    "id": "SPD190-orientation-05",
+    "designId": "SPD190",
+    "type": "orientation",
+    "question": "Panel P07 has an arrow printed on it, pointing to the right-hand edge of the flat sheet (seen from the printed side). Assemble the structure and hold it with panel P08 on top and panel P02 facing you. Look straight at the outside of panel P07. Which way does the arrow on P07 point?",
+    "choices": [
+      "up",
+      "right",
+      "down",
+      "left"
+    ],
+    "gold": "up",
+    "oracle": [
+      {
+        "call": "finalOrientation(P07, 90)",
+        "basis": "transform of the owner's folds; view rule C7; 0.0° off up"
+      }
+    ]
+  }
+}

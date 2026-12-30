@@ -1,0 +1,210 @@
+{
+  "runId": "RUN-final-google-t3-20261106T211525Z",
+  "status": "complete",
+  "model": "google",
+  "trial": 3,
+  "requestedModel": "gemini-4-argon",
+  "finalFreezeSha256": "5c0296e5a8c61ffbf6acb8701ecc57b8487a26e11bb003d4997c6914a10614a8",
+  "artifacts": [
+    {
+      "taskId": "H01",
+      "file": "requests/01-H01.json",
+      "sha256": "2a853acf4b6aad30240e4731cfce9faffdcb74c721717405b7a3c7ed483fd6fe",
+      "rawFile": "raw/01-H01.response.raw",
+      "rawSha256": "28ab93e3f74a1e7a55b4cbbe5151c85dc2af5a3d6c7f1dbfa5a2160357269f6a"
+    },
+    {
+      "taskId": "H02",
+      "file": "requests/02-H02.json",
+      "sha256": "bd59a954d6f7cbc776332614878285633b3534f06be8bea4c86aee1af5792ff0",
+      "rawFile": "raw/02-H02.response.raw",
+      "rawSha256": "1fe3f9768bced467b5014b139aa39e69e2f00f9e34e41fc8625f16f081f6ba58"
+    },
+    {
+      "taskId": "H03",
+      "file": "requests/03-H03.json",
+      "sha256": "cd326cd77f7037872a47a93daf74304c1e800e898c2f568566d6435a3ba2d149",
+      "rawFile": "raw/03-H03.response.raw",
+      "rawSha256": "5d22298b4864227c65f9d8d30bdfb1372728729be39ae475deed74713b7cfc39"
+    },
+    {
+      "taskId": "H04",
+      "file": "requests/04-H04.json",
+      "sha256": "b910c3f6742e544661f4a8fb7648e39523f679328c4af900e4f532e0ee45671f",
+      "rawFile": "raw/04-H04.response.raw",
+      "rawSha256": "d53553e818733fc63e12cbf714fe72a36d7cc265f3814e57a33da070c0909a49"
+    },
+    {
+      "taskId": "H05",
+      "file": "requests/05-H05.json",
+      "sha256": "7e2cf97b789db6463d5d6641016943cefb099e1da0a825de9ef2c7f115f3bad2",
+      "rawFile": "raw/05-H05.response.raw",
+      "rawSha256": "c9a5900cf5f8bde951e942add9f84c319d4052a5ed1e089ae70f9d24aa6330c1"
+    },
+    {
+      "taskId": "H06",
+      "file": "requests/06-H06.json",
+      "sha256": "4762a959212d4a52f65c707ae98a66692857ce8e6f617af084b0812090746abc",
+      "rawFile": "raw/06-H06.response.raw",
+      "rawSha256": "d148cbe3c43a7119526b41ed5a124d9c2593c9ba47cf0ce4efd9be87edb8e18c"
+    },
+    {
+      "taskId": "H07",
+      "file": "requests/07-H07.json",
+      "sha256": "a5ac30f468231f4106a469bc63713b6f98abbcc348eb7e1af6d89bdc9a9f0fed",
+      "rawFile": "raw/07-H07.response.raw",
+      "rawSha256": "fcc85fb841c6a0e83a53d3e82ae501cfa6e58db0a863952e0c09e13f04406c5c"
+    },
+    {
+      "taskId": "H08",
+      "file": "requests/08-H08.json",
+      "sha256": "88eab3022241de0adfccd97beebca02f39db04d67dad99dd9edc6334c740b2d3",
+      "rawFile": "raw/08-H08.response.raw",
+      "rawSha256": "f2914c4bd2296ab8d7ce6c88061495c0f4395ae28f767e2aabc175f2199499d9"
+    }
+  ],
+  "metrics": {
+    "metricsVersion": "dielinebench.gate5.metrics/2",
+    "primary": {
+      "correct": 8,
+      "total": 8
+    },
+    "completeSet": true,
+    "byStructure": {
+      "SPD134": {
+        "correct": 4,
+        "total": 4
+      },
+      "SPD256": {
+        "correct": 4,
+        "total": 4
+      }
+    },
+    "perTask": [
+      {
+        "taskId": "H01",
+        "designId": "SPD134",
+        "panel": "P14",
+        "type": "orientation",
+        "gold": "up",
+        "answer": "up",
+        "answered": true,
+        "correct": true
+      },
+      {
+        "taskId": "H02",
+        "designId": "SPD134",
+        "panel": "P02",
+        "type": "orientation",
+        "gold": "left",
+        "answer": "left",
+        "answered": true,
+        "correct": true
+      },
+      {
+        "taskId": "H03",
+        "designId": "SPD134",
+        "panel": "P05",
+        "type": "orientation",
+        "gold": "down",
+        "answer": "down",
+        "answered": true,
+        "correct": true
+      },
+      {
+        "taskId": "H04",
+        "designId": "SPD134",
+        "panel": "P07",
+        "type": "orientation",
+        "gold": "right",
+        "answer": "right",
+        "answered": true,
+        "correct": true
+      },
+      {
+        "taskId": "H05",
+        "designId": "SPD256",
+        "panel": "P14",
+        "type": "orientation",
+        "gold": "left",
+        "answer": "left",
+        "answered": true,
+        "correct": true
+      },
+      {
+        "taskId": "H06",
+        "designId": "SPD256",
+        "panel": "P16",
+        "type": "orientation",
+        "gold": "right",
+        "answer": "right",
+        "answered": true,
+        "correct": true
+      },
+      {
+        "taskId": "H07",
+        "designId": "SPD256",
+        "panel": "P04",
+        "type": "appearance-bias",
+        "gold": "down",
+        "answer": "down",
+        "answered": true,
+        "correct": true
+      },
+      {
+        "taskId": "H08",
+        "designId": "SPD256",
+        "panel": "P04",
+        "type": "appearance-bias",
+        "gold": "up",
+        "answer": "up",
+        "answered": true,
+        "correct": true
+      }
+    ],
+    "confusionGoldByAnswer": {
+      "up": {
+        "up": 2,
+        "right": 0,
+        "down": 0,
+        "left": 0,
+        "invalid": 0,
+        "not answered": 0
+      },
+      "right": {
+        "up": 0,
+        "right": 2,
+        "down": 0,
+        "left": 0,
+        "invalid": 0,
+        "not answered": 0
+      },
+      "down": {
+        "up": 0,
+        "right": 0,
+        "down": 2,
+        "left": 0,
+        "invalid": 0,
+        "not answered": 0
+      },
+      "left": {
+        "up": 0,
+        "right": 0,
+        "down": 0,
+        "left": 2,
+        "invalid": 0,
+        "not answered": 0
+      }
+    },
+    "pairExactMatch": true,
+    "flatAppearanceDiagnostic": {
+      "eligible": 8,
+      "answeredFlatDirection": 0
+    },
+    "formatting": {
+      "strict": 8,
+      "invalid": [],
+      "notAnswered": []
+    }
+  }
+}

@@ -1,0 +1,2461 @@
+{
+  "schemaVersion": "dielinebench.gate4a.transform/1",
+  "designId": "SPD190",
+  "inputs": {
+    "annotationSha256": "e4f59cd738891564b4eab275a7e08ae50df8428f9850368952182688178d1d2c",
+    "kitManifestSha256": "54f4b28e836c0e21ce3404fae51157899e5d0fb9f5468f476dfd7cbbbe24a815",
+    "oracleModelSha256": "6cf8fa25c54d0b85a200ede35c0e4a97836347962582441a5598d54d2daed358"
+  },
+  "referencePanel": "P17",
+  "referenceRule": "the single panel recorded as bottom",
+  "engineFailures": [],
+  "checkSummary": {
+    "pass": 29,
+    "inconsistent": 0,
+    "not-checkable": 1,
+    "warning": 41,
+    "fail": 0
+  },
+  "checks": [
+    {
+      "check": "C1",
+      "status": "pass",
+      "subject": "hinges",
+      "detail": "22 computed hinges stay joined within 0.01 pt"
+    },
+    {
+      "check": "C2",
+      "status": "pass",
+      "subject": "panels",
+      "detail": "every computed panel moved rigidly"
+    },
+    {
+      "check": "C3",
+      "status": "not-checkable",
+      "subject": "relations",
+      "detail": "no panel relationships are recorded; C3 and C4 have nothing to check"
+    },
+    {
+      "check": "C8",
+      "status": "warning",
+      "subject": "P01/P04",
+      "detail": "lie on each other over 82.2% of the smaller panel, with no relationship recorded"
+    },
+    {
+      "check": "C8",
+      "status": "warning",
+      "subject": "P01/P07",
+      "detail": "lie on each other over 34.5% of the smaller panel, with no relationship recorded"
+    },
+    {
+      "check": "C8",
+      "status": "warning",
+      "subject": "P01/P16",
+      "detail": "lie on each other over 28.8% of the smaller panel, with no relationship recorded"
+    },
+    {
+      "check": "C8",
+      "status": "warning",
+      "subject": "P01/P20",
+      "detail": "lie on each other over 75.0% of the smaller panel, with no relationship recorded"
+    },
+    {
+      "check": "C8",
+      "status": "warning",
+      "subject": "P01/P21",
+      "detail": "lie on each other over 78.4% of the smaller panel, with no relationship recorded"
+    },
+    {
+      "check": "C8",
+      "status": "warning",
+      "subject": "P02/P22",
+      "detail": "lie on each other over 90.1% of the smaller panel, with no relationship recorded"
+    },
+    {
+      "check": "C8",
+      "status": "warning",
+      "subject": "P03/P05",
+      "detail": "lie on each other over 75.0% of the smaller panel, with no relationship recorded"
+    },
+    {
+      "check": "C8",
+      "status": "warning",
+      "subject": "P03/P06",
+      "detail": "lie on each other over 39.3% of the smaller panel, with no relationship recorded"
+    },
+    {
+      "check": "C8",
+      "status": "warning",
+      "subject": "P03/P18",
+      "detail": "lie on each other over 29.0% of the smaller panel, with no relationship recorded"
+    },
+    {
+      "check": "C8",
+      "status": "warning",
+      "subject": "P03/P19",
+      "detail": "lie on each other over 78.8% of the smaller panel, with no relationship recorded"
+    },
+    {
+      "check": "C8",
+      "status": "warning",
+      "subject": "P03/P23",
+      "detail": "lie on each other over 77.7% of the smaller panel, with no relationship recorded"
+    },
+    {
+      "check": "C8",
+      "status": "warning",
+      "subject": "P04/P16",
+      "detail": "lie on each other over 21.7% of the smaller panel, with no relationship recorded"
+    },
+    {
+      "check": "C8",
+      "status": "warning",
+      "subject": "P04/P20",
+      "detail": "lie on each other over 36.3% of the smaller panel, with no relationship recorded"
+    },
+    {
+      "check": "C8",
+      "status": "warning",
+      "subject": "P04/P21",
+      "detail": "lie on each other over 65.5% of the smaller panel, with no relationship recorded"
+    },
+    {
+      "check": "C8",
+      "status": "warning",
+      "subject": "P05/P18",
+      "detail": "lie on each other over 28.5% of the smaller panel, with no relationship recorded"
+    },
+    {
+      "check": "C8",
+      "status": "warning",
+      "subject": "P05/P19",
+      "detail": "lie on each other over 36.0% of the smaller panel, with no relationship recorded"
+    },
+    {
+      "check": "C8",
+      "status": "warning",
+      "subject": "P05/P23",
+      "detail": "lie on each other over 63.7% of the smaller panel, with no relationship recorded"
+    },
+    {
+      "check": "C8",
+      "status": "warning",
+      "subject": "P06/P11",
+      "detail": "lie on each other over 38.3% of the smaller panel, with no relationship recorded"
+    },
+    {
+      "check": "C8",
+      "status": "warning",
+      "subject": "P06/P15",
+      "detail": "lie on each other over 35.1% of the smaller panel, with no relationship recorded"
+    },
+    {
+      "check": "C8",
+      "status": "warning",
+      "subject": "P06/P18",
+      "detail": "lie on each other over 69.3% of the smaller panel, with no relationship recorded"
+    },
+    {
+      "check": "C8",
+      "status": "warning",
+      "subject": "P06/P19",
+      "detail": "lie on each other over 42.1% of the smaller panel, with no relationship recorded"
+    },
+    {
+      "check": "C8",
+      "status": "warning",
+      "subject": "P06/P23",
+      "detail": "lie on each other over 42.4% of the smaller panel, with no relationship recorded"
+    },
+    {
+      "check": "C8",
+      "status": "warning",
+      "subject": "P07/P13",
+      "detail": "lie on each other over 35.3% of the smaller panel, with no relationship recorded"
+    },
+    {
+      "check": "C8",
+      "status": "warning",
+      "subject": "P07/P14",
+      "detail": "lie on each other over 27.5% of the smaller panel, with no relationship recorded"
+    },
+    {
+      "check": "C8",
+      "status": "warning",
+      "subject": "P07/P16",
+      "detail": "lie on each other over 65.3% of the smaller panel, with no relationship recorded"
+    },
+    {
+      "check": "C8",
+      "status": "warning",
+      "subject": "P07/P20",
+      "detail": "lie on each other over 30.3% of the smaller panel, with no relationship recorded"
+    },
+    {
+      "check": "C8",
+      "status": "warning",
+      "subject": "P07/P21",
+      "detail": "lie on each other over 38.3% of the smaller panel, with no relationship recorded"
+    },
+    {
+      "check": "C8",
+      "status": "warning",
+      "subject": "P09/P11",
+      "detail": "lie on each other over 75.0% of the smaller panel, with no relationship recorded"
+    },
+    {
+      "check": "C8",
+      "status": "warning",
+      "subject": "P09/P15",
+      "detail": "lie on each other over 39.3% of the smaller panel, with no relationship recorded"
+    },
+    {
+      "check": "C8",
+      "status": "warning",
+      "subject": "P09/P18",
+      "detail": "lie on each other over 33.9% of the smaller panel, with no relationship recorded"
+    },
+    {
+      "check": "C8",
+      "status": "warning",
+      "subject": "P10/P13",
+      "detail": "lie on each other over 75.0% of the smaller panel, with no relationship recorded"
+    },
+    {
+      "check": "C8",
+      "status": "warning",
+      "subject": "P10/P14",
+      "detail": "lie on each other over 42.0% of the smaller panel, with no relationship recorded"
+    },
+    {
+      "check": "C8",
+      "status": "warning",
+      "subject": "P10/P16",
+      "detail": "lie on each other over 25.0% of the smaller panel, with no relationship recorded"
+    },
+    {
+      "check": "C8",
+      "status": "warning",
+      "subject": "P11/P15",
+      "detail": "lie on each other over 79.2% of the smaller panel, with no relationship recorded"
+    },
+    {
+      "check": "C8",
+      "status": "warning",
+      "subject": "P11/P18",
+      "detail": "lie on each other over 34.8% of the smaller panel, with no relationship recorded"
+    },
+    {
+      "check": "C8",
+      "status": "warning",
+      "subject": "P13/P14",
+      "detail": "lie on each other over 75.0% of the smaller panel, with no relationship recorded"
+    },
+    {
+      "check": "C8",
+      "status": "warning",
+      "subject": "P13/P16",
+      "detail": "lie on each other over 37.8% of the smaller panel, with no relationship recorded"
+    },
+    {
+      "check": "C8",
+      "status": "warning",
+      "subject": "P16/P21",
+      "detail": "lie on each other over 38.5% of the smaller panel, with no relationship recorded"
+    },
+    {
+      "check": "C8",
+      "status": "warning",
+      "subject": "P18/P23",
+      "detail": "lie on each other over 38.3% of the smaller panel, with no relationship recorded"
+    },
+    {
+      "check": "C8",
+      "status": "warning",
+      "subject": "P19/P23",
+      "detail": "lie on each other over 75.0% of the smaller panel, with no relationship recorded"
+    },
+    {
+      "check": "C8",
+      "status": "warning",
+      "subject": "P20/P21",
+      "detail": "lie on each other over 81.2% of the smaller panel, with no relationship recorded"
+    },
+    {
+      "check": "C8",
+      "status": "pass",
+      "subject": "all panel pairs",
+      "detail": "no two computed panels pass through each other by more than 1.5 pt"
+    },
+    {
+      "check": "C5",
+      "status": "pass",
+      "subject": "P08,P17",
+      "detail": "P08 top, P17 bottom agree within 10°"
+    },
+    {
+      "check": "C5",
+      "status": "pass",
+      "subject": "P02,P12,P22",
+      "detail": "P02 front, P12 back, P22 front agree within 10°"
+    },
+    {
+      "check": "C5",
+      "status": "pass",
+      "subject": "P04,P05,P06,P07,P09,P10",
+      "detail": "P04 right, P05 left, P06 left, P07 right, P09 left, P10 right agree within 10°"
+    },
+    {
+      "check": "C5",
+      "status": "pass",
+      "subject": "up/forward",
+      "detail": "up and forward faces are at 90.0°"
+    },
+    {
+      "check": "C5",
+      "status": "pass",
+      "subject": "up/right",
+      "detail": "up and right faces are at 90.0°"
+    },
+    {
+      "check": "C5",
+      "status": "pass",
+      "subject": "forward/right",
+      "detail": "forward and right faces are at 90.0°"
+    },
+    {
+      "check": "C5",
+      "status": "pass",
+      "subject": "left/right",
+      "detail": "left and right agree with top and front (not mirrored)"
+    },
+    {
+      "check": "C6",
+      "status": "pass",
+      "subject": "P02",
+      "detail": "printed face exterior (65.5 pt)"
+    },
+    {
+      "check": "C6",
+      "status": "pass",
+      "subject": "P04",
+      "detail": "printed face exterior (71.1 pt)"
+    },
+    {
+      "check": "C6",
+      "status": "pass",
+      "subject": "P05",
+      "detail": "printed face exterior (70.6 pt)"
+    },
+    {
+      "check": "C6",
+      "status": "pass",
+      "subject": "P06",
+      "detail": "printed face exterior (70.6 pt)"
+    },
+    {
+      "check": "C6",
+      "status": "pass",
+      "subject": "P07",
+      "detail": "printed face exterior (71.1 pt)"
+    },
+    {
+      "check": "C6",
+      "status": "pass",
+      "subject": "P08",
+      "detail": "printed face exterior (22.6 pt)"
+    },
+    {
+      "check": "C6",
+      "status": "pass",
+      "subject": "P09",
+      "detail": "printed face exterior (70.6 pt)"
+    },
+    {
+      "check": "C6",
+      "status": "pass",
+      "subject": "P10",
+      "detail": "printed face exterior (71.1 pt)"
+    },
+    {
+      "check": "C6",
+      "status": "pass",
+      "subject": "P12",
+      "detail": "printed face exterior (76.1 pt)"
+    },
+    {
+      "check": "C6",
+      "status": "pass",
+      "subject": "P14",
+      "detail": "printed face exterior (71.1 pt)"
+    },
+    {
+      "check": "C6",
+      "status": "pass",
+      "subject": "P15",
+      "detail": "printed face exterior (70.5 pt)"
+    },
+    {
+      "check": "C6",
+      "status": "pass",
+      "subject": "P16",
+      "detail": "printed face exterior (71.1 pt)"
+    },
+    {
+      "check": "C6",
+      "status": "pass",
+      "subject": "P17",
+      "detail": "printed face exterior (22.8 pt)"
+    },
+    {
+      "check": "C6",
+      "status": "pass",
+      "subject": "P18",
+      "detail": "printed face exterior (70.5 pt)"
+    },
+    {
+      "check": "C6",
+      "status": "pass",
+      "subject": "P19",
+      "detail": "printed face exterior (70.5 pt)"
+    },
+    {
+      "check": "C6",
+      "status": "pass",
+      "subject": "P20",
+      "detail": "printed face exterior (71.1 pt)"
+    },
+    {
+      "check": "C6",
+      "status": "pass",
+      "subject": "P21",
+      "detail": "printed face exterior (71.1 pt)"
+    },
+    {
+      "check": "C6",
+      "status": "pass",
+      "subject": "P22",
+      "detail": "printed face exterior (62.7 pt)"
+    },
+    {
+      "check": "C6",
+      "status": "pass",
+      "subject": "P23",
+      "detail": "printed face exterior (70.6 pt)"
+    }
+  ],
+  "objectFrame": {
+    "sources": {
+      "up": [
+        "P08",
+        "P17"
+      ],
+      "forward": [
+        "P02",
+        "P12",
+        "P22"
+      ],
+      "right": [
+        "P04",
+        "P05",
+        "P06",
+        "P07",
+        "P09",
+        "P10"
+      ]
+    },
+    "up": [
+      -0.0002,
+      0,
+      -1
+    ],
+    "forward": [
+      0.0002,
+      -1,
+      0
+    ],
+    "right": [
+      -1,
+      -0.0009,
+      0.0004
+    ],
+    "full": {
+      "up": [
+        -0.0002,
+        0,
+        -1
+      ],
+      "forward": [
+        0.0002,
+        -1,
+        0
+      ],
+      "right": [
+        -1,
+        -0.0002,
+        0.0002
+      ]
+    }
+  },
+  "hinges": [
+    {
+      "foldId": "F07D",
+      "panels": [
+        "P16",
+        "P17"
+      ],
+      "parent": "P17",
+      "child": "P16",
+      "thetaDeg": -90,
+      "gapPt": 0,
+      "straightnessPt": 0
+    },
+    {
+      "foldId": "F08D",
+      "panels": [
+        "P17",
+        "P18"
+      ],
+      "parent": "P17",
+      "child": "P18",
+      "thetaDeg": -90,
+      "gapPt": 0,
+      "straightnessPt": 0
+    },
+    {
+      "foldId": "F09",
+      "panels": [
+        "P12",
+        "P17"
+      ],
+      "parent": "P17",
+      "child": "P12",
+      "thetaDeg": -90,
+      "gapPt": 0,
+      "straightnessPt": 0
+    },
+    {
+      "foldId": "F14",
+      "panels": [
+        "P17",
+        "P22"
+      ],
+      "parent": "P17",
+      "child": "P22",
+      "thetaDeg": -90,
+      "gapPt": 0,
+      "straightnessPt": 0
+    },
+    {
+      "foldId": "F10",
+      "panels": [
+        "P14",
+        "P16"
+      ],
+      "parent": "P16",
+      "child": "P14",
+      "thetaDeg": 0,
+      "gapPt": 0,
+      "straightnessPt": 0
+    },
+    {
+      "foldId": "F12",
+      "panels": [
+        "P16",
+        "P20"
+      ],
+      "parent": "P16",
+      "child": "P20",
+      "thetaDeg": 0,
+      "gapPt": 0,
+      "straightnessPt": 0
+    },
+    {
+      "foldId": "F11",
+      "panels": [
+        "P15",
+        "P18"
+      ],
+      "parent": "P18",
+      "child": "P15",
+      "thetaDeg": 0,
+      "gapPt": 0,
+      "straightnessPt": 0
+    },
+    {
+      "foldId": "F13",
+      "panels": [
+        "P18",
+        "P19"
+      ],
+      "parent": "P18",
+      "child": "P19",
+      "thetaDeg": 0,
+      "gapPt": 0,
+      "straightnessPt": 0
+    },
+    {
+      "foldId": "F06",
+      "panels": [
+        "P08",
+        "P12"
+      ],
+      "parent": "P12",
+      "child": "P08",
+      "thetaDeg": -90,
+      "gapPt": 0,
+      "straightnessPt": 0
+    },
+    {
+      "foldId": "F07C",
+      "panels": [
+        "P12",
+        "P13"
+      ],
+      "parent": "P12",
+      "child": "P13",
+      "thetaDeg": -90,
+      "gapPt": 0,
+      "straightnessPt": 0
+    },
+    {
+      "foldId": "F08C",
+      "panels": [
+        "P11",
+        "P12"
+      ],
+      "parent": "P12",
+      "child": "P11",
+      "thetaDeg": -90,
+      "gapPt": 0,
+      "straightnessPt": 0
+    },
+    {
+      "foldId": "F07E",
+      "panels": [
+        "P21",
+        "P22"
+      ],
+      "parent": "P22",
+      "child": "P21",
+      "thetaDeg": -90,
+      "gapPt": 0,
+      "straightnessPt": 0
+    },
+    {
+      "foldId": "F08E",
+      "panels": [
+        "P22",
+        "P23"
+      ],
+      "parent": "P22",
+      "child": "P23",
+      "thetaDeg": -90,
+      "gapPt": 0,
+      "straightnessPt": 0
+    },
+    {
+      "foldId": "F01",
+      "panels": [
+        "P02",
+        "P08"
+      ],
+      "parent": "P08",
+      "child": "P02",
+      "thetaDeg": -90,
+      "gapPt": 0,
+      "straightnessPt": 0
+    },
+    {
+      "foldId": "F07B",
+      "panels": [
+        "P07",
+        "P08"
+      ],
+      "parent": "P08",
+      "child": "P07",
+      "thetaDeg": -90,
+      "gapPt": 0,
+      "straightnessPt": 0
+    },
+    {
+      "foldId": "F08B",
+      "panels": [
+        "P06",
+        "P08"
+      ],
+      "parent": "P08",
+      "child": "P06",
+      "thetaDeg": -90,
+      "gapPt": 0,
+      "straightnessPt": 0
+    },
+    {
+      "foldId": "F07A",
+      "panels": [
+        "P01",
+        "P02"
+      ],
+      "parent": "P02",
+      "child": "P01",
+      "thetaDeg": -90,
+      "gapPt": 0,
+      "straightnessPt": 0
+    },
+    {
+      "foldId": "F08A",
+      "panels": [
+        "P02",
+        "P03"
+      ],
+      "parent": "P02",
+      "child": "P03",
+      "thetaDeg": -90,
+      "gapPt": 0,
+      "straightnessPt": 0
+    },
+    {
+      "foldId": "F02",
+      "panels": [
+        "P04",
+        "P07"
+      ],
+      "parent": "P07",
+      "child": "P04",
+      "thetaDeg": 0,
+      "gapPt": 0,
+      "straightnessPt": 0
+    },
+    {
+      "foldId": "F05",
+      "panels": [
+        "P07",
+        "P10"
+      ],
+      "parent": "P07",
+      "child": "P10",
+      "thetaDeg": 0,
+      "gapPt": 0,
+      "straightnessPt": 0
+    },
+    {
+      "foldId": "F03",
+      "panels": [
+        "P05",
+        "P06"
+      ],
+      "parent": "P06",
+      "child": "P05",
+      "thetaDeg": 0,
+      "gapPt": 0,
+      "straightnessPt": 0
+    },
+    {
+      "foldId": "F04",
+      "panels": [
+        "P06",
+        "P09"
+      ],
+      "parent": "P06",
+      "child": "P09",
+      "thetaDeg": 0,
+      "gapPt": 0,
+      "straightnessPt": 0
+    }
+  ],
+  "panels": [
+    {
+      "panel": "P01",
+      "status": "computed",
+      "path": [
+        "F09",
+        "F06",
+        "F01",
+        "F07A"
+      ],
+      "transform": {
+        "R": [
+          [
+            0.0009,
+            0.0009,
+            -1
+          ],
+          [
+            -1,
+            0.0007,
+            -0.0009
+          ],
+          [
+            0.0007,
+            1,
+            0.0009
+          ]
+        ],
+        "t": [
+          105.2198,
+          -223.574,
+          -45.4608
+        ]
+      },
+      "normal": [
+        -1,
+        -0.0009,
+        0.0009
+      ],
+      "xAxis": [
+        0.0009,
+        -1,
+        0.0007
+      ],
+      "yAxis": [
+        0.0009,
+        0.0007,
+        1
+      ],
+      "vertices": [
+        [
+          105.35,
+          -328.7839,
+          -2.8881
+        ],
+        [
+          105.3133,
+          -287.349,
+          -4.3133
+        ],
+        [
+          105.2785,
+          -287.3758,
+          -41.0773
+        ],
+        [
+          105.3098,
+          -328.7839,
+          -45.3861
+        ]
+      ],
+      "centroid": [
+        105.3133,
+        -308.5727,
+        -23.4313
+      ],
+      "areaPt2": 1641.555
+    },
+    {
+      "panel": "P02",
+      "status": "computed",
+      "path": [
+        "F09",
+        "F06",
+        "F01"
+      ],
+      "transform": {
+        "R": [
+          [
+            1,
+            0.0002,
+            0.0009
+          ],
+          [
+            0.0009,
+            0,
+            -1
+          ],
+          [
+            -0.0002,
+            1,
+            0
+          ]
+        ],
+        "t": [
+          0.0998,
+          -328.8738,
+          -45.3611
+        ]
+      },
+      "normal": [
+        0.0009,
+        -1,
+        0
+      ],
+      "xAxis": [
+        1,
+        0.0009,
+        -0.0002
+      ],
+      "yAxis": [
+        0.0002,
+        0,
+        1
+      ],
+      "vertices": [
+        [
+          246.937,
+          -328.663,
+          -2.896
+        ],
+        [
+          105.35,
+          -328.7839,
+          -2.8881
+        ],
+        [
+          105.3098,
+          -328.7839,
+          -45.3861
+        ],
+        [
+          246.9837,
+          -328.663,
+          -45.444
+        ]
+      ],
+      "centroid": [
+        176.159,
+        -328.7234,
+        -24.1557
+      ],
+      "areaPt2": 6022.505
+    },
+    {
+      "panel": "P03",
+      "status": "computed",
+      "path": [
+        "F09",
+        "F06",
+        "F01",
+        "F08A"
+      ],
+      "transform": {
+        "R": [
+          [
+            -0.0009,
+            -0.0011,
+            1
+          ],
+          [
+            1,
+            0.0013,
+            0.0009
+          ],
+          [
+            -0.0013,
+            1,
+            0.0011
+          ]
+        ],
+        "t": [
+          247.1941,
+          -575.5466,
+          -45.0902
+        ]
+      },
+      "normal": [
+        1,
+        0.0009,
+        0.0011
+      ],
+      "xAxis": [
+        -0.0009,
+        1,
+        -0.0013
+      ],
+      "yAxis": [
+        -0.0011,
+        0.0013,
+        1
+      ],
+      "vertices": [
+        [
+          246.9429,
+          -286.3813,
+          -41.1297
+        ],
+        [
+          246.9025,
+          -286.3329,
+          -4.3657
+        ],
+        [
+          246.937,
+          -328.663,
+          -2.896
+        ],
+        [
+          246.9837,
+          -328.663,
+          -45.444
+        ]
+      ],
+      "centroid": [
+        246.942,
+        -308.0244,
+        -23.4721
+      ],
+      "areaPt2": 1677.61
+    },
+    {
+      "panel": "P04",
+      "status": "computed",
+      "path": [
+        "F09",
+        "F06",
+        "F07B",
+        "F02"
+      ],
+      "transform": {
+        "R": [
+          [
+            -0.0004,
+            0.0011,
+            -1
+          ],
+          [
+            -0.0004,
+            -1,
+            -0.0011
+          ],
+          [
+            -1,
+            0.0004,
+            0.0004
+          ]
+        ],
+        "t": [
+          105.3528,
+          -328.7436,
+          59.8239
+        ]
+      },
+      "normal": [
+        -1,
+        -0.0011,
+        0.0004
+      ],
+      "xAxis": [
+        -0.0004,
+        -0.0004,
+        -1
+      ],
+      "yAxis": [
+        0.0011,
+        -1,
+        0.0004
+      ],
+      "vertices": [
+        [
+          105.3098,
+          -328.7839,
+          -45.3861
+        ],
+        [
+          105.3267,
+          -328.7673,
+          -3.9811
+        ],
+        [
+          105.2827,
+          -287.5213,
+          -4.0556
+        ]
+      ],
+      "centroid": [
+        105.3064,
+        -315.0242,
+        -17.8076
+      ],
+      "areaPt2": 853.889
+    },
+    {
+      "panel": "P05",
+      "status": "computed",
+      "path": [
+        "F09",
+        "F06",
+        "F08B",
+        "F03"
+      ],
+      "transform": {
+        "R": [
+          [
+            0.0004,
+            0.0007,
+            1
+          ],
+          [
+            0,
+            -1,
+            0.0007
+          ],
+          [
+            1,
+            0,
+            -0.0004
+          ]
+        ],
+        "t": [
+          246.8827,
+          -328.6815,
+          -292.328
+        ]
+      },
+      "normal": [
+        1,
+        0.0007,
+        -0.0004
+      ],
+      "xAxis": [
+        0.0004,
+        0,
+        1
+      ],
+      "yAxis": [
+        0.0007,
+        -1,
+        0
+      ],
+      "vertices": [
+        [
+          246.9711,
+          -286.3878,
+          -3.2132
+        ],
+        [
+          247.0011,
+          -328.7728,
+          -3.168
+        ],
+        [
+          246.9837,
+          -328.663,
+          -45.444
+        ]
+      ],
+      "centroid": [
+        246.9853,
+        -314.6078,
+        -17.2751
+      ],
+      "areaPt2": 895.911
+    },
+    {
+      "panel": "P06",
+      "status": "computed",
+      "path": [
+        "F09",
+        "F06",
+        "F08B"
+      ],
+      "transform": {
+        "R": [
+          [
+            0.0004,
+            0.0007,
+            1
+          ],
+          [
+            0,
+            -1,
+            0.0007
+          ],
+          [
+            1,
+            0,
+            -0.0004
+          ]
+        ],
+        "t": [
+          246.8827,
+          -328.6815,
+          -292.328
+        ]
+      },
+      "normal": [
+        1,
+        0.0007,
+        -0.0004
+      ],
+      "xAxis": [
+        0.0004,
+        0,
+        1
+      ],
+      "yAxis": [
+        0.0007,
+        -1,
+        0
+      ],
+      "vertices": [
+        [
+          246.9311,
+          -229.6828,
+          -3.1618
+        ],
+        [
+          246.9711,
+          -286.3878,
+          -3.2132
+        ],
+        [
+          246.9837,
+          -328.663,
+          -45.444
+        ],
+        [
+          246.8838,
+          -187.068,
+          -45.444
+        ]
+      ],
+      "centroid": [
+        246.9412,
+        -257.9239,
+        -27.3307
+      ],
+      "areaPt2": 4189.681
+    },
+    {
+      "panel": "P07",
+      "status": "computed",
+      "path": [
+        "F09",
+        "F06",
+        "F07B"
+      ],
+      "transform": {
+        "R": [
+          [
+            -0.0004,
+            0.0011,
+            -1
+          ],
+          [
+            -0.0004,
+            -1,
+            -0.0011
+          ],
+          [
+            -1,
+            0.0004,
+            0.0004
+          ]
+        ],
+        "t": [
+          105.3528,
+          -328.7436,
+          59.8239
+        ]
+      },
+      "normal": [
+        -1,
+        -0.0011,
+        0.0004
+      ],
+      "xAxis": [
+        -0.0004,
+        -0.0004,
+        -1
+      ],
+      "yAxis": [
+        0.0011,
+        -1,
+        0.0004
+      ],
+      "vertices": [
+        [
+          105.2827,
+          -287.5213,
+          -4.0556
+        ],
+        [
+          105.2194,
+          -228.0844,
+          -4.0795
+        ],
+        [
+          105.1588,
+          -187.086,
+          -45.386
+        ],
+        [
+          105.3098,
+          -328.7839,
+          -45.3861
+        ]
+      ],
+      "centroid": [
+        105.2415,
+        -257.8847,
+        -27.5432
+      ],
+      "areaPt2": 4155.356
+    },
+    {
+      "panel": "P08",
+      "status": "computed",
+      "path": [
+        "F09",
+        "F06"
+      ],
+      "transform": {
+        "R": [
+          [
+            1,
+            0.0007,
+            -0.0004
+          ],
+          [
+            0.0007,
+            -1,
+            0
+          ],
+          [
+            -0.0004,
+            0,
+            -1
+          ]
+        ],
+        "t": [
+          0.0998,
+          -328.8557,
+          -45.343
+        ]
+      },
+      "normal": [
+        -0.0004,
+        0,
+        -1
+      ],
+      "xAxis": [
+        1,
+        0.0007,
+        -0.0004
+      ],
+      "yAxis": [
+        0.0007,
+        -1,
+        0
+      ],
+      "vertices": [
+        [
+          246.9837,
+          -328.663,
+          -45.444
+        ],
+        [
+          105.3098,
+          -328.7839,
+          -45.3861
+        ],
+        [
+          105.1588,
+          -187.086,
+          -45.386
+        ],
+        [
+          246.8838,
+          -187.068,
+          -45.444
+        ]
+      ],
+      "centroid": [
+        176.0754,
+        -257.896,
+        -45.415
+      ],
+      "areaPt2": 20071.237
+    },
+    {
+      "panel": "P09",
+      "status": "computed",
+      "path": [
+        "F09",
+        "F06",
+        "F08B",
+        "F04"
+      ],
+      "transform": {
+        "R": [
+          [
+            0.0004,
+            0.0007,
+            1
+          ],
+          [
+            0,
+            -1,
+            0.0007
+          ],
+          [
+            1,
+            0,
+            -0.0004
+          ]
+        ],
+        "t": [
+          246.8827,
+          -328.6815,
+          -292.328
+        ]
+      },
+      "normal": [
+        1,
+        0.0007,
+        -0.0004
+      ],
+      "xAxis": [
+        0.0004,
+        0,
+        1
+      ],
+      "yAxis": [
+        0.0007,
+        -1,
+        0
+      ],
+      "vertices": [
+        [
+          246.8838,
+          -187.068,
+          -45.444
+        ],
+        [
+          246.901,
+          -186.9998,
+          -3.162
+        ],
+        [
+          246.9311,
+          -229.6828,
+          -3.1618
+        ]
+      ],
+      "centroid": [
+        246.9053,
+        -201.2502,
+        -17.2559
+      ],
+      "areaPt2": 902.353
+    },
+    {
+      "panel": "P10",
+      "status": "computed",
+      "path": [
+        "F09",
+        "F06",
+        "F07B",
+        "F05"
+      ],
+      "transform": {
+        "R": [
+          [
+            -0.0004,
+            0.0011,
+            -1
+          ],
+          [
+            -0.0004,
+            -1,
+            -0.0011
+          ],
+          [
+            -1,
+            0.0004,
+            0.0004
+          ]
+        ],
+        "t": [
+          105.3528,
+          -328.7436,
+          59.8239
+        ]
+      },
+      "normal": [
+        -1,
+        -0.0011,
+        0.0004
+      ],
+      "xAxis": [
+        -0.0004,
+        -0.0004,
+        -1
+      ],
+      "yAxis": [
+        0.0011,
+        -1,
+        0.0004
+      ],
+      "vertices": [
+        [
+          105.2194,
+          -228.0844,
+          -4.0795
+        ],
+        [
+          105.1756,
+          -187.0374,
+          -4.038
+        ],
+        [
+          105.1588,
+          -187.086,
+          -45.386
+        ]
+      ],
+      "centroid": [
+        105.1846,
+        -200.7359,
+        -17.8345
+      ],
+      "areaPt2": 848.607
+    },
+    {
+      "panel": "P11",
+      "status": "computed",
+      "path": [
+        "F09",
+        "F08C"
+      ],
+      "transform": {
+        "R": [
+          [
+            0.0001,
+            0,
+            1
+          ],
+          [
+            -1,
+            -0.0001,
+            0.0001
+          ],
+          [
+            0.0001,
+            -1,
+            0
+          ]
+        ],
+        "t": [
+          246.8517,
+          59.7913,
+          -187.1006
+        ]
+      },
+      "normal": [
+        1,
+        0.0001,
+        0
+      ],
+      "xAxis": [
+        0.0001,
+        -1,
+        0.0001
+      ],
+      "yAxis": [
+        0,
+        -0.0001,
+        -1
+      ],
+      "vertices": [
+        [
+          246.884,
+          -187.068,
+          0
+        ],
+        [
+          246.8893,
+          -229.3446,
+          -4.2674
+        ],
+        [
+          246.8892,
+          -229.3494,
+          -41.2464
+        ],
+        [
+          246.8838,
+          -187.068,
+          -45.444
+        ]
+      ],
+      "centroid": [
+        246.8865,
+        -207.4838,
+        -22.7393
+      ],
+      "areaPt2": 1742.367
+    },
+    {
+      "panel": "P12",
+      "status": "computed",
+      "path": [
+        "F09"
+      ],
+      "transform": {
+        "R": [
+          [
+            1,
+            0.0001,
+            -0.0001
+          ],
+          [
+            0.0001,
+            0,
+            1
+          ],
+          [
+            0.0001,
+            -1,
+            0
+          ]
+        ],
+        "t": [
+          0.0238,
+          -187.0994,
+          -187.0994
+        ]
+      },
+      "normal": [
+        -0.0001,
+        1,
+        0
+      ],
+      "xAxis": [
+        1,
+        0.0001,
+        0.0001
+      ],
+      "yAxis": [
+        0.0001,
+        0,
+        -1
+      ],
+      "vertices": [
+        [
+          246.8838,
+          -187.068,
+          -45.444
+        ],
+        [
+          105.1588,
+          -187.086,
+          -45.386
+        ],
+        [
+          105.197,
+          -187.086,
+          0
+        ],
+        [
+          246.884,
+          -187.068,
+          0
+        ]
+      ],
+      "centroid": [
+        176.046,
+        -187.077,
+        -22.7085
+      ],
+      "areaPt2": 6435.588
+    },
+    {
+      "panel": "P13",
+      "status": "computed",
+      "path": [
+        "F09",
+        "F07C"
+      ],
+      "transform": {
+        "R": [
+          [
+            -0.0001,
+            -0.0008,
+            -1
+          ],
+          [
+            1,
+            0.001,
+            -0.0001
+          ],
+          [
+            0.001,
+            -1,
+            0.0008
+          ]
+        ],
+        "t": [
+          105.0527,
+          -292.1016,
+          -187.1878
+        ]
+      },
+      "normal": [
+        -1,
+        -0.0001,
+        0.0008
+      ],
+      "xAxis": [
+        -0.0001,
+        1,
+        0.001
+      ],
+      "yAxis": [
+        -0.0008,
+        0.001,
+        -1
+      ],
+      "vertices": [
+        [
+          105.1588,
+          -187.086,
+          -45.386
+        ],
+        [
+          105.1675,
+          -228.438,
+          -41.3061
+        ],
+        [
+          105.1986,
+          -228.4738,
+          -4.3261
+        ],
+        [
+          105.197,
+          -187.086,
+          0
+        ]
+      ],
+      "centroid": [
+        105.1804,
+        -207.0673,
+        -22.7492
+      ],
+      "areaPt2": 1703.738
+    },
+    {
+      "panel": "P14",
+      "status": "computed",
+      "path": [
+        "F07D",
+        "F10"
+      ],
+      "transform": {
+        "R": [
+          [
+            0,
+            -0.0002,
+            -1
+          ],
+          [
+            -0.0002,
+            1,
+            -0.0002
+          ],
+          [
+            1,
+            0.0002,
+            0
+          ]
+        ],
+        "t": [
+          105.1633,
+          0.0189,
+          -105.1633
+        ]
+      },
+      "normal": [
+        -1,
+        -0.0002,
+        0
+      ],
+      "xAxis": [
+        0,
+        -0.0002,
+        1
+      ],
+      "yAxis": [
+        -0.0002,
+        1,
+        0.0002
+      ],
+      "vertices": [
+        [
+          105.197,
+          -187.086,
+          0
+        ],
+        [
+          105.197,
+          -187.0795,
+          -41.392
+        ],
+        [
+          105.2044,
+          -228.4505,
+          -41.3984
+        ]
+      ],
+      "centroid": [
+        105.1995,
+        -200.872,
+        -27.5968
+      ],
+      "areaPt2": 856.212
+    },
+    {
+      "panel": "P15",
+      "status": "computed",
+      "path": [
+        "F08D",
+        "F11"
+      ],
+      "transform": {
+        "R": [
+          [
+            0,
+            -0.0003,
+            1
+          ],
+          [
+            -0.0003,
+            1,
+            0.0003
+          ],
+          [
+            -1,
+            -0.0003,
+            0
+          ]
+        ],
+        "t": [
+          246.8355,
+          0.064,
+          246.8355
+        ]
+      },
+      "normal": [
+        1,
+        0.0003,
+        0
+      ],
+      "xAxis": [
+        0,
+        -0.0003,
+        -1
+      ],
+      "yAxis": [
+        -0.0003,
+        1,
+        -0.0003
+      ],
+      "vertices": [
+        [
+          246.895,
+          -229.472,
+          -42.306
+        ],
+        [
+          246.884,
+          -187.081,
+          -42.276
+        ],
+        [
+          246.884,
+          -187.068,
+          0
+        ]
+      ],
+      "centroid": [
+        246.8877,
+        -201.207,
+        -28.194
+      ],
+      "areaPt2": 896.059
+    },
+    {
+      "panel": "P16",
+      "status": "computed",
+      "path": [
+        "F07D"
+      ],
+      "transform": {
+        "R": [
+          [
+            0,
+            -0.0002,
+            -1
+          ],
+          [
+            -0.0002,
+            1,
+            -0.0002
+          ],
+          [
+            1,
+            0.0002,
+            0
+          ]
+        ],
+        "t": [
+          105.1633,
+          0.0189,
+          -105.1633
+        ]
+      },
+      "normal": [
+        -1,
+        -0.0002,
+        0
+      ],
+      "xAxis": [
+        0,
+        -0.0002,
+        1
+      ],
+      "yAxis": [
+        -0.0002,
+        1,
+        0.0002
+      ],
+      "vertices": [
+        [
+          105.2044,
+          -228.4505,
+          -41.3984
+        ],
+        [
+          105.2145,
+          -284.1345,
+          -41.4095
+        ],
+        [
+          105.222,
+          -325.908,
+          0
+        ],
+        [
+          105.197,
+          -187.086,
+          0
+        ]
+      ],
+      "centroid": [
+        105.2095,
+        -256.4124,
+        -17.7524
+      ],
+      "areaPt2": 4026.653
+    },
+    {
+      "panel": "P17",
+      "status": "computed",
+      "path": [],
+      "transform": {
+        "R": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "t": [
+          0,
+          0,
+          0
+        ]
+      },
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "xAxis": [
+        1,
+        0,
+        0
+      ],
+      "yAxis": [
+        0,
+        1,
+        0
+      ],
+      "vertices": [
+        [
+          246.884,
+          -187.068,
+          0
+        ],
+        [
+          105.197,
+          -187.086,
+          0
+        ],
+        [
+          105.222,
+          -325.908,
+          0
+        ],
+        [
+          246.92,
+          -325.959,
+          0
+        ]
+      ],
+      "centroid": [
+        176.0616,
+        -256.5061,
+        0
+      ],
+      "areaPt2": 19674.946
+    },
+    {
+      "panel": "P18",
+      "status": "computed",
+      "path": [
+        "F08D"
+      ],
+      "transform": {
+        "R": [
+          [
+            0,
+            -0.0003,
+            1
+          ],
+          [
+            -0.0003,
+            1,
+            0.0003
+          ],
+          [
+            -1,
+            -0.0003,
+            0
+          ]
+        ],
+        "t": [
+          246.8355,
+          0.064,
+          246.8355
+        ]
+      },
+      "normal": [
+        1,
+        0.0003,
+        0
+      ],
+      "xAxis": [
+        0,
+        -0.0003,
+        -1
+      ],
+      "yAxis": [
+        -0.0003,
+        1,
+        -0.0003
+      ],
+      "vertices": [
+        [
+          246.9091,
+          -283.72,
+          -42.2589
+        ],
+        [
+          246.895,
+          -229.472,
+          -42.306
+        ],
+        [
+          246.884,
+          -187.068,
+          0
+        ],
+        [
+          246.92,
+          -325.959,
+          0
+        ]
+      ],
+      "centroid": [
+        246.902,
+        -256.5358,
+        -18.0529
+      ],
+      "areaPt2": 4083.227
+    },
+    {
+      "panel": "P19",
+      "status": "computed",
+      "path": [
+        "F08D",
+        "F13"
+      ],
+      "transform": {
+        "R": [
+          [
+            0,
+            -0.0003,
+            1
+          ],
+          [
+            -0.0003,
+            1,
+            0.0003
+          ],
+          [
+            -1,
+            -0.0003,
+            0
+          ]
+        ],
+        "t": [
+          246.8355,
+          0.064,
+          246.8355
+        ]
+      },
+      "normal": [
+        1,
+        0.0003,
+        0
+      ],
+      "xAxis": [
+        0,
+        -0.0003,
+        -1
+      ],
+      "yAxis": [
+        -0.0003,
+        1,
+        -0.0003
+      ],
+      "vertices": [
+        [
+          246.92,
+          -325.959,
+          0
+        ],
+        [
+          246.92,
+          -326.0809,
+          -42.24
+        ],
+        [
+          246.9091,
+          -283.72,
+          -42.2589
+        ]
+      ],
+      "centroid": [
+        246.9164,
+        -311.92,
+        -28.1663
+      ],
+      "areaPt2": 894.672
+    },
+    {
+      "panel": "P20",
+      "status": "computed",
+      "path": [
+        "F07D",
+        "F12"
+      ],
+      "transform": {
+        "R": [
+          [
+            0,
+            -0.0002,
+            -1
+          ],
+          [
+            -0.0002,
+            1,
+            -0.0002
+          ],
+          [
+            1,
+            0.0002,
+            0
+          ]
+        ],
+        "t": [
+          105.1633,
+          0.0189,
+          -105.1633
+        ]
+      },
+      "normal": [
+        -1,
+        -0.0002,
+        0
+      ],
+      "xAxis": [
+        0,
+        -0.0002,
+        1
+      ],
+      "yAxis": [
+        -0.0002,
+        1,
+        0.0002
+      ],
+      "vertices": [
+        [
+          105.2145,
+          -284.1345,
+          -41.4095
+        ],
+        [
+          105.222,
+          -325.9745,
+          -41.417
+        ],
+        [
+          105.222,
+          -325.908,
+          0
+        ]
+      ],
+      "centroid": [
+        105.2195,
+        -312.0057,
+        -27.6088
+      ],
+      "areaPt2": 866.45
+    },
+    {
+      "panel": "P21",
+      "status": "computed",
+      "path": [
+        "F14",
+        "F07E"
+      ],
+      "transform": {
+        "R": [
+          [
+            -0.0004,
+            -0.0008,
+            -1
+          ],
+          [
+            -1,
+            -0.0004,
+            0.0004
+          ],
+          [
+            -0.0004,
+            1,
+            -0.0008
+          ]
+        ],
+        "t": [
+          104.997,
+          -220.8314,
+          325.9548
+        ]
+      },
+      "normal": [
+        -1,
+        0.0004,
+        -0.0008
+      ],
+      "xAxis": [
+        -0.0004,
+        -1,
+        -0.0004
+      ],
+      "yAxis": [
+        -0.0008,
+        -0.0004,
+        1
+      ],
+      "vertices": [
+        [
+          105.222,
+          -325.908,
+          0
+        ],
+        [
+          105.2404,
+          -284.4891,
+          -4.2775
+        ],
+        [
+          105.2701,
+          -284.4726,
+          -41.1585
+        ],
+        [
+          105.2563,
+          -325.908,
+          -42.568
+        ]
+      ],
+      "centroid": [
+        105.247,
+        -305.6887,
+        -21.9853
+      ],
+      "areaPt2": 1645.662
+    },
+    {
+      "panel": "P22",
+      "status": "computed",
+      "path": [
+        "F14"
+      ],
+      "transform": {
+        "R": [
+          [
+            1,
+            -0.0004,
+            -0.0004
+          ],
+          [
+            -0.0004,
+            0,
+            -1
+          ],
+          [
+            0.0004,
+            1,
+            0
+          ]
+        ],
+        "t": [
+          -0.1173,
+          -325.8701,
+          325.8701
+        ]
+      },
+      "normal": [
+        -0.0004,
+        -1,
+        0
+      ],
+      "xAxis": [
+        1,
+        -0.0004,
+        0.0004
+      ],
+      "yAxis": [
+        -0.0004,
+        0,
+        1
+      ],
+      "vertices": [
+        [
+          105.2563,
+          -325.908,
+          -42.568
+        ],
+        [
+          246.8613,
+          -325.959,
+          -42.538
+        ],
+        [
+          246.92,
+          -325.959,
+          0
+        ],
+        [
+          105.222,
+          -325.908,
+          0
+        ]
+      ],
+      "centroid": [
+        176.0566,
+        -325.9335,
+        -21.2742
+      ],
+      "areaPt2": 6027.707
+    },
+    {
+      "panel": "P23",
+      "status": "computed",
+      "path": [
+        "F14",
+        "F08E"
+      ],
+      "transform": {
+        "R": [
+          [
+            0.0004,
+            0.0014,
+            1
+          ],
+          [
+            1,
+            -0.0017,
+            -0.0004
+          ],
+          [
+            0.0017,
+            1,
+            -0.0014
+          ]
+        ],
+        "t": [
+          247.2801,
+          -573.4458,
+          325.5287
+        ]
+      },
+      "normal": [
+        1,
+        -0.0004,
+        -0.0014
+      ],
+      "xAxis": [
+        0.0004,
+        1,
+        0.0017
+      ],
+      "yAxis": [
+        0.0014,
+        -0.0017,
+        1
+      ],
+      "vertices": [
+        [
+          246.8613,
+          -325.959,
+          -42.538
+        ],
+        [
+          246.8786,
+          -283.6475,
+          -41.0474
+        ],
+        [
+          246.9295,
+          -283.7117,
+          -4.1665
+        ],
+        [
+          246.92,
+          -325.959,
+          0
+        ]
+      ],
+      "centroid": [
+        246.8972,
+        -305.3214,
+        -21.9275
+      ],
+      "areaPt2": 1678.828
+    }
+  ]
+}

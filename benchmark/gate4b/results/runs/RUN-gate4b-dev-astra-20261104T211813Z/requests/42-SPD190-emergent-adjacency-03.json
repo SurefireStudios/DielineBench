@@ -1,0 +1,73 @@
+{
+  "runId": "RUN-gate4b-dev-astra-20261104T211813Z",
+  "n": 42,
+  "taskId": "SPD190-emergent-adjacency-03",
+  "model": "astra",
+  "provider": "openai",
+  "requestedModel": "gpt-6-astra",
+  "resolvedModel": "gpt-6-astra",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Responses API, non-streaming, store: false (no server-side conversation state)",
+    "temperature": "not sent: not documented for GPT-6 Astra with reasoning; provider default sampling",
+    "topP": "not sent",
+    "reasoning": "reasoning.effort max (highest documented level for gpt-6-astra); no reasoning summary requested",
+    "effort": "max",
+    "maxOutputTokens": 128000,
+    "maxOutputTokensNote": "documented maximum for gpt-6-astra; caps reasoning and visible output together",
+    "imageResolution": "input_image detail \"original\" (documented for gpt-6-astra as preserving the image's dimensions)",
+    "system": "none (no instructions field)",
+    "transport": "node:https, 60 min timeout, no response-header timeout"
+  },
+  "promptSha256": "a01aa82f5a2822ffc95eec156ada9a1ec0fc47ade06ef3627c5f71679213d69e",
+  "imageSha256": "b8efc5a3b785df144df1613ba4889d060222c9fb9d71abe6dda4c323353ea0b3",
+  "requestBodySha256": "b4d7e6f06401f387b9ca16769e5f1dd2854c16c952da89076d149385fe31357c",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "gpt-6-astra",
+      "input_image",
+      "input_text",
+      "max",
+      "original",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-04T22:34:01.364Z",
+  "responseTimestamp": "2026-11-04T22:35:30.727Z",
+  "latencyMs": 89363,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "x-request-id": "req_59dfbf31ffa14b4cbae25de89fb1acb2"
+  },
+  "providerResponseId": "resp_026476f3e1113075016aebb2d980c087d09383019d5d25cd3d",
+  "finish": "completed",
+  "usage": {
+    "input_tokens": 1951,
+    "input_tokens_details": {
+      "cache_write_tokens": 1948,
+      "cached_tokens": 0
+    },
+    "output_tokens": 3306,
+    "output_tokens_details": {
+      "reasoning_tokens": 3299
+    },
+    "total_tokens": 5257
+  },
+  "rawResponse": {
+    "file": "raw/42-SPD190-emergent-adjacency-03.response.raw",
+    "sha256": "e4bbdd6996383bc85f227c6aa9902f01063e9e072da3662cd8d8c16463e34664",
+    "bytes": 51989,
+    "json": true
+  },
+  "visibleText": "yes",
+  "parsedAnswer": "yes",
+  "grade": {
+    "graderVersion": "dielinebench.gate4b.grader/1",
+    "answer": "yes",
+    "rule": "strict",
+    "strictFormat": true,
+    "correct": true
+  },
+  "retryHistory": []
+}

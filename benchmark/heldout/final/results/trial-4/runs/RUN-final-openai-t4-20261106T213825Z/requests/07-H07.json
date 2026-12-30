@@ -1,0 +1,74 @@
+{
+  "runId": "RUN-final-openai-t4-20261106T213825Z",
+  "n": 7,
+  "trial": 4,
+  "taskId": "H07",
+  "model": "openai",
+  "provider": "openai",
+  "requestedModel": "gpt-5.6-sol",
+  "resolvedModel": "gpt-5.6-sol",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Responses API, non-streaming, store: false (no server-side conversation state)",
+    "temperature": "not sent: not documented as supported for GPT-5.6 Sol with reasoning; provider default sampling",
+    "topP": "not sent",
+    "reasoning": "reasoning.effort high; no reasoning summary requested",
+    "effort": "high",
+    "maxOutputTokens": 32000,
+    "maxOutputTokensNote": "max_output_tokens caps reasoning and visible output together",
+    "imageResolution": "input_image detail \"original\" (full resolution, as documented for GPT-5.6)",
+    "system": "none (no instructions field)"
+  },
+  "promptSha256": "9c5d51fcae560f5fac9637a6ead784a5a55aa64a16b67462d5f393dd0399110b",
+  "imageSha256": "b8d0e4c19bf5b220fe24d7074026bd701eb0cc484e7d81a0ae706264ca3367b5",
+  "requestBodySha256": "d9183bcd5da484775170f46bfdeb06c694acce4548bdd8afbbd3f984c9baf153",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "gpt-5.6-sol",
+      "high",
+      "input_image",
+      "input_text",
+      "original",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-06T21:41:46.854Z",
+  "responseTimestamp": "2026-11-06T21:42:01.531Z",
+  "latencyMs": 14677,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "x-request-id": "req_2b03c22ea5e340f3bfac865ff0d16666"
+  },
+  "providerResponseId": "resp_06d4186415b25a7f016aee499af8d887d0ad1a6e6df3fa8939",
+  "finish": "completed",
+  "usage": {
+    "input_tokens": 2163,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 2160
+    },
+    "output_tokens": 1107,
+    "output_tokens_details": {
+      "reasoning_tokens": 1034
+    },
+    "total_tokens": 3270
+  },
+  "rawResponse": {
+    "file": "raw/07-H07.response.raw",
+    "sha256": "f5ff8eac2c3743843fb8b4c765ed4063caad3fe05c6b19ac9e35693e8db14b29",
+    "bytes": 18938,
+    "json": true
+  },
+  "visibleText": "Panel P23 is the front wall, so P04 folds over the top edge of the opposite wall and down into the tray. Since the logo’s top points away from P12 on the flat sheet, that direction becomes downward after P04 folds inward. Viewed straight on from inside, the logo is upside down.\n\nFinal answer: down",
+  "parsedAnswer": "down",
+  "grade": {
+    "graderVersion": "dielinebench.gate5.grader/2",
+    "answer": "down",
+    "rule": "final-line",
+    "strictFormat": true,
+    "valid": true,
+    "correct": true
+  },
+  "retryHistory": []
+}

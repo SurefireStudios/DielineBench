@@ -1,0 +1,121 @@
+{
+  "schemaVersion": "dielinebench.pilot5.gold/1",
+  "caseId": "DB-P01-CF1",
+  "sourceDesign": "SPD372A",
+  "capability": "structural_reading",
+  "counterfactualOf": "DB-P01",
+  "counterfactualKind": "placement: the frozen source structure is unchanged; one synthetic mark is moved so that a known geometric relationship and the gold answer change",
+  "oracle": {
+    "modelFile": "corpus/pool/oracle-models/SPD372A.json",
+    "modelSha256": "2638b37735949d6935da1b7e91e1594ec88a60e230b087e6954ed0eba5c23246",
+    "tolerances": {
+      "bandPt": 3,
+      "onLinePt": 1.5,
+      "edgeMatchPt": 1,
+      "minSharedPt": 3
+    }
+  },
+  "graderVersion": "dielinebench.pilot5.grader/2",
+  "expectedResponse": {
+    "panels": 3,
+    "pieces": 1,
+    "X": "cut",
+    "Y": "cut"
+  },
+  "requirements": [
+    {
+      "id": "panels",
+      "key": "panels",
+      "type": "int",
+      "expected": 3
+    },
+    {
+      "id": "pieces",
+      "key": "pieces",
+      "type": "int",
+      "expected": 1
+    },
+    {
+      "id": "X",
+      "key": "X",
+      "type": "enum",
+      "options": [
+        "cut",
+        "crease"
+      ],
+      "expected": "cut"
+    },
+    {
+      "id": "Y",
+      "key": "Y",
+      "type": "enum",
+      "options": [
+        "cut",
+        "crease"
+      ],
+      "expected": "cut"
+    }
+  ],
+  "evidence": [
+    {
+      "object": "panels",
+      "oracle": "panelCount",
+      "input": null,
+      "result": 3,
+      "explanation": "The frozen model has 3 panels."
+    },
+    {
+      "object": "pieces",
+      "oracle": "pieceCount",
+      "input": null,
+      "result": 1,
+      "explanation": "The frozen model has 1 piece(s)."
+    },
+    {
+      "object": "X",
+      "oracle": "lineKind",
+      "input": {
+        "x": 125.845,
+        "y": 255
+      },
+      "result": {
+        "status": "cut",
+        "lines": [
+          "C01"
+        ],
+        "distance": 0
+      },
+      "clarity": {
+        "band": 12,
+        "result": {
+          "nearestOtherLine": 33.417
+        }
+      },
+      "explanation": "Arrow X points at C01, a cut line; no other line is within 12 units of the point it aims at."
+    },
+    {
+      "object": "Y",
+      "oracle": "lineKind",
+      "input": {
+        "x": 255,
+        "y": 357.038
+      },
+      "result": {
+        "status": "cut",
+        "lines": [
+          "C01"
+        ],
+        "distance": 0
+      },
+      "clarity": {
+        "band": 12,
+        "result": {
+          "nearestOtherLine": 95.738
+        }
+      },
+      "explanation": "Arrow Y points at C01, a cut line; no other line is within 12 units of the point it aims at."
+    }
+  ],
+  "dependencies": [],
+  "humanJudgement": "none in the answer: every expected value is computed by the frozen Gate 1 oracles from the stored artwork coordinates"
+}

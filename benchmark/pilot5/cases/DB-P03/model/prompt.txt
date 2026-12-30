@@ -1,0 +1,12 @@
+The image shows a flat packaging dieline: the drawing a die-cutter uses, seen flat before folding.
+- Solid black lines are cut lines: the board is cut through there.
+- Dashed black lines are crease lines: the board is folded there but stays connected.
+- The board/material is the area inside each separate piece’s outer solid cut boundary. A dieline may contain more than one separate piece. Everything outside all such boundaries is empty space.
+
+The magenta dots are labelled A, B, C, D, E, F, G, H, I and J. The position that counts is the centre of each dot.
+Two points are on the same panel if you can travel from one to the other over the board without crossing or touching any cut or crease line.
+
+For each pair below, are the two dots on the same panel? Pairs: A-B, C-D, E-F, G-H, I-J.
+
+Reply with only the JSON object below, filled in, and nothing else.
+{"A-B": "same" | "different", "C-D": "same" | "different", "E-F": "same" | "different", "G-H": "same" | "different", "I-J": "same" | "different"}

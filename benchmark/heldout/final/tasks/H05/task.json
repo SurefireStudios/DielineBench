@@ -1,0 +1,178 @@
+{
+  "schemaVersion": "dielinebench.gate5.task/1",
+  "designId": "SPD256",
+  "type": "orientation",
+  "panel": "P14",
+  "view": "inside",
+  "rotationDeg": 0,
+  "gold": "left",
+  "hingesFromAnchor": 2,
+  "taskId": "H05",
+  "pair": null,
+  "flatDirection": "up",
+  "capability": "Physical Orientation Reasoning",
+  "determinacy": "proven",
+  "determinacyEvidence": {
+    "designId": "SPD256",
+    "panel": "P14",
+    "view": "inside",
+    "status": "proven",
+    "reasons": [],
+    "path": [
+      "F12C",
+      "F10"
+    ],
+    "searched": {
+      "folds": [
+        "F07",
+        "F16",
+        "F12C",
+        "F13C",
+        "F10"
+      ],
+      "combinations": 3125,
+      "survivors": 2
+    },
+    "directions": {
+      "0": [
+        "left"
+      ],
+      "90": [
+        "up"
+      ],
+      "180": [
+        "right"
+      ],
+      "270": [
+        "down"
+      ]
+    },
+    "survivors": [
+      "F07=M90 F16=M90 F12C=M90 F13C=M90 F10=M180",
+      "F07=M90 F16=M90 F12C=M90 F13C=M90 F10=V180"
+    ],
+    "recordAmongSurvivors": true,
+    "gold": {
+      "0": "left",
+      "90": "up",
+      "180": "right",
+      "270": "down"
+    }
+  },
+  "assemblySentence": "The finished object is an open-top tray. The printed side is on the outside of its base and four walls. Any panel beyond a wall folds over that wall's top edge and goes down inside the tray.",
+  "viewingFrame": {
+    "vertical": {
+      "panel": "P12",
+      "face": "bottom"
+    },
+    "front": "P23"
+  },
+  "sources": {
+    "annotationSha256": "40a2d5f150c685e1345264d4975f691534388b966a8c456685fce8c371c55f84",
+    "kitManifestSha256": "10ab5307329ceec01ec17a195391b24ee594f76e95d75750dbbc6f8ea98ac98d",
+    "oracleModelSha256": "fef6b2703df1b96b960f4411f02060352ce713896b253572c1c61f1677c43a2e"
+  },
+  "flatGeometrySha256": "b7fb35d0437f6043088ea95c302f0c159b65ebe0ca442489645bcc1462eb2a25",
+  "artworkSpec": {
+    "kind": "arrow",
+    "panel": "P14",
+    "rotationDeg": 0,
+    "center": {
+      "x": 151,
+      "y": 163
+    },
+    "radiusPt": 11
+  },
+  "artworkSpecSha256": "0541c512ef288c5dd184c0ef048f046828a065ded5090b16c077df1337c333b5",
+  "renderSpec": {
+    "schemaVersion": "dielinebench.gate4b.render/1",
+    "geometrySha256": "b7fb35d0437f6043088ea95c302f0c159b65ebe0ca442489645bcc1462eb2a25",
+    "shaded": [
+      "P14",
+      "P12",
+      "P23"
+    ],
+    "labels": [
+      {
+        "panel": "P14",
+        "heightPt": 8,
+        "box": {
+          "x": 141,
+          "y": 176,
+          "w": 20,
+          "h": 8
+        }
+      },
+      {
+        "panel": "P12",
+        "heightPt": 9,
+        "box": {
+          "x": 243.75,
+          "y": 186.5,
+          "w": 22.5,
+          "h": 9
+        }
+      },
+      {
+        "panel": "P23",
+        "heightPt": 9,
+        "box": {
+          "x": 208.75,
+          "y": 118.5,
+          "w": 22.5,
+          "h": 9
+        }
+      }
+    ],
+    "artwork": {
+      "kind": "arrow",
+      "panel": "P14",
+      "rotationDeg": 0,
+      "center": {
+        "x": 151,
+        "y": 163
+      },
+      "radiusPt": 11
+    },
+    "page": {
+      "minX": 118.11,
+      "minY": 39.217,
+      "widthPt": 272.693,
+      "heightPt": 432.85,
+      "marginPt": 18,
+      "widthPx": 988,
+      "heightPx": 1568
+    },
+    "style": {
+      "cut": {
+        "color": "#000000",
+        "width": 0.8
+      },
+      "crease": {
+        "color": "#000000",
+        "width": 0.7,
+        "dash": [
+          4,
+          3
+        ]
+      },
+      "shade": "#e6e6e6",
+      "label": "#000000",
+      "artwork": "#333333"
+    }
+  },
+  "renderSpecSha256": "98e97d66ce574fd4e2a5f381189fb2d7767a88f1c0b406728432e4e5807a7f35",
+  "model": {
+    "prompt": {
+      "path": "benchmark/heldout/final/tasks/H05/model/prompt.txt",
+      "sha256": "7e0ed94f123168e4fbc95bb618f91bf673dcf9ffca334015c2fcf3f347c3d150"
+    },
+    "image": {
+      "path": "benchmark/heldout/final/tasks/H05/model/image.png",
+      "sha256": "eabb499e1c11463d51f28a1e90b480fafcae1a11e279b1b8ec99c64373488185",
+      "widthPx": 988,
+      "heightPx": 1568,
+      "mediaType": "image/png"
+    }
+  }
+}

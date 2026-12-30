@@ -1,0 +1,78 @@
+{
+  "runId": "RUN-gate4b-dev-google-20261105T182154Z",
+  "n": 41,
+  "taskId": "SPD190-emergent-adjacency-02",
+  "model": "google",
+  "provider": "google",
+  "requestedModel": "gemini-4-argon",
+  "resolvedModel": "gemini-4-argon",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Gemini API generateContent (v1beta), non-streaming",
+    "temperature": "not sent: Google says sampling parameters are ignored for Gemini 4 Argon; provider default",
+    "topP": "not sent (ignored by this model)",
+    "reasoning": "thinkingConfig.thinkingLevel high (the highest documented level); includeThoughts false, so no thought summaries are requested",
+    "effort": "high",
+    "maxOutputTokens": 32000,
+    "maxOutputTokensNote": "maxOutputTokens as documented; thinking-token accounting follows the provider",
+    "imageResolution": "per-part mediaResolution.level MEDIA_RESOLUTION_HIGH",
+    "system": "none (no systemInstruction)"
+  },
+  "promptSha256": "873534adb709726717c8ef1bee6aaa529c037795c50d0638292cf41b5a694b0d",
+  "imageSha256": "ab1eea2813b029d9beb95650075ae13c0811f88887a09a81e30b39b0a678fd5b",
+  "requestBodySha256": "da514da60fc4afa279cf1e1c19e6382df4d51bfd46e41167a6d6da9df4b44287",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "MEDIA_RESOLUTION_HIGH",
+      "high",
+      "image/png",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-05T19:02:36.220Z",
+  "responseTimestamp": "2026-11-05T19:03:36.707Z",
+  "latencyMs": 60487,
+  "httpStatus": 200,
+  "providerRequestId": {},
+  "providerResponseId": "zNLsapGRFYGeqtsP94HPgQg",
+  "finish": "STOP",
+  "usage": {
+    "promptTokenCount": 1354,
+    "candidatesTokenCount": 5,
+    "totalTokenCount": 6112,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 279
+      },
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1075
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 5
+      }
+    ],
+    "thoughtsTokenCount": 4753
+  },
+  "rawResponse": {
+    "file": "raw/41-SPD190-emergent-adjacency-02.response.raw",
+    "sha256": "e4965f9c32470d8a8d0a1074e8d097df46c2cb820fcc3334d72052c5231607f1",
+    "bytes": 21238,
+    "json": true
+  },
+  "visibleText": "yes",
+  "parsedAnswer": "yes",
+  "grade": {
+    "graderVersion": "dielinebench.gate4b.grader/1",
+    "answer": "yes",
+    "rule": "strict",
+    "strictFormat": true,
+    "correct": true
+  },
+  "retryHistory": []
+}

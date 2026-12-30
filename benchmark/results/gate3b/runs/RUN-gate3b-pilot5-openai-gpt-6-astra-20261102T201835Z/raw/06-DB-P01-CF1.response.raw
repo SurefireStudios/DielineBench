@@ -1,0 +1,102 @@
+{
+  "id": "resp_0be8eb872bb2148f016ae8f067c90487d0b52f332fc8060ad5",
+  "object": "response",
+  "created_at": 1793650791,
+  "status": "completed",
+  "access_programs": null,
+  "background": false,
+  "billing": {
+    "payer": "developer"
+  },
+  "completed_at": 1793650795,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "incomplete_details": null,
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-astra",
+  "moderation": null,
+  "output": [
+    {
+      "id": "rs_0be8eb872bb2148f016ae8f069ca5c87d09a94a0c2dc8b232e",
+      "type": "reasoning",
+      "content": [],
+      "encrypted_content": "gAAAAABq6PBsuE-SdUFncUBLoYu1odsGaj3rNwdfM-xrP7LbT3kFIgarvmrO_qEdbNPbU6SLj9LYxYqwXg_rAS9jpWd5a25xWxYGxwBi_iTnY_mTCkpV9wsdq8XGxTj7ySV8AKEMt-UbAyqoe5Q8wxDbrzyviYtNhui0tDvLiAEcLJKBi15z8v55NYSu-CI-GpURDbqubFc5BE0K7EL4HXI2NPVDSviP1bxHsyjhBturF_QsfiIhQFgNyi2wCPIRR9g-vr8ZYZBIq72dBt0ggSENw0lYR32xtqx0OUN116XmfSydgNbHKedbP7uQYicZGMbpcBHKLBIE3W5Pkf7oh5ZDVDMrYOFC2DWGaOmRW5_kab_5bLp_2n5q8xlyWUqyhmfaZaxqBm-IDxNVv9fyXD3J-t1iTU1D56N8tEWJ0HViMEpuxb8Qok5-LqXAgnD0KT83i9_PilY06n-epIwqnuU8I0I644DO-I3n3D_e7fByQdLsH_DH94anjJk5j50-jUgVD1_C6c5jaa4Yu28cbIwbIjKHbOJ-BBL4eJ2n-agC0QlWu5VgL0RS9QI8U4i1aXaRFAR68jTdtOEEW7eQ73VC6iAOVbBu68sfIZHkzAvh7rOQVtxnIUaNCiHk9Q6m3j1Y4r7qf9ojAH1nShSwgsrQ2wf53H5Eq332W8abqiUH5gbZGVArY-bbohXDENccemx7Gwel475sPgcrFKevkO3uz-3-O5X-5c9EoUs_1CcNAONRXSu5wPG1aPoFn6UTkCsmsLUgBd_xC73YV932gZr8BLp5FLSB3iMPlbIn5rd9jmcD3z7Qtry7D_vN3mSS2ywDM6RlhrWwHqsTNjqCUkzsARsTOFKJm_JZTausRlh8Cy-b0-ZToZol0T8_y_s3ZMxoJYxkxXOVP6X2epr8kgu1mbdRW1SRDFzwnbK4Yvo4YuG8gZfMA0u4gaCPYiged8tSQ0f0VdKlghaH3JvfHzaA2E_RzX_BukJpXeBgiYUGY1iH9BdKkuOYGsWU_mzzxo7fQIsY_5LatavJ-r7U2pICui2_YE5kZIqKmUP6X3MJbPQ2CgtGmnnZf3yzrfnqptC3DX6hQ_KrmaLJgXyCQ-pBmVgRhXYnKK_EHBgBNfrMCAyiVm_5tmsKGuNLA5UFs3v1wWvROlfTd7Hj4EA-_p6-3ieCJD2dQgCK-YcfQ-3msPhBPmgTCk_KpJORHnQp34kEfICkF_1Y89cIHd4K4KhNksNkfU55IOkIdpu3TloIbm6DMVzZ8mnXgk_Jzjiye6L0pEq44C5izzcHiItHOExdHxV2IoDs01geAIFpHa0CjTWjWwIOZ4yu4ASq14w96DUllZTccTl09KunF4Iwl-ouy9zNyI83o7QfFrRv_IZv7kxUpHER1hUo4W6VDJcNCU3SEd1biINdxscsj_VLhDFYivKRwKWXcuBGuFuQ83E7zNrveEghhk94WYd49T5G1WwvCNm8uz79PTSX3P49UuxYN8AAhRf2-QxVlmFgbaBGAZVK1xgOziqq_W53DEB0TDnr7P0vw5F8pOZK8vcYRoZ4_cTJpwFGh3Y7py0N_kbRoDn7G35EB73mm9ygyhegG5Tm8DJVSYEaypT7cD68hypzoHzkoONPbrwpPmUTO8Z8VADnPyP747yhMwk68fkqr8GDGaips-v66o2Df3Zz2vf71FzDz_g15aXHnd8ZjYty6rqAflsHFUl-qSJwbN-Bqiqlla3O8Pd3KP35z3X1a5x4qFh2YtUwjUGWJ-C06TFcMS_3s56dfl5hSIjMoqdK6c5vID0wGsaOO1yG6J13hlzu72lbojId2hevVL7uVEw4ZJJHsZx0V-QP40JTrsW8PRcGsTlr1hkUzPfVX7x1R6YDO3u_rRJT6U90SkLtR33cuF08RCpJiqYYtMwXWkKixBnSStmwjpKQlKixEp2Ho1zE-y6yc2lfuEJpFBfKuKJgYbj-9HGRhs6MrjRjWdYEpX9e0ykM-gnf6X5noEwe8Y5GjIWOl7cl0R8KiVZ0f8jjAEswjUH7MN0HaGNRaayB7-5H0FJZM7_lftc4qysp9TkdRhQQonkEQo2EWW7CnQBFd4Kj1ge1RZUVepd3sopd3-GE5o7maFg5Lza6EzliKfcsZKSjgPPr4ZTcKNQ-oiLOT2Hs5LSs1bA=",
+      "summary": []
+    },
+    {
+      "id": "msg_0be8eb872bb2148f016ae8f06b820887d08dd8f5e81b024c97",
+      "type": "message",
+      "status": "completed",
+      "content": [
+        {
+          "type": "output_text",
+          "annotations": [],
+          "logprobs": [],
+          "text": "{\"panels\": 3, \"pieces\": 1, \"X\": \"cut\", \"Y\": \"cut\"}"
+        }
+      ],
+      "phase": "final_answer",
+      "role": "assistant"
+    }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+    "context": "all_turns",
+    "effort": "max",
+    "mode": "standard",
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "output_tokens": 0,
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "total_tokens": 0
+    },
+    "web_search": {
+      "num_requests": 0
+    }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+    "input_tokens": 1306,
+    "input_tokens_details": {
+      "cache_write_tokens": 1303,
+      "cached_tokens": 0
+    },
+    "output_tokens": 90,
+    "output_tokens_details": {
+      "reasoning_tokens": 59
+    },
+    "total_tokens": 1396
+  },
+  "user": null,
+  "metadata": {}
+}

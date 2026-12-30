@@ -1,0 +1,80 @@
+{
+  "runId": "RUN-final-anthropic-t1-20261106T193126Z",
+  "n": 4,
+  "trial": 1,
+  "taskId": "H04",
+  "model": "anthropic",
+  "provider": "anthropic",
+  "requestedModel": "claude-opus-5-5",
+  "resolvedModel": "claude-opus-5-5",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Messages API, anthropic-version 2026-10-21, non-streaming",
+    "temperature": "not settable: Claude Opus 5.5 rejects temperature/top_p/top_k (400); provider default sampling",
+    "topP": "not settable (see temperature)",
+    "reasoning": "adaptive thinking is always on for this model and cannot be disabled; thinking parameter omitted; thinking display left at its default (omitted), so no reasoning text is requested or returned",
+    "effort": "high",
+    "maxOutputTokens": 32000,
+    "maxOutputTokensNote": "max_tokens caps thinking and visible output together",
+    "imageResolution": "not exposed; PNG sent at native size (Gate 4B images are at most 1568 px on the long side)",
+    "refusalFallbacks": "not enabled: a server-side fallback would answer with a different model",
+    "system": "none"
+  },
+  "promptSha256": "6278b0df944072663e4ce29266b33af09253f0e5bdc95a11f78c41654f832bd5",
+  "imageSha256": "21f3349c334ebe865ac2a241c210701e8877d5ecde74dc9e63f4b953520f4eae",
+  "requestBodySha256": "2273b27cf0233fab50064da7a6b6bba4ad6191ba7bf55aad78f8df5e48069e37",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "base64",
+      "claude-opus-5-5",
+      "high",
+      "image",
+      "image/png",
+      "text",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-06T19:32:46.345Z",
+  "responseTimestamp": "2026-11-06T19:33:09.473Z",
+  "latencyMs": 23128,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "request-id": "req_011CgnES6tSkvmEqJjseaE3s"
+  },
+  "providerResponseId": "msg_011CgnES7HWHhhcN7mvR6WXE",
+  "finish": "end_turn",
+  "usage": {
+    "input_tokens": 2374,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 2152,
+    "output_tokens_details": {
+      "thinking_tokens": 1638
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "rawResponse": {
+    "file": "raw/04-H04.response.raw",
+    "sha256": "2cab6d0b9c463623300c43a36b61764f8a35b9751b1f70ad8143a34f6c091cdd",
+    "bytes": 7912,
+    "json": true
+  },
+  "visibleText": "**The arrow points right.**\n\n**Layout of the sheet.** The central column has four panels joined by horizontal creases. From top to bottom they are:\n- a top panel, 285 tall;\n- P06, 405 tall;\n- P07, 285 tall;\n- a bottom panel, 405 tall.\n\nAll four are 175 wide. They wrap into a tube with a 405 × 285 cross-section. P12 is 285 × 405 and hangs off the right edge of the bottom panel, so it is one end cap of the tube.\n\n**Folding.** I lay the bottom panel flat with its printed side facing out (+Z).\n- P07 folds back 90° along its shared crease with the bottom panel. It becomes a side face whose outward normal is +Y. The arrow pointed toward that shared crease on the flat sheet, so on the box it points toward the bottom panel's side, which is +Z.\n- P06 folds again and becomes the face opposite the bottom panel, with outward normal −Z.\n- P12 folds back from the bottom panel's right edge and becomes the end cap with outward normal +X.\n\n**Orientation.**\n- P12 on top means +X is up.\n- P06 facing you means you are on the −Z side.\n- With up = +X and the direction toward you = −Z, your right is +Y. So P07 is on your right.\n\n**Looking at P07.** Turn to face P07 directly, keeping +X up. Now +Y points toward you, and your right is up × toward-you = X × Y = +Z. The arrow points along +Z, so it points to the right.\n\nFinal answer: right",
+  "parsedAnswer": "right",
+  "grade": {
+    "graderVersion": "dielinebench.gate5.grader/2",
+    "answer": "right",
+    "rule": "final-line",
+    "strictFormat": true,
+    "valid": true,
+    "correct": true
+  },
+  "retryHistory": []
+}

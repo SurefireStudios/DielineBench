@@ -1,0 +1,119 @@
+{
+  "runId": "RUN-gate3-pilot5-anthropic-20261102T191407Z",
+  "n": 6,
+  "caseId": "DB-P01-CF1",
+  "counterfactual": true,
+  "provider": "anthropic",
+  "requestedModel": "claude-opus-5-5",
+  "resolvedModel": "claude-opus-5-5",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Messages API, anthropic-version 2026-10-21, non-streaming",
+    "temperature": "not settable: Claude Opus 5.5 rejects temperature/top_p/top_k (400); provider default sampling",
+    "topP": "not settable (see temperature)",
+    "reasoning": "adaptive thinking is always on for this model and cannot be disabled; thinking parameter omitted; thinking display left at its default (omitted), so no reasoning text is requested or returned",
+    "effort": "high",
+    "maxOutputTokens": 32000,
+    "maxOutputTokensNote": "max_tokens caps thinking and visible output together",
+    "imageResolution": "not exposed; PNG sent at native size (largest frozen image 1311x1332 px)",
+    "refusalFallbacks": "not enabled: a server-side fallback would answer with a different model",
+    "system": "none"
+  },
+  "promptSha256": "79e0b3a6152aa791b352114a2568de47069eb9bfa4b4f0be73a89f4218ef171c",
+  "imageSha256": "fa1fe7535ae29cb022daab4f6d46a8d681bdaf01e3ab34be8525d926c04e1a2a",
+  "requestBodySha256": "70dedfd54d29bf5c76893fca9bcfac9c4dc39a083fc5307c576bbd9acdbf2438",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "base64",
+      "claude-opus-5-5",
+      "high",
+      "image",
+      "image/png",
+      "text",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-02T19:14:43.143Z",
+  "responseTimestamp": "2026-11-02T19:14:44.520Z",
+  "latencyMs": 1377,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "request-id": "req_011CgedpbRvst2Xu2ypng89o"
+  },
+  "providerResponseId": "msg_011CgedpbmX6vCw4as7f99zy",
+  "finish": "end_turn",
+  "usage": {
+    "input_tokens": 1505,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 34,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "rawResponse": {
+    "file": "raw/06-DB-P01-CF1.response.raw",
+    "sha256": "42d094bee05e203aec06c2b804ed61fb5838f65d54a3582fb23abb8d7b2db6a2",
+    "bytes": 605,
+    "json": true
+  },
+  "visibleText": "{\"panels\": 3, \"pieces\": 1, \"X\": \"cut\", \"Y\": \"cut\"}",
+  "parsedAnswer": {
+    "panels": 3,
+    "pieces": 1,
+    "X": "cut",
+    "Y": "cut"
+  },
+  "grade": {
+    "caseId": "DB-P01-CF1",
+    "graderVersion": "dielinebench.pilot5.grader/2",
+    "responseStatus": "ok",
+    "parseMode": "raw",
+    "strictFormatCompliance": true,
+    "requirements": [
+      {
+        "id": "panels",
+        "outcome": "correct",
+        "expected": 3,
+        "given": 3
+      },
+      {
+        "id": "pieces",
+        "outcome": "correct",
+        "expected": 1,
+        "given": 1
+      },
+      {
+        "id": "X",
+        "outcome": "correct",
+        "expected": "cut",
+        "given": "cut"
+      },
+      {
+        "id": "Y",
+        "outcome": "correct",
+        "expected": "cut",
+        "given": "cut"
+      }
+    ],
+    "extraKeys": [],
+    "counts": {
+      "correct": 4,
+      "incorrect": 0,
+      "missing": 0,
+      "invalid": 0
+    },
+    "requirementAccuracy": 1,
+    "complete": true,
+    "findings": []
+  },
+  "strictFormatCompliance": true
+}

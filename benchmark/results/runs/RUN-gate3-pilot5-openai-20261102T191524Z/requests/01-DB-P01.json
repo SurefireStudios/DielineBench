@@ -1,0 +1,113 @@
+{
+  "runId": "RUN-gate3-pilot5-openai-20261102T191524Z",
+  "n": 1,
+  "caseId": "DB-P01",
+  "counterfactual": false,
+  "provider": "openai",
+  "requestedModel": "gpt-5.6-sol",
+  "resolvedModel": "gpt-5.6-sol",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Responses API, non-streaming, store: false (no server-side conversation state)",
+    "temperature": "not sent: not documented as supported for GPT-5.6 Sol with reasoning; provider default sampling",
+    "topP": "not sent",
+    "reasoning": "reasoning.effort high; no reasoning summary requested",
+    "effort": "high",
+    "maxOutputTokens": 32000,
+    "maxOutputTokensNote": "max_output_tokens caps reasoning and visible output together",
+    "imageResolution": "input_image detail \"original\" (full resolution, as documented for GPT-5.6)",
+    "system": "none (no instructions field)"
+  },
+  "promptSha256": "79e0b3a6152aa791b352114a2568de47069eb9bfa4b4f0be73a89f4218ef171c",
+  "imageSha256": "28ba05948cdcb9511fb7debe11ab0417bfa2176d3311d053cf62a1955f8a8817",
+  "requestBodySha256": "3ab7977596ade49fb0fe2f57ddef735b3abbce46e76a95eaee53f6581ce2f33f",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "gpt-5.6-sol",
+      "high",
+      "input_image",
+      "input_text",
+      "original",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-02T19:15:24.337Z",
+  "responseTimestamp": "2026-11-02T19:15:26.900Z",
+  "latencyMs": 2563,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "x-request-id": "req_87da2a90f4da48bbb8a45e26d20a3d7c"
+  },
+  "providerResponseId": "resp_00b4486e09904712016ae8e14d3e5087d09a6e78e431aa727a",
+  "finish": "completed",
+  "usage": {
+    "input_tokens": 1306,
+    "input_tokens_details": {
+      "cache_write_tokens": 1303,
+      "cached_tokens": 0
+    },
+    "output_tokens": 22,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 1328
+  },
+  "rawResponse": {
+    "file": "raw/01-DB-P01.response.raw",
+    "sha256": "4ebb5d4800e298a722dab72bc2b1aa40f7b775a89f60c69c67c48bebf901a23d",
+    "bytes": 2112,
+    "json": true
+  },
+  "visibleText": "{\"panels\":3,\"pieces\":1,\"X\":\"crease\",\"Y\":\"cut\"}",
+  "parsedAnswer": {
+    "panels": 3,
+    "pieces": 1,
+    "X": "crease",
+    "Y": "cut"
+  },
+  "grade": {
+    "caseId": "DB-P01",
+    "graderVersion": "dielinebench.pilot5.grader/2",
+    "responseStatus": "ok",
+    "parseMode": "raw",
+    "strictFormatCompliance": true,
+    "requirements": [
+      {
+        "id": "panels",
+        "outcome": "correct",
+        "expected": 3,
+        "given": 3
+      },
+      {
+        "id": "pieces",
+        "outcome": "correct",
+        "expected": 1,
+        "given": 1
+      },
+      {
+        "id": "X",
+        "outcome": "correct",
+        "expected": "crease",
+        "given": "crease"
+      },
+      {
+        "id": "Y",
+        "outcome": "correct",
+        "expected": "cut",
+        "given": "cut"
+      }
+    ],
+    "extraKeys": [],
+    "counts": {
+      "correct": 4,
+      "incorrect": 0,
+      "missing": 0,
+      "invalid": 0
+    },
+    "requirementAccuracy": 1,
+    "complete": true,
+    "findings": []
+  },
+  "strictFormatCompliance": true
+}

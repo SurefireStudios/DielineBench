@@ -1,0 +1,13 @@
+The image shows a flat packaging dieline: the drawing a die-cutter uses, seen flat before folding.
+- Solid black lines are cut lines: the board is cut through there.
+- Dashed black lines are crease lines: the board is folded there but stays connected.
+- The board/material is the area inside each separate piece’s outer solid cut boundary. A dieline may contain more than one separate piece. Everything outside all such boundaries is empty space.
+
+The coloured rectangles labelled A, B, C and D are planned printed elements (a label, a barcode area and so on). For each element, which kinds of line run through it?
+- "cut": only a cut line runs through it
+- "crease": only a crease line runs through it
+- "both": at least one cut line and at least one crease line run through it
+- "neither": no line runs through it
+
+Reply with only the JSON object below, filled in, and nothing else.
+{"A": "cut" | "crease" | "both" | "neither", "B": "cut" | "crease" | "both" | "neither", "C": "cut" | "crease" | "both" | "neither", "D": "cut" | "crease" | "both" | "neither"}

@@ -1,0 +1,74 @@
+{
+  "runId": "RUN-final-openai-t2-20261106T202243Z",
+  "n": 6,
+  "trial": 2,
+  "taskId": "H06",
+  "model": "openai",
+  "provider": "openai",
+  "requestedModel": "gpt-5.6-sol",
+  "resolvedModel": "gpt-5.6-sol",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Responses API, non-streaming, store: false (no server-side conversation state)",
+    "temperature": "not sent: not documented as supported for GPT-5.6 Sol with reasoning; provider default sampling",
+    "topP": "not sent",
+    "reasoning": "reasoning.effort high; no reasoning summary requested",
+    "effort": "high",
+    "maxOutputTokens": 32000,
+    "maxOutputTokensNote": "max_output_tokens caps reasoning and visible output together",
+    "imageResolution": "input_image detail \"original\" (full resolution, as documented for GPT-5.6)",
+    "system": "none (no instructions field)"
+  },
+  "promptSha256": "5cc2f6d8a51dc51a5aa9a3609c9ff6537cf63da1402fbf11202e4933f52b6dbb",
+  "imageSha256": "05cbab007031a90e139a5e1a4346ad6ef3a9e6db0a175698d2c88126ba4e6360",
+  "requestBodySha256": "8c236496a7687f7efa1d9873bd911245b20469a7cf2f770102a8e437c9888327",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "gpt-5.6-sol",
+      "high",
+      "input_image",
+      "input_text",
+      "original",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-06T20:26:05.311Z",
+  "responseTimestamp": "2026-11-06T20:26:37.447Z",
+  "latencyMs": 32136,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "x-request-id": "req_f0ce138d7b3945dfbd1bc18b9d09f2fb"
+  },
+  "providerResponseId": "resp_0851acabba442e29016aee37dd7b0087d0a3ca1e48ae13f18c",
+  "finish": "completed",
+  "usage": {
+    "input_tokens": 2167,
+    "input_tokens_details": {
+      "cache_write_tokens": 2164,
+      "cached_tokens": 0
+    },
+    "output_tokens": 2162,
+    "output_tokens_details": {
+      "reasoning_tokens": 2070
+    },
+    "total_tokens": 4329
+  },
+  "rawResponse": {
+    "file": "raw/06-H06.response.raw",
+    "sha256": "18e840ac152ac415b98adc36161a9959b07172b84bec6f48d26212919b98585b",
+    "bytes": 34092,
+    "json": true
+  },
+  "visibleText": "P23 becomes the front wall. Because the printed side of P12 is underneath, the right side of the printed dieline becomes the tray’s physical left side. Thus P16 folds down inside the left wall.\n\nThe arrow remains aligned with the dieline’s top direction, which becomes the back of the tray. When viewing P16 straight on from inside the tray, the back direction appears to the right.\n\nFinal answer: right",
+  "parsedAnswer": "right",
+  "grade": {
+    "graderVersion": "dielinebench.gate5.grader/2",
+    "answer": "right",
+    "rule": "final-line",
+    "strictFormat": true,
+    "valid": true,
+    "correct": true
+  },
+  "retryHistory": []
+}

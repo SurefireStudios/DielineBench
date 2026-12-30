@@ -1,0 +1,78 @@
+{
+  "runId": "RUN-gate4b-dev-anthropic-20261105T172637Z",
+  "n": 36,
+  "taskId": "SPD190-appearance-bias-05",
+  "model": "anthropic",
+  "provider": "anthropic",
+  "requestedModel": "claude-opus-5-5",
+  "resolvedModel": "claude-opus-5-5",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Messages API, anthropic-version 2026-10-21, non-streaming",
+    "temperature": "not settable: Claude Opus 5.5 rejects temperature/top_p/top_k (400); provider default sampling",
+    "topP": "not settable (see temperature)",
+    "reasoning": "adaptive thinking is always on for this model and cannot be disabled; thinking parameter omitted; thinking display left at its default (omitted), so no reasoning text is requested or returned",
+    "effort": "high",
+    "maxOutputTokens": 32000,
+    "maxOutputTokensNote": "max_tokens caps thinking and visible output together",
+    "imageResolution": "not exposed; PNG sent at native size (Gate 4B images are at most 1568 px on the long side)",
+    "refusalFallbacks": "not enabled: a server-side fallback would answer with a different model",
+    "system": "none"
+  },
+  "promptSha256": "d6245f30e48296352f779461525af524274f2cc72c14a6779e6673801f7b9c4f",
+  "imageSha256": "b865673faab52c930d79012498bb8005b1eb9d26459e2824ed06352d3978e21f",
+  "requestBodySha256": "0a51ab6d1355b226aa7b81ced6aecf6ef8602fbf15cd619994985aa606470464",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "base64",
+      "claude-opus-5-5",
+      "high",
+      "image",
+      "image/png",
+      "text",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-05T17:46:02.198Z",
+  "responseTimestamp": "2026-11-05T17:46:33.405Z",
+  "latencyMs": 31207,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "request-id": "req_011CgkCV7BeN4d9KbeUQVdWM"
+  },
+  "providerResponseId": "msg_011CgkCV7WFDJvGxrFjCx3Hm",
+  "finish": "end_turn",
+  "usage": {
+    "input_tokens": 2243,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 2627,
+    "output_tokens_details": {
+      "thinking_tokens": 2211
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "rawResponse": {
+    "file": "raw/36-SPD190-appearance-bias-05.response.raw",
+    "sha256": "3606350b6f38a5b8a4195adffc56f7559ce82641528e9c8a9d92c0687af1c3b8",
+    "bytes": 10941,
+    "json": true
+  },
+  "visibleText": "**right**\n\nThis assumes P05 stays flat in the plane of its side flap, and that the printed side faces outward.\n\n1. **Identify the structure.** It reads as a hinged-lid box. The bottom panel's side flaps and the two short bands fold up as the walls. P08 is the lid, its side flaps fold down over the side walls, and P02 is the lid's front flap. I have not worked out the role of the diagonal creases, so I treat P05 as part of the side flap's outer face.\n2. **Find which wall P05 lands on.** P02 hangs off P08's top edge, so with P02 facing you, the top of the flat sheet is the front of the box. Looking down on P08 from above with that edge nearest you turns the drawing 180°. The right-hand column of the sheet therefore becomes the box's **left** side wall.\n3. **Find the logo's direction after folding.** The logo's top points toward the top of the sheet, which is toward the front. The flap folds down along a crease running front-to-back. That crease runs parallel to the logo's up-direction, so the logo's top still points toward the front of the box.\n4. **View P05 from outside.** To look straight at the left wall, you stand at the box's left and face it. The front of the box is then on your right, so the logo's top points right.",
+  "parsedAnswer": null,
+  "grade": {
+    "graderVersion": "dielinebench.gate4b.grader/1",
+    "answer": null,
+    "rule": "unparsed",
+    "strictFormat": false,
+    "correct": false
+  },
+  "retryHistory": []
+}

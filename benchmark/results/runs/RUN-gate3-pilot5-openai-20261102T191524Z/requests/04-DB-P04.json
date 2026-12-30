@@ -1,0 +1,134 @@
+{
+  "runId": "RUN-gate3-pilot5-openai-20261102T191524Z",
+  "n": 4,
+  "caseId": "DB-P04",
+  "counterfactual": false,
+  "provider": "openai",
+  "requestedModel": "gpt-5.6-sol",
+  "resolvedModel": "gpt-5.6-sol",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Responses API, non-streaming, store: false (no server-side conversation state)",
+    "temperature": "not sent: not documented as supported for GPT-5.6 Sol with reasoning; provider default sampling",
+    "topP": "not sent",
+    "reasoning": "reasoning.effort high; no reasoning summary requested",
+    "effort": "high",
+    "maxOutputTokens": 32000,
+    "maxOutputTokensNote": "max_output_tokens caps reasoning and visible output together",
+    "imageResolution": "input_image detail \"original\" (full resolution, as documented for GPT-5.6)",
+    "system": "none (no instructions field)"
+  },
+  "promptSha256": "0b10b9a371e5576001d7610d158e717e846ded68c458c35986b3fe4718f111d4",
+  "imageSha256": "56a52f709e4324839faf1b61d193c19b07e1e0f81d3440e058ca3f04e2b94dfc",
+  "requestBodySha256": "5147c81b15de6b79ebaf880870dbc1b754d6d61f08dcf6d6007361a60ae12154",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "gpt-5.6-sol",
+      "high",
+      "input_image",
+      "input_text",
+      "original",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-02T19:16:00.480Z",
+  "responseTimestamp": "2026-11-02T19:16:08.452Z",
+  "latencyMs": 7972,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "x-request-id": "req_fa57c4e2f16343aab45c692c3faa8d6f"
+  },
+  "providerResponseId": "resp_0726097d2be3112f016ae8e170a65887d0b4a2e9097bcaa7bb",
+  "finish": "completed",
+  "usage": {
+    "input_tokens": 1921,
+    "input_tokens_details": {
+      "cache_write_tokens": 1918,
+      "cached_tokens": 0
+    },
+    "output_tokens": 516,
+    "output_tokens_details": {
+      "reasoning_tokens": 474
+    },
+    "total_tokens": 2437
+  },
+  "rawResponse": {
+    "file": "raw/04-DB-P04.response.raw",
+    "sha256": "b1c694ade3086ea29289e6e4c6ff77c82a2999333f392366377415856cb89395",
+    "bytes": 9324,
+    "json": true
+  },
+  "visibleText": "{\"A-B\":\"cut\",\"A-C\":\"fold\",\"B-D\":\"fold\",\"E-F\":\"cut\",\"E-G\":\"fold\",\"F-H\":\"fold\",\"C-G\":\"none\"}",
+  "parsedAnswer": {
+    "A-B": "cut",
+    "A-C": "fold",
+    "B-D": "fold",
+    "E-F": "cut",
+    "E-G": "fold",
+    "F-H": "fold",
+    "C-G": "none"
+  },
+  "grade": {
+    "caseId": "DB-P04",
+    "graderVersion": "dielinebench.pilot5.grader/2",
+    "responseStatus": "ok",
+    "parseMode": "raw",
+    "strictFormatCompliance": true,
+    "requirements": [
+      {
+        "id": "A-B",
+        "outcome": "correct",
+        "expected": "cut",
+        "given": "cut"
+      },
+      {
+        "id": "A-C",
+        "outcome": "correct",
+        "expected": "fold",
+        "given": "fold"
+      },
+      {
+        "id": "B-D",
+        "outcome": "correct",
+        "expected": "fold",
+        "given": "fold"
+      },
+      {
+        "id": "E-F",
+        "outcome": "correct",
+        "expected": "cut",
+        "given": "cut"
+      },
+      {
+        "id": "E-G",
+        "outcome": "correct",
+        "expected": "fold",
+        "given": "fold"
+      },
+      {
+        "id": "F-H",
+        "outcome": "correct",
+        "expected": "fold",
+        "given": "fold"
+      },
+      {
+        "id": "C-G",
+        "outcome": "correct",
+        "expected": "none",
+        "given": "none"
+      }
+    ],
+    "extraKeys": [],
+    "counts": {
+      "correct": 7,
+      "incorrect": 0,
+      "missing": 0,
+      "invalid": 0
+    },
+    "requirementAccuracy": 1,
+    "complete": true,
+    "findings": []
+  },
+  "strictFormatCompliance": true
+}

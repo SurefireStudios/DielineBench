@@ -1,0 +1,75 @@
+{
+  "runId": "RUN-final-astra-t2-20261106T201219Z",
+  "n": 2,
+  "trial": 2,
+  "taskId": "H02",
+  "model": "astra",
+  "provider": "openai",
+  "requestedModel": "gpt-6-astra",
+  "resolvedModel": "gpt-6-astra",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Responses API, non-streaming, store: false (no server-side conversation state)",
+    "temperature": "not sent: not documented for GPT-6 Astra with reasoning; provider default sampling",
+    "topP": "not sent",
+    "reasoning": "reasoning.effort max (highest documented level for gpt-6-astra); no reasoning summary requested",
+    "effort": "max",
+    "maxOutputTokens": 128000,
+    "maxOutputTokensNote": "documented maximum for gpt-6-astra; caps reasoning and visible output together",
+    "imageResolution": "input_image detail \"original\" (documented for gpt-6-astra as preserving the image's dimensions)",
+    "system": "none (no instructions field)",
+    "transport": "node:https, 60 min timeout, no response-header timeout"
+  },
+  "promptSha256": "bde38180c62a2cb0d5d70dcfee1af638e4c4c89e949433765b2cd080c89b6a76",
+  "imageSha256": "4ed343eed07f3dcbe56738cc2443643f8df1c6341b989bebc6555e504ffd2c15",
+  "requestBodySha256": "ce33570776fc6598a6be7fb159f63f2e72bb305b1cf637a019c9fa0962eea58d",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "gpt-6-astra",
+      "input_image",
+      "input_text",
+      "max",
+      "original",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-06T20:13:04.826Z",
+  "responseTimestamp": "2026-11-06T20:14:30.773Z",
+  "latencyMs": 85947,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "x-request-id": "req_20b3add45508473098cb02b82239ee94"
+  },
+  "providerResponseId": "resp_04475492601e5db7016aee34d16af887d081ce9f614438f304",
+  "finish": "completed",
+  "usage": {
+    "input_tokens": 2079,
+    "input_tokens_details": {
+      "cache_write_tokens": 2076,
+      "cached_tokens": 0
+    },
+    "output_tokens": 2645,
+    "output_tokens_details": {
+      "reasoning_tokens": 2548
+    },
+    "total_tokens": 4724
+  },
+  "rawResponse": {
+    "file": "raw/02-H02.response.raw",
+    "sha256": "04086bb211b3764dbbea20ded7bd1f198b538e9d50d8a72dbb59d5cbb2697a5f",
+    "bytes": 40077,
+    "json": true
+  },
+  "visibleText": "The central strip wraps around the four side faces, with P06 at the front and the lowest rectangular panel at the back. P12 folds from that back panel’s right edge to form the top.\n\nThus the flat sheet’s rightward direction becomes upward on all panels in the strip, including P02. Viewed from its printed outside, P02 is effectively turned 90° counterclockwise, so its originally upward arrow points left.\n\nFinal answer: left",
+  "parsedAnswer": "left",
+  "grade": {
+    "graderVersion": "dielinebench.gate5.grader/2",
+    "answer": "left",
+    "rule": "final-line",
+    "strictFormat": true,
+    "valid": true,
+    "correct": true
+  },
+  "retryHistory": []
+}

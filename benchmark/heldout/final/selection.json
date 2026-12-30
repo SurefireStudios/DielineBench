@@ -1,0 +1,103 @@
+{
+  "schemaVersion": "dielinebench.gate5.selection/1",
+  "rule": "See scripts/gate5/tasks.ts: eligible panels rank by folds from the nearest anchor, then id; the pair goes on the best-ranked upright-viewed panel whose upright artwork does not end up; the six arrow tasks take their golds from goldSequence. No model output is an input.",
+  "goldSequence": [
+    "up",
+    "left",
+    "down",
+    "right",
+    "left",
+    "right"
+  ],
+  "pairPanel": "SPD256 P04",
+  "tasks": [
+    {
+      "designId": "SPD134",
+      "type": "orientation",
+      "panel": "P14",
+      "view": "below",
+      "rotationDeg": 90,
+      "gold": "up",
+      "hingesFromAnchor": 2,
+      "taskId": "H01",
+      "pair": null
+    },
+    {
+      "designId": "SPD134",
+      "type": "orientation",
+      "panel": "P02",
+      "view": "outside",
+      "rotationDeg": 0,
+      "gold": "left",
+      "hingesFromAnchor": 1,
+      "taskId": "H02",
+      "pair": null
+    },
+    {
+      "designId": "SPD134",
+      "type": "orientation",
+      "panel": "P05",
+      "view": "below",
+      "rotationDeg": 90,
+      "gold": "down",
+      "hingesFromAnchor": 1,
+      "taskId": "H03",
+      "pair": null
+    },
+    {
+      "designId": "SPD134",
+      "type": "orientation",
+      "panel": "P07",
+      "view": "outside",
+      "rotationDeg": 180,
+      "gold": "right",
+      "hingesFromAnchor": 1,
+      "taskId": "H04",
+      "pair": null
+    },
+    {
+      "designId": "SPD256",
+      "type": "orientation",
+      "panel": "P14",
+      "view": "inside",
+      "rotationDeg": 0,
+      "gold": "left",
+      "hingesFromAnchor": 2,
+      "taskId": "H05",
+      "pair": null
+    },
+    {
+      "designId": "SPD256",
+      "type": "orientation",
+      "panel": "P16",
+      "view": "inside",
+      "rotationDeg": 0,
+      "gold": "right",
+      "hingesFromAnchor": 2,
+      "taskId": "H06",
+      "pair": null
+    },
+    {
+      "designId": "SPD256",
+      "type": "appearance-bias",
+      "panel": "P04",
+      "view": "inside",
+      "rotationDeg": 0,
+      "gold": "down",
+      "hingesFromAnchor": 2,
+      "taskId": "H07",
+      "pair": "H08"
+    },
+    {
+      "designId": "SPD256",
+      "type": "appearance-bias",
+      "panel": "P04",
+      "view": "inside",
+      "rotationDeg": 180,
+      "gold": "up",
+      "hingesFromAnchor": 2,
+      "taskId": "H08",
+      "pair": "H07"
+    }
+  ]
+}

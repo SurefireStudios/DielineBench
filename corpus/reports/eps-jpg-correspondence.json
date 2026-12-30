@@ -1,0 +1,3579 @@
+{
+  "generatedBy": "scripts/validate.ts",
+  "method": "ink masks (luminance < 160); match radius 3 px (Chebyshev); best integer offset within ±4 px; geometry drawn with EPS stroke widths and dash arrays in the %%HiResBoundingBox -> JPG pixel frame",
+  "summary": {
+    "designs": 196,
+    "f1": {
+      "min": 0.9659,
+      "p10": 1,
+      "median": 1,
+      "max": 1
+    },
+    "bands": {
+      ">=0.98": 194,
+      "0.95-0.98": 2,
+      "0.90-0.95": 0,
+      "0.80-0.90": 0,
+      "<0.80": 0
+    },
+    "dimensionMismatches": []
+  },
+  "results": {
+    "SPD074": {
+      "jpgWidth": 538,
+      "jpgHeight": 1105,
+      "expectedWidth": 538,
+      "expectedHeight": 1105,
+      "scaleX": 2.7767,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 19283,
+      "geometryInkPixels": 19109,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD076": {
+      "jpgWidth": 310,
+      "jpgHeight": 1089,
+      "expectedWidth": 310,
+      "expectedHeight": 1089,
+      "scaleX": 2.779,
+      "scaleY": 2.7768,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 13247,
+      "geometryInkPixels": 13405,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD078": {
+      "jpgWidth": 479,
+      "jpgHeight": 1105,
+      "expectedWidth": 479,
+      "expectedHeight": 1105,
+      "scaleX": 2.7769,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 16136,
+      "geometryInkPixels": 15337,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD080": {
+      "jpgWidth": 755,
+      "jpgHeight": 1105,
+      "expectedWidth": 755,
+      "expectedHeight": 1105,
+      "scaleX": 2.7785,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 21301,
+      "geometryInkPixels": 21293,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD082": {
+      "jpgWidth": 830,
+      "jpgHeight": 1105,
+      "expectedWidth": 830,
+      "expectedHeight": 1105,
+      "scaleX": 2.7793,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 18254,
+      "geometryInkPixels": 18439,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD084": {
+      "jpgWidth": 1168,
+      "jpgHeight": 865,
+      "expectedWidth": 1168,
+      "expectedHeight": 865,
+      "scaleX": 2.7775,
+      "scaleY": 2.7778,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 16781,
+      "geometryInkPixels": 16556,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD086": {
+      "jpgWidth": 1105,
+      "jpgHeight": 889,
+      "expectedWidth": 1105,
+      "expectedHeight": 889,
+      "scaleX": 2.7774,
+      "scaleY": 2.779,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 17956,
+      "geometryInkPixels": 18312,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD088": {
+      "jpgWidth": 579,
+      "jpgHeight": 1105,
+      "expectedWidth": 579,
+      "expectedHeight": 1105,
+      "scaleX": 2.777,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 15914,
+      "geometryInkPixels": 15310,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD090": {
+      "jpgWidth": 633,
+      "jpgHeight": 1137,
+      "expectedWidth": 633,
+      "expectedHeight": 1137,
+      "scaleX": 2.7795,
+      "scaleY": 2.7788,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 15588,
+      "geometryInkPixels": 15580,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD092": {
+      "jpgWidth": 361,
+      "jpgHeight": 1105,
+      "expectedWidth": 361,
+      "expectedHeight": 1105,
+      "scaleX": 2.7776,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 13828,
+      "geometryInkPixels": 13868,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD094": {
+      "jpgWidth": 444,
+      "jpgHeight": 1105,
+      "expectedWidth": 444,
+      "expectedHeight": 1105,
+      "scaleX": 2.7795,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 16666,
+      "geometryInkPixels": 16720,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD096": {
+      "jpgWidth": 542,
+      "jpgHeight": 1105,
+      "expectedWidth": 542,
+      "expectedHeight": 1105,
+      "scaleX": 2.7769,
+      "scaleY": 2.7771,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 15145,
+      "geometryInkPixels": 15267,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD098": {
+      "jpgWidth": 979,
+      "jpgHeight": 1105,
+      "expectedWidth": 979,
+      "expectedHeight": 1105,
+      "scaleX": 2.7773,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 19092,
+      "geometryInkPixels": 18915,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD100": {
+      "jpgWidth": 478,
+      "jpgHeight": 1105,
+      "expectedWidth": 478,
+      "expectedHeight": 1105,
+      "scaleX": 2.7756,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 13147,
+      "geometryInkPixels": 13250,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD102": {
+      "jpgWidth": 1024,
+      "jpgHeight": 1105,
+      "expectedWidth": 1024,
+      "expectedHeight": 1105,
+      "scaleX": 2.7787,
+      "scaleY": 2.7773,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 18513,
+      "geometryInkPixels": 18682,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD104": {
+      "jpgWidth": 1105,
+      "jpgHeight": 1058,
+      "expectedWidth": 1105,
+      "expectedHeight": 1058,
+      "scaleX": 2.7771,
+      "scaleY": 2.7781,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 19406,
+      "geometryInkPixels": 19065,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD106": {
+      "jpgWidth": 1105,
+      "jpgHeight": 944,
+      "expectedWidth": 1105,
+      "expectedHeight": 944,
+      "scaleX": 2.7774,
+      "scaleY": 2.7786,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 19573,
+      "geometryInkPixels": 19731,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD108": {
+      "jpgWidth": 1105,
+      "jpgHeight": 940,
+      "expectedWidth": 1105,
+      "expectedHeight": 940,
+      "scaleX": 2.7774,
+      "scaleY": 2.7784,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 19804,
+      "geometryInkPixels": 19781,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD110": {
+      "jpgWidth": 1105,
+      "jpgHeight": 944,
+      "expectedWidth": 1105,
+      "expectedHeight": 944,
+      "scaleX": 2.7774,
+      "scaleY": 2.7786,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 19371,
+      "geometryInkPixels": 19476,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD112": {
+      "jpgWidth": 1105,
+      "jpgHeight": 973,
+      "expectedWidth": 1105,
+      "expectedHeight": 973,
+      "scaleX": 2.7774,
+      "scaleY": 2.7771,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 17919,
+      "geometryInkPixels": 18504,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD114": {
+      "jpgWidth": 1105,
+      "jpgHeight": 974,
+      "expectedWidth": 1105,
+      "expectedHeight": 974,
+      "scaleX": 2.7774,
+      "scaleY": 2.7765,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 17619,
+      "geometryInkPixels": 17467,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD116": {
+      "jpgWidth": 1019,
+      "jpgHeight": 1105,
+      "expectedWidth": 1019,
+      "expectedHeight": 1105,
+      "scaleX": 2.7791,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 19238,
+      "geometryInkPixels": 19314,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD118": {
+      "jpgWidth": 1105,
+      "jpgHeight": 1060,
+      "expectedWidth": 1105,
+      "expectedHeight": 1060,
+      "scaleX": 2.7774,
+      "scaleY": 2.7781,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 18992,
+      "geometryInkPixels": 19354,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD120": {
+      "jpgWidth": 1105,
+      "jpgHeight": 1060,
+      "expectedWidth": 1105,
+      "expectedHeight": 1060,
+      "scaleX": 2.7774,
+      "scaleY": 2.7781,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 20421,
+      "geometryInkPixels": 20767,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD122": {
+      "jpgWidth": 1105,
+      "jpgHeight": 1042,
+      "expectedWidth": 1105,
+      "expectedHeight": 1042,
+      "scaleX": 2.7774,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 19533,
+      "geometryInkPixels": 19824,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD124": {
+      "jpgWidth": 1106,
+      "jpgHeight": 1046,
+      "expectedWidth": 1106,
+      "expectedHeight": 1046,
+      "scaleX": 2.7772,
+      "scaleY": 2.7776,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 22596,
+      "geometryInkPixels": 22987,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD126": {
+      "jpgWidth": 959,
+      "jpgHeight": 1105,
+      "expectedWidth": 959,
+      "expectedHeight": 1105,
+      "scaleX": 2.7764,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 20525,
+      "geometryInkPixels": 19693,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD128": {
+      "jpgWidth": 932,
+      "jpgHeight": 1105,
+      "expectedWidth": 932,
+      "expectedHeight": 1105,
+      "scaleX": 2.778,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 19095,
+      "geometryInkPixels": 19518,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD130": {
+      "jpgWidth": 1105,
+      "jpgHeight": 1070,
+      "expectedWidth": 1105,
+      "expectedHeight": 1070,
+      "scaleX": 2.7774,
+      "scaleY": 2.7785,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 21480,
+      "geometryInkPixels": 21393,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD132": {
+      "jpgWidth": 542,
+      "jpgHeight": 1105,
+      "expectedWidth": 542,
+      "expectedHeight": 1105,
+      "scaleX": 2.777,
+      "scaleY": 2.7788,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 14923,
+      "geometryInkPixels": 15064,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD134": {
+      "jpgWidth": 633,
+      "jpgHeight": 1105,
+      "expectedWidth": 633,
+      "expectedHeight": 1105,
+      "scaleX": 2.7791,
+      "scaleY": 2.7771,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 14838,
+      "geometryInkPixels": 15093,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD136": {
+      "jpgWidth": 684,
+      "jpgHeight": 1106,
+      "expectedWidth": 684,
+      "expectedHeight": 1106,
+      "scaleX": 2.7783,
+      "scaleY": 2.7783,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 17971,
+      "geometryInkPixels": 17937,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD138": {
+      "jpgWidth": 919,
+      "jpgHeight": 1105,
+      "expectedWidth": 919,
+      "expectedHeight": 1105,
+      "scaleX": 2.7772,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 18953,
+      "geometryInkPixels": 19279,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD140": {
+      "jpgWidth": 1097,
+      "jpgHeight": 1105,
+      "expectedWidth": 1097,
+      "expectedHeight": 1105,
+      "scaleX": 2.777,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 20826,
+      "geometryInkPixels": 21029,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD142": {
+      "jpgWidth": 817,
+      "jpgHeight": 1105,
+      "expectedWidth": 817,
+      "expectedHeight": 1105,
+      "scaleX": 2.7766,
+      "scaleY": 2.7782,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 18370,
+      "geometryInkPixels": 18724,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD144": {
+      "jpgWidth": 723,
+      "jpgHeight": 1105,
+      "expectedWidth": 723,
+      "expectedHeight": 1105,
+      "scaleX": 2.7794,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 19126,
+      "geometryInkPixels": 19200,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD146": {
+      "jpgWidth": 1105,
+      "jpgHeight": 920,
+      "expectedWidth": 1105,
+      "expectedHeight": 920,
+      "scaleX": 2.7774,
+      "scaleY": 2.7775,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 17692,
+      "geometryInkPixels": 17798,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD148": {
+      "jpgWidth": 493,
+      "jpgHeight": 1105,
+      "expectedWidth": 493,
+      "expectedHeight": 1105,
+      "scaleX": 2.7781,
+      "scaleY": 2.7767,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 17213,
+      "geometryInkPixels": 16923,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD150": {
+      "jpgWidth": 479,
+      "jpgHeight": 1105,
+      "expectedWidth": 479,
+      "expectedHeight": 1105,
+      "scaleX": 2.7769,
+      "scaleY": 2.7785,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 15273,
+      "geometryInkPixels": 15409,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD152": {
+      "jpgWidth": 861,
+      "jpgHeight": 1104,
+      "expectedWidth": 861,
+      "expectedHeight": 1104,
+      "scaleX": 2.7776,
+      "scaleY": 2.7784,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 20330,
+      "geometryInkPixels": 20490,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD154": {
+      "jpgWidth": 714,
+      "jpgHeight": 1105,
+      "expectedWidth": 714,
+      "expectedHeight": 1105,
+      "scaleX": 2.7771,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 21690,
+      "geometryInkPixels": 20771,
+      "recall": 0.9907,
+      "precision": 1,
+      "f1": 0.9953,
+      "withUnclassified": {
+        "recall": 1,
+        "precision": 1,
+        "f1": 1
+      }
+    },
+    "SPD156": {
+      "jpgWidth": 1108,
+      "jpgHeight": 1108,
+      "expectedWidth": 1108,
+      "expectedHeight": 1108,
+      "scaleX": 2.7772,
+      "scaleY": 2.7773,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 23813,
+      "geometryInkPixels": 24653,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD158": {
+      "jpgWidth": 848,
+      "jpgHeight": 1105,
+      "expectedWidth": 848,
+      "expectedHeight": 1105,
+      "scaleX": 2.7792,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 19929,
+      "geometryInkPixels": 19761,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD160": {
+      "jpgWidth": 1104,
+      "jpgHeight": 1065,
+      "expectedWidth": 1104,
+      "expectedHeight": 1065,
+      "scaleX": 2.7769,
+      "scaleY": 2.7789,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 22844,
+      "geometryInkPixels": 22723,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD162": {
+      "jpgWidth": 1090,
+      "jpgHeight": 1105,
+      "expectedWidth": 1090,
+      "expectedHeight": 1105,
+      "scaleX": 2.7787,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 18182,
+      "geometryInkPixels": 18074,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD166": {
+      "jpgWidth": 1105,
+      "jpgHeight": 759,
+      "expectedWidth": 1105,
+      "expectedHeight": 759,
+      "scaleX": 2.7774,
+      "scaleY": 2.7789,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 25856,
+      "geometryInkPixels": 26174,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD168": {
+      "jpgWidth": 1105,
+      "jpgHeight": 790,
+      "expectedWidth": 1105,
+      "expectedHeight": 790,
+      "scaleX": 2.7774,
+      "scaleY": 2.7771,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 23712,
+      "geometryInkPixels": 23213,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD170": {
+      "jpgWidth": 416,
+      "jpgHeight": 1092,
+      "expectedWidth": 416,
+      "expectedHeight": 1092,
+      "scaleX": 2.7786,
+      "scaleY": 2.7776,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 20005,
+      "geometryInkPixels": 20606,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD172": {
+      "jpgWidth": 513,
+      "jpgHeight": 1105,
+      "expectedWidth": 513,
+      "expectedHeight": 1105,
+      "scaleX": 2.7798,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 22371,
+      "geometryInkPixels": 22361,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD174": {
+      "jpgWidth": 613,
+      "jpgHeight": 1105,
+      "expectedWidth": 613,
+      "expectedHeight": 1105,
+      "scaleX": 2.7777,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 23042,
+      "geometryInkPixels": 23104,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD176": {
+      "jpgWidth": 689,
+      "jpgHeight": 1105,
+      "expectedWidth": 689,
+      "expectedHeight": 1105,
+      "scaleX": 2.7794,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 29528,
+      "geometryInkPixels": 29579,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD178": {
+      "jpgWidth": 1105,
+      "jpgHeight": 664,
+      "expectedWidth": 1105,
+      "expectedHeight": 664,
+      "scaleX": 2.7774,
+      "scaleY": 2.777,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 24673,
+      "geometryInkPixels": 24709,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD180": {
+      "jpgWidth": 922,
+      "jpgHeight": 1105,
+      "expectedWidth": 922,
+      "expectedHeight": 1105,
+      "scaleX": 2.7776,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 21690,
+      "geometryInkPixels": 21444,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD182": {
+      "jpgWidth": 1105,
+      "jpgHeight": 975,
+      "expectedWidth": 1105,
+      "expectedHeight": 975,
+      "scaleX": 2.7774,
+      "scaleY": 2.7772,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 19694,
+      "geometryInkPixels": 19753,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD184": {
+      "jpgWidth": 1105,
+      "jpgHeight": 982,
+      "expectedWidth": 1105,
+      "expectedHeight": 982,
+      "scaleX": 2.7774,
+      "scaleY": 2.7778,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 21853,
+      "geometryInkPixels": 20846,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD186": {
+      "jpgWidth": 1105,
+      "jpgHeight": 1089,
+      "expectedWidth": 1105,
+      "expectedHeight": 1089,
+      "scaleX": 2.7774,
+      "scaleY": 2.7767,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 22121,
+      "geometryInkPixels": 22086,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD188": {
+      "jpgWidth": 1105,
+      "jpgHeight": 1030,
+      "expectedWidth": 1105,
+      "expectedHeight": 1030,
+      "scaleX": 2.7774,
+      "scaleY": 2.7769,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 18622,
+      "geometryInkPixels": 18515,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD190": {
+      "jpgWidth": 630,
+      "jpgHeight": 1145,
+      "expectedWidth": 630,
+      "expectedHeight": 1145,
+      "scaleX": 2.7792,
+      "scaleY": 2.779,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 20477,
+      "geometryInkPixels": 20556,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD192": {
+      "jpgWidth": 676,
+      "jpgHeight": 1105,
+      "expectedWidth": 676,
+      "expectedHeight": 1105,
+      "scaleX": 2.7778,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 15224,
+      "geometryInkPixels": 15755,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD194": {
+      "jpgWidth": 908,
+      "jpgHeight": 1026,
+      "expectedWidth": 908,
+      "expectedHeight": 1026,
+      "scaleX": 2.7791,
+      "scaleY": 2.7767,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 21341,
+      "geometryInkPixels": 21294,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD196": {
+      "jpgWidth": 554,
+      "jpgHeight": 1105,
+      "expectedWidth": 554,
+      "expectedHeight": 1105,
+      "scaleX": 2.7776,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 19220,
+      "geometryInkPixels": 18484,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD198": {
+      "jpgWidth": 535,
+      "jpgHeight": 1105,
+      "expectedWidth": 535,
+      "expectedHeight": 1105,
+      "scaleX": 2.7775,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 15955,
+      "geometryInkPixels": 16076,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD200": {
+      "jpgWidth": 981,
+      "jpgHeight": 1105,
+      "expectedWidth": 981,
+      "expectedHeight": 1105,
+      "scaleX": 2.7774,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 15311,
+      "geometryInkPixels": 15192,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD204": {
+      "jpgWidth": 646,
+      "jpgHeight": 1105,
+      "expectedWidth": 646,
+      "expectedHeight": 1105,
+      "scaleX": 2.7757,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 21184,
+      "geometryInkPixels": 21276,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD206": {
+      "jpgWidth": 963,
+      "jpgHeight": 1105,
+      "expectedWidth": 963,
+      "expectedHeight": 1105,
+      "scaleX": 2.7766,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 22930,
+      "geometryInkPixels": 22722,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD208": {
+      "jpgWidth": 562,
+      "jpgHeight": 1105,
+      "expectedWidth": 562,
+      "expectedHeight": 1105,
+      "scaleX": 2.7786,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 17613,
+      "geometryInkPixels": 17218,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD210": {
+      "jpgWidth": 965,
+      "jpgHeight": 1057,
+      "expectedWidth": 965,
+      "expectedHeight": 1057,
+      "scaleX": 2.7778,
+      "scaleY": 2.7771,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 25155,
+      "geometryInkPixels": 25538,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD212": {
+      "jpgWidth": 1105,
+      "jpgHeight": 999,
+      "expectedWidth": 1105,
+      "expectedHeight": 999,
+      "scaleX": 2.7774,
+      "scaleY": 2.7782,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 19156,
+      "geometryInkPixels": 19300,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD214": {
+      "jpgWidth": 1078,
+      "jpgHeight": 1105,
+      "expectedWidth": 1078,
+      "expectedHeight": 1105,
+      "scaleX": 2.7789,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 16828,
+      "geometryInkPixels": 16443,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD216": {
+      "jpgWidth": 1125,
+      "jpgHeight": 967,
+      "expectedWidth": 1125,
+      "expectedHeight": 967,
+      "scaleX": 2.7771,
+      "scaleY": 2.7768,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 27470,
+      "geometryInkPixels": 26954,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD218": {
+      "jpgWidth": 833,
+      "jpgHeight": 1105,
+      "expectedWidth": 833,
+      "expectedHeight": 1105,
+      "scaleX": 2.7762,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 15948,
+      "geometryInkPixels": 15702,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD220": {
+      "jpgWidth": 696,
+      "jpgHeight": 1105,
+      "expectedWidth": 696,
+      "expectedHeight": 1105,
+      "scaleX": 2.779,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 21588,
+      "geometryInkPixels": 21958,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD222": {
+      "jpgWidth": 782,
+      "jpgHeight": 1105,
+      "expectedWidth": 782,
+      "expectedHeight": 1105,
+      "scaleX": 2.7767,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 22091,
+      "geometryInkPixels": 22444,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD226": {
+      "jpgWidth": 1105,
+      "jpgHeight": 1013,
+      "expectedWidth": 1105,
+      "expectedHeight": 1013,
+      "scaleX": 2.7774,
+      "scaleY": 2.7791,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 17138,
+      "geometryInkPixels": 17265,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD228": {
+      "jpgWidth": 860,
+      "jpgHeight": 1105,
+      "expectedWidth": 860,
+      "expectedHeight": 1105,
+      "scaleX": 2.7769,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 15880,
+      "geometryInkPixels": 15765,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD230": {
+      "jpgWidth": 862,
+      "jpgHeight": 1105,
+      "expectedWidth": 862,
+      "expectedHeight": 1105,
+      "scaleX": 2.777,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 16715,
+      "geometryInkPixels": 16628,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD232": {
+      "jpgWidth": 857,
+      "jpgHeight": 1105,
+      "expectedWidth": 857,
+      "expectedHeight": 1105,
+      "scaleX": 2.7774,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 19657,
+      "geometryInkPixels": 19566,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD234": {
+      "jpgWidth": 715,
+      "jpgHeight": 1105,
+      "expectedWidth": 715,
+      "expectedHeight": 1105,
+      "scaleX": 2.7763,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 16462,
+      "geometryInkPixels": 16291,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD236": {
+      "jpgWidth": 660,
+      "jpgHeight": 1105,
+      "expectedWidth": 660,
+      "expectedHeight": 1105,
+      "scaleX": 2.7767,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 16568,
+      "geometryInkPixels": 16997,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD238": {
+      "jpgWidth": 700,
+      "jpgHeight": 1105,
+      "expectedWidth": 700,
+      "expectedHeight": 1105,
+      "scaleX": 2.7793,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 15704,
+      "geometryInkPixels": 16039,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD240": {
+      "jpgWidth": 652,
+      "jpgHeight": 1105,
+      "expectedWidth": 652,
+      "expectedHeight": 1105,
+      "scaleX": 2.778,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 15501,
+      "geometryInkPixels": 15511,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD242": {
+      "jpgWidth": 806,
+      "jpgHeight": 1105,
+      "expectedWidth": 806,
+      "expectedHeight": 1105,
+      "scaleX": 2.778,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 16680,
+      "geometryInkPixels": 16860,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD244": {
+      "jpgWidth": 755,
+      "jpgHeight": 1105,
+      "expectedWidth": 755,
+      "expectedHeight": 1105,
+      "scaleX": 2.7787,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 17400,
+      "geometryInkPixels": 16894,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD246": {
+      "jpgWidth": 853,
+      "jpgHeight": 1105,
+      "expectedWidth": 853,
+      "expectedHeight": 1105,
+      "scaleX": 2.7772,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 19610,
+      "geometryInkPixels": 19267,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD248": {
+      "jpgWidth": 648,
+      "jpgHeight": 1105,
+      "expectedWidth": 648,
+      "expectedHeight": 1105,
+      "scaleX": 2.7759,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 15493,
+      "geometryInkPixels": 14830,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD250": {
+      "jpgWidth": 1068,
+      "jpgHeight": 1105,
+      "expectedWidth": 1068,
+      "expectedHeight": 1105,
+      "scaleX": 2.7785,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 20050,
+      "geometryInkPixels": 19147,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD252": {
+      "jpgWidth": 760,
+      "jpgHeight": 1105,
+      "expectedWidth": 760,
+      "expectedHeight": 1105,
+      "scaleX": 2.7768,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 17886,
+      "geometryInkPixels": 18011,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD254": {
+      "jpgWidth": 926,
+      "jpgHeight": 1105,
+      "expectedWidth": 926,
+      "expectedHeight": 1105,
+      "scaleX": 2.779,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 23335,
+      "geometryInkPixels": 23079,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD256": {
+      "jpgWidth": 660,
+      "jpgHeight": 1105,
+      "expectedWidth": 660,
+      "expectedHeight": 1105,
+      "scaleX": 2.7767,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 16059,
+      "geometryInkPixels": 16630,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD258": {
+      "jpgWidth": 785,
+      "jpgHeight": 1105,
+      "expectedWidth": 785,
+      "expectedHeight": 1105,
+      "scaleX": 2.779,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 19093,
+      "geometryInkPixels": 18642,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD260": {
+      "jpgWidth": 1105,
+      "jpgHeight": 1105,
+      "expectedWidth": 1105,
+      "expectedHeight": 1105,
+      "scaleX": 2.7774,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 24172,
+      "geometryInkPixels": 24435,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD262": {
+      "jpgWidth": 819,
+      "jpgHeight": 1105,
+      "expectedWidth": 819,
+      "expectedHeight": 1105,
+      "scaleX": 2.7767,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 17981,
+      "geometryInkPixels": 18169,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD264": {
+      "jpgWidth": 962,
+      "jpgHeight": 1105,
+      "expectedWidth": 962,
+      "expectedHeight": 1105,
+      "scaleX": 2.7789,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 21099,
+      "geometryInkPixels": 21427,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD266": {
+      "jpgWidth": 960,
+      "jpgHeight": 1106,
+      "expectedWidth": 960,
+      "expectedHeight": 1106,
+      "scaleX": 2.7771,
+      "scaleY": 2.779,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 14118,
+      "geometryInkPixels": 14442,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD268": {
+      "jpgWidth": 1106,
+      "jpgHeight": 1070,
+      "expectedWidth": 1106,
+      "expectedHeight": 1070,
+      "scaleX": 2.7777,
+      "scaleY": 2.7782,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 15339,
+      "geometryInkPixels": 15546,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD270": {
+      "jpgWidth": 1106,
+      "jpgHeight": 985,
+      "expectedWidth": 1106,
+      "expectedHeight": 985,
+      "scaleX": 2.7774,
+      "scaleY": 2.7776,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 15816,
+      "geometryInkPixels": 15524,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD272": {
+      "jpgWidth": 932,
+      "jpgHeight": 1105,
+      "expectedWidth": 932,
+      "expectedHeight": 1105,
+      "scaleX": 2.778,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 18428,
+      "geometryInkPixels": 18921,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD274": {
+      "jpgWidth": 863,
+      "jpgHeight": 1105,
+      "expectedWidth": 863,
+      "expectedHeight": 1105,
+      "scaleX": 2.7765,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 19046,
+      "geometryInkPixels": 19000,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD276": {
+      "jpgWidth": 896,
+      "jpgHeight": 1105,
+      "expectedWidth": 896,
+      "expectedHeight": 1105,
+      "scaleX": 2.7787,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 20397,
+      "geometryInkPixels": 20207,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD278": {
+      "jpgWidth": 856,
+      "jpgHeight": 1105,
+      "expectedWidth": 856,
+      "expectedHeight": 1105,
+      "scaleX": 2.7766,
+      "scaleY": 2.7765,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 14495,
+      "geometryInkPixels": 14648,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD280": {
+      "jpgWidth": 1106,
+      "jpgHeight": 753,
+      "expectedWidth": 1106,
+      "expectedHeight": 753,
+      "scaleX": 2.7788,
+      "scaleY": 2.7766,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 13668,
+      "geometryInkPixels": 13878,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD282": {
+      "jpgWidth": 723,
+      "jpgHeight": 1125,
+      "expectedWidth": 723,
+      "expectedHeight": 1125,
+      "scaleX": 2.7765,
+      "scaleY": 2.7778,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 14104,
+      "geometryInkPixels": 14190,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD284": {
+      "jpgWidth": 560,
+      "jpgHeight": 1105,
+      "expectedWidth": 560,
+      "expectedHeight": 1105,
+      "scaleX": 2.7765,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 15910,
+      "geometryInkPixels": 16008,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD288": {
+      "jpgWidth": 948,
+      "jpgHeight": 1085,
+      "expectedWidth": 948,
+      "expectedHeight": 1085,
+      "scaleX": 2.7787,
+      "scaleY": 2.7766,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 16807,
+      "geometryInkPixels": 16475,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD290": {
+      "jpgWidth": 631,
+      "jpgHeight": 1105,
+      "expectedWidth": 631,
+      "expectedHeight": 1105,
+      "scaleX": 2.7772,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 16532,
+      "geometryInkPixels": 15709,
+      "recall": 0.9704,
+      "precision": 1,
+      "f1": 0.985,
+      "withUnclassified": {
+        "recall": 1,
+        "precision": 1,
+        "f1": 1
+      }
+    },
+    "SPD292": {
+      "jpgWidth": 617,
+      "jpgHeight": 1078,
+      "expectedWidth": 617,
+      "expectedHeight": 1078,
+      "scaleX": 2.778,
+      "scaleY": 2.7789,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 15560,
+      "geometryInkPixels": 15000,
+      "recall": 0.9818,
+      "precision": 1,
+      "f1": 0.9908,
+      "withUnclassified": {
+        "recall": 1,
+        "precision": 1,
+        "f1": 1
+      }
+    },
+    "SPD294": {
+      "jpgWidth": 1105,
+      "jpgHeight": 1050,
+      "expectedWidth": 1105,
+      "expectedHeight": 1050,
+      "scaleX": 2.7774,
+      "scaleY": 2.7777,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 21273,
+      "geometryInkPixels": 21354,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD296": {
+      "jpgWidth": 732,
+      "jpgHeight": 1105,
+      "expectedWidth": 732,
+      "expectedHeight": 1105,
+      "scaleX": 2.778,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 21826,
+      "geometryInkPixels": 22382,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD298": {
+      "jpgWidth": 648,
+      "jpgHeight": 1007,
+      "expectedWidth": 648,
+      "expectedHeight": 1007,
+      "scaleX": 2.7759,
+      "scaleY": 2.7786,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 17832,
+      "geometryInkPixels": 17564,
+      "recall": 0.9979,
+      "precision": 1,
+      "f1": 0.9989,
+      "withUnclassified": {
+        "recall": 1,
+        "precision": 1,
+        "f1": 1
+      }
+    },
+    "SPD300": {
+      "jpgWidth": 487,
+      "jpgHeight": 1105,
+      "expectedWidth": 487,
+      "expectedHeight": 1105,
+      "scaleX": 2.7776,
+      "scaleY": 2.7767,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 14130,
+      "geometryInkPixels": 13645,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD302": {
+      "jpgWidth": 1105,
+      "jpgHeight": 853,
+      "expectedWidth": 1105,
+      "expectedHeight": 853,
+      "scaleX": 2.7774,
+      "scaleY": 2.7778,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 18655,
+      "geometryInkPixels": 17173,
+      "recall": 0.934,
+      "precision": 1,
+      "f1": 0.9659,
+      "withUnclassified": {
+        "recall": 1,
+        "precision": 1,
+        "f1": 1
+      }
+    },
+    "SPD304": {
+      "jpgWidth": 1106,
+      "jpgHeight": 735,
+      "expectedWidth": 1106,
+      "expectedHeight": 735,
+      "scaleX": 2.7789,
+      "scaleY": 2.7775,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 22007,
+      "geometryInkPixels": 19990,
+      "recall": 0.9539,
+      "precision": 1,
+      "f1": 0.9764,
+      "withUnclassified": {
+        "recall": 1,
+        "precision": 0.9999,
+        "f1": 1
+      }
+    },
+    "SPD308": {
+      "jpgWidth": 1105,
+      "jpgHeight": 1056,
+      "expectedWidth": 1105,
+      "expectedHeight": 1056,
+      "scaleX": 2.7774,
+      "scaleY": 2.778,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 19513,
+      "geometryInkPixels": 19657,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD310": {
+      "jpgWidth": 908,
+      "jpgHeight": 1105,
+      "expectedWidth": 908,
+      "expectedHeight": 1105,
+      "scaleX": 2.7769,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 18981,
+      "geometryInkPixels": 18582,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD312": {
+      "jpgWidth": 1023,
+      "jpgHeight": 1105,
+      "expectedWidth": 1023,
+      "expectedHeight": 1105,
+      "scaleX": 2.7783,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 19992,
+      "geometryInkPixels": 19855,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD314": {
+      "jpgWidth": 542,
+      "jpgHeight": 1105,
+      "expectedWidth": 542,
+      "expectedHeight": 1105,
+      "scaleX": 2.777,
+      "scaleY": 2.7785,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 17433,
+      "geometryInkPixels": 17691,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD316": {
+      "jpgWidth": 788,
+      "jpgHeight": 1105,
+      "expectedWidth": 788,
+      "expectedHeight": 1105,
+      "scaleX": 2.7784,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 15711,
+      "geometryInkPixels": 15338,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD318": {
+      "jpgWidth": 821,
+      "jpgHeight": 1105,
+      "expectedWidth": 821,
+      "expectedHeight": 1105,
+      "scaleX": 2.7782,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 16559,
+      "geometryInkPixels": 16701,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD320": {
+      "jpgWidth": 597,
+      "jpgHeight": 1105,
+      "expectedWidth": 597,
+      "expectedHeight": 1105,
+      "scaleX": 2.7765,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 14725,
+      "geometryInkPixels": 14597,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD322": {
+      "jpgWidth": 593,
+      "jpgHeight": 1105,
+      "expectedWidth": 593,
+      "expectedHeight": 1105,
+      "scaleX": 2.7757,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 16976,
+      "geometryInkPixels": 16935,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD324": {
+      "jpgWidth": 802,
+      "jpgHeight": 1105,
+      "expectedWidth": 802,
+      "expectedHeight": 1105,
+      "scaleX": 2.7778,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 22455,
+      "geometryInkPixels": 22314,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD326": {
+      "jpgWidth": 296,
+      "jpgHeight": 1105,
+      "expectedWidth": 296,
+      "expectedHeight": 1105,
+      "scaleX": 2.7757,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 15244,
+      "geometryInkPixels": 15746,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD328": {
+      "jpgWidth": 967,
+      "jpgHeight": 1105,
+      "expectedWidth": 967,
+      "expectedHeight": 1105,
+      "scaleX": 2.7768,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 21028,
+      "geometryInkPixels": 21251,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD330": {
+      "jpgWidth": 1105,
+      "jpgHeight": 928,
+      "expectedWidth": 1105,
+      "expectedHeight": 928,
+      "scaleX": 2.7774,
+      "scaleY": 2.7779,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 23174,
+      "geometryInkPixels": 22677,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD332": {
+      "jpgWidth": 704,
+      "jpgHeight": 1104,
+      "expectedWidth": 704,
+      "expectedHeight": 1104,
+      "scaleX": 2.7795,
+      "scaleY": 2.7768,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 16638,
+      "geometryInkPixels": 16203,
+      "recall": 0.9803,
+      "precision": 1,
+      "f1": 0.99,
+      "withUnclassified": {
+        "recall": 1,
+        "precision": 1,
+        "f1": 1
+      }
+    },
+    "SPD334": {
+      "jpgWidth": 440,
+      "jpgHeight": 1105,
+      "expectedWidth": 440,
+      "expectedHeight": 1105,
+      "scaleX": 2.7791,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 16736,
+      "geometryInkPixels": 16608,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD336": {
+      "jpgWidth": 924,
+      "jpgHeight": 1104,
+      "expectedWidth": 924,
+      "expectedHeight": 1104,
+      "scaleX": 2.7777,
+      "scaleY": 2.7766,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 25199,
+      "geometryInkPixels": 25171,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD338": {
+      "jpgWidth": 616,
+      "jpgHeight": 1105,
+      "expectedWidth": 616,
+      "expectedHeight": 1105,
+      "scaleX": 2.777,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 16390,
+      "geometryInkPixels": 16382,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD340": {
+      "jpgWidth": 626,
+      "jpgHeight": 1105,
+      "expectedWidth": 626,
+      "expectedHeight": 1105,
+      "scaleX": 2.776,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 20554,
+      "geometryInkPixels": 20264,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD342": {
+      "jpgWidth": 745,
+      "jpgHeight": 1105,
+      "expectedWidth": 745,
+      "expectedHeight": 1105,
+      "scaleX": 2.7781,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 18046,
+      "geometryInkPixels": 18727,
+      "recall": 1,
+      "precision": 0.9999,
+      "f1": 0.9999,
+      "withUnclassified": null
+    },
+    "SPD344": {
+      "jpgWidth": 1105,
+      "jpgHeight": 971,
+      "expectedWidth": 1105,
+      "expectedHeight": 971,
+      "scaleX": 2.7774,
+      "scaleY": 2.777,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 21298,
+      "geometryInkPixels": 21438,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD346": {
+      "jpgWidth": 1125,
+      "jpgHeight": 1105,
+      "expectedWidth": 1125,
+      "expectedHeight": 1105,
+      "scaleX": 2.7782,
+      "scaleY": 2.7775,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 23873,
+      "geometryInkPixels": 23951,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD348": {
+      "jpgWidth": 1089,
+      "jpgHeight": 1105,
+      "expectedWidth": 1089,
+      "expectedHeight": 1105,
+      "scaleX": 2.7788,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 28160,
+      "geometryInkPixels": 27627,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD350": {
+      "jpgWidth": 1105,
+      "jpgHeight": 908,
+      "expectedWidth": 1105,
+      "expectedHeight": 908,
+      "scaleX": 2.7768,
+      "scaleY": 2.7763,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 23115,
+      "geometryInkPixels": 23238,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD352": {
+      "jpgWidth": 601,
+      "jpgHeight": 1105,
+      "expectedWidth": 601,
+      "expectedHeight": 1105,
+      "scaleX": 2.7769,
+      "scaleY": 2.7771,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 20714,
+      "geometryInkPixels": 21039,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD356A": {
+      "jpgWidth": 940,
+      "jpgHeight": 545,
+      "expectedWidth": 940,
+      "expectedHeight": 545,
+      "scaleX": 2.7784,
+      "scaleY": 2.7783,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 14508,
+      "geometryInkPixels": 14204,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD356B": {
+      "jpgWidth": 774,
+      "jpgHeight": 493,
+      "expectedWidth": 774,
+      "expectedHeight": 493,
+      "scaleX": 2.7762,
+      "scaleY": 2.7759,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 11532,
+      "geometryInkPixels": 11572,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD358A": {
+      "jpgWidth": 719,
+      "jpgHeight": 555,
+      "expectedWidth": 719,
+      "expectedHeight": 555,
+      "scaleX": 2.7766,
+      "scaleY": 2.7784,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 14881,
+      "geometryInkPixels": 14683,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD358B": {
+      "jpgWidth": 774,
+      "jpgHeight": 510,
+      "expectedWidth": 774,
+      "expectedHeight": 510,
+      "scaleX": 2.7762,
+      "scaleY": 2.7785,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 13404,
+      "geometryInkPixels": 13405,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD360": {
+      "jpgWidth": 1105,
+      "jpgHeight": 868,
+      "expectedWidth": 1105,
+      "expectedHeight": 868,
+      "scaleX": 2.7774,
+      "scaleY": 2.7793,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 23669,
+      "geometryInkPixels": 24944,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD362A": {
+      "jpgWidth": 1105,
+      "jpgHeight": 535,
+      "expectedWidth": 1105,
+      "expectedHeight": 535,
+      "scaleX": 2.7774,
+      "scaleY": 2.7755,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 12973,
+      "geometryInkPixels": 13078,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD362B": {
+      "jpgWidth": 1105,
+      "jpgHeight": 348,
+      "expectedWidth": 1105,
+      "expectedHeight": 348,
+      "scaleX": 2.7774,
+      "scaleY": 2.7806,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 14877,
+      "geometryInkPixels": 14955,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD364": {
+      "jpgWidth": 1105,
+      "jpgHeight": 499,
+      "expectedWidth": 1105,
+      "expectedHeight": 499,
+      "scaleX": 2.7774,
+      "scaleY": 2.7787,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 21515,
+      "geometryInkPixels": 20135,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD366": {
+      "jpgWidth": 830,
+      "jpgHeight": 1105,
+      "expectedWidth": 830,
+      "expectedHeight": 1105,
+      "scaleX": 2.7793,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 18615,
+      "geometryInkPixels": 18682,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD368A": {
+      "jpgWidth": 834,
+      "jpgHeight": 560,
+      "expectedWidth": 834,
+      "expectedHeight": 560,
+      "scaleX": 2.7773,
+      "scaleY": 2.777,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 12897,
+      "geometryInkPixels": 13171,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD368B": {
+      "jpgWidth": 829,
+      "jpgHeight": 558,
+      "expectedWidth": 829,
+      "expectedHeight": 558,
+      "scaleX": 2.7773,
+      "scaleY": 2.7783,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 12587,
+      "geometryInkPixels": 12612,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD370A": {
+      "jpgWidth": 542,
+      "jpgHeight": 554,
+      "expectedWidth": 542,
+      "expectedHeight": 554,
+      "scaleX": 2.777,
+      "scaleY": 2.778,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 8710,
+      "geometryInkPixels": 8702,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD370B": {
+      "jpgWidth": 1105,
+      "jpgHeight": 498,
+      "expectedWidth": 1105,
+      "expectedHeight": 498,
+      "scaleX": 2.7775,
+      "scaleY": 2.7775,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 13548,
+      "geometryInkPixels": 13273,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD372A": {
+      "jpgWidth": 719,
+      "jpgHeight": 571,
+      "expectedWidth": 719,
+      "expectedHeight": 571,
+      "scaleX": 2.7766,
+      "scaleY": 2.7783,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 8834,
+      "geometryInkPixels": 8834,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD372B": {
+      "jpgWidth": 498,
+      "jpgHeight": 499,
+      "expectedWidth": 498,
+      "expectedHeight": 499,
+      "scaleX": 2.7784,
+      "scaleY": 2.7787,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 7199,
+      "geometryInkPixels": 7187,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD374A": {
+      "jpgWidth": 1105,
+      "jpgHeight": 751,
+      "expectedWidth": 1105,
+      "expectedHeight": 751,
+      "scaleX": 2.7774,
+      "scaleY": 2.7785,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 12984,
+      "geometryInkPixels": 12617,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD374B": {
+      "jpgWidth": 1105,
+      "jpgHeight": 332,
+      "expectedWidth": 1105,
+      "expectedHeight": 332,
+      "scaleX": 2.7774,
+      "scaleY": 2.775,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 10072,
+      "geometryInkPixels": 10111,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD376A": {
+      "jpgWidth": 1105,
+      "jpgHeight": 300,
+      "expectedWidth": 1105,
+      "expectedHeight": 300,
+      "scaleX": 2.7774,
+      "scaleY": 2.7769,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 10609,
+      "geometryInkPixels": 10623,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD376B": {
+      "jpgWidth": 521,
+      "jpgHeight": 554,
+      "expectedWidth": 521,
+      "expectedHeight": 554,
+      "scaleX": 2.7786,
+      "scaleY": 2.778,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 8491,
+      "geometryInkPixels": 8020,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD378A": {
+      "jpgWidth": 1105,
+      "jpgHeight": 344,
+      "expectedWidth": 1105,
+      "expectedHeight": 344,
+      "scaleX": 2.7774,
+      "scaleY": 2.7785,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 11076,
+      "geometryInkPixels": 10900,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD378B": {
+      "jpgWidth": 1105,
+      "jpgHeight": 387,
+      "expectedWidth": 1105,
+      "expectedHeight": 387,
+      "scaleX": 2.7774,
+      "scaleY": 2.7762,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 11036,
+      "geometryInkPixels": 11015,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD380A": {
+      "jpgWidth": 1105,
+      "jpgHeight": 339,
+      "expectedWidth": 1105,
+      "expectedHeight": 339,
+      "scaleX": 2.7774,
+      "scaleY": 2.7748,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 10970,
+      "geometryInkPixels": 10831,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD380B": {
+      "jpgWidth": 1105,
+      "jpgHeight": 348,
+      "expectedWidth": 1105,
+      "expectedHeight": 348,
+      "scaleX": 2.7774,
+      "scaleY": 2.7752,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 12343,
+      "geometryInkPixels": 12178,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD382A": {
+      "jpgWidth": 1105,
+      "jpgHeight": 580,
+      "expectedWidth": 1105,
+      "expectedHeight": 580,
+      "scaleX": 2.7774,
+      "scaleY": 2.7768,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 16728,
+      "geometryInkPixels": 16213,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD382B": {
+      "jpgWidth": 1105,
+      "jpgHeight": 349,
+      "expectedWidth": 1105,
+      "expectedHeight": 349,
+      "scaleX": 2.7774,
+      "scaleY": 2.7811,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 12351,
+      "geometryInkPixels": 12033,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD384A": {
+      "jpgWidth": 1105,
+      "jpgHeight": 347,
+      "expectedWidth": 1105,
+      "expectedHeight": 347,
+      "scaleX": 2.7774,
+      "scaleY": 2.7755,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 10414,
+      "geometryInkPixels": 10260,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD384B": {
+      "jpgWidth": 1105,
+      "jpgHeight": 336,
+      "expectedWidth": 1105,
+      "expectedHeight": 336,
+      "scaleX": 2.7774,
+      "scaleY": 2.7758,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 11878,
+      "geometryInkPixels": 11564,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD386A": {
+      "jpgWidth": 1105,
+      "jpgHeight": 458,
+      "expectedWidth": 1105,
+      "expectedHeight": 458,
+      "scaleX": 2.7774,
+      "scaleY": 2.7773,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 11432,
+      "geometryInkPixels": 11420,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD386B": {
+      "jpgWidth": 1105,
+      "jpgHeight": 341,
+      "expectedWidth": 1105,
+      "expectedHeight": 341,
+      "scaleX": 2.7774,
+      "scaleY": 2.7789,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 10516,
+      "geometryInkPixels": 10522,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD388A": {
+      "jpgWidth": 1105,
+      "jpgHeight": 505,
+      "expectedWidth": 1105,
+      "expectedHeight": 505,
+      "scaleX": 2.7774,
+      "scaleY": 2.7762,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 11381,
+      "geometryInkPixels": 10906,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD388B": {
+      "jpgWidth": 940,
+      "jpgHeight": 501,
+      "expectedWidth": 940,
+      "expectedHeight": 501,
+      "scaleX": 2.7784,
+      "scaleY": 2.7756,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 9373,
+      "geometryInkPixels": 9375,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD390A": {
+      "jpgWidth": 1105,
+      "jpgHeight": 136,
+      "expectedWidth": 1105,
+      "expectedHeight": 136,
+      "scaleX": 2.7774,
+      "scaleY": 2.7712,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 8259,
+      "geometryInkPixels": 8072,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD390B": {
+      "jpgWidth": 1105,
+      "jpgHeight": 435,
+      "expectedWidth": 1105,
+      "expectedHeight": 435,
+      "scaleX": 2.7774,
+      "scaleY": 2.7775,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 9647,
+      "geometryInkPixels": 10076,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD392A": {
+      "jpgWidth": 1105,
+      "jpgHeight": 175,
+      "expectedWidth": 1105,
+      "expectedHeight": 175,
+      "scaleX": 2.7774,
+      "scaleY": 2.77,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 8680,
+      "geometryInkPixels": 8511,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD392B": {
+      "jpgWidth": 1105,
+      "jpgHeight": 235,
+      "expectedWidth": 1105,
+      "expectedHeight": 235,
+      "scaleX": 2.7774,
+      "scaleY": 2.7771,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 8691,
+      "geometryInkPixels": 8364,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD394A": {
+      "jpgWidth": 1105,
+      "jpgHeight": 239,
+      "expectedWidth": 1105,
+      "expectedHeight": 239,
+      "scaleX": 2.7774,
+      "scaleY": 2.7778,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 8843,
+      "geometryInkPixels": 8730,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD394B": {
+      "jpgWidth": 1105,
+      "jpgHeight": 636,
+      "expectedWidth": 1105,
+      "expectedHeight": 636,
+      "scaleX": 2.7774,
+      "scaleY": 2.7797,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 17289,
+      "geometryInkPixels": 17275,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD396A": {
+      "jpgWidth": 1104,
+      "jpgHeight": 569,
+      "expectedWidth": 1104,
+      "expectedHeight": 569,
+      "scaleX": 2.7786,
+      "scaleY": 2.7767,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 13743,
+      "geometryInkPixels": 13749,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD396B": {
+      "jpgWidth": 1105,
+      "jpgHeight": 231,
+      "expectedWidth": 1105,
+      "expectedHeight": 231,
+      "scaleX": 2.7774,
+      "scaleY": 2.7815,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 8671,
+      "geometryInkPixels": 8680,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD398A": {
+      "jpgWidth": 1104,
+      "jpgHeight": 418,
+      "expectedWidth": 1104,
+      "expectedHeight": 418,
+      "scaleX": 2.777,
+      "scaleY": 2.7788,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 11623,
+      "geometryInkPixels": 11620,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD398B": {
+      "jpgWidth": 1105,
+      "jpgHeight": 419,
+      "expectedWidth": 1105,
+      "expectedHeight": 419,
+      "scaleX": 2.7774,
+      "scaleY": 2.7797,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 12288,
+      "geometryInkPixels": 12307,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD400A": {
+      "jpgWidth": 1105,
+      "jpgHeight": 278,
+      "expectedWidth": 1105,
+      "expectedHeight": 278,
+      "scaleX": 2.7774,
+      "scaleY": 2.779,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 10090,
+      "geometryInkPixels": 9967,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD400B": {
+      "jpgWidth": 1105,
+      "jpgHeight": 276,
+      "expectedWidth": 1105,
+      "expectedHeight": 276,
+      "scaleX": 2.7774,
+      "scaleY": 2.7803,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 9338,
+      "geometryInkPixels": 9360,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD402A": {
+      "jpgWidth": 1105,
+      "jpgHeight": 310,
+      "expectedWidth": 1105,
+      "expectedHeight": 310,
+      "scaleX": 2.7774,
+      "scaleY": 2.779,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 9066,
+      "geometryInkPixels": 8919,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD402B": {
+      "jpgWidth": 1105,
+      "jpgHeight": 313,
+      "expectedWidth": 1105,
+      "expectedHeight": 313,
+      "scaleX": 2.7774,
+      "scaleY": 2.775,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 9891,
+      "geometryInkPixels": 9897,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD404A": {
+      "jpgWidth": 1105,
+      "jpgHeight": 548,
+      "expectedWidth": 1105,
+      "expectedHeight": 548,
+      "scaleX": 2.7774,
+      "scaleY": 2.7763,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 14017,
+      "geometryInkPixels": 13611,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD404B": {
+      "jpgWidth": 995,
+      "jpgHeight": 525,
+      "expectedWidth": 995,
+      "expectedHeight": 525,
+      "scaleX": 2.778,
+      "scaleY": 2.7775,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 17064,
+      "geometryInkPixels": 17028,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD406A": {
+      "jpgWidth": 827,
+      "jpgHeight": 558,
+      "expectedWidth": 827,
+      "expectedHeight": 558,
+      "scaleX": 2.7781,
+      "scaleY": 2.7783,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 11623,
+      "geometryInkPixels": 10958,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD406B": {
+      "jpgWidth": 313,
+      "jpgHeight": 553,
+      "expectedWidth": 313,
+      "expectedHeight": 553,
+      "scaleX": 2.7739,
+      "scaleY": 2.7766,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 6303,
+      "geometryInkPixels": 6143,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD408A": {
+      "jpgWidth": 481,
+      "jpgHeight": 554,
+      "expectedWidth": 481,
+      "expectedHeight": 554,
+      "scaleX": 2.7771,
+      "scaleY": 2.778,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 18386,
+      "geometryInkPixels": 18648,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD408B": {
+      "jpgWidth": 1105,
+      "jpgHeight": 361,
+      "expectedWidth": 1105,
+      "expectedHeight": 361,
+      "scaleX": 2.7774,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 9476,
+      "geometryInkPixels": 9498,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD410A": {
+      "jpgWidth": 719,
+      "jpgHeight": 581,
+      "expectedWidth": 719,
+      "expectedHeight": 581,
+      "scaleX": 2.7765,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 24580,
+      "geometryInkPixels": 24349,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD410B": {
+      "jpgWidth": 664,
+      "jpgHeight": 362,
+      "expectedWidth": 664,
+      "expectedHeight": 362,
+      "scaleX": 2.777,
+      "scaleY": 2.7766,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 15065,
+      "geometryInkPixels": 14933,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD412A": {
+      "jpgWidth": 1105,
+      "jpgHeight": 546,
+      "expectedWidth": 1105,
+      "expectedHeight": 546,
+      "scaleX": 2.7774,
+      "scaleY": 2.7773,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 13593,
+      "geometryInkPixels": 13510,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD412B": {
+      "jpgWidth": 718,
+      "jpgHeight": 504,
+      "expectedWidth": 718,
+      "expectedHeight": 504,
+      "scaleX": 2.7762,
+      "scaleY": 2.7758,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 10605,
+      "geometryInkPixels": 10561,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD414A": {
+      "jpgWidth": 814,
+      "jpgHeight": 546,
+      "expectedWidth": 814,
+      "expectedHeight": 546,
+      "scaleX": 2.7769,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 13448,
+      "geometryInkPixels": 13474,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD414B": {
+      "jpgWidth": 1105,
+      "jpgHeight": 428,
+      "expectedWidth": 1105,
+      "expectedHeight": 428,
+      "scaleX": 2.7774,
+      "scaleY": 2.7777,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 25010,
+      "geometryInkPixels": 26021,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD416": {
+      "jpgWidth": 415,
+      "jpgHeight": 1105,
+      "expectedWidth": 415,
+      "expectedHeight": 1105,
+      "scaleX": 2.7805,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 19073,
+      "geometryInkPixels": 19074,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD418": {
+      "jpgWidth": 424,
+      "jpgHeight": 1105,
+      "expectedWidth": 424,
+      "expectedHeight": 1105,
+      "scaleX": 2.7753,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 17516,
+      "geometryInkPixels": 17502,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD420": {
+      "jpgWidth": 1105,
+      "jpgHeight": 793,
+      "expectedWidth": 1105,
+      "expectedHeight": 793,
+      "scaleX": 2.7774,
+      "scaleY": 2.7778,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 16692,
+      "geometryInkPixels": 16281,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    },
+    "SPD422": {
+      "jpgWidth": 719,
+      "jpgHeight": 1105,
+      "expectedWidth": 719,
+      "expectedHeight": 1105,
+      "scaleX": 2.7796,
+      "scaleY": 2.7774,
+      "bestOffset": {
+        "dx": 0,
+        "dy": 0
+      },
+      "jpgInkPixels": 19001,
+      "geometryInkPixels": 18371,
+      "recall": 1,
+      "precision": 1,
+      "f1": 1,
+      "withUnclassified": null
+    }
+  }
+}

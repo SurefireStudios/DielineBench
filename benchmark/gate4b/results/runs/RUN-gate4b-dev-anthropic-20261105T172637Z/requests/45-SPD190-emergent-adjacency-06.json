@@ -1,0 +1,78 @@
+{
+  "runId": "RUN-gate4b-dev-anthropic-20261105T172637Z",
+  "n": 45,
+  "taskId": "SPD190-emergent-adjacency-06",
+  "model": "anthropic",
+  "provider": "anthropic",
+  "requestedModel": "claude-opus-5-5",
+  "resolvedModel": "claude-opus-5-5",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Messages API, anthropic-version 2026-10-21, non-streaming",
+    "temperature": "not settable: Claude Opus 5.5 rejects temperature/top_p/top_k (400); provider default sampling",
+    "topP": "not settable (see temperature)",
+    "reasoning": "adaptive thinking is always on for this model and cannot be disabled; thinking parameter omitted; thinking display left at its default (omitted), so no reasoning text is requested or returned",
+    "effort": "high",
+    "maxOutputTokens": 32000,
+    "maxOutputTokensNote": "max_tokens caps thinking and visible output together",
+    "imageResolution": "not exposed; PNG sent at native size (Gate 4B images are at most 1568 px on the long side)",
+    "refusalFallbacks": "not enabled: a server-side fallback would answer with a different model",
+    "system": "none"
+  },
+  "promptSha256": "700c3e62aacab687cf9729f5c046fdaabc4910ba1d42587ad775fed07611409b",
+  "imageSha256": "99177bc6d40807c3caf908e173ddddb33b05b32c508c1d910d215caae2b68a0e",
+  "requestBodySha256": "d53eb86e132b17d2073900cea5011d593e28e6fd8ecd8a0cdb6ce387518b9236",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "base64",
+      "claude-opus-5-5",
+      "high",
+      "image",
+      "image/png",
+      "text",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-05T17:50:30.923Z",
+  "responseTimestamp": "2026-11-05T17:51:32.049Z",
+  "latencyMs": 61126,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "request-id": "req_011CgkCpv9frU6pQXppymUCg"
+  },
+  "providerResponseId": "msg_011CgkCpvTHNC3uNBCQqTfU4",
+  "finish": "end_turn",
+  "usage": {
+    "input_tokens": 2213,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 5414,
+    "output_tokens_details": {
+      "thinking_tokens": 5125
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "rawResponse": {
+    "file": "raw/45-SPD190-emergent-adjacency-06.response.raw",
+    "sha256": "8320613c11268ca74e9cc4b2c102e750beac040098593146d46208f17175e4cc",
+    "bytes": 20501,
+    "json": true
+  },
+  "visibleText": "**no**\n\nThis assumes the usual reading of the dieline as a box with a lid, which I didn't fully work through. The fold of P15 along its diagonal crease is not certain. The answer rests only on where the two panels sit on the panel between them.\n\n- The centre column runs, top to bottom: a top flap, a large panel, a narrow panel, a second large panel, then P22.\n- P15 is the triangle at the upper-right corner of the right-hand flap beside the second large panel. That corner touches the narrow panel above it.\n- P22 hangs from the lower edge of that same second large panel, at its opposite end.\n\nWhen assembled, the second large panel is a face of the box about 490 units long. P15 ends up at the corner next to the narrow panel. P22 becomes the wall at the far end. However P15 is folded, it stays at its own end, so no edge of P15 can reach an edge of P22.",
+  "parsedAnswer": null,
+  "grade": {
+    "graderVersion": "dielinebench.gate4b.grader/1",
+    "answer": null,
+    "rule": "unparsed",
+    "strictFormat": false,
+    "correct": false
+  },
+  "retryHistory": []
+}

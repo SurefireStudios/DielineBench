@@ -1,0 +1,393 @@
+{
+  "generatedBy": "scripts/parse.ts",
+  "attempted": 196,
+  "parsed": 196,
+  "failed": 0,
+  "failures": [],
+  "containers": {
+    "plain": [
+      "SPD074",
+      "SPD076",
+      "SPD078",
+      "SPD080",
+      "SPD082",
+      "SPD084",
+      "SPD086",
+      "SPD088",
+      "SPD090",
+      "SPD092",
+      "SPD094",
+      "SPD096",
+      "SPD098",
+      "SPD100",
+      "SPD102",
+      "SPD104",
+      "SPD106",
+      "SPD108",
+      "SPD110",
+      "SPD112",
+      "SPD114",
+      "SPD116",
+      "SPD118",
+      "SPD120",
+      "SPD122",
+      "SPD124",
+      "SPD126",
+      "SPD128",
+      "SPD130",
+      "SPD132",
+      "SPD134",
+      "SPD136",
+      "SPD138",
+      "SPD140",
+      "SPD142",
+      "SPD144",
+      "SPD146",
+      "SPD148",
+      "SPD150",
+      "SPD152",
+      "SPD154",
+      "SPD156",
+      "SPD158",
+      "SPD160",
+      "SPD162",
+      "SPD166",
+      "SPD168",
+      "SPD170",
+      "SPD172",
+      "SPD174",
+      "SPD176",
+      "SPD178",
+      "SPD180",
+      "SPD182",
+      "SPD184",
+      "SPD186",
+      "SPD188",
+      "SPD190",
+      "SPD192",
+      "SPD194",
+      "SPD196",
+      "SPD198",
+      "SPD200",
+      "SPD204",
+      "SPD206",
+      "SPD208",
+      "SPD210",
+      "SPD212",
+      "SPD214",
+      "SPD216",
+      "SPD218",
+      "SPD220",
+      "SPD222",
+      "SPD226",
+      "SPD228",
+      "SPD230",
+      "SPD232",
+      "SPD234",
+      "SPD236",
+      "SPD238",
+      "SPD240",
+      "SPD242",
+      "SPD244",
+      "SPD246",
+      "SPD248",
+      "SPD250",
+      "SPD252",
+      "SPD254",
+      "SPD256",
+      "SPD258",
+      "SPD260",
+      "SPD262",
+      "SPD264",
+      "SPD266",
+      "SPD268",
+      "SPD270",
+      "SPD272",
+      "SPD274",
+      "SPD276",
+      "SPD278",
+      "SPD280",
+      "SPD282",
+      "SPD284",
+      "SPD288",
+      "SPD290",
+      "SPD292",
+      "SPD294",
+      "SPD296",
+      "SPD298",
+      "SPD300",
+      "SPD302",
+      "SPD304",
+      "SPD308",
+      "SPD310",
+      "SPD312",
+      "SPD314",
+      "SPD316",
+      "SPD318",
+      "SPD320",
+      "SPD322",
+      "SPD326",
+      "SPD328",
+      "SPD330",
+      "SPD332",
+      "SPD334",
+      "SPD336",
+      "SPD338",
+      "SPD340",
+      "SPD342",
+      "SPD344",
+      "SPD346",
+      "SPD348",
+      "SPD350",
+      "SPD352",
+      "SPD356A",
+      "SPD356B",
+      "SPD358A",
+      "SPD358B",
+      "SPD360",
+      "SPD362A",
+      "SPD362B",
+      "SPD364",
+      "SPD366",
+      "SPD368A",
+      "SPD368B",
+      "SPD370A",
+      "SPD370B",
+      "SPD372A",
+      "SPD372B",
+      "SPD374A",
+      "SPD374B",
+      "SPD376A",
+      "SPD376B",
+      "SPD378A",
+      "SPD378B",
+      "SPD380A",
+      "SPD380B",
+      "SPD382A",
+      "SPD382B",
+      "SPD384A",
+      "SPD384B",
+      "SPD386A",
+      "SPD386B",
+      "SPD388A",
+      "SPD388B",
+      "SPD390A",
+      "SPD390B",
+      "SPD392A",
+      "SPD392B",
+      "SPD394A",
+      "SPD394B",
+      "SPD396A",
+      "SPD396B",
+      "SPD398A",
+      "SPD398B",
+      "SPD400A",
+      "SPD400B",
+      "SPD402A",
+      "SPD402B",
+      "SPD404A",
+      "SPD404B",
+      "SPD406A",
+      "SPD406B",
+      "SPD408A",
+      "SPD408B",
+      "SPD410A",
+      "SPD410B",
+      "SPD412A",
+      "SPD412B",
+      "SPD414A",
+      "SPD414B",
+      "SPD416",
+      "SPD418",
+      "SPD420",
+      "SPD422"
+    ],
+    "dos-eps-binary": [
+      "SPD324"
+    ]
+  },
+  "operators": {
+    "*": {
+      "count": 3214,
+      "files": 195
+    },
+    "*u": {
+      "count": 3,
+      "files": 3
+    },
+    "*U": {
+      "count": 3,
+      "files": 3
+    },
+    "A": {
+      "count": 198,
+      "files": 196
+    },
+    "Ap": {
+      "count": 263,
+      "files": 77
+    },
+    "Ar": {
+      "count": 1067,
+      "files": 195
+    },
+    "b": {
+      "count": 10,
+      "files": 4
+    },
+    "B": {
+      "count": 7,
+      "files": 2
+    },
+    "c": {
+      "count": 282,
+      "files": 56
+    },
+    "C": {
+      "count": 388,
+      "files": 51
+    },
+    "d": {
+      "count": 752,
+      "files": 196
+    },
+    "D": {
+      "count": 178,
+      "files": 170
+    },
+    "f": {
+      "count": 3,
+      "files": 2
+    },
+    "F": {
+      "count": 2,
+      "files": 2
+    },
+    "g": {
+      "count": 2,
+      "files": 2
+    },
+    "j": {
+      "count": 202,
+      "files": 196
+    },
+    "J": {
+      "count": 210,
+      "files": 196
+    },
+    "k": {
+      "count": 10,
+      "files": 7
+    },
+    "K": {
+      "count": 456,
+      "files": 196
+    },
+    "l": {
+      "count": 4278,
+      "files": 191
+    },
+    "L": {
+      "count": 7455,
+      "files": 196
+    },
+    "Lb": {
+      "count": 198,
+      "files": 196
+    },
+    "LB": {
+      "count": 198,
+      "files": 196
+    },
+    "Ln": {
+      "count": 198,
+      "files": 196
+    },
+    "m": {
+      "count": 6061,
+      "files": 196
+    },
+    "M": {
+      "count": 205,
+      "files": 196
+    },
+    "O": {
+      "count": 12,
+      "files": 9
+    },
+    "R": {
+      "count": 456,
+      "files": 196
+    },
+    "s": {
+      "count": 323,
+      "files": 176
+    },
+    "S": {
+      "count": 2504,
+      "files": 191
+    },
+    "u": {
+      "count": 116,
+      "files": 41
+    },
+    "U": {
+      "count": 116,
+      "files": 41
+    },
+    "v": {
+      "count": 371,
+      "files": 84
+    },
+    "V": {
+      "count": 102,
+      "files": 37
+    },
+    "w": {
+      "count": 828,
+      "files": 196
+    },
+    "XG": {
+      "count": 2,
+      "files": 2
+    },
+    "Xh": {
+      "count": 2,
+      "files": 2
+    },
+    "XH": {
+      "count": 2,
+      "files": 2
+    },
+    "XI": {
+      "count": 2,
+      "files": 2
+    },
+    "XR": {
+      "count": 198,
+      "files": 196
+    },
+    "XT": {
+      "count": 278,
+      "files": 33
+    },
+    "y": {
+      "count": 97,
+      "files": 33
+    },
+    "Y": {
+      "count": 256,
+      "files": 60
+    }
+  },
+  "unknownOperators": {},
+  "warningsByCode": {
+    "dos-eps-binary-header": {
+      "severity": "info",
+      "files": [
+        "SPD324"
+      ],
+      "count": 1
+    }
+  }
+}

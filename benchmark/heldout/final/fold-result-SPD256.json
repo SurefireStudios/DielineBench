@@ -1,0 +1,835 @@
+{
+  "schemaVersion": "dielinebench.gate5.fold-result/1",
+  "designId": "SPD256",
+  "inputs": {
+    "annotationSha256": "40a2d5f150c685e1345264d4975f691534388b966a8c456685fce8c371c55f84",
+    "kitManifestSha256": "10ab5307329ceec01ec17a195391b24ee594f76e95d75750dbbc6f8ea98ac98d"
+  },
+  "referencePanel": "P12",
+  "referenceRule": "the single panel recorded as bottom",
+  "failures": [],
+  "pointContacts": [
+    "F12B",
+    "F12D",
+    "F13B",
+    "F13D"
+  ],
+  "loops": [
+    {
+      "foldId": "F05",
+      "panels": [
+        "P07",
+        "P08"
+      ],
+      "errorPt": null
+    },
+    {
+      "foldId": "F06",
+      "panels": [
+        "P06",
+        "P09"
+      ],
+      "errorPt": null
+    },
+    {
+      "foldId": "F17",
+      "panels": [
+        "P19",
+        "P22"
+      ],
+      "errorPt": null
+    },
+    {
+      "foldId": "F18",
+      "panels": [
+        "P20",
+        "P21"
+      ],
+      "errorPt": null
+    }
+  ],
+  "hinges": [
+    {
+      "foldId": "F07",
+      "panels": [
+        "P05",
+        "P12"
+      ],
+      "parent": "P12",
+      "child": "P05",
+      "thetaDeg": -90,
+      "gapPt": 0,
+      "straightnessPt": 0
+    },
+    {
+      "foldId": "F12C",
+      "panels": [
+        "P12",
+        "P15"
+      ],
+      "parent": "P12",
+      "child": "P15",
+      "thetaDeg": -90,
+      "gapPt": 0,
+      "straightnessPt": 0.036
+    },
+    {
+      "foldId": "F13C",
+      "panels": [
+        "P12",
+        "P13"
+      ],
+      "parent": "P12",
+      "child": "P13",
+      "thetaDeg": -90,
+      "gapPt": 0,
+      "straightnessPt": 0.012
+    },
+    {
+      "foldId": "F16",
+      "panels": [
+        "P12",
+        "P23"
+      ],
+      "parent": "P12",
+      "child": "P23",
+      "thetaDeg": -90,
+      "gapPt": 0,
+      "straightnessPt": 1.324
+    },
+    {
+      "foldId": "F04",
+      "panels": [
+        "P04",
+        "P05"
+      ],
+      "parent": "P05",
+      "child": "P04",
+      "thetaDeg": -154.52,
+      "gapPt": 0,
+      "straightnessPt": 0
+    },
+    {
+      "foldId": "F12A",
+      "panels": [
+        "P05",
+        "P07"
+      ],
+      "parent": "P05",
+      "child": "P07",
+      "thetaDeg": null,
+      "gapPt": null,
+      "straightnessPt": 0
+    },
+    {
+      "foldId": "F13A",
+      "panels": [
+        "P05",
+        "P06"
+      ],
+      "parent": "P05",
+      "child": "P06",
+      "thetaDeg": null,
+      "gapPt": null,
+      "straightnessPt": 0
+    },
+    {
+      "foldId": "F08B",
+      "panels": [
+        "P08",
+        "P15"
+      ],
+      "parent": "P15",
+      "child": "P08",
+      "thetaDeg": null,
+      "gapPt": null,
+      "straightnessPt": 0
+    },
+    {
+      "foldId": "F10",
+      "panels": [
+        "P14",
+        "P15"
+      ],
+      "parent": "P15",
+      "child": "P14",
+      "thetaDeg": -180,
+      "gapPt": 0,
+      "straightnessPt": 0
+    },
+    {
+      "foldId": "F14B",
+      "panels": [
+        "P15",
+        "P20"
+      ],
+      "parent": "P15",
+      "child": "P20",
+      "thetaDeg": null,
+      "gapPt": null,
+      "straightnessPt": 0
+    },
+    {
+      "foldId": "F09A",
+      "panels": [
+        "P09",
+        "P13"
+      ],
+      "parent": "P13",
+      "child": "P09",
+      "thetaDeg": null,
+      "gapPt": null,
+      "straightnessPt": 0
+    },
+    {
+      "foldId": "F11",
+      "panels": [
+        "P13",
+        "P16"
+      ],
+      "parent": "P13",
+      "child": "P16",
+      "thetaDeg": -180,
+      "gapPt": 0,
+      "straightnessPt": 0
+    },
+    {
+      "foldId": "F15B",
+      "panels": [
+        "P13",
+        "P19"
+      ],
+      "parent": "P13",
+      "child": "P19",
+      "thetaDeg": null,
+      "gapPt": null,
+      "straightnessPt": 0
+    },
+    {
+      "foldId": "F12E",
+      "panels": [
+        "P21",
+        "P23"
+      ],
+      "parent": "P23",
+      "child": "P21",
+      "thetaDeg": null,
+      "gapPt": null,
+      "straightnessPt": 0.035
+    },
+    {
+      "foldId": "F13E",
+      "panels": [
+        "P22",
+        "P23"
+      ],
+      "parent": "P23",
+      "child": "P22",
+      "thetaDeg": null,
+      "gapPt": null,
+      "straightnessPt": 0.013
+    },
+    {
+      "foldId": "F19",
+      "panels": [
+        "P23",
+        "P24"
+      ],
+      "parent": "P23",
+      "child": "P24",
+      "thetaDeg": -156.83,
+      "gapPt": 0,
+      "straightnessPt": 0
+    },
+    {
+      "foldId": "F01",
+      "panels": [
+        "P01",
+        "P04"
+      ],
+      "parent": "P04",
+      "child": "P01",
+      "thetaDeg": null,
+      "gapPt": null,
+      "straightnessPt": 0
+    },
+    {
+      "foldId": "F02",
+      "panels": [
+        "P02",
+        "P04"
+      ],
+      "parent": "P04",
+      "child": "P02",
+      "thetaDeg": null,
+      "gapPt": null,
+      "straightnessPt": 0
+    },
+    {
+      "foldId": "F03",
+      "panels": [
+        "P03",
+        "P04"
+      ],
+      "parent": "P04",
+      "child": "P03",
+      "thetaDeg": null,
+      "gapPt": null,
+      "straightnessPt": 0
+    },
+    {
+      "foldId": "F08A",
+      "panels": [
+        "P10",
+        "P14"
+      ],
+      "parent": "P14",
+      "child": "P10",
+      "thetaDeg": null,
+      "gapPt": null,
+      "straightnessPt": 0
+    },
+    {
+      "foldId": "F14A",
+      "panels": [
+        "P14",
+        "P18"
+      ],
+      "parent": "P14",
+      "child": "P18",
+      "thetaDeg": null,
+      "gapPt": null,
+      "straightnessPt": 0
+    },
+    {
+      "foldId": "F09B",
+      "panels": [
+        "P11",
+        "P16"
+      ],
+      "parent": "P16",
+      "child": "P11",
+      "thetaDeg": null,
+      "gapPt": null,
+      "straightnessPt": 0
+    },
+    {
+      "foldId": "F15A",
+      "panels": [
+        "P16",
+        "P17"
+      ],
+      "parent": "P16",
+      "child": "P17",
+      "thetaDeg": null,
+      "gapPt": null,
+      "straightnessPt": 0
+    },
+    {
+      "foldId": "F20",
+      "panels": [
+        "P24",
+        "P25"
+      ],
+      "parent": "P24",
+      "child": "P25",
+      "thetaDeg": null,
+      "gapPt": null,
+      "straightnessPt": 0
+    },
+    {
+      "foldId": "F21",
+      "panels": [
+        "P24",
+        "P26"
+      ],
+      "parent": "P24",
+      "child": "P26",
+      "thetaDeg": null,
+      "gapPt": null,
+      "straightnessPt": 0
+    },
+    {
+      "foldId": "F22",
+      "panels": [
+        "P24",
+        "P27"
+      ],
+      "parent": "P24",
+      "child": "P27",
+      "thetaDeg": null,
+      "gapPt": null,
+      "straightnessPt": 0
+    }
+  ],
+  "objectFrame": {
+    "up": [
+      0,
+      0,
+      -1
+    ],
+    "forward": [
+      0,
+      -1,
+      0
+    ],
+    "right": [
+      -1,
+      0,
+      0
+    ]
+  },
+  "checkSummary": {
+    "pass": 8,
+    "inconsistent": 0,
+    "not-checkable": 2,
+    "warning": 0,
+    "fail": 0
+  },
+  "panels": [
+    {
+      "panel": "P01",
+      "status": "unknown",
+      "blockedBy": "F01",
+      "path": [
+        "F07",
+        "F04",
+        "F01"
+      ],
+      "areaPt2": 1307.561
+    },
+    {
+      "panel": "P02",
+      "status": "unknown",
+      "blockedBy": "F02",
+      "path": [
+        "F07",
+        "F04",
+        "F02"
+      ],
+      "areaPt2": 144.531
+    },
+    {
+      "panel": "P03",
+      "status": "unknown",
+      "blockedBy": "F03",
+      "path": [
+        "F07",
+        "F04",
+        "F03"
+      ],
+      "areaPt2": 140.553
+    },
+    {
+      "panel": "P04",
+      "status": "computed",
+      "path": [
+        "F07",
+        "F04"
+      ],
+      "normal": [
+        0,
+        -0.9027,
+        -0.4302
+      ],
+      "xAxis": [
+        1,
+        0,
+        0
+      ],
+      "yAxis": [
+        0,
+        -0.4302,
+        0.9027
+      ],
+      "centroid": [
+        254.7332,
+        364.8291,
+        -16.3282
+      ],
+      "areaPt2": 3748.461
+    },
+    {
+      "panel": "P05",
+      "status": "computed",
+      "path": [
+        "F07"
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "xAxis": [
+        1,
+        0,
+        0
+      ],
+      "yAxis": [
+        0,
+        0,
+        -1
+      ],
+      "centroid": [
+        254.7195,
+        372.611,
+        -16.3291
+      ],
+      "areaPt2": 3383.596
+    },
+    {
+      "panel": "P06",
+      "status": "unknown",
+      "blockedBy": "F13A",
+      "path": [
+        "F07",
+        "F13A"
+      ],
+      "areaPt2": 445.683
+    },
+    {
+      "panel": "P07",
+      "status": "unknown",
+      "blockedBy": "F12A",
+      "path": [
+        "F07",
+        "F12A"
+      ],
+      "areaPt2": 495.659
+    },
+    {
+      "panel": "P08",
+      "status": "unknown",
+      "blockedBy": "F08B",
+      "path": [
+        "F12C",
+        "F08B"
+      ],
+      "areaPt2": 489.107
+    },
+    {
+      "panel": "P09",
+      "status": "unknown",
+      "blockedBy": "F09A",
+      "path": [
+        "F13C",
+        "F09A"
+      ],
+      "areaPt2": 447.613
+    },
+    {
+      "panel": "P10",
+      "status": "unknown",
+      "blockedBy": "F08A",
+      "path": [
+        "F12C",
+        "F10",
+        "F08A"
+      ],
+      "areaPt2": 129.577
+    },
+    {
+      "panel": "P11",
+      "status": "unknown",
+      "blockedBy": "F09B",
+      "path": [
+        "F13C",
+        "F11",
+        "F09B"
+      ],
+      "areaPt2": 130.022
+    },
+    {
+      "panel": "P12",
+      "status": "computed",
+      "path": [],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "xAxis": [
+        1,
+        0,
+        0
+      ],
+      "yAxis": [
+        0,
+        1,
+        0
+      ],
+      "centroid": [
+        254.6941,
+        255.9439,
+        0
+      ],
+      "areaPt2": 24185.853
+    },
+    {
+      "panel": "P13",
+      "status": "computed",
+      "path": [
+        "F13C"
+      ],
+      "normal": [
+        1,
+        0,
+        0
+      ],
+      "xAxis": [
+        0,
+        0,
+        -1
+      ],
+      "yAxis": [
+        0,
+        1,
+        0
+      ],
+      "centroid": [
+        306.521,
+        255.642,
+        -17.3166
+      ],
+      "areaPt2": 7970.301
+    },
+    {
+      "panel": "P14",
+      "status": "computed",
+      "path": [
+        "F12C",
+        "F10"
+      ],
+      "normal": [
+        1,
+        0,
+        0
+      ],
+      "xAxis": [
+        0,
+        0,
+        -1
+      ],
+      "yAxis": [
+        0,
+        1,
+        0
+      ],
+      "centroid": [
+        202.867,
+        255.642,
+        -23.5469
+      ],
+      "areaPt2": 6418.564
+    },
+    {
+      "panel": "P15",
+      "status": "computed",
+      "path": [
+        "F12C"
+      ],
+      "normal": [
+        -1,
+        0,
+        0
+      ],
+      "xAxis": [
+        0,
+        0,
+        1
+      ],
+      "yAxis": [
+        0,
+        1,
+        0
+      ],
+      "centroid": [
+        202.867,
+        255.642,
+        -18.876
+      ],
+      "areaPt2": 8686.103
+    },
+    {
+      "panel": "P16",
+      "status": "computed",
+      "path": [
+        "F13C",
+        "F11"
+      ],
+      "normal": [
+        -1,
+        0,
+        0
+      ],
+      "xAxis": [
+        0,
+        0,
+        1
+      ],
+      "yAxis": [
+        0,
+        1,
+        0
+      ],
+      "centroid": [
+        306.521,
+        255.6418,
+        -19.1283
+      ],
+      "areaPt2": 6996.175
+    },
+    {
+      "panel": "P17",
+      "status": "unknown",
+      "blockedBy": "F15A",
+      "path": [
+        "F13C",
+        "F11",
+        "F15A"
+      ],
+      "areaPt2": 130.013
+    },
+    {
+      "panel": "P18",
+      "status": "unknown",
+      "blockedBy": "F14A",
+      "path": [
+        "F12C",
+        "F10",
+        "F14A"
+      ],
+      "areaPt2": 129.571
+    },
+    {
+      "panel": "P19",
+      "status": "unknown",
+      "blockedBy": "F15B",
+      "path": [
+        "F13C",
+        "F15B"
+      ],
+      "areaPt2": 447.605
+    },
+    {
+      "panel": "P20",
+      "status": "unknown",
+      "blockedBy": "F14B",
+      "path": [
+        "F12C",
+        "F14B"
+      ],
+      "areaPt2": 509.416
+    },
+    {
+      "panel": "P21",
+      "status": "unknown",
+      "blockedBy": "F12E",
+      "path": [
+        "F16",
+        "F12E"
+      ],
+      "areaPt2": 470.739
+    },
+    {
+      "panel": "P22",
+      "status": "unknown",
+      "blockedBy": "F13E",
+      "path": [
+        "F16",
+        "F13E"
+      ],
+      "areaPt2": 445.679
+    },
+    {
+      "panel": "P23",
+      "status": "computed",
+      "path": [
+        "F16"
+      ],
+      "normal": [
+        0,
+        -1,
+        0
+      ],
+      "xAxis": [
+        1,
+        0,
+        0
+      ],
+      "yAxis": [
+        0,
+        0,
+        1
+      ],
+      "centroid": [
+        254.7195,
+        139.277,
+        -16.6311
+      ],
+      "areaPt2": 3446.278
+    },
+    {
+      "panel": "P24",
+      "status": "computed",
+      "path": [
+        "F16",
+        "F19"
+      ],
+      "normal": [
+        0,
+        0.9193,
+        -0.3935
+      ],
+      "xAxis": [
+        1,
+        0,
+        0
+      ],
+      "yAxis": [
+        0,
+        -0.3935,
+        -0.9193
+      ],
+      "centroid": [
+        254.733,
+        146.3945,
+        -16.6316
+      ],
+      "areaPt2": 3748.46
+    },
+    {
+      "panel": "P25",
+      "status": "unknown",
+      "blockedBy": "F20",
+      "path": [
+        "F16",
+        "F19",
+        "F20"
+      ],
+      "areaPt2": 145.264
+    },
+    {
+      "panel": "P26",
+      "status": "unknown",
+      "blockedBy": "F21",
+      "path": [
+        "F16",
+        "F19",
+        "F21"
+      ],
+      "areaPt2": 140.565
+    },
+    {
+      "panel": "P27",
+      "status": "unknown",
+      "blockedBy": "F22",
+      "path": [
+        "F16",
+        "F19",
+        "F22"
+      ],
+      "areaPt2": 1307.5
+    }
+  ]
+}

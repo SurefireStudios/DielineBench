@@ -1,0 +1,78 @@
+{
+  "runId": "RUN-gate4b-dev-anthropic-20261105T172637Z",
+  "n": 6,
+  "taskId": "SPD082-appearance-bias-01",
+  "model": "anthropic",
+  "provider": "anthropic",
+  "requestedModel": "claude-opus-5-5",
+  "resolvedModel": "claude-opus-5-5",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Messages API, anthropic-version 2026-10-21, non-streaming",
+    "temperature": "not settable: Claude Opus 5.5 rejects temperature/top_p/top_k (400); provider default sampling",
+    "topP": "not settable (see temperature)",
+    "reasoning": "adaptive thinking is always on for this model and cannot be disabled; thinking parameter omitted; thinking display left at its default (omitted), so no reasoning text is requested or returned",
+    "effort": "high",
+    "maxOutputTokens": 32000,
+    "maxOutputTokensNote": "max_tokens caps thinking and visible output together",
+    "imageResolution": "not exposed; PNG sent at native size (Gate 4B images are at most 1568 px on the long side)",
+    "refusalFallbacks": "not enabled: a server-side fallback would answer with a different model",
+    "system": "none"
+  },
+  "promptSha256": "4003c34e5a30454fd6722b132306ac4abe22c10b346e4751450eb269dd308dd8",
+  "imageSha256": "6d1f3c6b6e096f4425948c1b9f2460c7c65ba9542748416b44bcf7d7d288bf72",
+  "requestBodySha256": "ce88803d86b80155f7b06915151318b86d82b1fa851c9e07c1a1b566e1d4d534",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "base64",
+      "claude-opus-5-5",
+      "high",
+      "image",
+      "image/png",
+      "text",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-05T17:29:28.207Z",
+  "responseTimestamp": "2026-11-05T17:30:12.072Z",
+  "latencyMs": 43865,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "request-id": "req_011CgkBDqP5zGDMNcQRJwfNx"
+  },
+  "providerResponseId": "msg_011CgkBDqjuvSUrwX6ACn5ZP",
+  "finish": "end_turn",
+  "usage": {
+    "input_tokens": 2859,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 3840,
+    "output_tokens_details": {
+      "thinking_tokens": 3403
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "rawResponse": {
+    "file": "raw/06-SPD082-appearance-bias-01.response.raw",
+    "sha256": "6559177d52e62d1bdd16539d43b60f175828495d2f1ba5234b2b3c803d531e42",
+    "bytes": 14140,
+    "json": true
+  },
+  "visibleText": "**left**\n\nI assumed the printed side ends up on the outside.\n\n1. **Reading the sheet.** The centre column runs, top to bottom: a tuck flap, P03, a panel I'll call A, a panel I'll call B, then P11. P12 is creased to P11's right edge, and a glue flap is attached to P12's far edge.\n\n2. **Assembled box.**\n   - B is the base.\n   - A folds up from B's upper edge to form the back wall.\n   - P03 folds over from A's top as the lid. Its tuck flap goes into the front.\n   - P11 folds up from B's lower edge to form the front wall.\n   - P12 folds back from P11's right edge to form the right side wall. The glue flap fixes it to the back.\n\n3. **Logo direction in the standard position.** With P11 at the front and P03 on top, the logo's top points away from the hinge with A. That means it points toward the front, the P11 side.\n\n4. **Re-orienting.** To put P12 on top while P11 still faces you, roll the box 90° about the front-to-back axis. The right wall, P12, goes to the top, and the lid, P03, goes to the right-hand side.\n\n5. **Viewing P03.** Look straight at P03 from the right. The front of the box (P11), which the logo's top points toward, is now on your left, so the logo's top points left.",
+  "parsedAnswer": null,
+  "grade": {
+    "graderVersion": "dielinebench.gate4b.grader/1",
+    "answer": null,
+    "rule": "unparsed",
+    "strictFormat": false,
+    "correct": false
+  },
+  "retryHistory": []
+}

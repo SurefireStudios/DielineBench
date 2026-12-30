@@ -1,0 +1,298 @@
+{
+  "runId": "RUN-gate3-pilot5-openai-20261102T191524Z",
+  "status": "complete",
+  "provider": "openai",
+  "requestedModel": "gpt-5.6-sol",
+  "gate2FreezeSha256": "2534b4dfb046ae909df11883de2c9476bec91ba310d4d59a42977c79ab851a46",
+  "artifacts": [
+    {
+      "variantId": "DB-P01",
+      "file": "requests/01-DB-P01.json",
+      "sha256": "845090b9eac6c6f8ac2d3fff396ef1a477902fe6b88ccf6db9b7e06b2ef0c7f9",
+      "rawFile": "raw/01-DB-P01.response.raw",
+      "rawSha256": "4ebb5d4800e298a722dab72bc2b1aa40f7b775a89f60c69c67c48bebf901a23d"
+    },
+    {
+      "variantId": "DB-P02",
+      "file": "requests/02-DB-P02.json",
+      "sha256": "05f880a5953d014aa148a179c08f357abd8c8d78ec10c2d7790adaaf5ad95677",
+      "rawFile": "raw/02-DB-P02.response.raw",
+      "rawSha256": "ab636479c70c8ad40010d4b3f2f0c6b35608723a0df5c950b08c41a555807795"
+    },
+    {
+      "variantId": "DB-P03",
+      "file": "requests/03-DB-P03.json",
+      "sha256": "feb42f8a2095319ba477f3be05fb632b7de1fc9d31992bb0a7b93be8d77c0502",
+      "rawFile": "raw/03-DB-P03.response.raw",
+      "rawSha256": "f8baa5b8d12e19c2ec3b5ba77380fbfdcfa51a3310b3224970ecaab56d9d14f3"
+    },
+    {
+      "variantId": "DB-P04",
+      "file": "requests/04-DB-P04.json",
+      "sha256": "3a766d1d1d6c3fb35ef0d2b5b6492429879fc74c8fd68aac61e2ca539a281579",
+      "rawFile": "raw/04-DB-P04.response.raw",
+      "rawSha256": "b1c694ade3086ea29289e6e4c6ff77c82a2999333f392366377415856cb89395"
+    },
+    {
+      "variantId": "DB-P05",
+      "file": "requests/05-DB-P05.json",
+      "sha256": "a0d66147f57dbb04e60a67bc04941cd17f0d20ebdb3a47f9adb2b0a1647041dc",
+      "rawFile": "raw/05-DB-P05.response.raw",
+      "rawSha256": "4612864a5a695728176e1184f55d223f941a7fa733bf405c429ff480b2bd3186"
+    },
+    {
+      "variantId": "DB-P01-CF1",
+      "file": "requests/06-DB-P01-CF1.json",
+      "sha256": "8243ced894ce55ecf8dcf31d0203829b6837d8b666b39f1fcaf016fd71aea5d3",
+      "rawFile": "raw/06-DB-P01-CF1.response.raw",
+      "rawSha256": "0abb3991dcb1888f31d8d8e62c86b7e67ce384a98be247619f8f26a7c89169cc"
+    },
+    {
+      "variantId": "DB-P02-CF1",
+      "file": "requests/07-DB-P02-CF1.json",
+      "sha256": "5a08db315336f921c9614ef2c27b0af6f404c8221c1dff0f52901b569df72cde",
+      "rawFile": "raw/07-DB-P02-CF1.response.raw",
+      "rawSha256": "b032ebb0adceefd00ad8cac328b3e43288f7cda0881585127aef9b0153558541"
+    },
+    {
+      "variantId": "DB-P02-CF2",
+      "file": "requests/08-DB-P02-CF2.json",
+      "sha256": "1475bac0e42ebc34ab491416d1aefac43281f0912bddd90f2bbdc48b108de251",
+      "rawFile": "raw/08-DB-P02-CF2.response.raw",
+      "rawSha256": "8f2dc0d02d8e9edfe53abf1f67f052bd057b85c4ed31c92991a762a9cb265dc6"
+    },
+    {
+      "variantId": "DB-P03-CF1",
+      "file": "requests/09-DB-P03-CF1.json",
+      "sha256": "98ead5d23e44032812c12372594525b4e167a05e00b49860798419e930bfb0cd",
+      "rawFile": "raw/09-DB-P03-CF1.response.raw",
+      "rawSha256": "5b47882fe158544e65af225b4d556b80618243dfe0aa25968a9eb0591ec2973f"
+    },
+    {
+      "variantId": "DB-P04-CF1",
+      "file": "requests/10-DB-P04-CF1.json",
+      "sha256": "677373c4a523570cd1b642cf645c5c68ff0e4c93225ae7aad17cdce39529a51e",
+      "rawFile": "raw/10-DB-P04-CF1.response.raw",
+      "rawSha256": "861e4da06857a33b9047c816c003f90a43f231a4d5363e53bebaba5973c7f72b"
+    },
+    {
+      "variantId": "DB-P05-CF1",
+      "file": "requests/11-DB-P05-CF1.json",
+      "sha256": "3c7fcf36cb7ee861c1f5a54789d681f8e0482f97abc82450207f8e26af357183",
+      "rawFile": "raw/11-DB-P05-CF1.response.raw",
+      "rawSha256": "006936a06f736d40029cf5d05093cabd3ff26a2d8ff58dafe4192bd7e22abfbd"
+    }
+  ],
+  "metrics": {
+    "canonical": {
+      "cases": 5,
+      "completeCaseRate": 1,
+      "macroRequirementAccuracy": 1,
+      "microRequirementAccuracy": 1,
+      "requirements": 41,
+      "falseFindingRate": 0,
+      "missRate": 0,
+      "strictFormatComplianceRate": 1,
+      "outcomes": {
+        "correct": 41,
+        "incorrect": 0,
+        "missing": 0,
+        "invalid": 0
+      },
+      "perCase": [
+        {
+          "caseId": "DB-P01",
+          "complete": true,
+          "requirementAccuracy": 1,
+          "correct": 4,
+          "requirements": 4,
+          "strictFormatCompliance": true
+        },
+        {
+          "caseId": "DB-P02",
+          "complete": true,
+          "requirementAccuracy": 1,
+          "correct": 4,
+          "requirements": 4,
+          "strictFormatCompliance": true
+        },
+        {
+          "caseId": "DB-P03",
+          "complete": true,
+          "requirementAccuracy": 1,
+          "correct": 5,
+          "requirements": 5,
+          "strictFormatCompliance": true
+        },
+        {
+          "caseId": "DB-P04",
+          "complete": true,
+          "requirementAccuracy": 1,
+          "correct": 7,
+          "requirements": 7,
+          "strictFormatCompliance": true
+        },
+        {
+          "caseId": "DB-P05",
+          "complete": true,
+          "requirementAccuracy": 1,
+          "correct": 21,
+          "requirements": 21,
+          "strictFormatCompliance": true
+        }
+      ]
+    },
+    "counterfactual": {
+      "pairs": [
+        {
+          "caseId": "DB-P01",
+          "counterfactualId": "DB-P01-CF1",
+          "changedUnits": [
+            "X"
+          ],
+          "followed": 1,
+          "correctFlip": 1,
+          "stability": 1,
+          "pairConsistent": true,
+          "counterfactualAccuracy": 1,
+          "counterfactualComplete": true
+        },
+        {
+          "caseId": "DB-P02",
+          "counterfactualId": "DB-P02-CF1",
+          "changedUnits": [
+            "A"
+          ],
+          "followed": 1,
+          "correctFlip": 1,
+          "stability": 1,
+          "pairConsistent": true,
+          "counterfactualAccuracy": 1,
+          "counterfactualComplete": true
+        },
+        {
+          "caseId": "DB-P02",
+          "counterfactualId": "DB-P02-CF2",
+          "changedUnits": [
+            "D"
+          ],
+          "followed": 1,
+          "correctFlip": 1,
+          "stability": 1,
+          "pairConsistent": true,
+          "counterfactualAccuracy": 1,
+          "counterfactualComplete": true
+        },
+        {
+          "caseId": "DB-P03",
+          "counterfactualId": "DB-P03-CF1",
+          "changedUnits": [
+            "C-D"
+          ],
+          "followed": 1,
+          "correctFlip": 1,
+          "stability": 1,
+          "pairConsistent": true,
+          "counterfactualAccuracy": 1,
+          "counterfactualComplete": true
+        },
+        {
+          "caseId": "DB-P04",
+          "counterfactualId": "DB-P04-CF1",
+          "changedUnits": [
+            "E-G"
+          ],
+          "followed": 1,
+          "correctFlip": 1,
+          "stability": 1,
+          "pairConsistent": true,
+          "counterfactualAccuracy": 1,
+          "counterfactualComplete": true
+        },
+        {
+          "caseId": "DB-P05",
+          "counterfactualId": "DB-P05-CF1",
+          "changedUnits": [
+            "C.crease"
+          ],
+          "followed": 1,
+          "correctFlip": 1,
+          "stability": 1,
+          "pairConsistent": true,
+          "counterfactualAccuracy": 1,
+          "counterfactualComplete": true
+        }
+      ],
+      "pairConsistencyRate": 1,
+      "meanFollowed": 1,
+      "meanCorrectFlip": 1,
+      "meanStability": 1,
+      "counterfactualMetrics": {
+        "cases": 6,
+        "completeCaseRate": 1,
+        "macroRequirementAccuracy": 1,
+        "microRequirementAccuracy": 1,
+        "requirements": 45,
+        "falseFindingRate": 0,
+        "missRate": 0,
+        "strictFormatComplianceRate": 1,
+        "outcomes": {
+          "correct": 45,
+          "incorrect": 0,
+          "missing": 0,
+          "invalid": 0
+        },
+        "perCase": [
+          {
+            "caseId": "DB-P01-CF1",
+            "complete": true,
+            "requirementAccuracy": 1,
+            "correct": 4,
+            "requirements": 4,
+            "strictFormatCompliance": true
+          },
+          {
+            "caseId": "DB-P02-CF1",
+            "complete": true,
+            "requirementAccuracy": 1,
+            "correct": 4,
+            "requirements": 4,
+            "strictFormatCompliance": true
+          },
+          {
+            "caseId": "DB-P02-CF2",
+            "complete": true,
+            "requirementAccuracy": 1,
+            "correct": 4,
+            "requirements": 4,
+            "strictFormatCompliance": true
+          },
+          {
+            "caseId": "DB-P03-CF1",
+            "complete": true,
+            "requirementAccuracy": 1,
+            "correct": 5,
+            "requirements": 5,
+            "strictFormatCompliance": true
+          },
+          {
+            "caseId": "DB-P04-CF1",
+            "complete": true,
+            "requirementAccuracy": 1,
+            "correct": 7,
+            "requirements": 7,
+            "strictFormatCompliance": true
+          },
+          {
+            "caseId": "DB-P05-CF1",
+            "complete": true,
+            "requirementAccuracy": 1,
+            "correct": 21,
+            "requirements": 21,
+            "strictFormatCompliance": true
+          }
+        ]
+      }
+    }
+  }
+}

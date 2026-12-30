@@ -1,0 +1,78 @@
+{
+  "runId": "RUN-gate4b-dev-anthropic-20261105T172637Z",
+  "n": 34,
+  "taskId": "SPD190-appearance-bias-03",
+  "model": "anthropic",
+  "provider": "anthropic",
+  "requestedModel": "claude-opus-5-5",
+  "resolvedModel": "claude-opus-5-5",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Messages API, anthropic-version 2026-10-21, non-streaming",
+    "temperature": "not settable: Claude Opus 5.5 rejects temperature/top_p/top_k (400); provider default sampling",
+    "topP": "not settable (see temperature)",
+    "reasoning": "adaptive thinking is always on for this model and cannot be disabled; thinking parameter omitted; thinking display left at its default (omitted), so no reasoning text is requested or returned",
+    "effort": "high",
+    "maxOutputTokens": 32000,
+    "maxOutputTokensNote": "max_tokens caps thinking and visible output together",
+    "imageResolution": "not exposed; PNG sent at native size (Gate 4B images are at most 1568 px on the long side)",
+    "refusalFallbacks": "not enabled: a server-side fallback would answer with a different model",
+    "system": "none"
+  },
+  "promptSha256": "fe8862b118fc2229712f6db3d3c2ede2ae45ef6a55ac4accbc06b3c4c6eb7a52",
+  "imageSha256": "a6dd7d8a081f6f34d01f9ca7e5ab90e585426df4227fbba2118a8519518799be",
+  "requestBodySha256": "0e901df010da774bfc02201f7654f0a421417c02e9e40f3d7829732d903de001",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "base64",
+      "claude-opus-5-5",
+      "high",
+      "image",
+      "image/png",
+      "text",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-05T17:44:37.523Z",
+  "responseTimestamp": "2026-11-05T17:45:22.487Z",
+  "latencyMs": 44964,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "request-id": "req_011CgkCNs5eQshnhTHCe1ZmJ"
+  },
+  "providerResponseId": "msg_011CgkCNsQkYPyLjcEzUE9oG",
+  "finish": "end_turn",
+  "usage": {
+    "input_tokens": 2243,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 4071,
+    "output_tokens_details": {
+      "thinking_tokens": 3518
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "rawResponse": {
+    "file": "raw/34-SPD190-appearance-bias-03.response.raw",
+    "sha256": "bbd3d92ee9bd3e72951c3e09f72c4d41d37d1e9a4f8f6e87c83e85e0cb3577fa",
+    "bytes": 15250,
+    "json": true
+  },
+  "visibleText": "**left**\n\nThis assumes a hinged-lid box with the printed side outside, and that panel P04 stays flat in the lid's side wall.\n\n1. **How the box goes together.** The centre strip runs, from top to bottom: P02, P08, a 160-tall panel, a 487-tall panel, and a 145-tall panel.\n   - The 487-tall panel is the base of a tray. The 145-tall panel is the tray's front wall, and the side panels with diagonals beside it are its end walls.\n   - P08 is the lid. P02 is the lid's front lip, and the side panels beside P08 are the lid's end walls.\n   - The 160-tall panel is the shared back wall that acts as the hinge.\n   - The trapezoid tabs on P02, the 160 panel and the 145 panel are corner flaps. They fold onto the end walls, so the corner squares stay flat in the wall plane.\n   - The diagonal creases appear to be for flattening the box, not part of the finished shape.\n\n2. **Where P04 ends up.** P04 is the front corner of the lid's left end wall, next to P02. When the box sits with P08 on top, the printed side faces outward, so the walls fold down away from the printed face.\n\n3. **Which way the logo points.** The left wall folds down by turning about the line it shares with P08. That line runs toward the front of the box (toward P02). The logo's top originally pointed along that same direction, toward P02, so after folding it still points toward the front where P02 is.\n\n4. **What you see.** The outside of P04 faces left. Stand at the box's left side looking at it, with P08 on top and P02 (the front) now on your left. The logo's top points toward the front, which is your left.",
+  "parsedAnswer": null,
+  "grade": {
+    "graderVersion": "dielinebench.gate4b.grader/1",
+    "answer": null,
+    "rule": "unparsed",
+    "strictFormat": false,
+    "correct": false
+  },
+  "retryHistory": []
+}

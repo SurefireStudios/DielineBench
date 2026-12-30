@@ -1,0 +1,86 @@
+{
+  "reviewer": "Claude (AI coding assistant) — not a packaging designer",
+  "date": "2026-10-27",
+  "method": "Side-by-side and overlay comparison of the supplied 200 dpi JPG against the parser render in the same pixel frame; panel and fold-line counts made independently from the JPG before reading the parser counts, then compared.",
+  "designs": {
+    "SPD074": {
+      "checklist": {
+        "Cut outline matches the JPG (shape, notches, slots, tab)": "pass",
+        "Every dashed line in the JPG appears as a crease": "pass",
+        "No extra or missing geometry in the parser render": "pass",
+        "Piece count matches the JPG (1)": "pass",
+        "Fold-line count matches an independent count (6: 2 vertical, 4 horizontal)": "pass",
+        "Panel count matches an independent count (13: 5 centre column incl. bottom tab, 4 left flaps, 4 right flaps)": "pass"
+      },
+      "observations": [
+        "Straight tuck-style column with four flap pairs separated by narrow slots; the slot ends coincide with the vertical crease axes.",
+        "The two vertical creases are drawn continuously over the slot ends, so ~32 units of crease lie on top of short cut segments (reported as cut-crease-coincident, info). The cut wins for panel topology, which matches the physical slot.",
+        "Overlay shows no offset (best alignment 0,0 px); stroke weights differ only because the review render uses fixed screen widths."
+      ],
+      "humanConfirmation": "PENDING — needs packaging-designer sign-off"
+    },
+    "SPD076": {
+      "checklist": {
+        "Cut outline matches the JPG (shape, notches, slots, tab)": "pass",
+        "Every dashed line in the JPG appears as a crease": "pass",
+        "No extra or missing geometry in the parser render": "pass",
+        "Piece count matches the JPG (1)": "pass",
+        "Fold-line count matches an independent count (6: 2 vertical, 4 horizontal)": "pass",
+        "Panel count matches an independent count (13: top tab + 4 column panels, 4 left flaps, 4 right flaps)": "pass"
+      },
+      "observations": [
+        "Narrow variant of SPD074 with the tab at the top instead of the bottom; flap heights alternate long/short.",
+        "Small kink in the right outline near the third flap is present in both the JPG and the EPS (drawn geometry, not a parser artefact)."
+      ],
+      "humanConfirmation": "PENDING — needs packaging-designer sign-off"
+    },
+    "SPD078": {
+      "checklist": {
+        "Cut outline matches the JPG (shape, notches, slots, tab)": "pass",
+        "Every dashed line in the JPG appears as a crease": "pass",
+        "No extra or missing geometry in the parser render": "pass",
+        "Piece count matches the JPG (1)": "pass",
+        "Fold-line count matches an independent count (6: 2 vertical, 4 horizontal)": "pass",
+        "Panel count matches an independent count (13: 4 column panels + bottom tab, 4 left flaps, 4 right flaps)": "pass"
+      },
+      "observations": [
+        "Same column topology as SPD074/076 but with wide and narrow flap pairs alternating, giving a cross-like silhouette.",
+        "Small vertical kink on the left outline of the second flap is present in the JPG as well."
+      ],
+      "humanConfirmation": "PENDING — needs packaging-designer sign-off"
+    },
+    "SPD080": {
+      "checklist": {
+        "Cut outline matches the JPG (shape, notches, slots, tab)": "pass",
+        "Every dashed line in the JPG appears as a crease": "pass",
+        "No extra or missing geometry in the parser render": "pass",
+        "Piece count matches the JPG (2: carton + separate liner)": "pass",
+        "Fold-line count matches an independent count (10: 6 on the carton, 4 on the liner)": "pass",
+        "Panel count matches an independent count (18: 13 on the carton, 5 on the liner)": "pass"
+      },
+      "observations": [
+        "Two-piece structure: a SPD076-style carton plus a separate rectangular insert with four parallel creases.",
+        "The insert's top crease sits close to the top edge, producing a thin first panel (P05); it is a real drawn crease, not a sliver artefact.",
+        "Multi-piece designs like this need an explicit piece identifier in any later task; the normalized JSON reports pieceCount = 2."
+      ],
+      "humanConfirmation": "PENDING — needs packaging-designer sign-off"
+    },
+    "SPD082": {
+      "checklist": {
+        "Cut outline matches the JPG (shape, notches, slots, tab)": "pass",
+        "Every dashed line in the JPG appears as a crease": "pass",
+        "No extra or missing geometry in the parser render": "pass",
+        "Piece count matches the JPG (1)": "pass",
+        "Fold-line count matches an independent count (8: 4 horizontal on the column, x-left full height, x-right split into two runs by the notched cut, glue-flap crease)": "pass",
+        "Panel count matches an independent count (13)": "pass"
+      },
+      "observations": [
+        "Asymmetric tuck-end carton (EPS title “Cube.eps”) with a rounded glue flap, a semicircular thumb notch and diagonal dust-flap edges.",
+        "The EPS contains two diagonal construction lines stored as Illustrator stroked guides ((S) *); they are correctly ignored, which matches the JPG and the %%HiResBoundingBox (both exclude them).",
+        "The right-hand fold axis is interrupted by the notched cut between the second and third rows, so it is counted as two fold lines; my first visual count missed this and was corrected on closer inspection of the JPG.",
+        "Two short open cut paths separate adjacent flaps (between the first and second left flaps, and between the third right flap and the bottom-right panel); both are solid in the JPG and stored as separate open solid paths in the EPS."
+      ],
+      "humanConfirmation": "PENDING — needs packaging-designer sign-off"
+    }
+  }
+}

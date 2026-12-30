@@ -1,0 +1,3666 @@
+{
+  "schemaVersion": "dielinebench.gate4b.dry-run/1",
+  "note": "Credential-free dry run: request bodies were built and audited but nothing was sent. No prompt text, image bytes or credential is stored here.",
+  "frozen": {
+    "gate1": {
+      "file": "corpus/pool/gate1-freeze.json",
+      "sha256": "eb0faa4c1a2e76aaf076749bd675553ec8643533c5e0a34061651ab32f83c242",
+      "match": 19,
+      "total": 19
+    },
+    "gate2": {
+      "file": "benchmark/pilot5/pilot5-freeze.json",
+      "sha256": "2534b4dfb046ae909df11883de2c9476bec91ba310d4d59a42977c79ab851a46",
+      "match": 78,
+      "total": 78
+    },
+    "gate3": {
+      "file": "benchmark/results/gate3-freeze.json",
+      "sha256": "84f82c0dd353b2ed1accb267e897eb4d54ce812e19a3dc76c465251ad2133bd1",
+      "total": 101,
+      "match": 101
+    },
+    "gate4a": {
+      "file": "benchmark/physical-dev/gate4a-freeze.json",
+      "sha256": "4cfef51faf980e6d9c677c6fad96526990a288a3f4da640bf20ab511caac7d9f",
+      "match": 92,
+      "total": 92
+    }
+  },
+  "gate4bFreeze": {
+    "sha256": "91369a9a9ea4741f204bf45ce9b77ee86173d0f4ab54c187fa02b303a5770b46",
+    "match": 163,
+    "total": 163
+  },
+  "leakProof": {
+    "ok": true,
+    "filesRead": 94,
+    "onlyModelFiles": true,
+    "badReads": [],
+    "physicalDevFilesCompared": 69,
+    "identicalToPhysicalDevFile": [],
+    "forbiddenMarkersInPrompts": []
+  },
+  "plans": [
+    {
+      "model": "astra",
+      "displayName": "OpenAI GPT-6 Astra",
+      "requestedModel": "gpt-6-astra",
+      "endpoint": "https://api.openai.com/v1/responses",
+      "publicHeaders": {
+        "content-type": "application/json"
+      },
+      "credentialVariable": "DIELINEBENCH_OPENAI_API_KEY",
+      "config": {
+        "api": "Responses API, non-streaming, store: false (no server-side conversation state)",
+        "temperature": "not sent: not documented for GPT-6 Astra with reasoning; provider default sampling",
+        "topP": "not sent",
+        "reasoning": "reasoning.effort max (highest documented level for gpt-6-astra); no reasoning summary requested",
+        "effort": "max",
+        "maxOutputTokens": 128000,
+        "maxOutputTokensNote": "documented maximum for gpt-6-astra; caps reasoning and visible output together",
+        "imageResolution": "input_image detail \"original\" (documented for gpt-6-astra as preserving the image's dimensions)",
+        "system": "none (no instructions field)",
+        "transport": "node:https, 60 min timeout, no response-header timeout"
+      },
+      "requests": [
+        {
+          "n": 1,
+          "taskId": "SPD082-orientation-01",
+          "promptSha256": "e637777f5a67790af744328eb2e6955b482922fb17b7f0c7d2e8159a5ffa8f20",
+          "imageSha256": "1e69c7111dd69efaa2c745b43e037412f01f07c9fd304aaafc3b8b2729ac75a1",
+          "bodySha256": "666c72a7f5de2e3386f827385107e46ed21dc2c42dc38269270105334beb1ed2",
+          "bodyBytes": 64120,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-6-astra",
+            "input_image",
+            "input_text",
+            "max",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 2,
+          "taskId": "SPD082-orientation-02",
+          "promptSha256": "a483ee188b45045e64fb9c666536f819a6342bd8113840aba5b6bad5a3c74411",
+          "imageSha256": "baede00e1dbd88c99bdd1b2d68849c8472f163ea46dec11effcd6cd4bf966e0d",
+          "bodySha256": "0d3fc00e0bde2ebfe4f4b4e9f1d0ecb565875710f60245e1fa9e4ecc057c3ef9",
+          "bodyBytes": 64663,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-6-astra",
+            "input_image",
+            "input_text",
+            "max",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 3,
+          "taskId": "SPD082-orientation-03",
+          "promptSha256": "6a4cf530a17fccf2f7d9a2b82989219e240be264d1ea974e0514492f3e33fe50",
+          "imageSha256": "7cc2119ee36a633a358c8c298ad9f5590c683e5b5affdc8b20a837906c8a7c9e",
+          "bodySha256": "8264280bd6e162909e4d6cdb6d1886c35cf9550bc03f9f7845c9faa2e3fedbe9",
+          "bodyBytes": 63823,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-6-astra",
+            "input_image",
+            "input_text",
+            "max",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 4,
+          "taskId": "SPD082-orientation-04",
+          "promptSha256": "1e539a3599b0bac7dd8b130a476bf61c7585a38de114129ef3da06118252c3f8",
+          "imageSha256": "b10077af2db0c164d8e06b14a855e8aa498e8f3bc61aff4540466e3c01d0dd28",
+          "bodySha256": "344f9c8355869ebc52c3ebc03681835a4610317e4621b33fa78e0cbc1ad9ea28",
+          "bodyBytes": 61688,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-6-astra",
+            "input_image",
+            "input_text",
+            "max",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 5,
+          "taskId": "SPD082-orientation-05",
+          "promptSha256": "6a450c7ce516b47a0ad6479cb234c1c0c0292ef5e61f2a663f0d75b39fe571b6",
+          "imageSha256": "0e3a9b5f65a68eef4521fa91dd9b61522196ea3dbecd5bd7445d27dc676af2ee",
+          "bodySha256": "196dbc1f2ef0e75c77ca0495d6fd970d5988ae50829a60f1d4ded83f66ad43c9",
+          "bodyBytes": 61296,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-6-astra",
+            "input_image",
+            "input_text",
+            "max",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 6,
+          "taskId": "SPD082-appearance-bias-01",
+          "promptSha256": "4003c34e5a30454fd6722b132306ac4abe22c10b346e4751450eb269dd308dd8",
+          "imageSha256": "6d1f3c6b6e096f4425948c1b9f2460c7c65ba9542748416b44bcf7d7d288bf72",
+          "bodySha256": "84598133a257a104277a36a4d22bfbb42d7a1ffd09c441737b2b1f6424580dc6",
+          "bodyBytes": 64541,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-6-astra",
+            "input_image",
+            "input_text",
+            "max",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 7,
+          "taskId": "SPD082-appearance-bias-02",
+          "promptSha256": "cbbf1d38e9d1046440903d780796baab68b95f7e5d6fa6c8c61a17679da1d1e2",
+          "imageSha256": "5cc714b9e8b2d1eb7b72f18a13c5308fca6f4bc081f8c35271e949237c35c61b",
+          "bodySha256": "4aed5e23ba301e7cf5d6d9bb9155b347d343747e4ce9df39b75542483ca90ea6",
+          "bodyBytes": 64634,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-6-astra",
+            "input_image",
+            "input_text",
+            "max",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 8,
+          "taskId": "SPD082-appearance-bias-03",
+          "promptSha256": "c4e918fe93368b7cf222d10f0232793c9508faca57664fa3f6fa8d3014abfe83",
+          "imageSha256": "05eb8fa36b5f6d54243a97649d2d1cff5b18e58bec695bfd8d1998374a3bc6ff",
+          "bodySha256": "32d9952558cf706ef0546fbe6b1c84f39e95250200edd285a9f2ce377710d726",
+          "bodyBytes": 64469,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-6-astra",
+            "input_image",
+            "input_text",
+            "max",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 9,
+          "taskId": "SPD082-appearance-bias-04",
+          "promptSha256": "a5c9dfa35be505066e2f62feace2c29ececccba01ce3e87db813c16b0482c83e",
+          "imageSha256": "11604c07fbd7a8d17d978045a174dd90a9d3749fdf3e7e93011d98bc75dd1ca2",
+          "bodySha256": "743b4353fbb68aef9c03d44eb4c756da79ebce22e4e926af5fbb685673c5da5b",
+          "bodyBytes": 64702,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-6-astra",
+            "input_image",
+            "input_text",
+            "max",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 10,
+          "taskId": "SPD082-appearance-bias-05",
+          "promptSha256": "ca89c4006a9438138c5ca17575df1c366cfcbf245f7253534ff42121c9ab58c6",
+          "imageSha256": "a0bf72257278330da776f78e810e832973c8c02c1b819dca73ace5a02789e975",
+          "bodySha256": "5b4f8496efab466ae864fbc66eb6126a2cdd62fcd0f0de4c25c06fab56d7cb58",
+          "bodyBytes": 64253,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-6-astra",
+            "input_image",
+            "input_text",
+            "max",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 11,
+          "taskId": "SPD082-appearance-bias-06",
+          "promptSha256": "c89ec7f59d918f58e71e4760a7bb8daeb4e973496ce41198f1150fc41ac6e1d0",
+          "imageSha256": "39d9728a7040a943fdf2ea0ee21015a17cc00d38ecea8c161d4ab20381029924",
+          "bodySha256": "436071af6cfa5012e6e66e062bf6a7a7c3d1f6b578732b5e64f94cc6ab194d11",
+          "bodyBytes": 64346,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-6-astra",
+            "input_image",
+            "input_text",
+            "max",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 12,
+          "taskId": "SPD082-appearance-bias-07",
+          "promptSha256": "b15743a83ea74ce432a4c9fb8d3d38bd22ca9064f38d567207969de135a921ba",
+          "imageSha256": "5dca545b7b16badc458fe45cc947366e53887886c633421eb650084b30409b96",
+          "bodySha256": "7d23c88e4b04885135b53fc3ca957ce1a65f087eb102b812f6904927eaffcae3",
+          "bodyBytes": 61681,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-6-astra",
+            "input_image",
+            "input_text",
+            "max",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 13,
+          "taskId": "SPD082-appearance-bias-08",
+          "promptSha256": "acb0093f904f79562fe40d559159ead2b23754fd9c3dafb6bf3686f689cf721b",
+          "imageSha256": "2c314b6782d063d76c65b85e75726bdc5775586d7cb162dceb7ea52525a7e139",
+          "bodySha256": "7f65a22e8b9060cc5e34e64e92db5c5c95a2610a02bf29e17efe8f8e68c1b30d",
+          "bodyBytes": 61806,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-6-astra",
+            "input_image",
+            "input_text",
+            "max",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 14,
+          "taskId": "SPD082-emergent-adjacency-01",
+          "promptSha256": "23ca4d2758bba5325338f11d95c7961393cdad78b2664028bc773b7fd8e5e120",
+          "imageSha256": "84381081ab7f9e1f080acb4c833535896573c0d459975dffd4937f9a86c7b2c7",
+          "bodySha256": "66778da591502f4060b8db551dec80944a2e0c8450dc8d1d69204a3b9560477a",
+          "bodyBytes": 60198,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-6-astra",
+            "input_image",
+            "input_text",
+            "max",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 15,
+          "taskId": "SPD082-emergent-adjacency-02",
+          "promptSha256": "44dab8c1e62d0cc54072b61e6402e0c306e472c94891fca172b6a5686b078802",
+          "imageSha256": "a4b3c1dd54bbb7e60f922e765285bf93f996d1e3a1a7cc4019cf66e1b2e4b001",
+          "bodySha256": "219f0d6b2db607a0302951c7f51fdd1bdb4cd74732222bbdad3cab1d9cfdb742",
+          "bodyBytes": 60102,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-6-astra",
+            "input_image",
+            "input_text",
+            "max",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 16,
+          "taskId": "SPD082-emergent-adjacency-03",
+          "promptSha256": "4362658df65df85903edd22ac6ac281cacc5a503ff5835a5c603a9ab2320a040",
+          "imageSha256": "561034aacf0a29b5f93949364bc7c7f6da866652fe31a14192ece662937a18b5",
+          "bodySha256": "7dbb5575f3996b1a8d81f43b143f45a73b1100a7974dcaaa263f3ddfa5a51b3c",
+          "bodyBytes": 62094,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-6-astra",
+            "input_image",
+            "input_text",
+            "max",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 17,
+          "taskId": "SPD082-emergent-adjacency-04",
+          "promptSha256": "cf563a6c29e5b7c91d1b985587bd3aa0a271b68f26ae2abce75233e410f5f517",
+          "imageSha256": "0ea632d78311f77136e016a8cce8e26a8f675186070ab082bed989a7c57d28bc",
+          "bodySha256": "c0af5eca327be6ee1e27587a683fb6dcd7d66d9251fee5b5e8abfb93195582b8",
+          "bodyBytes": 61990,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-6-astra",
+            "input_image",
+            "input_text",
+            "max",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 18,
+          "taskId": "SPD082-emergent-adjacency-05",
+          "promptSha256": "f24c4fecefe26bd7b0bd5e838ff1ade0aa1b728e8612f02c044a1fac2e2d292e",
+          "imageSha256": "b940aadb4b9ae291451da4666aa5455f6b9665152e0c81fd71a88965b1cd9b0c",
+          "bodySha256": "43f8cb5ba730857d8bc23626a31446d70c0d1cdb18e997e794c2a331f24ea926",
+          "bodyBytes": 60450,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-6-astra",
+            "input_image",
+            "input_text",
+            "max",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 19,
+          "taskId": "SPD082-emergent-adjacency-06",
+          "promptSha256": "5197a3f2397de8149458c4daf6ba49703afc3fd6f0cfc0b2bb8cdc312e0a81f9",
+          "imageSha256": "624c6faf17278e153eabbf6d7a81d86a07dc114754401fb642666c54731dc837",
+          "bodySha256": "77093a90c63580fda08c941c1685a791f87c84762fce6721dd3104a31c7c1674",
+          "bodyBytes": 61262,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-6-astra",
+            "input_image",
+            "input_text",
+            "max",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 20,
+          "taskId": "SPD082-emergent-adjacency-07",
+          "promptSha256": "503b6205f19c0ca678c906932511530c1327394c0fec558937afd869032b4c45",
+          "imageSha256": "e8579858f7b655ef1626d5e358ab2aa408ece2c3719024b3c45d854bc2499047",
+          "bodySha256": "64e6e6be2e09dc94bca161285b4ddcc96b0d1e1b1ea645f55460cd37e36a4e25",
+          "bodyBytes": 60866,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-6-astra",
+            "input_image",
+            "input_text",
+            "max",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 21,
+          "taskId": "SPD082-emergent-adjacency-08",
+          "promptSha256": "9ad679bcfa3f2e48f3d1d551dd200d595e95d6f006a21d1fa7aa971be176210e",
+          "imageSha256": "3184377463de8d40d656b24f3f57bd0175cc883d9052de10b0b661b64d48781d",
+          "bodySha256": "acaa9d5ac61a08bda448baf206dbb11811f4da1e97b29e2235f3006467cc0f32",
+          "bodyBytes": 62466,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-6-astra",
+            "input_image",
+            "input_text",
+            "max",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 22,
+          "taskId": "SPD386B-emergent-adjacency-01",
+          "promptSha256": "370e0fd34b567bba2fb8cfd540384a3fabb64215f3e63de15404f803ce16d8d6",
+          "imageSha256": "86225c26acddedfb96567eb1fdc9dfaf24d88f2dfa3a8da02eeed2b18163b750",
+          "bodySha256": "f00a543794e20c3b1b24b17a148b5c48c570a266d554d3dfdb5a13e52e33edd7",
+          "bodyBytes": 36006,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-6-astra",
+            "input_image",
+            "input_text",
+            "max",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 23,
+          "taskId": "SPD386B-emergent-adjacency-02",
+          "promptSha256": "2f4ceaf36012fb8714002bc505f1da6fd2d7309b3b1785eab439ae56699bece4",
+          "imageSha256": "448316229e836096c4c22d87d16744bb3ddfa564bf4505f150c01618ddfdcd60",
+          "bodySha256": "3edc4cd5d6e1238fd1e41f16388d4f0c94d0895f2ca5430e5f49bcc03d6067b0",
+          "bodyBytes": 37838,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-6-astra",
+            "input_image",
+            "input_text",
+            "max",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 24,
+          "taskId": "SPD190-orientation-01",
+          "promptSha256": "dab8dd0fa07287782dd6a133a0062f63710a9aaed0670cc4ad25b577da497b5b",
+          "imageSha256": "3e5209e16c704bd83cc033ed5ca47e966babea319b983bdbef135d1c1bb2cd5a",
+          "bodySha256": "549a176e33ee23f9c013a4218b28076eeb764874584b84b57f600caf761b157a",
+          "bodyBytes": 64679,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-6-astra",
+            "input_image",
+            "input_text",
+            "max",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 25,
+          "taskId": "SPD190-orientation-02",
+          "promptSha256": "29c5758b81643cebe595549082a9fe9d5dae2c817cc4581889695dd216455c54",
+          "imageSha256": "c6f598f09b5d02bc9fe6087389b166ac24077c124f56b2495dd4fb408ab7baed",
+          "bodySha256": "254562bd77a7c6fdc511514dc683a969fd6901ca5f7578d0fae2153de0b3dfd4",
+          "bodyBytes": 65443,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-6-astra",
+            "input_image",
+            "input_text",
+            "max",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 26,
+          "taskId": "SPD190-orientation-03",
+          "promptSha256": "f8dde425794af7b20d18699d8b203c75b025494ddf7a51bbd68361773c7fb3df",
+          "imageSha256": "1167a60e8ea2a51f6b826d7eb2987e63b7a2375e5936d38edf0a54a1bc61d918",
+          "bodySha256": "650eb24aa91cbc93cb837aaec0c4e564877724a2c91b57e92c92ac1f0340ad6e",
+          "bodyBytes": 65596,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-6-astra",
+            "input_image",
+            "input_text",
+            "max",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 27,
+          "taskId": "SPD190-orientation-04",
+          "promptSha256": "94458f11240bfdd437cbf5845e26666b96ed965d5ceaf3643c4da359ed15480c",
+          "imageSha256": "3e19dc5ac5fbd809d919f09314c7dbf011f2d90c1795e693b555a677c8f7943d",
+          "bodySha256": "698361df6c1bf0cc0a5931451cc4c05088352c4fc8473c04d42bf1a9e25509a1",
+          "bodyBytes": 67267,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-6-astra",
+            "input_image",
+            "input_text",
+            "max",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 28,
+          "taskId": "SPD190-orientation-05",
+          "promptSha256": "364733ca69ffbfc41778a69d1285bf5b216969a3b771dad9b2c90b1057be8004",
+          "imageSha256": "5e065414b69a2e49873fa6c7ba0c2f7110e4f9bbb2a5dcd04e8c64fbb9e08899",
+          "bodySha256": "a14c632be17c97c0bb3d1325cad9164cb5fbd8f970f107739d141083079b5175",
+          "bodyBytes": 65492,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-6-astra",
+            "input_image",
+            "input_text",
+            "max",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 29,
+          "taskId": "SPD190-orientation-06",
+          "promptSha256": "f2d4ffc62fe2a7390c5ded17cc09ba0608a01a0186a684034306398ebf5d3da7",
+          "imageSha256": "652c3d88c1e7fec613364b9fb136121a13e2590157fb06f97ed0533c9013e2d2",
+          "bodySha256": "4933bd54f81cbbf38f7b9e907bcc5f309bf2f6074b1d0d29711db85873fea674",
+          "bodyBytes": 64571,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-6-astra",
+            "input_image",
+            "input_text",
+            "max",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 30,
+          "taskId": "SPD190-orientation-07",
+          "promptSha256": "4ccb91b5bed65425106b1d098458f9e6db40a8987684dcb007488df627e535d3",
+          "imageSha256": "4c4d9429e189ee14c5670f8c1f8970ff5d72755f47edb7c674013c6d2f9c54e0",
+          "bodySha256": "a05494948bad491784d94f526e8c873655a20aa445da4b12e7ef93ee976e18cb",
+          "bodyBytes": 66224,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-6-astra",
+            "input_image",
+            "input_text",
+            "max",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 31,
+          "taskId": "SPD190-orientation-08",
+          "promptSha256": "f9eac71289ce6965f80cc3fe13517ce86e9f8afa2f418ab4f1a43ad999c23588",
+          "imageSha256": "a49bb2b4daa18867674950890b62cb7664a6a3c385e84722d34d96d5369f31de",
+          "bodySha256": "a1d9dab3929ee69bc24b0fe40546b685553b37d4b35e1fb4679a9ec67fd8ef59",
+          "bodyBytes": 65144,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-6-astra",
+            "input_image",
+            "input_text",
+            "max",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 32,
+          "taskId": "SPD190-appearance-bias-01",
+          "promptSha256": "db9a08d5508dcb470fab822e86caffe99d5d900bee9494770c4cc85babfda884",
+          "imageSha256": "a7c970aa98c8da3347c133e0fe8ad2cca9af91fe2e1deec2c56523c28a77f081",
+          "bodySha256": "3a9169ff4ad5a75b06f6997535487b1a2f4dec64888b50a5f6f4c2ac3089a0ca",
+          "bodyBytes": 64417,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-6-astra",
+            "input_image",
+            "input_text",
+            "max",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 33,
+          "taskId": "SPD190-appearance-bias-02",
+          "promptSha256": "0b18db00e262fe857e1daeddc306ccb87f3232de500a208f12f103a1358e6885",
+          "imageSha256": "212928c9ea2ff31797bb3b77b60ee25f6d3b6082ee69a6828723e60931d0a40a",
+          "bodySha256": "43d4df601e4ff212000fdc1037c5ec9b4ec08b1dfac43a35b93f807b891ddbbf",
+          "bodyBytes": 64299,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-6-astra",
+            "input_image",
+            "input_text",
+            "max",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 34,
+          "taskId": "SPD190-appearance-bias-03",
+          "promptSha256": "fe8862b118fc2229712f6db3d3c2ede2ae45ef6a55ac4accbc06b3c4c6eb7a52",
+          "imageSha256": "a6dd7d8a081f6f34d01f9ca7e5ab90e585426df4227fbba2118a8519518799be",
+          "bodySha256": "312f359abb1f882e4acf448e85a1f2c05b72a28deec85c6eb798c9bf891084a0",
+          "bodyBytes": 65357,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-6-astra",
+            "input_image",
+            "input_text",
+            "max",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 35,
+          "taskId": "SPD190-appearance-bias-04",
+          "promptSha256": "dca56f789535b8385c75db4bf0cb27399035c748659902229ca5f21bcc0f54f2",
+          "imageSha256": "50595ef7fc20c16ea7177d1b9a60ea43820079a59f67b4230753d10236dbb6eb",
+          "bodySha256": "5415f3536ce37bf83dd54dc58961432e5b82efb021cf5e2f13029f9a925d33d4",
+          "bodyBytes": 65334,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-6-astra",
+            "input_image",
+            "input_text",
+            "max",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 36,
+          "taskId": "SPD190-appearance-bias-05",
+          "promptSha256": "d6245f30e48296352f779461525af524274f2cc72c14a6779e6673801f7b9c4f",
+          "imageSha256": "b865673faab52c930d79012498bb8005b1eb9d26459e2824ed06352d3978e21f",
+          "bodySha256": "f7b76ac676ca1b26c62686b81ffd165b5b75646edf1d4b13aa1fdc5956dd8f93",
+          "bodyBytes": 65541,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-6-astra",
+            "input_image",
+            "input_text",
+            "max",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 37,
+          "taskId": "SPD190-appearance-bias-06",
+          "promptSha256": "13669056d025dd7a7150e2eba2f124549c7cb92cf952f7854c7a663bf294cb8f",
+          "imageSha256": "87ea458260c2e2a5d4e1682d75bb400359b2dcd3fbaadd735f51fdaa5acaa5eb",
+          "bodySha256": "5813e1dc24a6cb691c91021fa8b2d47503c79c20c19fe82faf2a18ac7527510b",
+          "bodyBytes": 65683,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-6-astra",
+            "input_image",
+            "input_text",
+            "max",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 38,
+          "taskId": "SPD190-appearance-bias-07",
+          "promptSha256": "440453c0a96c7d37b766075171e2c4bf0a3bdd6e16ec60b920ec774aa4f3f085",
+          "imageSha256": "7065aea0f4e11e18c99622b6cff878b229911b6b97a02c46a10380f01478a8cd",
+          "bodySha256": "b4dd1be6ad04a3633ea59c107196bf2aee65f1980d2fc360e1ffee3e50ee22fd",
+          "bodyBytes": 67113,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-6-astra",
+            "input_image",
+            "input_text",
+            "max",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 39,
+          "taskId": "SPD190-appearance-bias-08",
+          "promptSha256": "c5b71bf34ca13d92bb4e451b386aec8c5700e7cc0cd9c1ab539ce85f93d69188",
+          "imageSha256": "e2c0b88a3208db5586ed74be8890b508bb8f1ffe1a7f2aec9ce54099e2bf672c",
+          "bodySha256": "574f106852a477cbcb04e3d805506a127e6a39e4cb12979448c9cfa388f59b5d",
+          "bodyBytes": 67203,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-6-astra",
+            "input_image",
+            "input_text",
+            "max",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 40,
+          "taskId": "SPD190-emergent-adjacency-01",
+          "promptSha256": "8fc9f03130e997adb161ee81dfa613eb99d340b9e267a5fe622ad12fd2f1c25b",
+          "imageSha256": "2f892d816ec54119a226bee32e7877f7cdeada3e682953d861fbf7009c2a4ef6",
+          "bodySha256": "e2f7586a8702071665ef08a43a6f7fd306a1ecb045b00a031becfcbc1579fa76",
+          "bodyBytes": 60894,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-6-astra",
+            "input_image",
+            "input_text",
+            "max",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 41,
+          "taskId": "SPD190-emergent-adjacency-02",
+          "promptSha256": "873534adb709726717c8ef1bee6aaa529c037795c50d0638292cf41b5a694b0d",
+          "imageSha256": "ab1eea2813b029d9beb95650075ae13c0811f88887a09a81e30b39b0a678fd5b",
+          "bodySha256": "e6dc2a63b18f36e8c5558000f0496099f42201da8f02834ae3167eafdf765a66",
+          "bodyBytes": 61486,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-6-astra",
+            "input_image",
+            "input_text",
+            "max",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 42,
+          "taskId": "SPD190-emergent-adjacency-03",
+          "promptSha256": "a01aa82f5a2822ffc95eec156ada9a1ec0fc47ade06ef3627c5f71679213d69e",
+          "imageSha256": "b8efc5a3b785df144df1613ba4889d060222c9fb9d71abe6dda4c323353ea0b3",
+          "bodySha256": "b4d7e6f06401f387b9ca16769e5f1dd2854c16c952da89076d149385fe31357c",
+          "bodyBytes": 60514,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-6-astra",
+            "input_image",
+            "input_text",
+            "max",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 43,
+          "taskId": "SPD190-emergent-adjacency-04",
+          "promptSha256": "f01f0e9c5e9c58f7133a262c8992b7de91414ebadd6222c0a97540605d382d59",
+          "imageSha256": "463e210d7e0437c0fa569f9dd548137794b43d0b61f505d0f527e43d7ca06498",
+          "bodySha256": "89c2cbee79265f8faf6d8f2fe447fa1793a969a82bd2a0aff1449f1acf6c5529",
+          "bodyBytes": 61038,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-6-astra",
+            "input_image",
+            "input_text",
+            "max",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 44,
+          "taskId": "SPD190-emergent-adjacency-05",
+          "promptSha256": "ba7f15d8ad5112c4d99c0ca75a93dafc5e6e47f21837a4aee88079387d22c155",
+          "imageSha256": "74a80b92815c639c7e94356317523fe67aff53d6be6fe881df49aa87b1fad0f4",
+          "bodySha256": "d8a44b339d004f1cdba49def2c32073c2e9b1f935bc4b70a07f91d19f4682126",
+          "bodyBytes": 59818,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-6-astra",
+            "input_image",
+            "input_text",
+            "max",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 45,
+          "taskId": "SPD190-emergent-adjacency-06",
+          "promptSha256": "700c3e62aacab687cf9729f5c046fdaabc4910ba1d42587ad775fed07611409b",
+          "imageSha256": "99177bc6d40807c3caf908e173ddddb33b05b32c508c1d910d215caae2b68a0e",
+          "bodySha256": "d3a6f2a8eb17a4cf4f02a8130b123034b902ba1bfcb33980182735f4691c2e7d",
+          "bodyBytes": 60378,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-6-astra",
+            "input_image",
+            "input_text",
+            "max",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 46,
+          "taskId": "SPD190-emergent-adjacency-07",
+          "promptSha256": "7a505349f2aefa3535ff91439f4f2e13a44aae8b6230db03e4c62e1095aabc80",
+          "imageSha256": "909a351f19624b57f6dfbe01e70d2086efb5781b08a666bafe71cb137075f1af",
+          "bodySha256": "04da2ba0f523f388e69d9a9529364ea51a0d2d271dabbc50d22a38b4512ef802",
+          "bodyBytes": 61042,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-6-astra",
+            "input_image",
+            "input_text",
+            "max",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 47,
+          "taskId": "SPD190-emergent-adjacency-08",
+          "promptSha256": "79ea77a3446e9b622de548cea605c55ad48e45a55810311765996e98a7133c20",
+          "imageSha256": "ad5908fd834ed9782ee2034699dee5456a6fe54900bf11eed14466ef2755579e",
+          "bodySha256": "71643b4dcd1ff1884a2faa337cbfd90fc4ae6d8001f2e334ba4618f2286721eb",
+          "bodyBytes": 61082,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-6-astra",
+            "input_image",
+            "input_text",
+            "max",
+            "original",
+            "user"
+          ],
+          "problems": []
+        }
+      ]
+    },
+    {
+      "model": "anthropic",
+      "displayName": "Anthropic Claude Opus 5.5",
+      "requestedModel": "claude-opus-5-5",
+      "endpoint": "https://api.anthropic.com/v1/messages",
+      "publicHeaders": {
+        "content-type": "application/json",
+        "anthropic-version": "2026-10-21"
+      },
+      "credentialVariable": "DIELINEBENCH_ANTHROPIC_API_KEY",
+      "config": {
+        "api": "Messages API, anthropic-version 2026-10-21, non-streaming",
+        "temperature": "not settable: Claude Opus 5.5 rejects temperature/top_p/top_k (400); provider default sampling",
+        "topP": "not settable (see temperature)",
+        "reasoning": "adaptive thinking is always on for this model and cannot be disabled; thinking parameter omitted; thinking display left at its default (omitted), so no reasoning text is requested or returned",
+        "effort": "high",
+        "maxOutputTokens": 32000,
+        "maxOutputTokensNote": "max_tokens caps thinking and visible output together",
+        "imageResolution": "not exposed; PNG sent at native size (Gate 4B images are at most 1568 px on the long side)",
+        "refusalFallbacks": "not enabled: a server-side fallback would answer with a different model",
+        "system": "none"
+      },
+      "requests": [
+        {
+          "n": 1,
+          "taskId": "SPD082-orientation-01",
+          "promptSha256": "e637777f5a67790af744328eb2e6955b482922fb17b7f0c7d2e8159a5ffa8f20",
+          "imageSha256": "1e69c7111dd69efaa2c745b43e037412f01f07c9fd304aaafc3b8b2729ac75a1",
+          "bodySha256": "501c38e426573e4413995cb31ea4d5a65aed2086c1f71f5fe78825080ffc8a03",
+          "bodyBytes": 64103,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "base64",
+            "claude-opus-5-5",
+            "high",
+            "image",
+            "image/png",
+            "text",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 2,
+          "taskId": "SPD082-orientation-02",
+          "promptSha256": "a483ee188b45045e64fb9c666536f819a6342bd8113840aba5b6bad5a3c74411",
+          "imageSha256": "baede00e1dbd88c99bdd1b2d68849c8472f163ea46dec11effcd6cd4bf966e0d",
+          "bodySha256": "9b959263da58ced6784219fa331ac41f3168886771fbd9a77a0ec23e07cab689",
+          "bodyBytes": 64646,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "base64",
+            "claude-opus-5-5",
+            "high",
+            "image",
+            "image/png",
+            "text",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 3,
+          "taskId": "SPD082-orientation-03",
+          "promptSha256": "6a4cf530a17fccf2f7d9a2b82989219e240be264d1ea974e0514492f3e33fe50",
+          "imageSha256": "7cc2119ee36a633a358c8c298ad9f5590c683e5b5affdc8b20a837906c8a7c9e",
+          "bodySha256": "f9b28f193b7a4d943d944d611f130c12face4300ced5fa4552e76848ceb3bad7",
+          "bodyBytes": 63806,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "base64",
+            "claude-opus-5-5",
+            "high",
+            "image",
+            "image/png",
+            "text",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 4,
+          "taskId": "SPD082-orientation-04",
+          "promptSha256": "1e539a3599b0bac7dd8b130a476bf61c7585a38de114129ef3da06118252c3f8",
+          "imageSha256": "b10077af2db0c164d8e06b14a855e8aa498e8f3bc61aff4540466e3c01d0dd28",
+          "bodySha256": "9aa9d9147c19f011b8f7ea49fb3901965ff5aad91f7df0657a5cdb7a73d2a1a9",
+          "bodyBytes": 61671,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "base64",
+            "claude-opus-5-5",
+            "high",
+            "image",
+            "image/png",
+            "text",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 5,
+          "taskId": "SPD082-orientation-05",
+          "promptSha256": "6a450c7ce516b47a0ad6479cb234c1c0c0292ef5e61f2a663f0d75b39fe571b6",
+          "imageSha256": "0e3a9b5f65a68eef4521fa91dd9b61522196ea3dbecd5bd7445d27dc676af2ee",
+          "bodySha256": "350aec79473154f5aee13694a9d36543686e0967bdfca0ddc1d43152e7cf9823",
+          "bodyBytes": 61279,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "base64",
+            "claude-opus-5-5",
+            "high",
+            "image",
+            "image/png",
+            "text",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 6,
+          "taskId": "SPD082-appearance-bias-01",
+          "promptSha256": "4003c34e5a30454fd6722b132306ac4abe22c10b346e4751450eb269dd308dd8",
+          "imageSha256": "6d1f3c6b6e096f4425948c1b9f2460c7c65ba9542748416b44bcf7d7d288bf72",
+          "bodySha256": "ce88803d86b80155f7b06915151318b86d82b1fa851c9e07c1a1b566e1d4d534",
+          "bodyBytes": 64524,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "base64",
+            "claude-opus-5-5",
+            "high",
+            "image",
+            "image/png",
+            "text",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 7,
+          "taskId": "SPD082-appearance-bias-02",
+          "promptSha256": "cbbf1d38e9d1046440903d780796baab68b95f7e5d6fa6c8c61a17679da1d1e2",
+          "imageSha256": "5cc714b9e8b2d1eb7b72f18a13c5308fca6f4bc081f8c35271e949237c35c61b",
+          "bodySha256": "4814f79f6cb7ce30c79455d96a78f2ab8ebb15ccc03676f57087cf1cf7c4c220",
+          "bodyBytes": 64617,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "base64",
+            "claude-opus-5-5",
+            "high",
+            "image",
+            "image/png",
+            "text",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 8,
+          "taskId": "SPD082-appearance-bias-03",
+          "promptSha256": "c4e918fe93368b7cf222d10f0232793c9508faca57664fa3f6fa8d3014abfe83",
+          "imageSha256": "05eb8fa36b5f6d54243a97649d2d1cff5b18e58bec695bfd8d1998374a3bc6ff",
+          "bodySha256": "0b18e22d5f55c890b4cab3b856eaff4a668924f4a887d0b75a45936ea63c90e8",
+          "bodyBytes": 64452,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "base64",
+            "claude-opus-5-5",
+            "high",
+            "image",
+            "image/png",
+            "text",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 9,
+          "taskId": "SPD082-appearance-bias-04",
+          "promptSha256": "a5c9dfa35be505066e2f62feace2c29ececccba01ce3e87db813c16b0482c83e",
+          "imageSha256": "11604c07fbd7a8d17d978045a174dd90a9d3749fdf3e7e93011d98bc75dd1ca2",
+          "bodySha256": "9ed4d745a3bf2891ee3576273dc745aadd3d9d2449c1aeb5ec8d0c384e9e4cce",
+          "bodyBytes": 64685,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "base64",
+            "claude-opus-5-5",
+            "high",
+            "image",
+            "image/png",
+            "text",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 10,
+          "taskId": "SPD082-appearance-bias-05",
+          "promptSha256": "ca89c4006a9438138c5ca17575df1c366cfcbf245f7253534ff42121c9ab58c6",
+          "imageSha256": "a0bf72257278330da776f78e810e832973c8c02c1b819dca73ace5a02789e975",
+          "bodySha256": "30b8c4e9c2bfe904c5e046f5d86bbd3ab65501089a078327bfc9fa3f084bedfb",
+          "bodyBytes": 64236,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "base64",
+            "claude-opus-5-5",
+            "high",
+            "image",
+            "image/png",
+            "text",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 11,
+          "taskId": "SPD082-appearance-bias-06",
+          "promptSha256": "c89ec7f59d918f58e71e4760a7bb8daeb4e973496ce41198f1150fc41ac6e1d0",
+          "imageSha256": "39d9728a7040a943fdf2ea0ee21015a17cc00d38ecea8c161d4ab20381029924",
+          "bodySha256": "d73ccc2c9289147539e2eeac8326319e37dfae7eafcdea1b8c52c72159cf242d",
+          "bodyBytes": 64329,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "base64",
+            "claude-opus-5-5",
+            "high",
+            "image",
+            "image/png",
+            "text",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 12,
+          "taskId": "SPD082-appearance-bias-07",
+          "promptSha256": "b15743a83ea74ce432a4c9fb8d3d38bd22ca9064f38d567207969de135a921ba",
+          "imageSha256": "5dca545b7b16badc458fe45cc947366e53887886c633421eb650084b30409b96",
+          "bodySha256": "0d971ff1a9a8ae860045b802d68649984c67455f4a020c8ff85c354feb5acd32",
+          "bodyBytes": 61664,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "base64",
+            "claude-opus-5-5",
+            "high",
+            "image",
+            "image/png",
+            "text",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 13,
+          "taskId": "SPD082-appearance-bias-08",
+          "promptSha256": "acb0093f904f79562fe40d559159ead2b23754fd9c3dafb6bf3686f689cf721b",
+          "imageSha256": "2c314b6782d063d76c65b85e75726bdc5775586d7cb162dceb7ea52525a7e139",
+          "bodySha256": "fbd706c93e6cd22d6892ccef4616874a7e8dee502e32c96efb1f3dc84bda9423",
+          "bodyBytes": 61789,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "base64",
+            "claude-opus-5-5",
+            "high",
+            "image",
+            "image/png",
+            "text",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 14,
+          "taskId": "SPD082-emergent-adjacency-01",
+          "promptSha256": "23ca4d2758bba5325338f11d95c7961393cdad78b2664028bc773b7fd8e5e120",
+          "imageSha256": "84381081ab7f9e1f080acb4c833535896573c0d459975dffd4937f9a86c7b2c7",
+          "bodySha256": "fe8f9c9f201cab8d6e33e2817ec5eef902fa731bfa62fd9df81173c19eceb28b",
+          "bodyBytes": 60181,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "base64",
+            "claude-opus-5-5",
+            "high",
+            "image",
+            "image/png",
+            "text",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 15,
+          "taskId": "SPD082-emergent-adjacency-02",
+          "promptSha256": "44dab8c1e62d0cc54072b61e6402e0c306e472c94891fca172b6a5686b078802",
+          "imageSha256": "a4b3c1dd54bbb7e60f922e765285bf93f996d1e3a1a7cc4019cf66e1b2e4b001",
+          "bodySha256": "b751b7a3afdaf534c39eca67e00ac4796034f445153ca51ab4be6709b4bbfb97",
+          "bodyBytes": 60085,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "base64",
+            "claude-opus-5-5",
+            "high",
+            "image",
+            "image/png",
+            "text",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 16,
+          "taskId": "SPD082-emergent-adjacency-03",
+          "promptSha256": "4362658df65df85903edd22ac6ac281cacc5a503ff5835a5c603a9ab2320a040",
+          "imageSha256": "561034aacf0a29b5f93949364bc7c7f6da866652fe31a14192ece662937a18b5",
+          "bodySha256": "a5483e9479c228b210a4a737418a56d058c71052ed868561ef0bddb52051d58b",
+          "bodyBytes": 62077,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "base64",
+            "claude-opus-5-5",
+            "high",
+            "image",
+            "image/png",
+            "text",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 17,
+          "taskId": "SPD082-emergent-adjacency-04",
+          "promptSha256": "cf563a6c29e5b7c91d1b985587bd3aa0a271b68f26ae2abce75233e410f5f517",
+          "imageSha256": "0ea632d78311f77136e016a8cce8e26a8f675186070ab082bed989a7c57d28bc",
+          "bodySha256": "499ae5f332db702cb7a1a8554a9020ce528748b7abcbced6a1b1a6e9af449311",
+          "bodyBytes": 61973,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "base64",
+            "claude-opus-5-5",
+            "high",
+            "image",
+            "image/png",
+            "text",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 18,
+          "taskId": "SPD082-emergent-adjacency-05",
+          "promptSha256": "f24c4fecefe26bd7b0bd5e838ff1ade0aa1b728e8612f02c044a1fac2e2d292e",
+          "imageSha256": "b940aadb4b9ae291451da4666aa5455f6b9665152e0c81fd71a88965b1cd9b0c",
+          "bodySha256": "e3b4c4b196f1c90db4d7a8d9174b701531c12cd7b3f50f3b71206f224c6d2e0c",
+          "bodyBytes": 60433,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "base64",
+            "claude-opus-5-5",
+            "high",
+            "image",
+            "image/png",
+            "text",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 19,
+          "taskId": "SPD082-emergent-adjacency-06",
+          "promptSha256": "5197a3f2397de8149458c4daf6ba49703afc3fd6f0cfc0b2bb8cdc312e0a81f9",
+          "imageSha256": "624c6faf17278e153eabbf6d7a81d86a07dc114754401fb642666c54731dc837",
+          "bodySha256": "7a7e5071b6eee416f6ca25b83704b20b1572b2eb95dfa8d6087bfbb03fa56710",
+          "bodyBytes": 61245,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "base64",
+            "claude-opus-5-5",
+            "high",
+            "image",
+            "image/png",
+            "text",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 20,
+          "taskId": "SPD082-emergent-adjacency-07",
+          "promptSha256": "503b6205f19c0ca678c906932511530c1327394c0fec558937afd869032b4c45",
+          "imageSha256": "e8579858f7b655ef1626d5e358ab2aa408ece2c3719024b3c45d854bc2499047",
+          "bodySha256": "a5a6e544ffda19172251cf27f1a45ac49826cf5206a860a53b9c830ed015ae7f",
+          "bodyBytes": 60849,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "base64",
+            "claude-opus-5-5",
+            "high",
+            "image",
+            "image/png",
+            "text",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 21,
+          "taskId": "SPD082-emergent-adjacency-08",
+          "promptSha256": "9ad679bcfa3f2e48f3d1d551dd200d595e95d6f006a21d1fa7aa971be176210e",
+          "imageSha256": "3184377463de8d40d656b24f3f57bd0175cc883d9052de10b0b661b64d48781d",
+          "bodySha256": "cde4ee302dc81942ccd4c0593e040b6b63da254c73d0b7c054f985ed3e5696b4",
+          "bodyBytes": 62449,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "base64",
+            "claude-opus-5-5",
+            "high",
+            "image",
+            "image/png",
+            "text",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 22,
+          "taskId": "SPD386B-emergent-adjacency-01",
+          "promptSha256": "370e0fd34b567bba2fb8cfd540384a3fabb64215f3e63de15404f803ce16d8d6",
+          "imageSha256": "86225c26acddedfb96567eb1fdc9dfaf24d88f2dfa3a8da02eeed2b18163b750",
+          "bodySha256": "1bd389b0c63599551a02c976a7235b921a8dd34cc609c34f249d4340c7697fdc",
+          "bodyBytes": 35989,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "base64",
+            "claude-opus-5-5",
+            "high",
+            "image",
+            "image/png",
+            "text",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 23,
+          "taskId": "SPD386B-emergent-adjacency-02",
+          "promptSha256": "2f4ceaf36012fb8714002bc505f1da6fd2d7309b3b1785eab439ae56699bece4",
+          "imageSha256": "448316229e836096c4c22d87d16744bb3ddfa564bf4505f150c01618ddfdcd60",
+          "bodySha256": "dc8f42c88a463fa032c6d7f6f5e5b4a4373e2f2a9e92a82953d264638ca2f6a7",
+          "bodyBytes": 37821,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "base64",
+            "claude-opus-5-5",
+            "high",
+            "image",
+            "image/png",
+            "text",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 24,
+          "taskId": "SPD190-orientation-01",
+          "promptSha256": "dab8dd0fa07287782dd6a133a0062f63710a9aaed0670cc4ad25b577da497b5b",
+          "imageSha256": "3e5209e16c704bd83cc033ed5ca47e966babea319b983bdbef135d1c1bb2cd5a",
+          "bodySha256": "9e231b6562ff224fc80d18765a97be27ed4e7bbc21b38fae395f24b5a9d81e68",
+          "bodyBytes": 64662,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "base64",
+            "claude-opus-5-5",
+            "high",
+            "image",
+            "image/png",
+            "text",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 25,
+          "taskId": "SPD190-orientation-02",
+          "promptSha256": "29c5758b81643cebe595549082a9fe9d5dae2c817cc4581889695dd216455c54",
+          "imageSha256": "c6f598f09b5d02bc9fe6087389b166ac24077c124f56b2495dd4fb408ab7baed",
+          "bodySha256": "5fd3801375f305c5ab47c58b6cee44ebc5423a0cec58161c1e79961bf26ef3d9",
+          "bodyBytes": 65426,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "base64",
+            "claude-opus-5-5",
+            "high",
+            "image",
+            "image/png",
+            "text",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 26,
+          "taskId": "SPD190-orientation-03",
+          "promptSha256": "f8dde425794af7b20d18699d8b203c75b025494ddf7a51bbd68361773c7fb3df",
+          "imageSha256": "1167a60e8ea2a51f6b826d7eb2987e63b7a2375e5936d38edf0a54a1bc61d918",
+          "bodySha256": "78f806e576de9f1c432767586149ef63076ef8d09c6c12508337c8cea4a71611",
+          "bodyBytes": 65579,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "base64",
+            "claude-opus-5-5",
+            "high",
+            "image",
+            "image/png",
+            "text",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 27,
+          "taskId": "SPD190-orientation-04",
+          "promptSha256": "94458f11240bfdd437cbf5845e26666b96ed965d5ceaf3643c4da359ed15480c",
+          "imageSha256": "3e19dc5ac5fbd809d919f09314c7dbf011f2d90c1795e693b555a677c8f7943d",
+          "bodySha256": "3e4f587acb371ffdaa1cc49356770c5d90979f9bd1b4ed41923fe9965d9b7399",
+          "bodyBytes": 67250,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "base64",
+            "claude-opus-5-5",
+            "high",
+            "image",
+            "image/png",
+            "text",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 28,
+          "taskId": "SPD190-orientation-05",
+          "promptSha256": "364733ca69ffbfc41778a69d1285bf5b216969a3b771dad9b2c90b1057be8004",
+          "imageSha256": "5e065414b69a2e49873fa6c7ba0c2f7110e4f9bbb2a5dcd04e8c64fbb9e08899",
+          "bodySha256": "bd7f5fc914eed64b478889063c7a166ab32357662d8665852a5c8912e86f5246",
+          "bodyBytes": 65475,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "base64",
+            "claude-opus-5-5",
+            "high",
+            "image",
+            "image/png",
+            "text",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 29,
+          "taskId": "SPD190-orientation-06",
+          "promptSha256": "f2d4ffc62fe2a7390c5ded17cc09ba0608a01a0186a684034306398ebf5d3da7",
+          "imageSha256": "652c3d88c1e7fec613364b9fb136121a13e2590157fb06f97ed0533c9013e2d2",
+          "bodySha256": "ff29db243f23b1640fea340501ba77c52d5c1a3be9059bc5d236d7ba8b790e66",
+          "bodyBytes": 64554,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "base64",
+            "claude-opus-5-5",
+            "high",
+            "image",
+            "image/png",
+            "text",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 30,
+          "taskId": "SPD190-orientation-07",
+          "promptSha256": "4ccb91b5bed65425106b1d098458f9e6db40a8987684dcb007488df627e535d3",
+          "imageSha256": "4c4d9429e189ee14c5670f8c1f8970ff5d72755f47edb7c674013c6d2f9c54e0",
+          "bodySha256": "e75392c71e3c474b4c3b1977b418fd748687624bbf358145e78da8e735b04428",
+          "bodyBytes": 66207,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "base64",
+            "claude-opus-5-5",
+            "high",
+            "image",
+            "image/png",
+            "text",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 31,
+          "taskId": "SPD190-orientation-08",
+          "promptSha256": "f9eac71289ce6965f80cc3fe13517ce86e9f8afa2f418ab4f1a43ad999c23588",
+          "imageSha256": "a49bb2b4daa18867674950890b62cb7664a6a3c385e84722d34d96d5369f31de",
+          "bodySha256": "9658a708f12e425345cd718eb0093690aaf2482905bf94e1a460eb11c7ece27a",
+          "bodyBytes": 65127,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "base64",
+            "claude-opus-5-5",
+            "high",
+            "image",
+            "image/png",
+            "text",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 32,
+          "taskId": "SPD190-appearance-bias-01",
+          "promptSha256": "db9a08d5508dcb470fab822e86caffe99d5d900bee9494770c4cc85babfda884",
+          "imageSha256": "a7c970aa98c8da3347c133e0fe8ad2cca9af91fe2e1deec2c56523c28a77f081",
+          "bodySha256": "3ef45fd17b78ab3d5ac26c98cc7946b20c44ff392a461fa47524669238637880",
+          "bodyBytes": 64400,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "base64",
+            "claude-opus-5-5",
+            "high",
+            "image",
+            "image/png",
+            "text",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 33,
+          "taskId": "SPD190-appearance-bias-02",
+          "promptSha256": "0b18db00e262fe857e1daeddc306ccb87f3232de500a208f12f103a1358e6885",
+          "imageSha256": "212928c9ea2ff31797bb3b77b60ee25f6d3b6082ee69a6828723e60931d0a40a",
+          "bodySha256": "367e287e472ea1bd5753d10dd059bd3cd7ca7f14be6ef41ab77d01ef80321b49",
+          "bodyBytes": 64282,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "base64",
+            "claude-opus-5-5",
+            "high",
+            "image",
+            "image/png",
+            "text",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 34,
+          "taskId": "SPD190-appearance-bias-03",
+          "promptSha256": "fe8862b118fc2229712f6db3d3c2ede2ae45ef6a55ac4accbc06b3c4c6eb7a52",
+          "imageSha256": "a6dd7d8a081f6f34d01f9ca7e5ab90e585426df4227fbba2118a8519518799be",
+          "bodySha256": "0e901df010da774bfc02201f7654f0a421417c02e9e40f3d7829732d903de001",
+          "bodyBytes": 65340,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "base64",
+            "claude-opus-5-5",
+            "high",
+            "image",
+            "image/png",
+            "text",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 35,
+          "taskId": "SPD190-appearance-bias-04",
+          "promptSha256": "dca56f789535b8385c75db4bf0cb27399035c748659902229ca5f21bcc0f54f2",
+          "imageSha256": "50595ef7fc20c16ea7177d1b9a60ea43820079a59f67b4230753d10236dbb6eb",
+          "bodySha256": "8a3e428e3e45f5ca6e7c1cb7268ff8c99840b766c71d300a4fcc61402633c2ad",
+          "bodyBytes": 65317,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "base64",
+            "claude-opus-5-5",
+            "high",
+            "image",
+            "image/png",
+            "text",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 36,
+          "taskId": "SPD190-appearance-bias-05",
+          "promptSha256": "d6245f30e48296352f779461525af524274f2cc72c14a6779e6673801f7b9c4f",
+          "imageSha256": "b865673faab52c930d79012498bb8005b1eb9d26459e2824ed06352d3978e21f",
+          "bodySha256": "0a51ab6d1355b226aa7b81ced6aecf6ef8602fbf15cd619994985aa606470464",
+          "bodyBytes": 65524,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "base64",
+            "claude-opus-5-5",
+            "high",
+            "image",
+            "image/png",
+            "text",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 37,
+          "taskId": "SPD190-appearance-bias-06",
+          "promptSha256": "13669056d025dd7a7150e2eba2f124549c7cb92cf952f7854c7a663bf294cb8f",
+          "imageSha256": "87ea458260c2e2a5d4e1682d75bb400359b2dcd3fbaadd735f51fdaa5acaa5eb",
+          "bodySha256": "33fef3204fb911cb335627ad0279f72b85b5e004652e8014f0bacba955472834",
+          "bodyBytes": 65666,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "base64",
+            "claude-opus-5-5",
+            "high",
+            "image",
+            "image/png",
+            "text",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 38,
+          "taskId": "SPD190-appearance-bias-07",
+          "promptSha256": "440453c0a96c7d37b766075171e2c4bf0a3bdd6e16ec60b920ec774aa4f3f085",
+          "imageSha256": "7065aea0f4e11e18c99622b6cff878b229911b6b97a02c46a10380f01478a8cd",
+          "bodySha256": "f096b41c8ef4a8839b766e8ba9b7631f641ac21a1c796da7e0d8721bad6142b2",
+          "bodyBytes": 67096,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "base64",
+            "claude-opus-5-5",
+            "high",
+            "image",
+            "image/png",
+            "text",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 39,
+          "taskId": "SPD190-appearance-bias-08",
+          "promptSha256": "c5b71bf34ca13d92bb4e451b386aec8c5700e7cc0cd9c1ab539ce85f93d69188",
+          "imageSha256": "e2c0b88a3208db5586ed74be8890b508bb8f1ffe1a7f2aec9ce54099e2bf672c",
+          "bodySha256": "920b1d56cd0dc0dd6c0184ecf9d54e899e25cce53574c19b9407925a656fca31",
+          "bodyBytes": 67186,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "base64",
+            "claude-opus-5-5",
+            "high",
+            "image",
+            "image/png",
+            "text",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 40,
+          "taskId": "SPD190-emergent-adjacency-01",
+          "promptSha256": "8fc9f03130e997adb161ee81dfa613eb99d340b9e267a5fe622ad12fd2f1c25b",
+          "imageSha256": "2f892d816ec54119a226bee32e7877f7cdeada3e682953d861fbf7009c2a4ef6",
+          "bodySha256": "1c6942182781683a4b31666c782d6580bdb648a7fe618f5ba5d912f58f38cbdc",
+          "bodyBytes": 60877,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "base64",
+            "claude-opus-5-5",
+            "high",
+            "image",
+            "image/png",
+            "text",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 41,
+          "taskId": "SPD190-emergent-adjacency-02",
+          "promptSha256": "873534adb709726717c8ef1bee6aaa529c037795c50d0638292cf41b5a694b0d",
+          "imageSha256": "ab1eea2813b029d9beb95650075ae13c0811f88887a09a81e30b39b0a678fd5b",
+          "bodySha256": "26943d4a5cb683042c5e13dd565ea33f1297303f121909da463a60faa5582aeb",
+          "bodyBytes": 61469,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "base64",
+            "claude-opus-5-5",
+            "high",
+            "image",
+            "image/png",
+            "text",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 42,
+          "taskId": "SPD190-emergent-adjacency-03",
+          "promptSha256": "a01aa82f5a2822ffc95eec156ada9a1ec0fc47ade06ef3627c5f71679213d69e",
+          "imageSha256": "b8efc5a3b785df144df1613ba4889d060222c9fb9d71abe6dda4c323353ea0b3",
+          "bodySha256": "b8dc5132bd5d82f97b55eba33d76f665d0d31f7edee1b7666efa5d6cb4f94e3f",
+          "bodyBytes": 60497,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "base64",
+            "claude-opus-5-5",
+            "high",
+            "image",
+            "image/png",
+            "text",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 43,
+          "taskId": "SPD190-emergent-adjacency-04",
+          "promptSha256": "f01f0e9c5e9c58f7133a262c8992b7de91414ebadd6222c0a97540605d382d59",
+          "imageSha256": "463e210d7e0437c0fa569f9dd548137794b43d0b61f505d0f527e43d7ca06498",
+          "bodySha256": "7012c300edc4a6b84fc39d32b63d75c5e99eefb0371216ea7581997344a86822",
+          "bodyBytes": 61021,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "base64",
+            "claude-opus-5-5",
+            "high",
+            "image",
+            "image/png",
+            "text",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 44,
+          "taskId": "SPD190-emergent-adjacency-05",
+          "promptSha256": "ba7f15d8ad5112c4d99c0ca75a93dafc5e6e47f21837a4aee88079387d22c155",
+          "imageSha256": "74a80b92815c639c7e94356317523fe67aff53d6be6fe881df49aa87b1fad0f4",
+          "bodySha256": "d6d0dff7db2e6d669c500fe4e2c0849df5fa543d93436d9af7db389fd5317d5d",
+          "bodyBytes": 59801,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "base64",
+            "claude-opus-5-5",
+            "high",
+            "image",
+            "image/png",
+            "text",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 45,
+          "taskId": "SPD190-emergent-adjacency-06",
+          "promptSha256": "700c3e62aacab687cf9729f5c046fdaabc4910ba1d42587ad775fed07611409b",
+          "imageSha256": "99177bc6d40807c3caf908e173ddddb33b05b32c508c1d910d215caae2b68a0e",
+          "bodySha256": "d53eb86e132b17d2073900cea5011d593e28e6fd8ecd8a0cdb6ce387518b9236",
+          "bodyBytes": 60361,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "base64",
+            "claude-opus-5-5",
+            "high",
+            "image",
+            "image/png",
+            "text",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 46,
+          "taskId": "SPD190-emergent-adjacency-07",
+          "promptSha256": "7a505349f2aefa3535ff91439f4f2e13a44aae8b6230db03e4c62e1095aabc80",
+          "imageSha256": "909a351f19624b57f6dfbe01e70d2086efb5781b08a666bafe71cb137075f1af",
+          "bodySha256": "27ab4d1bfed1b369f45e17e95914fceaaa2c5620183146d27e3f021c4788376d",
+          "bodyBytes": 61025,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "base64",
+            "claude-opus-5-5",
+            "high",
+            "image",
+            "image/png",
+            "text",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 47,
+          "taskId": "SPD190-emergent-adjacency-08",
+          "promptSha256": "79ea77a3446e9b622de548cea605c55ad48e45a55810311765996e98a7133c20",
+          "imageSha256": "ad5908fd834ed9782ee2034699dee5456a6fe54900bf11eed14466ef2755579e",
+          "bodySha256": "373e4622b3a6068529ce59db27fcb8d86e92ff50157da7d112d1ee8a118a8545",
+          "bodyBytes": 61065,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "base64",
+            "claude-opus-5-5",
+            "high",
+            "image",
+            "image/png",
+            "text",
+            "user"
+          ],
+          "problems": []
+        }
+      ]
+    },
+    {
+      "model": "openai",
+      "displayName": "OpenAI GPT-5.6 Sol",
+      "requestedModel": "gpt-5.6-sol",
+      "endpoint": "https://api.openai.com/v1/responses",
+      "publicHeaders": {
+        "content-type": "application/json"
+      },
+      "credentialVariable": "DIELINEBENCH_OPENAI_API_KEY",
+      "config": {
+        "api": "Responses API, non-streaming, store: false (no server-side conversation state)",
+        "temperature": "not sent: not documented as supported for GPT-5.6 Sol with reasoning; provider default sampling",
+        "topP": "not sent",
+        "reasoning": "reasoning.effort high; no reasoning summary requested",
+        "effort": "high",
+        "maxOutputTokens": 32000,
+        "maxOutputTokensNote": "max_output_tokens caps reasoning and visible output together",
+        "imageResolution": "input_image detail \"original\" (full resolution, as documented for GPT-5.6)",
+        "system": "none (no instructions field)"
+      },
+      "requests": [
+        {
+          "n": 1,
+          "taskId": "SPD082-orientation-01",
+          "promptSha256": "e637777f5a67790af744328eb2e6955b482922fb17b7f0c7d2e8159a5ffa8f20",
+          "imageSha256": "1e69c7111dd69efaa2c745b43e037412f01f07c9fd304aaafc3b8b2729ac75a1",
+          "bodySha256": "768eef6b24e486dabc4b4dc677cc84f4c9e886776a7dc04b1176234b00ca863e",
+          "bodyBytes": 64120,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-5.6-sol",
+            "high",
+            "input_image",
+            "input_text",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 2,
+          "taskId": "SPD082-orientation-02",
+          "promptSha256": "a483ee188b45045e64fb9c666536f819a6342bd8113840aba5b6bad5a3c74411",
+          "imageSha256": "baede00e1dbd88c99bdd1b2d68849c8472f163ea46dec11effcd6cd4bf966e0d",
+          "bodySha256": "d1155c3474f408c3373c758002db2ba074fc3ac8a62905cd2b3c70fdd8f130c1",
+          "bodyBytes": 64663,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-5.6-sol",
+            "high",
+            "input_image",
+            "input_text",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 3,
+          "taskId": "SPD082-orientation-03",
+          "promptSha256": "6a4cf530a17fccf2f7d9a2b82989219e240be264d1ea974e0514492f3e33fe50",
+          "imageSha256": "7cc2119ee36a633a358c8c298ad9f5590c683e5b5affdc8b20a837906c8a7c9e",
+          "bodySha256": "0ed7a7f08d693a753267fedc41d8bf53b10e3a5133c9445b30b58f4225d4259b",
+          "bodyBytes": 63823,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-5.6-sol",
+            "high",
+            "input_image",
+            "input_text",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 4,
+          "taskId": "SPD082-orientation-04",
+          "promptSha256": "1e539a3599b0bac7dd8b130a476bf61c7585a38de114129ef3da06118252c3f8",
+          "imageSha256": "b10077af2db0c164d8e06b14a855e8aa498e8f3bc61aff4540466e3c01d0dd28",
+          "bodySha256": "e1fd41c9c65d67b5ef3ea849f553f401e09541b4d462bea036827f01bbadcd74",
+          "bodyBytes": 61688,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-5.6-sol",
+            "high",
+            "input_image",
+            "input_text",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 5,
+          "taskId": "SPD082-orientation-05",
+          "promptSha256": "6a450c7ce516b47a0ad6479cb234c1c0c0292ef5e61f2a663f0d75b39fe571b6",
+          "imageSha256": "0e3a9b5f65a68eef4521fa91dd9b61522196ea3dbecd5bd7445d27dc676af2ee",
+          "bodySha256": "b18df6db74df9d6a5233c260b29391e563d5113a4b7f46941867ff0b59af6828",
+          "bodyBytes": 61296,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-5.6-sol",
+            "high",
+            "input_image",
+            "input_text",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 6,
+          "taskId": "SPD082-appearance-bias-01",
+          "promptSha256": "4003c34e5a30454fd6722b132306ac4abe22c10b346e4751450eb269dd308dd8",
+          "imageSha256": "6d1f3c6b6e096f4425948c1b9f2460c7c65ba9542748416b44bcf7d7d288bf72",
+          "bodySha256": "2d0752a37d7125e0c81da70f83dc36a8d6b550559f0a449d03b81bc5d1fe3e0a",
+          "bodyBytes": 64541,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-5.6-sol",
+            "high",
+            "input_image",
+            "input_text",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 7,
+          "taskId": "SPD082-appearance-bias-02",
+          "promptSha256": "cbbf1d38e9d1046440903d780796baab68b95f7e5d6fa6c8c61a17679da1d1e2",
+          "imageSha256": "5cc714b9e8b2d1eb7b72f18a13c5308fca6f4bc081f8c35271e949237c35c61b",
+          "bodySha256": "534a252f80e3b13198a5250dba2b57e53751ae50653c0facb7042f527fb8b598",
+          "bodyBytes": 64634,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-5.6-sol",
+            "high",
+            "input_image",
+            "input_text",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 8,
+          "taskId": "SPD082-appearance-bias-03",
+          "promptSha256": "c4e918fe93368b7cf222d10f0232793c9508faca57664fa3f6fa8d3014abfe83",
+          "imageSha256": "05eb8fa36b5f6d54243a97649d2d1cff5b18e58bec695bfd8d1998374a3bc6ff",
+          "bodySha256": "8fe1a8737271e4507a4dfd83fe27f487b0bed2ff0d55582988416cd9e0e9457f",
+          "bodyBytes": 64469,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-5.6-sol",
+            "high",
+            "input_image",
+            "input_text",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 9,
+          "taskId": "SPD082-appearance-bias-04",
+          "promptSha256": "a5c9dfa35be505066e2f62feace2c29ececccba01ce3e87db813c16b0482c83e",
+          "imageSha256": "11604c07fbd7a8d17d978045a174dd90a9d3749fdf3e7e93011d98bc75dd1ca2",
+          "bodySha256": "8f19f6264c43511d3ba50f5a22f9da3fe70bae0863a449bbbfeb5fae5ede632a",
+          "bodyBytes": 64702,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-5.6-sol",
+            "high",
+            "input_image",
+            "input_text",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 10,
+          "taskId": "SPD082-appearance-bias-05",
+          "promptSha256": "ca89c4006a9438138c5ca17575df1c366cfcbf245f7253534ff42121c9ab58c6",
+          "imageSha256": "a0bf72257278330da776f78e810e832973c8c02c1b819dca73ace5a02789e975",
+          "bodySha256": "86d4b9bfa93fe2b4a9428051be5bd6239c504029296f5f0a3a73dacfdf278260",
+          "bodyBytes": 64253,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-5.6-sol",
+            "high",
+            "input_image",
+            "input_text",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 11,
+          "taskId": "SPD082-appearance-bias-06",
+          "promptSha256": "c89ec7f59d918f58e71e4760a7bb8daeb4e973496ce41198f1150fc41ac6e1d0",
+          "imageSha256": "39d9728a7040a943fdf2ea0ee21015a17cc00d38ecea8c161d4ab20381029924",
+          "bodySha256": "a084abef81fdbfdfd9ee0908c75735da356a1ad86e0f9cb5f41075480ae8b018",
+          "bodyBytes": 64346,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-5.6-sol",
+            "high",
+            "input_image",
+            "input_text",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 12,
+          "taskId": "SPD082-appearance-bias-07",
+          "promptSha256": "b15743a83ea74ce432a4c9fb8d3d38bd22ca9064f38d567207969de135a921ba",
+          "imageSha256": "5dca545b7b16badc458fe45cc947366e53887886c633421eb650084b30409b96",
+          "bodySha256": "12d2dc83cd0ee0a20a0e7620dc121efacb2492a153d25270837cff937c44e06a",
+          "bodyBytes": 61681,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-5.6-sol",
+            "high",
+            "input_image",
+            "input_text",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 13,
+          "taskId": "SPD082-appearance-bias-08",
+          "promptSha256": "acb0093f904f79562fe40d559159ead2b23754fd9c3dafb6bf3686f689cf721b",
+          "imageSha256": "2c314b6782d063d76c65b85e75726bdc5775586d7cb162dceb7ea52525a7e139",
+          "bodySha256": "00a241148405bcd3d311c1385f54d79a845c05da52a5536505ade16d3c7ad93e",
+          "bodyBytes": 61806,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-5.6-sol",
+            "high",
+            "input_image",
+            "input_text",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 14,
+          "taskId": "SPD082-emergent-adjacency-01",
+          "promptSha256": "23ca4d2758bba5325338f11d95c7961393cdad78b2664028bc773b7fd8e5e120",
+          "imageSha256": "84381081ab7f9e1f080acb4c833535896573c0d459975dffd4937f9a86c7b2c7",
+          "bodySha256": "e78a167c063495e5866ec48d5904a50f2ea00d737cf7bd8df01be0a672bf5a86",
+          "bodyBytes": 60198,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-5.6-sol",
+            "high",
+            "input_image",
+            "input_text",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 15,
+          "taskId": "SPD082-emergent-adjacency-02",
+          "promptSha256": "44dab8c1e62d0cc54072b61e6402e0c306e472c94891fca172b6a5686b078802",
+          "imageSha256": "a4b3c1dd54bbb7e60f922e765285bf93f996d1e3a1a7cc4019cf66e1b2e4b001",
+          "bodySha256": "5fa06ce8947c9812898ce1ecda2f15a3873d6119068e9d384064d8f31811bb83",
+          "bodyBytes": 60102,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-5.6-sol",
+            "high",
+            "input_image",
+            "input_text",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 16,
+          "taskId": "SPD082-emergent-adjacency-03",
+          "promptSha256": "4362658df65df85903edd22ac6ac281cacc5a503ff5835a5c603a9ab2320a040",
+          "imageSha256": "561034aacf0a29b5f93949364bc7c7f6da866652fe31a14192ece662937a18b5",
+          "bodySha256": "49ecc3d5c33763366a21fba5332b475b34ea56cb51f8277bd44507ca89617643",
+          "bodyBytes": 62094,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-5.6-sol",
+            "high",
+            "input_image",
+            "input_text",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 17,
+          "taskId": "SPD082-emergent-adjacency-04",
+          "promptSha256": "cf563a6c29e5b7c91d1b985587bd3aa0a271b68f26ae2abce75233e410f5f517",
+          "imageSha256": "0ea632d78311f77136e016a8cce8e26a8f675186070ab082bed989a7c57d28bc",
+          "bodySha256": "08abe9ce5020473fb586beff40a845f4e3de4ef26407bde9f419aefccb30d4f3",
+          "bodyBytes": 61990,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-5.6-sol",
+            "high",
+            "input_image",
+            "input_text",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 18,
+          "taskId": "SPD082-emergent-adjacency-05",
+          "promptSha256": "f24c4fecefe26bd7b0bd5e838ff1ade0aa1b728e8612f02c044a1fac2e2d292e",
+          "imageSha256": "b940aadb4b9ae291451da4666aa5455f6b9665152e0c81fd71a88965b1cd9b0c",
+          "bodySha256": "9195cb303e40d58147ba97807bee24952b02b5148a17ca668cd2cd0cc7a95697",
+          "bodyBytes": 60450,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-5.6-sol",
+            "high",
+            "input_image",
+            "input_text",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 19,
+          "taskId": "SPD082-emergent-adjacency-06",
+          "promptSha256": "5197a3f2397de8149458c4daf6ba49703afc3fd6f0cfc0b2bb8cdc312e0a81f9",
+          "imageSha256": "624c6faf17278e153eabbf6d7a81d86a07dc114754401fb642666c54731dc837",
+          "bodySha256": "4788a380ed5c7cebb6a6fc7a200ab220abfa3c1605e627a3bf48cd9eab272666",
+          "bodyBytes": 61262,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-5.6-sol",
+            "high",
+            "input_image",
+            "input_text",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 20,
+          "taskId": "SPD082-emergent-adjacency-07",
+          "promptSha256": "503b6205f19c0ca678c906932511530c1327394c0fec558937afd869032b4c45",
+          "imageSha256": "e8579858f7b655ef1626d5e358ab2aa408ece2c3719024b3c45d854bc2499047",
+          "bodySha256": "4bc4dc55890d6a60c755e54382c86013415b2cf9890988e9c8b1c12f698223f1",
+          "bodyBytes": 60866,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-5.6-sol",
+            "high",
+            "input_image",
+            "input_text",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 21,
+          "taskId": "SPD082-emergent-adjacency-08",
+          "promptSha256": "9ad679bcfa3f2e48f3d1d551dd200d595e95d6f006a21d1fa7aa971be176210e",
+          "imageSha256": "3184377463de8d40d656b24f3f57bd0175cc883d9052de10b0b661b64d48781d",
+          "bodySha256": "07ad1f84e163cc9db08a36364feff7b5a77bc6ba95ff4c26ae019dca8d661530",
+          "bodyBytes": 62466,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-5.6-sol",
+            "high",
+            "input_image",
+            "input_text",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 22,
+          "taskId": "SPD386B-emergent-adjacency-01",
+          "promptSha256": "370e0fd34b567bba2fb8cfd540384a3fabb64215f3e63de15404f803ce16d8d6",
+          "imageSha256": "86225c26acddedfb96567eb1fdc9dfaf24d88f2dfa3a8da02eeed2b18163b750",
+          "bodySha256": "c0a509d88e831938a2dedf7d38fe9c00ffa77284c8b190c7188c99a62786adf9",
+          "bodyBytes": 36006,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-5.6-sol",
+            "high",
+            "input_image",
+            "input_text",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 23,
+          "taskId": "SPD386B-emergent-adjacency-02",
+          "promptSha256": "2f4ceaf36012fb8714002bc505f1da6fd2d7309b3b1785eab439ae56699bece4",
+          "imageSha256": "448316229e836096c4c22d87d16744bb3ddfa564bf4505f150c01618ddfdcd60",
+          "bodySha256": "0c59a2ee5373e1ae002bb0d5a9c5ac3b8d117f91d40f1778f80fbe7898d37986",
+          "bodyBytes": 37838,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-5.6-sol",
+            "high",
+            "input_image",
+            "input_text",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 24,
+          "taskId": "SPD190-orientation-01",
+          "promptSha256": "dab8dd0fa07287782dd6a133a0062f63710a9aaed0670cc4ad25b577da497b5b",
+          "imageSha256": "3e5209e16c704bd83cc033ed5ca47e966babea319b983bdbef135d1c1bb2cd5a",
+          "bodySha256": "2103dd8fbb3e851109d123a491b20da0b90199f376483e5dde90feede499745a",
+          "bodyBytes": 64679,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-5.6-sol",
+            "high",
+            "input_image",
+            "input_text",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 25,
+          "taskId": "SPD190-orientation-02",
+          "promptSha256": "29c5758b81643cebe595549082a9fe9d5dae2c817cc4581889695dd216455c54",
+          "imageSha256": "c6f598f09b5d02bc9fe6087389b166ac24077c124f56b2495dd4fb408ab7baed",
+          "bodySha256": "a5dc727b49375fc5490029ab2ed20f4cb437712286d445da449cb81a6db56ab4",
+          "bodyBytes": 65443,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-5.6-sol",
+            "high",
+            "input_image",
+            "input_text",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 26,
+          "taskId": "SPD190-orientation-03",
+          "promptSha256": "f8dde425794af7b20d18699d8b203c75b025494ddf7a51bbd68361773c7fb3df",
+          "imageSha256": "1167a60e8ea2a51f6b826d7eb2987e63b7a2375e5936d38edf0a54a1bc61d918",
+          "bodySha256": "1b66c76e651a3c5a14c28b19a4243f0e74ba1717559ee00a96f433129794b5ae",
+          "bodyBytes": 65596,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-5.6-sol",
+            "high",
+            "input_image",
+            "input_text",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 27,
+          "taskId": "SPD190-orientation-04",
+          "promptSha256": "94458f11240bfdd437cbf5845e26666b96ed965d5ceaf3643c4da359ed15480c",
+          "imageSha256": "3e19dc5ac5fbd809d919f09314c7dbf011f2d90c1795e693b555a677c8f7943d",
+          "bodySha256": "6938c96396b4f6696f3251b9ff7613d9047b6036a61fffd3114e1d8b9147fe70",
+          "bodyBytes": 67267,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-5.6-sol",
+            "high",
+            "input_image",
+            "input_text",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 28,
+          "taskId": "SPD190-orientation-05",
+          "promptSha256": "364733ca69ffbfc41778a69d1285bf5b216969a3b771dad9b2c90b1057be8004",
+          "imageSha256": "5e065414b69a2e49873fa6c7ba0c2f7110e4f9bbb2a5dcd04e8c64fbb9e08899",
+          "bodySha256": "59d83532bc3e8f13380d6887546a27e4184e7f544e7e879c4b5a49b3dbe1a7ff",
+          "bodyBytes": 65492,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-5.6-sol",
+            "high",
+            "input_image",
+            "input_text",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 29,
+          "taskId": "SPD190-orientation-06",
+          "promptSha256": "f2d4ffc62fe2a7390c5ded17cc09ba0608a01a0186a684034306398ebf5d3da7",
+          "imageSha256": "652c3d88c1e7fec613364b9fb136121a13e2590157fb06f97ed0533c9013e2d2",
+          "bodySha256": "013f100daf4939abfcee4666593bd12f7c82d0bcdecd49d7121db9274a528a4c",
+          "bodyBytes": 64571,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-5.6-sol",
+            "high",
+            "input_image",
+            "input_text",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 30,
+          "taskId": "SPD190-orientation-07",
+          "promptSha256": "4ccb91b5bed65425106b1d098458f9e6db40a8987684dcb007488df627e535d3",
+          "imageSha256": "4c4d9429e189ee14c5670f8c1f8970ff5d72755f47edb7c674013c6d2f9c54e0",
+          "bodySha256": "60127fb7b453e96a8f29ba63288a29fc163d2b331423d798de7b8d928528d061",
+          "bodyBytes": 66224,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-5.6-sol",
+            "high",
+            "input_image",
+            "input_text",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 31,
+          "taskId": "SPD190-orientation-08",
+          "promptSha256": "f9eac71289ce6965f80cc3fe13517ce86e9f8afa2f418ab4f1a43ad999c23588",
+          "imageSha256": "a49bb2b4daa18867674950890b62cb7664a6a3c385e84722d34d96d5369f31de",
+          "bodySha256": "a17a9365b834995239e42a041138db4e8d000194be834f7d7debc2be3f97ee2a",
+          "bodyBytes": 65144,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-5.6-sol",
+            "high",
+            "input_image",
+            "input_text",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 32,
+          "taskId": "SPD190-appearance-bias-01",
+          "promptSha256": "db9a08d5508dcb470fab822e86caffe99d5d900bee9494770c4cc85babfda884",
+          "imageSha256": "a7c970aa98c8da3347c133e0fe8ad2cca9af91fe2e1deec2c56523c28a77f081",
+          "bodySha256": "6d264ba67ad4144a18affd815188010dad4dcd2aa2ec3c61af335d9ffa21533c",
+          "bodyBytes": 64417,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-5.6-sol",
+            "high",
+            "input_image",
+            "input_text",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 33,
+          "taskId": "SPD190-appearance-bias-02",
+          "promptSha256": "0b18db00e262fe857e1daeddc306ccb87f3232de500a208f12f103a1358e6885",
+          "imageSha256": "212928c9ea2ff31797bb3b77b60ee25f6d3b6082ee69a6828723e60931d0a40a",
+          "bodySha256": "c4e395ebda55a075aa30e31876a6ba5523e471fd7fc5766d8b87dd7ef490e437",
+          "bodyBytes": 64299,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-5.6-sol",
+            "high",
+            "input_image",
+            "input_text",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 34,
+          "taskId": "SPD190-appearance-bias-03",
+          "promptSha256": "fe8862b118fc2229712f6db3d3c2ede2ae45ef6a55ac4accbc06b3c4c6eb7a52",
+          "imageSha256": "a6dd7d8a081f6f34d01f9ca7e5ab90e585426df4227fbba2118a8519518799be",
+          "bodySha256": "92e1bb26c09be08f21b1534328850860fc48f9dbb1e25836e463c29f9fc2da91",
+          "bodyBytes": 65357,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-5.6-sol",
+            "high",
+            "input_image",
+            "input_text",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 35,
+          "taskId": "SPD190-appearance-bias-04",
+          "promptSha256": "dca56f789535b8385c75db4bf0cb27399035c748659902229ca5f21bcc0f54f2",
+          "imageSha256": "50595ef7fc20c16ea7177d1b9a60ea43820079a59f67b4230753d10236dbb6eb",
+          "bodySha256": "1d0c9386183cc72096cf7f1c191bb10fc4dea3fb2fcee6bf74d0ecfddf1fbf10",
+          "bodyBytes": 65334,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-5.6-sol",
+            "high",
+            "input_image",
+            "input_text",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 36,
+          "taskId": "SPD190-appearance-bias-05",
+          "promptSha256": "d6245f30e48296352f779461525af524274f2cc72c14a6779e6673801f7b9c4f",
+          "imageSha256": "b865673faab52c930d79012498bb8005b1eb9d26459e2824ed06352d3978e21f",
+          "bodySha256": "8a5a442ca7bdad570f7c31da0a1a0b91bf1f202dab22866f0230fb6f8d95431a",
+          "bodyBytes": 65541,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-5.6-sol",
+            "high",
+            "input_image",
+            "input_text",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 37,
+          "taskId": "SPD190-appearance-bias-06",
+          "promptSha256": "13669056d025dd7a7150e2eba2f124549c7cb92cf952f7854c7a663bf294cb8f",
+          "imageSha256": "87ea458260c2e2a5d4e1682d75bb400359b2dcd3fbaadd735f51fdaa5acaa5eb",
+          "bodySha256": "43c83014eacadd0cb32b0c25747e20a6431619da5d8407873308c736abefa5d9",
+          "bodyBytes": 65683,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-5.6-sol",
+            "high",
+            "input_image",
+            "input_text",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 38,
+          "taskId": "SPD190-appearance-bias-07",
+          "promptSha256": "440453c0a96c7d37b766075171e2c4bf0a3bdd6e16ec60b920ec774aa4f3f085",
+          "imageSha256": "7065aea0f4e11e18c99622b6cff878b229911b6b97a02c46a10380f01478a8cd",
+          "bodySha256": "81dc0c9ef087004d20f2ab836a357221ea6d3143731293a443438e665fb5da2a",
+          "bodyBytes": 67113,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-5.6-sol",
+            "high",
+            "input_image",
+            "input_text",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 39,
+          "taskId": "SPD190-appearance-bias-08",
+          "promptSha256": "c5b71bf34ca13d92bb4e451b386aec8c5700e7cc0cd9c1ab539ce85f93d69188",
+          "imageSha256": "e2c0b88a3208db5586ed74be8890b508bb8f1ffe1a7f2aec9ce54099e2bf672c",
+          "bodySha256": "5ea988c5cf0a2156465de5d4c23facd8caf3478dfe382ede9efe43895864230d",
+          "bodyBytes": 67203,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-5.6-sol",
+            "high",
+            "input_image",
+            "input_text",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 40,
+          "taskId": "SPD190-emergent-adjacency-01",
+          "promptSha256": "8fc9f03130e997adb161ee81dfa613eb99d340b9e267a5fe622ad12fd2f1c25b",
+          "imageSha256": "2f892d816ec54119a226bee32e7877f7cdeada3e682953d861fbf7009c2a4ef6",
+          "bodySha256": "ed6cc0d1f8203e9e930c2cb3a74ba5243d6e0a25d6b4c3df671606d197d2f29b",
+          "bodyBytes": 60894,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-5.6-sol",
+            "high",
+            "input_image",
+            "input_text",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 41,
+          "taskId": "SPD190-emergent-adjacency-02",
+          "promptSha256": "873534adb709726717c8ef1bee6aaa529c037795c50d0638292cf41b5a694b0d",
+          "imageSha256": "ab1eea2813b029d9beb95650075ae13c0811f88887a09a81e30b39b0a678fd5b",
+          "bodySha256": "54f11e3589c82836036981e8507b93d826959da24dea98c7837de9f2e75f00cc",
+          "bodyBytes": 61486,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-5.6-sol",
+            "high",
+            "input_image",
+            "input_text",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 42,
+          "taskId": "SPD190-emergent-adjacency-03",
+          "promptSha256": "a01aa82f5a2822ffc95eec156ada9a1ec0fc47ade06ef3627c5f71679213d69e",
+          "imageSha256": "b8efc5a3b785df144df1613ba4889d060222c9fb9d71abe6dda4c323353ea0b3",
+          "bodySha256": "e3b900772299328456c597cdc373156e9ecf543a250065f283f08e2b597e5d07",
+          "bodyBytes": 60514,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-5.6-sol",
+            "high",
+            "input_image",
+            "input_text",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 43,
+          "taskId": "SPD190-emergent-adjacency-04",
+          "promptSha256": "f01f0e9c5e9c58f7133a262c8992b7de91414ebadd6222c0a97540605d382d59",
+          "imageSha256": "463e210d7e0437c0fa569f9dd548137794b43d0b61f505d0f527e43d7ca06498",
+          "bodySha256": "dc0c1919437cbeb1d7a709f6f59da7c6a396c227c8d48bbfe0d651be32cc68c8",
+          "bodyBytes": 61038,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-5.6-sol",
+            "high",
+            "input_image",
+            "input_text",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 44,
+          "taskId": "SPD190-emergent-adjacency-05",
+          "promptSha256": "ba7f15d8ad5112c4d99c0ca75a93dafc5e6e47f21837a4aee88079387d22c155",
+          "imageSha256": "74a80b92815c639c7e94356317523fe67aff53d6be6fe881df49aa87b1fad0f4",
+          "bodySha256": "a5f6162651aed2676ba317bb7d6da71af1b6370de4c174e5674f47e0b1fc515c",
+          "bodyBytes": 59818,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-5.6-sol",
+            "high",
+            "input_image",
+            "input_text",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 45,
+          "taskId": "SPD190-emergent-adjacency-06",
+          "promptSha256": "700c3e62aacab687cf9729f5c046fdaabc4910ba1d42587ad775fed07611409b",
+          "imageSha256": "99177bc6d40807c3caf908e173ddddb33b05b32c508c1d910d215caae2b68a0e",
+          "bodySha256": "ef2da4603e7003401e7b7f02a13f6a93520f930ddadec55334163df058464fc2",
+          "bodyBytes": 60378,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-5.6-sol",
+            "high",
+            "input_image",
+            "input_text",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 46,
+          "taskId": "SPD190-emergent-adjacency-07",
+          "promptSha256": "7a505349f2aefa3535ff91439f4f2e13a44aae8b6230db03e4c62e1095aabc80",
+          "imageSha256": "909a351f19624b57f6dfbe01e70d2086efb5781b08a666bafe71cb137075f1af",
+          "bodySha256": "581f8105c860cdaaed218fe2b1ff89cb895370c7c5e55e6ba0e2422055e0da09",
+          "bodyBytes": 61042,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-5.6-sol",
+            "high",
+            "input_image",
+            "input_text",
+            "original",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 47,
+          "taskId": "SPD190-emergent-adjacency-08",
+          "promptSha256": "79ea77a3446e9b622de548cea605c55ad48e45a55810311765996e98a7133c20",
+          "imageSha256": "ad5908fd834ed9782ee2034699dee5456a6fe54900bf11eed14466ef2755579e",
+          "bodySha256": "0b417e1cb97bfb669d4b251414824f35dead35d74b857efc47e2c4fa88a256be",
+          "bodyBytes": 61082,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "gpt-5.6-sol",
+            "high",
+            "input_image",
+            "input_text",
+            "original",
+            "user"
+          ],
+          "problems": []
+        }
+      ]
+    },
+    {
+      "model": "google",
+      "displayName": "Google Gemini 4 Argon",
+      "requestedModel": "gemini-4-argon",
+      "endpoint": "https://generativelanguage.googleapis.com/v1beta/models/gemini-4-argon:generateContent",
+      "publicHeaders": {
+        "content-type": "application/json"
+      },
+      "credentialVariable": "DIELINEBENCH_GEMINI_API_KEY",
+      "config": {
+        "api": "Gemini API generateContent (v1beta), non-streaming",
+        "temperature": "not sent: Google says sampling parameters are ignored for Gemini 4 Argon; provider default",
+        "topP": "not sent (ignored by this model)",
+        "reasoning": "thinkingConfig.thinkingLevel high (the highest documented level); includeThoughts false, so no thought summaries are requested",
+        "effort": "high",
+        "maxOutputTokens": 32000,
+        "maxOutputTokensNote": "maxOutputTokens as documented; thinking-token accounting follows the provider",
+        "imageResolution": "per-part mediaResolution.level MEDIA_RESOLUTION_HIGH",
+        "system": "none (no systemInstruction)"
+      },
+      "requests": [
+        {
+          "n": 1,
+          "taskId": "SPD082-orientation-01",
+          "promptSha256": "e637777f5a67790af744328eb2e6955b482922fb17b7f0c7d2e8159a5ffa8f20",
+          "imageSha256": "1e69c7111dd69efaa2c745b43e037412f01f07c9fd304aaafc3b8b2729ac75a1",
+          "bodySha256": "ddafbc958a6737ee9ab8d7e1b3903944f9d42505d58f6335101e1575b3065d08",
+          "bodyBytes": 64142,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "MEDIA_RESOLUTION_HIGH",
+            "high",
+            "image/png",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 2,
+          "taskId": "SPD082-orientation-02",
+          "promptSha256": "a483ee188b45045e64fb9c666536f819a6342bd8113840aba5b6bad5a3c74411",
+          "imageSha256": "baede00e1dbd88c99bdd1b2d68849c8472f163ea46dec11effcd6cd4bf966e0d",
+          "bodySha256": "eaa382dd7fe339ebc8fd796e1dd37d45d997b53dedad329375d55247e7322338",
+          "bodyBytes": 64685,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "MEDIA_RESOLUTION_HIGH",
+            "high",
+            "image/png",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 3,
+          "taskId": "SPD082-orientation-03",
+          "promptSha256": "6a4cf530a17fccf2f7d9a2b82989219e240be264d1ea974e0514492f3e33fe50",
+          "imageSha256": "7cc2119ee36a633a358c8c298ad9f5590c683e5b5affdc8b20a837906c8a7c9e",
+          "bodySha256": "f18d96445739a2da6a95b28bf6a2cb17f53d9ef60c5626a5b8c4babfbfae409f",
+          "bodyBytes": 63845,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "MEDIA_RESOLUTION_HIGH",
+            "high",
+            "image/png",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 4,
+          "taskId": "SPD082-orientation-04",
+          "promptSha256": "1e539a3599b0bac7dd8b130a476bf61c7585a38de114129ef3da06118252c3f8",
+          "imageSha256": "b10077af2db0c164d8e06b14a855e8aa498e8f3bc61aff4540466e3c01d0dd28",
+          "bodySha256": "d956d633bfb40312f925863c138f5d85b2ba96834d3331788e038889839c7c16",
+          "bodyBytes": 61710,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "MEDIA_RESOLUTION_HIGH",
+            "high",
+            "image/png",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 5,
+          "taskId": "SPD082-orientation-05",
+          "promptSha256": "6a450c7ce516b47a0ad6479cb234c1c0c0292ef5e61f2a663f0d75b39fe571b6",
+          "imageSha256": "0e3a9b5f65a68eef4521fa91dd9b61522196ea3dbecd5bd7445d27dc676af2ee",
+          "bodySha256": "24103a5f1078e1fa04e068d6d19ac06bed14d03cf5176df8d6a619288da31cc9",
+          "bodyBytes": 61318,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "MEDIA_RESOLUTION_HIGH",
+            "high",
+            "image/png",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 6,
+          "taskId": "SPD082-appearance-bias-01",
+          "promptSha256": "4003c34e5a30454fd6722b132306ac4abe22c10b346e4751450eb269dd308dd8",
+          "imageSha256": "6d1f3c6b6e096f4425948c1b9f2460c7c65ba9542748416b44bcf7d7d288bf72",
+          "bodySha256": "23d25bc10a583d3bb0ed41a0cb68a22b28eb0e01675b538b7869c2c7b8f8f0d7",
+          "bodyBytes": 64563,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "MEDIA_RESOLUTION_HIGH",
+            "high",
+            "image/png",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 7,
+          "taskId": "SPD082-appearance-bias-02",
+          "promptSha256": "cbbf1d38e9d1046440903d780796baab68b95f7e5d6fa6c8c61a17679da1d1e2",
+          "imageSha256": "5cc714b9e8b2d1eb7b72f18a13c5308fca6f4bc081f8c35271e949237c35c61b",
+          "bodySha256": "982d64410fa271a91dd5d9da2893c21f991b7dabdd0c2b34b777995b227c47d7",
+          "bodyBytes": 64656,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "MEDIA_RESOLUTION_HIGH",
+            "high",
+            "image/png",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 8,
+          "taskId": "SPD082-appearance-bias-03",
+          "promptSha256": "c4e918fe93368b7cf222d10f0232793c9508faca57664fa3f6fa8d3014abfe83",
+          "imageSha256": "05eb8fa36b5f6d54243a97649d2d1cff5b18e58bec695bfd8d1998374a3bc6ff",
+          "bodySha256": "cd366099c3c73651313f1450b230ee97b15835532b53040fd0ae15016c6e10c1",
+          "bodyBytes": 64491,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "MEDIA_RESOLUTION_HIGH",
+            "high",
+            "image/png",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 9,
+          "taskId": "SPD082-appearance-bias-04",
+          "promptSha256": "a5c9dfa35be505066e2f62feace2c29ececccba01ce3e87db813c16b0482c83e",
+          "imageSha256": "11604c07fbd7a8d17d978045a174dd90a9d3749fdf3e7e93011d98bc75dd1ca2",
+          "bodySha256": "34642c3b7448c7f4989e0f696f608e25a5c8da35c3a48ac4c462562ef93cf80d",
+          "bodyBytes": 64724,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "MEDIA_RESOLUTION_HIGH",
+            "high",
+            "image/png",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 10,
+          "taskId": "SPD082-appearance-bias-05",
+          "promptSha256": "ca89c4006a9438138c5ca17575df1c366cfcbf245f7253534ff42121c9ab58c6",
+          "imageSha256": "a0bf72257278330da776f78e810e832973c8c02c1b819dca73ace5a02789e975",
+          "bodySha256": "18950a80003afd4641a83708a8144057385c074b131c9a14ddeb8348998c7b74",
+          "bodyBytes": 64275,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "MEDIA_RESOLUTION_HIGH",
+            "high",
+            "image/png",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 11,
+          "taskId": "SPD082-appearance-bias-06",
+          "promptSha256": "c89ec7f59d918f58e71e4760a7bb8daeb4e973496ce41198f1150fc41ac6e1d0",
+          "imageSha256": "39d9728a7040a943fdf2ea0ee21015a17cc00d38ecea8c161d4ab20381029924",
+          "bodySha256": "b59cf69255d24f6307d941afca2f4565390232d555468616e0521d5d26b3890e",
+          "bodyBytes": 64368,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "MEDIA_RESOLUTION_HIGH",
+            "high",
+            "image/png",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 12,
+          "taskId": "SPD082-appearance-bias-07",
+          "promptSha256": "b15743a83ea74ce432a4c9fb8d3d38bd22ca9064f38d567207969de135a921ba",
+          "imageSha256": "5dca545b7b16badc458fe45cc947366e53887886c633421eb650084b30409b96",
+          "bodySha256": "b9d90a086ae6b1c60b61291a9d6c74de60e2b762b767ac097c50b883633bb267",
+          "bodyBytes": 61703,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "MEDIA_RESOLUTION_HIGH",
+            "high",
+            "image/png",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 13,
+          "taskId": "SPD082-appearance-bias-08",
+          "promptSha256": "acb0093f904f79562fe40d559159ead2b23754fd9c3dafb6bf3686f689cf721b",
+          "imageSha256": "2c314b6782d063d76c65b85e75726bdc5775586d7cb162dceb7ea52525a7e139",
+          "bodySha256": "f3483405007b6e7d56f9b25966ec4785b7435eaff53f59302ed7e27dbe306da9",
+          "bodyBytes": 61828,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "MEDIA_RESOLUTION_HIGH",
+            "high",
+            "image/png",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 14,
+          "taskId": "SPD082-emergent-adjacency-01",
+          "promptSha256": "23ca4d2758bba5325338f11d95c7961393cdad78b2664028bc773b7fd8e5e120",
+          "imageSha256": "84381081ab7f9e1f080acb4c833535896573c0d459975dffd4937f9a86c7b2c7",
+          "bodySha256": "22214fbec5849a63d8508391e9b530eb86bb9478fd48b89ae32962e128005d3a",
+          "bodyBytes": 60220,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "MEDIA_RESOLUTION_HIGH",
+            "high",
+            "image/png",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 15,
+          "taskId": "SPD082-emergent-adjacency-02",
+          "promptSha256": "44dab8c1e62d0cc54072b61e6402e0c306e472c94891fca172b6a5686b078802",
+          "imageSha256": "a4b3c1dd54bbb7e60f922e765285bf93f996d1e3a1a7cc4019cf66e1b2e4b001",
+          "bodySha256": "e0e45f40d0464bdb726bcc02e2dfb8ca033e710f8c4c914a8e1e8d0210f9f28f",
+          "bodyBytes": 60124,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "MEDIA_RESOLUTION_HIGH",
+            "high",
+            "image/png",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 16,
+          "taskId": "SPD082-emergent-adjacency-03",
+          "promptSha256": "4362658df65df85903edd22ac6ac281cacc5a503ff5835a5c603a9ab2320a040",
+          "imageSha256": "561034aacf0a29b5f93949364bc7c7f6da866652fe31a14192ece662937a18b5",
+          "bodySha256": "7966ef812589e7736d74d94e65d5fdd241ca47752b54002af2fee23d64ba8172",
+          "bodyBytes": 62116,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "MEDIA_RESOLUTION_HIGH",
+            "high",
+            "image/png",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 17,
+          "taskId": "SPD082-emergent-adjacency-04",
+          "promptSha256": "cf563a6c29e5b7c91d1b985587bd3aa0a271b68f26ae2abce75233e410f5f517",
+          "imageSha256": "0ea632d78311f77136e016a8cce8e26a8f675186070ab082bed989a7c57d28bc",
+          "bodySha256": "e9b973e3c51c6764f9defe37abc6ab48902a3c5a472ab8dbc131b6cf76d7bb02",
+          "bodyBytes": 62012,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "MEDIA_RESOLUTION_HIGH",
+            "high",
+            "image/png",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 18,
+          "taskId": "SPD082-emergent-adjacency-05",
+          "promptSha256": "f24c4fecefe26bd7b0bd5e838ff1ade0aa1b728e8612f02c044a1fac2e2d292e",
+          "imageSha256": "b940aadb4b9ae291451da4666aa5455f6b9665152e0c81fd71a88965b1cd9b0c",
+          "bodySha256": "21e461be0d8ba1ef4b3177998e4104f4f9e6c2dd8c7061a9dbada23299a97c8d",
+          "bodyBytes": 60472,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "MEDIA_RESOLUTION_HIGH",
+            "high",
+            "image/png",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 19,
+          "taskId": "SPD082-emergent-adjacency-06",
+          "promptSha256": "5197a3f2397de8149458c4daf6ba49703afc3fd6f0cfc0b2bb8cdc312e0a81f9",
+          "imageSha256": "624c6faf17278e153eabbf6d7a81d86a07dc114754401fb642666c54731dc837",
+          "bodySha256": "cbca03303d51027c7fe8ed927bee60642f7d43c86f3a1df8b9311619ea8a74be",
+          "bodyBytes": 61284,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "MEDIA_RESOLUTION_HIGH",
+            "high",
+            "image/png",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 20,
+          "taskId": "SPD082-emergent-adjacency-07",
+          "promptSha256": "503b6205f19c0ca678c906932511530c1327394c0fec558937afd869032b4c45",
+          "imageSha256": "e8579858f7b655ef1626d5e358ab2aa408ece2c3719024b3c45d854bc2499047",
+          "bodySha256": "48263d3835b5073f9c92cb1937b04f2d15e214dc479933b3d5dfa8b619b944cc",
+          "bodyBytes": 60888,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "MEDIA_RESOLUTION_HIGH",
+            "high",
+            "image/png",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 21,
+          "taskId": "SPD082-emergent-adjacency-08",
+          "promptSha256": "9ad679bcfa3f2e48f3d1d551dd200d595e95d6f006a21d1fa7aa971be176210e",
+          "imageSha256": "3184377463de8d40d656b24f3f57bd0175cc883d9052de10b0b661b64d48781d",
+          "bodySha256": "42954308c93cd3e0115509c92cac3dcb8f278381c2eb46b8869db74cad5b4447",
+          "bodyBytes": 62488,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "MEDIA_RESOLUTION_HIGH",
+            "high",
+            "image/png",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 22,
+          "taskId": "SPD386B-emergent-adjacency-01",
+          "promptSha256": "370e0fd34b567bba2fb8cfd540384a3fabb64215f3e63de15404f803ce16d8d6",
+          "imageSha256": "86225c26acddedfb96567eb1fdc9dfaf24d88f2dfa3a8da02eeed2b18163b750",
+          "bodySha256": "47b2388eb6ba11ee8064c3561a217ca851ba6d076166fda0190494fc62316060",
+          "bodyBytes": 36028,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "MEDIA_RESOLUTION_HIGH",
+            "high",
+            "image/png",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 23,
+          "taskId": "SPD386B-emergent-adjacency-02",
+          "promptSha256": "2f4ceaf36012fb8714002bc505f1da6fd2d7309b3b1785eab439ae56699bece4",
+          "imageSha256": "448316229e836096c4c22d87d16744bb3ddfa564bf4505f150c01618ddfdcd60",
+          "bodySha256": "2c15cda4ca828cb9b2c9a8da2d01102e71aafd06a97c52da180f528c094a7bc2",
+          "bodyBytes": 37860,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "MEDIA_RESOLUTION_HIGH",
+            "high",
+            "image/png",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 24,
+          "taskId": "SPD190-orientation-01",
+          "promptSha256": "dab8dd0fa07287782dd6a133a0062f63710a9aaed0670cc4ad25b577da497b5b",
+          "imageSha256": "3e5209e16c704bd83cc033ed5ca47e966babea319b983bdbef135d1c1bb2cd5a",
+          "bodySha256": "0e57a53a93f778f2f90ee92ce2aa33f0b18d2aa510dd54d8e562fb2ccc5948fb",
+          "bodyBytes": 64701,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "MEDIA_RESOLUTION_HIGH",
+            "high",
+            "image/png",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 25,
+          "taskId": "SPD190-orientation-02",
+          "promptSha256": "29c5758b81643cebe595549082a9fe9d5dae2c817cc4581889695dd216455c54",
+          "imageSha256": "c6f598f09b5d02bc9fe6087389b166ac24077c124f56b2495dd4fb408ab7baed",
+          "bodySha256": "50d0ac74c6ada11ed263abd8e5e8f1963b373bf7e848217d88643ca95b92a0ee",
+          "bodyBytes": 65465,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "MEDIA_RESOLUTION_HIGH",
+            "high",
+            "image/png",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 26,
+          "taskId": "SPD190-orientation-03",
+          "promptSha256": "f8dde425794af7b20d18699d8b203c75b025494ddf7a51bbd68361773c7fb3df",
+          "imageSha256": "1167a60e8ea2a51f6b826d7eb2987e63b7a2375e5936d38edf0a54a1bc61d918",
+          "bodySha256": "2dce025aa02a69d51c41fbcf9cebb0f6ccebb17b029ddca5bcba5d7fff3ac14b",
+          "bodyBytes": 65618,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "MEDIA_RESOLUTION_HIGH",
+            "high",
+            "image/png",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 27,
+          "taskId": "SPD190-orientation-04",
+          "promptSha256": "94458f11240bfdd437cbf5845e26666b96ed965d5ceaf3643c4da359ed15480c",
+          "imageSha256": "3e19dc5ac5fbd809d919f09314c7dbf011f2d90c1795e693b555a677c8f7943d",
+          "bodySha256": "28bf571b44da5343173d5f8d1b9105f0656dce2ea3907c46ee000dd1296f7254",
+          "bodyBytes": 67289,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "MEDIA_RESOLUTION_HIGH",
+            "high",
+            "image/png",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 28,
+          "taskId": "SPD190-orientation-05",
+          "promptSha256": "364733ca69ffbfc41778a69d1285bf5b216969a3b771dad9b2c90b1057be8004",
+          "imageSha256": "5e065414b69a2e49873fa6c7ba0c2f7110e4f9bbb2a5dcd04e8c64fbb9e08899",
+          "bodySha256": "36e29c1f98edd897debe8b2c30e6c56ea3c8a02df9f1c34f85ccee4c0670b218",
+          "bodyBytes": 65514,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "MEDIA_RESOLUTION_HIGH",
+            "high",
+            "image/png",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 29,
+          "taskId": "SPD190-orientation-06",
+          "promptSha256": "f2d4ffc62fe2a7390c5ded17cc09ba0608a01a0186a684034306398ebf5d3da7",
+          "imageSha256": "652c3d88c1e7fec613364b9fb136121a13e2590157fb06f97ed0533c9013e2d2",
+          "bodySha256": "f6aeecc682da8988f62a7bfe8be8bdeb105348c1652779fa6d171453fa9f33b3",
+          "bodyBytes": 64593,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "MEDIA_RESOLUTION_HIGH",
+            "high",
+            "image/png",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 30,
+          "taskId": "SPD190-orientation-07",
+          "promptSha256": "4ccb91b5bed65425106b1d098458f9e6db40a8987684dcb007488df627e535d3",
+          "imageSha256": "4c4d9429e189ee14c5670f8c1f8970ff5d72755f47edb7c674013c6d2f9c54e0",
+          "bodySha256": "844c7d97a8f05938e4da6d0fe897c80da2db80c204cd0363d455726c4df914f5",
+          "bodyBytes": 66246,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "MEDIA_RESOLUTION_HIGH",
+            "high",
+            "image/png",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 31,
+          "taskId": "SPD190-orientation-08",
+          "promptSha256": "f9eac71289ce6965f80cc3fe13517ce86e9f8afa2f418ab4f1a43ad999c23588",
+          "imageSha256": "a49bb2b4daa18867674950890b62cb7664a6a3c385e84722d34d96d5369f31de",
+          "bodySha256": "1be2de357d0429dcc0585f7b0049d146377541af75d08d525f467ad8f38e9724",
+          "bodyBytes": 65166,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "MEDIA_RESOLUTION_HIGH",
+            "high",
+            "image/png",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 32,
+          "taskId": "SPD190-appearance-bias-01",
+          "promptSha256": "db9a08d5508dcb470fab822e86caffe99d5d900bee9494770c4cc85babfda884",
+          "imageSha256": "a7c970aa98c8da3347c133e0fe8ad2cca9af91fe2e1deec2c56523c28a77f081",
+          "bodySha256": "5e7d8b94dc0082f74fb1eba32fd1be260736ff10230cdc0e6a40ac3e19f0e00e",
+          "bodyBytes": 64439,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "MEDIA_RESOLUTION_HIGH",
+            "high",
+            "image/png",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 33,
+          "taskId": "SPD190-appearance-bias-02",
+          "promptSha256": "0b18db00e262fe857e1daeddc306ccb87f3232de500a208f12f103a1358e6885",
+          "imageSha256": "212928c9ea2ff31797bb3b77b60ee25f6d3b6082ee69a6828723e60931d0a40a",
+          "bodySha256": "62cc4a15d81ab65b525677be0dfebf54ee9dac08b1ce6cbc5a16d48bdff1c69b",
+          "bodyBytes": 64321,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "MEDIA_RESOLUTION_HIGH",
+            "high",
+            "image/png",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 34,
+          "taskId": "SPD190-appearance-bias-03",
+          "promptSha256": "fe8862b118fc2229712f6db3d3c2ede2ae45ef6a55ac4accbc06b3c4c6eb7a52",
+          "imageSha256": "a6dd7d8a081f6f34d01f9ca7e5ab90e585426df4227fbba2118a8519518799be",
+          "bodySha256": "dfd68a90a0abd7d1ccf5fd90cd8a120b783ccd94c9dcc59c69121d14ac0aae5a",
+          "bodyBytes": 65379,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "MEDIA_RESOLUTION_HIGH",
+            "high",
+            "image/png",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 35,
+          "taskId": "SPD190-appearance-bias-04",
+          "promptSha256": "dca56f789535b8385c75db4bf0cb27399035c748659902229ca5f21bcc0f54f2",
+          "imageSha256": "50595ef7fc20c16ea7177d1b9a60ea43820079a59f67b4230753d10236dbb6eb",
+          "bodySha256": "922090b5f8465c2415fbe79a7e77838b95e3a24a8fd817f9e8af00f5820e8c7e",
+          "bodyBytes": 65356,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "MEDIA_RESOLUTION_HIGH",
+            "high",
+            "image/png",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 36,
+          "taskId": "SPD190-appearance-bias-05",
+          "promptSha256": "d6245f30e48296352f779461525af524274f2cc72c14a6779e6673801f7b9c4f",
+          "imageSha256": "b865673faab52c930d79012498bb8005b1eb9d26459e2824ed06352d3978e21f",
+          "bodySha256": "3875d8dc0e8ceba127745ccb7a4eb7e0c8f9dc88e7a9985e06c395fa47cdbf06",
+          "bodyBytes": 65563,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "MEDIA_RESOLUTION_HIGH",
+            "high",
+            "image/png",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 37,
+          "taskId": "SPD190-appearance-bias-06",
+          "promptSha256": "13669056d025dd7a7150e2eba2f124549c7cb92cf952f7854c7a663bf294cb8f",
+          "imageSha256": "87ea458260c2e2a5d4e1682d75bb400359b2dcd3fbaadd735f51fdaa5acaa5eb",
+          "bodySha256": "da13f43c2cc0fbc9495b477157259562d64b8a0d605ebff5a920583b79f66501",
+          "bodyBytes": 65705,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "MEDIA_RESOLUTION_HIGH",
+            "high",
+            "image/png",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 38,
+          "taskId": "SPD190-appearance-bias-07",
+          "promptSha256": "440453c0a96c7d37b766075171e2c4bf0a3bdd6e16ec60b920ec774aa4f3f085",
+          "imageSha256": "7065aea0f4e11e18c99622b6cff878b229911b6b97a02c46a10380f01478a8cd",
+          "bodySha256": "e65345316381a80d33d9bf8b6ba2e8ed51533f8a15b4da36c5a18b2da8249b67",
+          "bodyBytes": 67135,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "MEDIA_RESOLUTION_HIGH",
+            "high",
+            "image/png",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 39,
+          "taskId": "SPD190-appearance-bias-08",
+          "promptSha256": "c5b71bf34ca13d92bb4e451b386aec8c5700e7cc0cd9c1ab539ce85f93d69188",
+          "imageSha256": "e2c0b88a3208db5586ed74be8890b508bb8f1ffe1a7f2aec9ce54099e2bf672c",
+          "bodySha256": "c1b2eaa15a1c826d22b768878fc54808602025638daee76293f13f8977e7bed4",
+          "bodyBytes": 67225,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "MEDIA_RESOLUTION_HIGH",
+            "high",
+            "image/png",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 40,
+          "taskId": "SPD190-emergent-adjacency-01",
+          "promptSha256": "8fc9f03130e997adb161ee81dfa613eb99d340b9e267a5fe622ad12fd2f1c25b",
+          "imageSha256": "2f892d816ec54119a226bee32e7877f7cdeada3e682953d861fbf7009c2a4ef6",
+          "bodySha256": "6c96f4552f7d354406494858b1e3033a46c22e82b7bb6b798ee7a32da360a1a6",
+          "bodyBytes": 60916,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "MEDIA_RESOLUTION_HIGH",
+            "high",
+            "image/png",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 41,
+          "taskId": "SPD190-emergent-adjacency-02",
+          "promptSha256": "873534adb709726717c8ef1bee6aaa529c037795c50d0638292cf41b5a694b0d",
+          "imageSha256": "ab1eea2813b029d9beb95650075ae13c0811f88887a09a81e30b39b0a678fd5b",
+          "bodySha256": "da514da60fc4afa279cf1e1c19e6382df4d51bfd46e41167a6d6da9df4b44287",
+          "bodyBytes": 61508,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "MEDIA_RESOLUTION_HIGH",
+            "high",
+            "image/png",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 42,
+          "taskId": "SPD190-emergent-adjacency-03",
+          "promptSha256": "a01aa82f5a2822ffc95eec156ada9a1ec0fc47ade06ef3627c5f71679213d69e",
+          "imageSha256": "b8efc5a3b785df144df1613ba4889d060222c9fb9d71abe6dda4c323353ea0b3",
+          "bodySha256": "1fc59238fdcdfa116b16278463aae4adc7232663d3e0a04a5f44e91775392bd0",
+          "bodyBytes": 60536,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "MEDIA_RESOLUTION_HIGH",
+            "high",
+            "image/png",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 43,
+          "taskId": "SPD190-emergent-adjacency-04",
+          "promptSha256": "f01f0e9c5e9c58f7133a262c8992b7de91414ebadd6222c0a97540605d382d59",
+          "imageSha256": "463e210d7e0437c0fa569f9dd548137794b43d0b61f505d0f527e43d7ca06498",
+          "bodySha256": "c327744e856efb2d0f978c0c6b6b1b1a0e6321381a338e43a1c7ebfc691dadab",
+          "bodyBytes": 61060,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "MEDIA_RESOLUTION_HIGH",
+            "high",
+            "image/png",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 44,
+          "taskId": "SPD190-emergent-adjacency-05",
+          "promptSha256": "ba7f15d8ad5112c4d99c0ca75a93dafc5e6e47f21837a4aee88079387d22c155",
+          "imageSha256": "74a80b92815c639c7e94356317523fe67aff53d6be6fe881df49aa87b1fad0f4",
+          "bodySha256": "fab3c887fa79aa95ac5dcbe7305f18d5e7c5ac3adc9d42be60b7fd0f8b47dda0",
+          "bodyBytes": 59840,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "MEDIA_RESOLUTION_HIGH",
+            "high",
+            "image/png",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 45,
+          "taskId": "SPD190-emergent-adjacency-06",
+          "promptSha256": "700c3e62aacab687cf9729f5c046fdaabc4910ba1d42587ad775fed07611409b",
+          "imageSha256": "99177bc6d40807c3caf908e173ddddb33b05b32c508c1d910d215caae2b68a0e",
+          "bodySha256": "9d3711a4a41ff168cd7e1c52e68d85cf3ca26f985d8004405b1708ef778985cc",
+          "bodyBytes": 60400,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "MEDIA_RESOLUTION_HIGH",
+            "high",
+            "image/png",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 46,
+          "taskId": "SPD190-emergent-adjacency-07",
+          "promptSha256": "7a505349f2aefa3535ff91439f4f2e13a44aae8b6230db03e4c62e1095aabc80",
+          "imageSha256": "909a351f19624b57f6dfbe01e70d2086efb5781b08a666bafe71cb137075f1af",
+          "bodySha256": "f893c0e2d191f89ebbc66038ed292cbf8d61f50a6f6397363e768e848d6fb530",
+          "bodyBytes": 61064,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "MEDIA_RESOLUTION_HIGH",
+            "high",
+            "image/png",
+            "user"
+          ],
+          "problems": []
+        },
+        {
+          "n": 47,
+          "taskId": "SPD190-emergent-adjacency-08",
+          "promptSha256": "79ea77a3446e9b622de548cea605c55ad48e45a55810311765996e98a7133c20",
+          "imageSha256": "ad5908fd834ed9782ee2034699dee5456a6fe54900bf11eed14466ef2755579e",
+          "bodySha256": "8ef3bf8d03c52722f211c7e92bc6f551cae705f8a486f90d90c51d33bf59461a",
+          "bodyBytes": 61104,
+          "auditOk": true,
+          "userTurns": 1,
+          "protocolStrings": [
+            "MEDIA_RESOLUTION_HIGH",
+            "high",
+            "image/png",
+            "user"
+          ],
+          "problems": []
+        }
+      ]
+    }
+  ]
+}

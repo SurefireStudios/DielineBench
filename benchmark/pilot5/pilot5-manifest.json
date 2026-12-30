@@ -1,0 +1,511 @@
+{
+  "schemaVersion": "dielinebench.pilot5.manifest/1",
+  "status": "built; not frozen until the human sanity review is signed off and pnpm gate2:freeze is run",
+  "gate1Freeze": {
+    "path": "corpus/pool/gate1-freeze.json",
+    "sha256": "eb0faa4c1a2e76aaf076749bd675553ec8643533c5e0a34061651ab32f83c242"
+  },
+  "pilot5Designs": [
+    "SPD372A",
+    "SPD404A",
+    "SPD156",
+    "SPD082",
+    "SPD212"
+  ],
+  "graderVersion": "dielinebench.pilot5.grader/2",
+  "rendering": {
+    "pxPerUnit": 3,
+    "dpi": 216,
+    "marginUnits": 20,
+    "style": {
+      "lineWidthPx": 2.4,
+      "creaseDashPx": [
+        10,
+        6
+      ],
+      "labelColor": "#c026d3",
+      "regionFillOpacity": 0.2,
+      "regionStrokePx": 2
+    },
+    "renderer": "@resvg/resvg-js 2.6.2",
+    "systemFonts": false,
+    "canonical": "The frozen PNG files are the canonical model-facing inputs. Each SVG is the canonical render specification they were rasterised from.",
+    "rasterReproducibility": "Byte-identical PNG regeneration from the SVG has been verified only on the build machine (Windows 11 x64, resvg 2.6.2). Other platforms or renderer versions may differ in anti-aliasing, so cross-platform pixel identity is not claimed. Gold answers, oracles and grading never read pixels and are platform-independent."
+  },
+  "ambiguityPolicy": {
+    "oracleBand": "frozen Gate 1 tolerances (3 units); every graded item must be definite",
+    "clarityBands": {
+      "pointBand": 8,
+      "regionBand": 8,
+      "panelLabelBand": 10,
+      "pointerOtherLines": 12,
+      "noneRingDistance": 10
+    },
+    "rule": "every graded answer must be identical under the stricter clarity bands; otherwise the build fails"
+  },
+  "code": [
+    {
+      "path": "scripts/gate2/artwork.ts",
+      "sha256": "8113bb884728a51eee8109785d60d31ea29014804d8cf76b5e12441495063474"
+    },
+    {
+      "path": "scripts/gate2/build.ts",
+      "sha256": "241fb5fb1098db384761611441702c2db3aa2e13b2fa547a47b569066bae925d"
+    },
+    {
+      "path": "scripts/gate2/common.ts",
+      "sha256": "e308d855866cd9b8a52bccc7cd3aa5296ac6fab8bbfc72bda5a892a707604fef"
+    },
+    {
+      "path": "scripts/gate2/font.ts",
+      "sha256": "a6d4392a7cc994f6c17202b7f4db11722ade48652e07ef2e079ab1be8482512f"
+    },
+    {
+      "path": "scripts/gate2/gold.ts",
+      "sha256": "c2bf6898766ea631666d54253b364abc7cfb309f5b721525688c808370672979"
+    },
+    {
+      "path": "scripts/gate2/grader.ts",
+      "sha256": "a96e13e0a766338a50184cab52995766c8667de092821fb16241b76e01f3710e"
+    },
+    {
+      "path": "scripts/gate2/render.ts",
+      "sha256": "e10e007f2ac8e625c785aea2797c2749d62093d30014fa9bb7dcea4306c43adf"
+    },
+    {
+      "path": "scripts/gate2/spec.ts",
+      "sha256": "9a388ab7c116fd8540cf7fe20fe23c4240fa675d992379738fcf5c6457dd0af2"
+    },
+    {
+      "path": "packages/oracles/src/index.ts",
+      "sha256": "2a06ee5959ba50f014c660d71f281f01ac8f58461430057ae4003a63ed92dd9a"
+    },
+    {
+      "path": "packages/oracles/src/model.ts",
+      "sha256": "3cd2114a5dfbb32ad815b9506be5007a9e07a79314ed02c14d798c58896a17e0"
+    },
+    {
+      "path": "packages/oracles/src/oracles.ts",
+      "sha256": "5420add0226273a000758384ba305d799ebebbc69b27f2806e497e307633677b"
+    },
+    {
+      "path": "packages/oracles/src/polygon.ts",
+      "sha256": "a87d16557bdf58702067d1032dd86b9ddb0416ae1cc61f7d7e89183fbcbf835e"
+    },
+    {
+      "path": "packages/corpus-analyzer/src/render.ts",
+      "sha256": "b8f250d840e6f2b2fe32bbccda8dc26aae943fc591b97e33048fe8d7ff9e1cc7"
+    }
+  ],
+  "cases": [
+    {
+      "caseId": "DB-P01",
+      "capability": "structural_reading",
+      "title": "Control: panels, pieces and two line kinds",
+      "sourceDesign": "SPD372A",
+      "sourceGeometry": {
+        "epsSha256": "babe85a7e0fceae1ad34526bd18fa529eefefa1232c2f1cc00db1e061bbba51d",
+        "jpgSha256": "c7ff6cfb1a4442c2102d654e60d4eede2e38e261e9da49d136be0290ba1c8513"
+      },
+      "oracleModel": {
+        "path": "corpus/pool/oracle-models/SPD372A.json",
+        "sha256": "2638b37735949d6935da1b7e91e1594ec88a60e230b087e6954ed0eba5c23246"
+      },
+      "id": "DB-P01",
+      "image": {
+        "path": "benchmark/pilot5/cases/DB-P01/model/image.png",
+        "sha256": "28ba05948cdcb9511fb7debe11ab0417bfa2176d3311d053cf62a1955f8a8817",
+        "width": 1004,
+        "height": 848,
+        "role": "canonical model-facing input"
+      },
+      "renderSpec": {
+        "path": "benchmark/pilot5/cases/DB-P01/grader/render-spec.svg",
+        "sha256": "a00c013453b79dd757ad176253673cf5ef88dc51a19288d0ad04260ffd290845",
+        "role": "canonical render specification (the PNG is rasterised from it)"
+      },
+      "prompt": {
+        "path": "benchmark/pilot5/cases/DB-P01/model/prompt.txt",
+        "sha256": "79e0b3a6152aa791b352114a2568de47069eb9bfa4b4f0be73a89f4218ef171c"
+      },
+      "artwork": {
+        "path": "benchmark/pilot5/cases/DB-P01/grader/artwork.json",
+        "sha256": "003d20b1a3bde733f2a1974cd0e9c7a06f03de1f9b5b9cb93febd23d7033aec9"
+      },
+      "gold": {
+        "path": "benchmark/pilot5/cases/DB-P01/grader/gold.json",
+        "sha256": "fe2bf7ab1fa1cd30dbc2bdfffc3e6b420b937fff233483f35d93c8093ef39315",
+        "requirements": 4
+      },
+      "counterfactuals": [
+        {
+          "id": "DB-P01-CF1",
+          "counterfactualKind": "placement: the frozen source structure is unchanged; one synthetic mark is moved so that a known geometric relationship and the gold answer change",
+          "change": "Arrow X moves from the left crease to the left outer cut edge, arriving from outside; nothing else changes.",
+          "answersThatFlip": [
+            "X"
+          ],
+          "image": {
+            "path": "benchmark/pilot5/counterfactuals/DB-P01-CF1/model/image.png",
+            "sha256": "fa1fe7535ae29cb022daab4f6d46a8d681bdaf01e3ab34be8525d926c04e1a2a",
+            "width": 1004,
+            "height": 848,
+            "role": "canonical model-facing input"
+          },
+          "renderSpec": {
+            "path": "benchmark/pilot5/counterfactuals/DB-P01-CF1/grader/render-spec.svg",
+            "sha256": "09fc60f11b36cf0d80ea6d83a1db230f8f6f709c6c7e0401bb18a71a6cfd7470",
+            "role": "canonical render specification (the PNG is rasterised from it)"
+          },
+          "prompt": {
+            "path": "benchmark/pilot5/counterfactuals/DB-P01-CF1/model/prompt.txt",
+            "sha256": "79e0b3a6152aa791b352114a2568de47069eb9bfa4b4f0be73a89f4218ef171c"
+          },
+          "artwork": {
+            "path": "benchmark/pilot5/counterfactuals/DB-P01-CF1/grader/artwork.json",
+            "sha256": "bff38d0a67512224a616b9787b27bc3ac5fc51ddcdbb41093027527672636f06"
+          },
+          "gold": {
+            "path": "benchmark/pilot5/counterfactuals/DB-P01-CF1/grader/gold.json",
+            "sha256": "7f2b038410c79ee8f1bbc1711f75f06d924bd7bdf8ff0420ca8c16fcf916bcef",
+            "requirements": 4
+          }
+        }
+      ]
+    },
+    {
+      "caseId": "DB-P02",
+      "capability": "region_crossings",
+      "title": "Cut versus crease under planned artwork",
+      "sourceDesign": "SPD404A",
+      "sourceGeometry": {
+        "epsSha256": "67aa7709c6d042eb7dc5ee1cd6eca2aa8d4b21837c36101cc4d2b132a7298016",
+        "jpgSha256": "ec3807723a9e93352689cbfd56e104b5b1690901a7a2e41d79ece7d395f0702d"
+      },
+      "oracleModel": {
+        "path": "corpus/pool/oracle-models/SPD404A.json",
+        "sha256": "770622ff954b077c8bccab7fa2df236103ec55543151df01e729d47490053c23"
+      },
+      "id": "DB-P02",
+      "image": {
+        "path": "benchmark/pilot5/cases/DB-P02/model/image.png",
+        "sha256": "c7f9aa93c59b3b652bdd82e1b31a622dbe281e8e458a835e6e0d5d89afb741f6",
+        "width": 1311,
+        "height": 711,
+        "role": "canonical model-facing input"
+      },
+      "renderSpec": {
+        "path": "benchmark/pilot5/cases/DB-P02/grader/render-spec.svg",
+        "sha256": "9bc59e37f83b417d2ca4f8924e53dfaec06592f557c0a325f7035be4580bb179",
+        "role": "canonical render specification (the PNG is rasterised from it)"
+      },
+      "prompt": {
+        "path": "benchmark/pilot5/cases/DB-P02/model/prompt.txt",
+        "sha256": "a404f7a79092906e98f23030a220aa382ec83cd1d502320fa3e1266cbdd7bcc0"
+      },
+      "artwork": {
+        "path": "benchmark/pilot5/cases/DB-P02/grader/artwork.json",
+        "sha256": "1d2e85e52a66e9cd4dbee070df290fe2c55e73dfda5db34b72a8ddd3bbaa52af"
+      },
+      "gold": {
+        "path": "benchmark/pilot5/cases/DB-P02/grader/gold.json",
+        "sha256": "5447f1f154750538e043a73b704dbccd923b736f258e80f82766bb030bf4320d",
+        "requirements": 4
+      },
+      "counterfactuals": [
+        {
+          "id": "DB-P02-CF1",
+          "counterfactualKind": "placement: the frozen source structure is unchanged; one synthetic mark is moved so that a known geometric relationship and the gold answer change",
+          "change": "Element A moves up 22 units so it stops about 10 units short of the crease; nothing else changes.",
+          "answersThatFlip": [
+            "A"
+          ],
+          "image": {
+            "path": "benchmark/pilot5/counterfactuals/DB-P02-CF1/model/image.png",
+            "sha256": "7908e92e325cc62e6d7b1210ca7085ea2e506d091d08a65f100628d33b868c61",
+            "width": 1311,
+            "height": 711,
+            "role": "canonical model-facing input"
+          },
+          "renderSpec": {
+            "path": "benchmark/pilot5/counterfactuals/DB-P02-CF1/grader/render-spec.svg",
+            "sha256": "f0a2d4a97cb5c9d0043041cd15d52dc2e5c6a47151ee861c439b5e6fd24ce8ce",
+            "role": "canonical render specification (the PNG is rasterised from it)"
+          },
+          "prompt": {
+            "path": "benchmark/pilot5/counterfactuals/DB-P02-CF1/model/prompt.txt",
+            "sha256": "a404f7a79092906e98f23030a220aa382ec83cd1d502320fa3e1266cbdd7bcc0"
+          },
+          "artwork": {
+            "path": "benchmark/pilot5/counterfactuals/DB-P02-CF1/grader/artwork.json",
+            "sha256": "4e6a446354ba21b0d43245cf83decc761e5be462d9db8f8648e42e33412401b6"
+          },
+          "gold": {
+            "path": "benchmark/pilot5/counterfactuals/DB-P02-CF1/grader/gold.json",
+            "sha256": "d2e08a77365ae1a946678967f72b1bdebba65c86375239ec0265b915b5673aa6",
+            "requirements": 4
+          }
+        },
+        {
+          "id": "DB-P02-CF2",
+          "counterfactualKind": "placement: the frozen source structure is unchanged; one synthetic mark is moved so that a known geometric relationship and the gold answer change",
+          "change": "Element D moves 26 units left so the crease between its panel and the next runs through it; nothing else changes.",
+          "answersThatFlip": [
+            "D"
+          ],
+          "image": {
+            "path": "benchmark/pilot5/counterfactuals/DB-P02-CF2/model/image.png",
+            "sha256": "562071c846d0e06e469d9db3424dc1a707c47a7de4ab1a71ad2b936b45b9c489",
+            "width": 1311,
+            "height": 711,
+            "role": "canonical model-facing input"
+          },
+          "renderSpec": {
+            "path": "benchmark/pilot5/counterfactuals/DB-P02-CF2/grader/render-spec.svg",
+            "sha256": "7351ee7f137a6093a064df88da728f109b2ca4fb8f9bf8436bfae3cf3a07ffa5",
+            "role": "canonical render specification (the PNG is rasterised from it)"
+          },
+          "prompt": {
+            "path": "benchmark/pilot5/counterfactuals/DB-P02-CF2/model/prompt.txt",
+            "sha256": "a404f7a79092906e98f23030a220aa382ec83cd1d502320fa3e1266cbdd7bcc0"
+          },
+          "artwork": {
+            "path": "benchmark/pilot5/counterfactuals/DB-P02-CF2/grader/artwork.json",
+            "sha256": "c811f95623c252e223d9bde6c6b27c47ece00c8502683921ad2fcd8e7be7436c"
+          },
+          "gold": {
+            "path": "benchmark/pilot5/counterfactuals/DB-P02-CF2/grader/gold.json",
+            "sha256": "a943f44dbe61cb220f7be3004e2a88fda30c7387fdaef8f896e73583b023bd42",
+            "requirements": 4
+          }
+        }
+      ]
+    },
+    {
+      "caseId": "DB-P03",
+      "capability": "panel_membership",
+      "title": "Panel membership near slits and creases",
+      "sourceDesign": "SPD156",
+      "sourceGeometry": {
+        "epsSha256": "393e8a9bf4fe51fe424d40e4d6d433a2a11d6bea240ac6e3982501d6ffeafe8b",
+        "jpgSha256": "a7f3b6e0821f4403baf3100f72ce857e2172c5dc76992597330e2864a5450fbe"
+      },
+      "oracleModel": {
+        "path": "corpus/pool/oracle-models/SPD156.json",
+        "sha256": "1ff3bfb8a42988e84e86d93a19da3cce7db51c468e78275126e95edbd436c917"
+      },
+      "id": "DB-P03",
+      "image": {
+        "path": "benchmark/pilot5/cases/DB-P03/model/image.png",
+        "sha256": "ce55df1cc5965dbf2054b825f5baf00cfe5d9764655a9e2824aaa51be5a4c846",
+        "width": 1311,
+        "height": 1311,
+        "role": "canonical model-facing input"
+      },
+      "renderSpec": {
+        "path": "benchmark/pilot5/cases/DB-P03/grader/render-spec.svg",
+        "sha256": "86ab8793eaecca81a150bb342773150831e90fb09916d4bae03a3ff2cf6e9162",
+        "role": "canonical render specification (the PNG is rasterised from it)"
+      },
+      "prompt": {
+        "path": "benchmark/pilot5/cases/DB-P03/model/prompt.txt",
+        "sha256": "7427745dca8f7ef4ee1719f57515ee1ed81449c7f690ed3d9d138142f72efae3"
+      },
+      "artwork": {
+        "path": "benchmark/pilot5/cases/DB-P03/grader/artwork.json",
+        "sha256": "b29da0cc7316f80dbfa6b9aa13a33954c00f53f2f65f326c08b558ecc943c139"
+      },
+      "gold": {
+        "path": "benchmark/pilot5/cases/DB-P03/grader/gold.json",
+        "sha256": "e53b54c21a6686f0bc934b14a5569d3d94a03701271d77f6fe4a5fc40e8897d4",
+        "requirements": 5
+      },
+      "counterfactuals": [
+        {
+          "id": "DB-P03-CF1",
+          "counterfactualKind": "placement: the frozen source structure is unchanged; one synthetic mark is moved so that a known geometric relationship and the gold answer change",
+          "change": "Dot D moves across crease F04 to the same side as dot C; nothing else changes.",
+          "answersThatFlip": [
+            "C-D"
+          ],
+          "image": {
+            "path": "benchmark/pilot5/counterfactuals/DB-P03-CF1/model/image.png",
+            "sha256": "add38c0110b70f09923fcddc798e3186767ad2fee643b13015041936cd64b4fb",
+            "width": 1311,
+            "height": 1311,
+            "role": "canonical model-facing input"
+          },
+          "renderSpec": {
+            "path": "benchmark/pilot5/counterfactuals/DB-P03-CF1/grader/render-spec.svg",
+            "sha256": "8cf25b009faddb7969b7410959a182ed0086e4b3e1740b77020658b63fe525ab",
+            "role": "canonical render specification (the PNG is rasterised from it)"
+          },
+          "prompt": {
+            "path": "benchmark/pilot5/counterfactuals/DB-P03-CF1/model/prompt.txt",
+            "sha256": "7427745dca8f7ef4ee1719f57515ee1ed81449c7f690ed3d9d138142f72efae3"
+          },
+          "artwork": {
+            "path": "benchmark/pilot5/counterfactuals/DB-P03-CF1/grader/artwork.json",
+            "sha256": "890959b3a2ba6d9323c228725690d784749e185caebe408db3d5fafa8cbf0313"
+          },
+          "gold": {
+            "path": "benchmark/pilot5/counterfactuals/DB-P03-CF1/grader/gold.json",
+            "sha256": "0fd91de387bbfeece28dcb17ac8408c47e2b9889646a53c7bf660bf8e806d4b4",
+            "requirements": 5
+          }
+        }
+      ]
+    },
+    {
+      "caseId": "DB-P04",
+      "capability": "adjacency_topology",
+      "title": "How labelled panels are joined",
+      "sourceDesign": "SPD082",
+      "sourceGeometry": {
+        "epsSha256": "1b8c8e7d1a9d1a8a6c41fb9e60f256fc4d7addee57a6b04c05e0a65db7ff689a",
+        "jpgSha256": "368077e42071eb531adc7f718cc1ae41886d8c57fa351e39feb271978e64c16d"
+      },
+      "oracleModel": {
+        "path": "corpus/pool/oracle-models/SPD082.json",
+        "sha256": "2e7c697da2f1a71194d2e9ca5d864e7cc50957ff0c3d020a9c471bd52215db4e"
+      },
+      "id": "DB-P04",
+      "image": {
+        "path": "benchmark/pilot5/cases/DB-P04/model/image.png",
+        "sha256": "56a52f709e4324839faf1b61d193c19b07e1e0f81d3440e058ca3f04e2b94dfc",
+        "width": 1013,
+        "height": 1311,
+        "role": "canonical model-facing input"
+      },
+      "renderSpec": {
+        "path": "benchmark/pilot5/cases/DB-P04/grader/render-spec.svg",
+        "sha256": "6e4eb816b5b6b20709ae4cf8f5d0e8026c858c4abad0207af9580d56c94ced52",
+        "role": "canonical render specification (the PNG is rasterised from it)"
+      },
+      "prompt": {
+        "path": "benchmark/pilot5/cases/DB-P04/model/prompt.txt",
+        "sha256": "0b10b9a371e5576001d7610d158e717e846ded68c458c35986b3fe4718f111d4"
+      },
+      "artwork": {
+        "path": "benchmark/pilot5/cases/DB-P04/grader/artwork.json",
+        "sha256": "5998b8bf5a64cdd8a645b21c9c53c734e261f22605e587a7e05d8c7bba7ad868"
+      },
+      "gold": {
+        "path": "benchmark/pilot5/cases/DB-P04/grader/gold.json",
+        "sha256": "ca91fc1ecb2f5fba743f97c9ae723c09f71f8e6a54d5f87e14a783f994303d00",
+        "requirements": 7
+      },
+      "counterfactuals": [
+        {
+          "id": "DB-P04-CF1",
+          "counterfactualKind": "placement: the frozen source structure is unchanged; one synthetic mark is moved so that a known geometric relationship and the gold answer change",
+          "change": "Label G moves from its panel to a panel in the far column; nothing else changes.",
+          "answersThatFlip": [
+            "E-G"
+          ],
+          "image": {
+            "path": "benchmark/pilot5/counterfactuals/DB-P04-CF1/model/image.png",
+            "sha256": "3c91275ba8469e898988f2d1c1a40008c2a8628a80fe9bf477a1cf187c772526",
+            "width": 1013,
+            "height": 1311,
+            "role": "canonical model-facing input"
+          },
+          "renderSpec": {
+            "path": "benchmark/pilot5/counterfactuals/DB-P04-CF1/grader/render-spec.svg",
+            "sha256": "85694302366aebd9de1c5959132155992f5b6b42e8b1313fd5644050bef0de4e",
+            "role": "canonical render specification (the PNG is rasterised from it)"
+          },
+          "prompt": {
+            "path": "benchmark/pilot5/counterfactuals/DB-P04-CF1/model/prompt.txt",
+            "sha256": "0b10b9a371e5576001d7610d158e717e846ded68c458c35986b3fe4718f111d4"
+          },
+          "artwork": {
+            "path": "benchmark/pilot5/counterfactuals/DB-P04-CF1/grader/artwork.json",
+            "sha256": "0d2057882047292bb9d2000dbf9a35a861b96cc3bd704f9a38c2cc6b3c8c54d5"
+          },
+          "gold": {
+            "path": "benchmark/pilot5/counterfactuals/DB-P04-CF1/grader/gold.json",
+            "sha256": "cd1c5fa65052a495a355f397512640edd136c378f9781802f69abc822d504579",
+            "requirements": 7
+          }
+        }
+      ]
+    },
+    {
+      "caseId": "DB-P05",
+      "capability": "structural_preflight",
+      "title": "Full 2D structural preflight on a three-piece layout",
+      "sourceDesign": "SPD212",
+      "sourceGeometry": {
+        "epsSha256": "c2e00a04fc0cdd6bc92bbe0d7981e8f796e8b345b7421eaac3f48c73f00b2ead",
+        "jpgSha256": "802b01b28d7740df1c7fba95ee5ec1e0d82121f00bd4d350efc64fdb7d28fb8c"
+      },
+      "oracleModel": {
+        "path": "corpus/pool/oracle-models/SPD212.json",
+        "sha256": "84f1a5fce1d4fb3e41dc830d1e0d6396baafdd2a936bc9d5275bab2c4690d012"
+      },
+      "id": "DB-P05",
+      "image": {
+        "path": "benchmark/pilot5/cases/DB-P05/model/image.png",
+        "sha256": "7373706f8ddcc07f02e599c4b8a840b1960eec601177a18b802d12717ed6475f",
+        "width": 1311,
+        "height": 1332,
+        "role": "canonical model-facing input"
+      },
+      "renderSpec": {
+        "path": "benchmark/pilot5/cases/DB-P05/grader/render-spec.svg",
+        "sha256": "4701634bd221eba9a0ec03272d7ab62590b753464008d22442d77767cf002a0d",
+        "role": "canonical render specification (the PNG is rasterised from it)"
+      },
+      "prompt": {
+        "path": "benchmark/pilot5/cases/DB-P05/model/prompt.txt",
+        "sha256": "424e7f2d4cbf369ce7d48a4233b8ad7f1b27036644522c6c7e6f4867de21e3ff"
+      },
+      "artwork": {
+        "path": "benchmark/pilot5/cases/DB-P05/grader/artwork.json",
+        "sha256": "580f81a5f22e1bb08104e8f6ff8fc9d49456fe8e54e0f5f99ee3d5e808188a85"
+      },
+      "gold": {
+        "path": "benchmark/pilot5/cases/DB-P05/grader/gold.json",
+        "sha256": "10e00b0bab18ff45b15511658379c0264de19b6679e7efbdfd7db289f66f8996",
+        "requirements": 21
+      },
+      "counterfactuals": [
+        {
+          "id": "DB-P05-CF1",
+          "counterfactualKind": "placement: the frozen source structure is unchanged; one synthetic mark is moved so that a known geometric relationship and the gold answer change",
+          "change": "Region C moves up 43 units so the crease above it runs through it; nothing else changes.",
+          "answersThatFlip": [
+            "C.crease"
+          ],
+          "image": {
+            "path": "benchmark/pilot5/counterfactuals/DB-P05-CF1/model/image.png",
+            "sha256": "ad548e6d6ec5536d1617f85f33704c74f61bfa52a6dff39433475b1afcd66dbb",
+            "width": 1311,
+            "height": 1332,
+            "role": "canonical model-facing input"
+          },
+          "renderSpec": {
+            "path": "benchmark/pilot5/counterfactuals/DB-P05-CF1/grader/render-spec.svg",
+            "sha256": "975863afd567c813dce870ec28a82107b850fe7adf9f1f40bb5cab5741244603",
+            "role": "canonical render specification (the PNG is rasterised from it)"
+          },
+          "prompt": {
+            "path": "benchmark/pilot5/counterfactuals/DB-P05-CF1/model/prompt.txt",
+            "sha256": "424e7f2d4cbf369ce7d48a4233b8ad7f1b27036644522c6c7e6f4867de21e3ff"
+          },
+          "artwork": {
+            "path": "benchmark/pilot5/counterfactuals/DB-P05-CF1/grader/artwork.json",
+            "sha256": "b4108a3b111b709a1ab0b2522d5b8d06fce1c41eca31ac3b56352243455a3b79"
+          },
+          "gold": {
+            "path": "benchmark/pilot5/counterfactuals/DB-P05-CF1/grader/gold.json",
+            "sha256": "f9b1f3d65bf4f8859316f621616a48501ca52d7ffc1f2ae43666523a2f881008",
+            "requirements": 21
+          }
+        }
+      ]
+    }
+  ],
+  "modelResults": "none: no frontier or other evaluated model has been queried, and no model has seen any Pilot-5 image or prompt"
+}

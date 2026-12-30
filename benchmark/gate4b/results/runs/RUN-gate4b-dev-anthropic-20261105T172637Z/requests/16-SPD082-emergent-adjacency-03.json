@@ -1,0 +1,78 @@
+{
+  "runId": "RUN-gate4b-dev-anthropic-20261105T172637Z",
+  "n": 16,
+  "taskId": "SPD082-emergent-adjacency-03",
+  "model": "anthropic",
+  "provider": "anthropic",
+  "requestedModel": "claude-opus-5-5",
+  "resolvedModel": "claude-opus-5-5",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Messages API, anthropic-version 2026-10-21, non-streaming",
+    "temperature": "not settable: Claude Opus 5.5 rejects temperature/top_p/top_k (400); provider default sampling",
+    "topP": "not settable (see temperature)",
+    "reasoning": "adaptive thinking is always on for this model and cannot be disabled; thinking parameter omitted; thinking display left at its default (omitted), so no reasoning text is requested or returned",
+    "effort": "high",
+    "maxOutputTokens": 32000,
+    "maxOutputTokensNote": "max_tokens caps thinking and visible output together",
+    "imageResolution": "not exposed; PNG sent at native size (Gate 4B images are at most 1568 px on the long side)",
+    "refusalFallbacks": "not enabled: a server-side fallback would answer with a different model",
+    "system": "none"
+  },
+  "promptSha256": "4362658df65df85903edd22ac6ac281cacc5a503ff5835a5c603a9ab2320a040",
+  "imageSha256": "561034aacf0a29b5f93949364bc7c7f6da866652fe31a14192ece662937a18b5",
+  "requestBodySha256": "a5483e9479c228b210a4a737418a56d058c71052ed868561ef0bddb52051d58b",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "base64",
+      "claude-opus-5-5",
+      "high",
+      "image",
+      "image/png",
+      "text",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-05T17:34:49.389Z",
+  "responseTimestamp": "2026-11-05T17:35:38.971Z",
+  "latencyMs": 49582,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "request-id": "req_011CgkBdWZfq1cnqgJzei2t8"
+  },
+  "providerResponseId": "msg_011CgkBdWsHXKy7ruCNuFrgo",
+  "finish": "end_turn",
+  "usage": {
+    "input_tokens": 2829,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 4497,
+    "output_tokens_details": {
+      "thinking_tokens": 4155
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "rawResponse": {
+    "file": "raw/16-SPD082-emergent-adjacency-03.response.raw",
+    "sha256": "cef8e0f1ae0e3c357c9ddd90539159221914cf08e6539299d6ba7025044629ba",
+    "bytes": 16301,
+    "json": true
+  },
+  "visibleText": "**yes**\n\nThe folding plan, worked out from the dieline:\n\n- **Main sleeve:** P03 and the three panels below it in the centre column fold into a four-sided tube. The narrow flap above P03 is a glue strip. It attaches to the free bottom edge of the bottom centre panel, the one P10 is hinged to. That makes P03 and that panel adjacent walls of the box.\n- **Left end:** P03's left flap has a tab, and the flap two panels below has a matching notch, so the two lock together. The two angled dust flaps, including P10, tuck in underneath them.\n- **Right end:** the panel to the right of the bottom centre panel is a lid. Its round-cornered tuck flap slides in at the thumb notch.\n\nP10 is hinged on the left side of the bottom centre panel and folds into the left end. Its full-width bottom edge sits along the box edge where that panel meets P03. In the assembled box, that edge runs along P03's left edge, at the corner where P03, the bottom centre panel and the left end meet.",
+  "parsedAnswer": null,
+  "grade": {
+    "graderVersion": "dielinebench.gate4b.grader/1",
+    "answer": null,
+    "rule": "unparsed",
+    "strictFormat": false,
+    "correct": false
+  },
+  "retryHistory": []
+}

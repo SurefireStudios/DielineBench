@@ -1,0 +1,74 @@
+{
+  "runId": "RUN-final-openai-t3-20261106T211110Z",
+  "n": 1,
+  "trial": 3,
+  "taskId": "H01",
+  "model": "openai",
+  "provider": "openai",
+  "requestedModel": "gpt-5.6-sol",
+  "resolvedModel": "gpt-5.6-sol",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Responses API, non-streaming, store: false (no server-side conversation state)",
+    "temperature": "not sent: not documented as supported for GPT-5.6 Sol with reasoning; provider default sampling",
+    "topP": "not sent",
+    "reasoning": "reasoning.effort high; no reasoning summary requested",
+    "effort": "high",
+    "maxOutputTokens": 32000,
+    "maxOutputTokensNote": "max_output_tokens caps reasoning and visible output together",
+    "imageResolution": "input_image detail \"original\" (full resolution, as documented for GPT-5.6)",
+    "system": "none (no instructions field)"
+  },
+  "promptSha256": "e662affc03b26e65ec0ecf089f3c277fa463a0856619b282861e23e4054eb426",
+  "imageSha256": "d7958a754b597e340e0d5a24ff1403868540ad0edcbbbd4e53bd6d27725339c4",
+  "requestBodySha256": "8842a3be12eadca15f084dca6806c8babfff6b7024f37ecc817e5a5132beae8e",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "gpt-5.6-sol",
+      "high",
+      "input_image",
+      "input_text",
+      "original",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-06T21:11:10.657Z",
+  "responseTimestamp": "2026-11-06T21:11:32.655Z",
+  "latencyMs": 21998,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "x-request-id": "req_4905648c864141f89eeb646baf99ee40"
+  },
+  "providerResponseId": "resp_0dad9ad7d74dd497016aee426eec5487d0a0e39495c4a49b07",
+  "finish": "completed",
+  "usage": {
+    "input_tokens": 2093,
+    "input_tokens_details": {
+      "cache_write_tokens": 2090,
+      "cached_tokens": 0
+    },
+    "output_tokens": 1655,
+    "output_tokens_details": {
+      "reasoning_tokens": 1552
+    },
+    "total_tokens": 3748
+  },
+  "rawResponse": {
+    "file": "raw/01-H01.response.raw",
+    "sha256": "645c685fac5202cbd0013d0ebd4fb7e5453d2c0b511e625691354bcecd093233",
+    "bytes": 26767,
+    "json": true
+  },
+  "visibleText": "The vertical strip forms the four side walls, so P06 is opposite the wall to which P12 and P14 are attached. With P06 facing you, that wall is the back.\n\nP12 folds over the top, while P14 folds under the bottom. The arrow on P14 points toward its right-hand crease, which becomes the rear edge of the box. Viewed from below with the front edge at the bottom, the rear edge is at the top.\n\nFinal answer: up",
+  "parsedAnswer": "up",
+  "grade": {
+    "graderVersion": "dielinebench.gate5.grader/2",
+    "answer": "up",
+    "rule": "final-line",
+    "strictFormat": true,
+    "valid": true,
+    "correct": true
+  },
+  "retryHistory": []
+}

@@ -1,0 +1,75 @@
+{
+  "runId": "RUN-final-astra-t3-20261106T210101Z",
+  "n": 3,
+  "trial": 3,
+  "taskId": "H03",
+  "model": "astra",
+  "provider": "openai",
+  "requestedModel": "gpt-6-astra",
+  "resolvedModel": "gpt-6-astra",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Responses API, non-streaming, store: false (no server-side conversation state)",
+    "temperature": "not sent: not documented for GPT-6 Astra with reasoning; provider default sampling",
+    "topP": "not sent",
+    "reasoning": "reasoning.effort max (highest documented level for gpt-6-astra); no reasoning summary requested",
+    "effort": "max",
+    "maxOutputTokens": 128000,
+    "maxOutputTokensNote": "documented maximum for gpt-6-astra; caps reasoning and visible output together",
+    "imageResolution": "input_image detail \"original\" (documented for gpt-6-astra as preserving the image's dimensions)",
+    "system": "none (no instructions field)",
+    "transport": "node:https, 60 min timeout, no response-header timeout"
+  },
+  "promptSha256": "fcd4e780b692f4ee270af0878a7b64cdf4239da1ca9a536f28a5b7a1c77579d4",
+  "imageSha256": "82cb22349f7adefe9671fec2b869444aec26d6658d5a07248b6675076e085b70",
+  "requestBodySha256": "7122be64431a7df6cdfc75616947c8082fd13abbb5ff04ddff78e7c52f1d6526",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "gpt-6-astra",
+      "input_image",
+      "input_text",
+      "max",
+      "original",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-06T21:02:54.871Z",
+  "responseTimestamp": "2026-11-06T21:03:39.608Z",
+  "latencyMs": 44737,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "x-request-id": "req_b90ceb5291b6488e943fb362ef7b7947"
+  },
+  "providerResponseId": "resp_044c8f24f2cd48ed016aee407f245887d0ae9b985b30fcf932",
+  "finish": "completed",
+  "usage": {
+    "input_tokens": 2093,
+    "input_tokens_details": {
+      "cache_write_tokens": 2090,
+      "cached_tokens": 0
+    },
+    "output_tokens": 1401,
+    "output_tokens_details": {
+      "reasoning_tokens": 1333
+    },
+    "total_tokens": 3494
+  },
+  "rawResponse": {
+    "file": "raw/03-H03.response.raw",
+    "sha256": "2901f36f1444fc1f7a5621029da3b285e046ac12563ef2abae990a3bdeb22f1b",
+    "bytes": 23589,
+    "json": true
+  },
+  "visibleText": "With P12 on top, P05 folds into the bottom of the box. Its arrow points toward its shared crease with P06, which is the front edge because P06 faces you. In the specified view from below, that edge is at the bottom, so the arrow points down.\n\nFinal answer: down",
+  "parsedAnswer": "down",
+  "grade": {
+    "graderVersion": "dielinebench.gate5.grader/2",
+    "answer": "down",
+    "rule": "final-line",
+    "strictFormat": true,
+    "valid": true,
+    "correct": true
+  },
+  "retryHistory": []
+}

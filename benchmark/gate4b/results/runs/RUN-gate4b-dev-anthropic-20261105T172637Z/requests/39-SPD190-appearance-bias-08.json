@@ -1,0 +1,78 @@
+{
+  "runId": "RUN-gate4b-dev-anthropic-20261105T172637Z",
+  "n": 39,
+  "taskId": "SPD190-appearance-bias-08",
+  "model": "anthropic",
+  "provider": "anthropic",
+  "requestedModel": "claude-opus-5-5",
+  "resolvedModel": "claude-opus-5-5",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Messages API, anthropic-version 2026-10-21, non-streaming",
+    "temperature": "not settable: Claude Opus 5.5 rejects temperature/top_p/top_k (400); provider default sampling",
+    "topP": "not settable (see temperature)",
+    "reasoning": "adaptive thinking is always on for this model and cannot be disabled; thinking parameter omitted; thinking display left at its default (omitted), so no reasoning text is requested or returned",
+    "effort": "high",
+    "maxOutputTokens": 32000,
+    "maxOutputTokensNote": "max_tokens caps thinking and visible output together",
+    "imageResolution": "not exposed; PNG sent at native size (Gate 4B images are at most 1568 px on the long side)",
+    "refusalFallbacks": "not enabled: a server-side fallback would answer with a different model",
+    "system": "none"
+  },
+  "promptSha256": "c5b71bf34ca13d92bb4e451b386aec8c5700e7cc0cd9c1ab539ce85f93d69188",
+  "imageSha256": "e2c0b88a3208db5586ed74be8890b508bb8f1ffe1a7f2aec9ce54099e2bf672c",
+  "requestBodySha256": "920b1d56cd0dc0dd6c0184ecf9d54e899e25cce53574c19b9407925a656fca31",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "base64",
+      "claude-opus-5-5",
+      "high",
+      "image",
+      "image/png",
+      "text",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-05T17:47:35.844Z",
+  "responseTimestamp": "2026-11-05T17:47:54.178Z",
+  "latencyMs": 18334,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "request-id": "req_011CgkCc1YWSzYiEUAnLW7kC"
+  },
+  "providerResponseId": "msg_011CgkCc1sbfyrxwmWsfVteN",
+  "finish": "end_turn",
+  "usage": {
+    "input_tokens": 2246,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1627,
+    "output_tokens_details": {
+      "thinking_tokens": 1275
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "rawResponse": {
+    "file": "raw/39-SPD190-appearance-bias-08.response.raw",
+    "sha256": "4a2f1eca8a93538f571156cc89581562276fa08dba44b86fd83d2272b8c2eca9",
+    "bytes": 6889,
+    "json": true
+  },
+  "visibleText": "**up**\n\n1. **Which panel is which.** The middle column of panels wraps into a tube. P08 is the top. P02 and the bottom strip together form one side wall. The other strip is the opposite side wall, and the large panel is the bottom. P06 is the end flap hinged to P08's right edge on the flat sheet. It folds down to form an end wall of the box.\n\n2. **Placing the box.** With P08 on top and P02 facing you, the flat sheet's \"up\" (towards P02) points towards you. Seen from above, the sheet is therefore turned 180°. The sheet's right edge becomes the box's left side, so P06 is the left end wall. It hangs down from its hinge with P08 along the top edge.\n\n3. **The logo.** Turning it 270° clockwise is the same as 90° anticlockwise, so on the flat sheet the logo's top points left. That is towards the crease shared with P08.\n\n4. **After folding.** That crease becomes the top edge of the left wall. Looking straight at the outside of P06, the logo's top points towards that top edge, which is up.",
+  "parsedAnswer": null,
+  "grade": {
+    "graderVersion": "dielinebench.gate4b.grader/1",
+    "answer": null,
+    "rule": "unparsed",
+    "strictFormat": false,
+    "correct": false
+  },
+  "retryHistory": []
+}

@@ -1,0 +1,41 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\"A\": \"crease\", \"B\": \"cut\", \"C\": \"both\", \"D\": \"neither\"}",
+            "thoughtSignature": "EvgJCvUJAWkUfRPDmhuyOV5Bx0U5YGHYyQGAZvpH7pDED5Uf/3nA+KRfhWcZbI3CptGTRPEx7Ma8OKn548uK3y0j0egttkd3DaPMv31z2mw3mrJD+Z3w28i4tbDNQ3AjZ8T2iUhyrrBnVAWJSEoMERA/eCxx1jUnouVpS/Hb2HS1dtx8reSzbItguHjzZ2ZQKCWGK1PlOifbyYaBJBwJqDyyt1dmazpy/ElSBTnxE2LWWM6yNnGtjKdn69Porxo9TxyaEudlMnnve0S6tSVzLwwK5wM1Y/3wdbf+al9zEsqP0xWfmUEyh3u8D/bJw2CEUAxe8ORkgInaK+4P2bKDhsvDgtch01vFygC0f95wXuvgIGtmmqu1nJouC31GZdlqnmYGE/kAsEP3Rje56/NlX11nXSClz+g75CG79DMNbUwRmxCPOuKAMzI37qF9O6y2V2H95QpfWQ7ORfOPResL6LS2svECC0TKxFtRT4pQeSxrNV35Ej0PHAbjNCn8+ymDr6klst3KstxXAu1UeU0w9fnGENmLwdjeFpINBFe0hUYk+jyok97nx0K/3R680Xljw9Fom0a0UOBT2//G3uG5wWI+qxhxgNaR+7u0KhXLveY+1+JY+w9rZqjVYC/+p6xtgpTUI0tk5uW7pd/8dpZydxQ6Tn8plLeZaPU2BXCEdT1FKHafZpoaZXAGezgbDt065OwOVnaCxN8GiLPMl7/PVhDIzXN2vF9feNffl7WKTzSioEMc9356g7nfGIyXSwbxT+vym6c//aeXKcXviumU5w44yRv5fqQFNOFBrsjFkH7OxEUyTbhTc/KUfqJBpoyQDw1AXrhBlXAFvK/iqlSkGHyjo4Q/J0IS6lVuby0lzj3237tahKKYswpNwSDRde4hcQfaqaCM2RC3V++/tp6C0mzReNkM8t/QPNRjjDGpujCs6EL0qcUrfy19uf9Mhl5nmBSnALNhwydwQWnFJrPlboWowDLGsloVIEsFFs0bXWPjlMsUHzqP5pnshOEuUX9o/rneogQyZ4wO08X8Pml+JR2jNoWQsNLuP235lHWTekZhGNzDnk3eHUiGbeRbXO3na3ywsXmjP6dKdvxj6p1YtJgtPnkXoCo6RrEKaJHMZYSB6PQCIq3T7Mwm3Y5575zM4cZNzIFIvsU+ZeFhreSlacpFUFmiHvvd+eflENLbg4rlG+1R8+7C+3gGbM1OZH2L43Sre++ULlnYm1SOeuCQDsfeo85ZHwDIoJf/eMLHmUHhw9DJLsloj9qXzO6SeAURMf1Oznut9tEXgSHNmJmP6NZbUXMpkosTRNW1jsYt8yiQMgheSrpSicLw/2aFs0ErZI4KXeSXNP+v92WVJVOXB7qbY7bt4UeEVibkTbLjgYhNxMb1Y14LqyMb4rgF4MCui91hV7SXphpiOIfdAiqNuADK4dktIRpRC6FN3MFeLrAqdtViiw3ipVHAk8rNpdyKFm+O7DWPoW5LN7I24i7whI0wHrrtw/W8Wru2EzAb78MmRvhejiTRKKTderSQ7WXtA/Av7bkk+jI41itXd5VsxkeqQjHldxl/VN3NjzyNe7eqP7JosGcO82Sw0R7IvfwNaSPUGEYplx/VAjzLo5RMLUPQbTKwxVT5ikVVOdC6m3StOuR3tzZ5MbPSTQtZ5R1M+r7Az48ucvF9QZ0KnrIxvWB/NZdZOxhb5YG+"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 1391,
+    "candidatesTokenCount": 28,
+    "totalTokenCount": 1734,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 311
+      },
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1080
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 28
+      }
+    ],
+    "thoughtsTokenCount": 315
+  },
+  "modelVersion": "gemini-4-argon",
+  "responseId": "cOXoaoL6IOCGz7IPsNre-Qk"
+}

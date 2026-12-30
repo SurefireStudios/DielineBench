@@ -1,0 +1,135 @@
+{
+  "runId": "RUN-gate3b-pilot5-openai-gpt-6-astra-20261102T201835Z",
+  "n": 4,
+  "caseId": "DB-P04",
+  "counterfactual": false,
+  "provider": "openai",
+  "requestedModel": "gpt-6-astra",
+  "resolvedModel": "gpt-6-astra",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Responses API, non-streaming, store: false (no server-side conversation state)",
+    "temperature": "not sent: not documented for GPT-6 Astra with reasoning; provider default sampling",
+    "topP": "not sent",
+    "reasoning": "reasoning.effort max (highest documented level for gpt-6-astra); no reasoning summary requested",
+    "effort": "max",
+    "maxOutputTokens": 128000,
+    "maxOutputTokensNote": "documented maximum for gpt-6-astra; caps reasoning and visible output together",
+    "imageResolution": "input_image detail \"original\" (documented for gpt-6-astra as preserving the image's dimensions)",
+    "system": "none (no instructions field)",
+    "transport": "node:https, 60 min timeout, no response-header timeout"
+  },
+  "promptSha256": "0b10b9a371e5576001d7610d158e717e846ded68c458c35986b3fe4718f111d4",
+  "imageSha256": "56a52f709e4324839faf1b61d193c19b07e1e0f81d3440e058ca3f04e2b94dfc",
+  "requestBodySha256": "af3e74f532f3199c1a987bb552df3d2232aeacde61b92b3fb44f23c9da4a6ab8",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "gpt-6-astra",
+      "input_image",
+      "input_text",
+      "max",
+      "original",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-02T20:19:26.959Z",
+  "responseTimestamp": "2026-11-02T20:19:39.075Z",
+  "latencyMs": 12116,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "x-request-id": "req_b1953bce8add48a8ae2ef59157994079"
+  },
+  "providerResponseId": "resp_0bd713ea4bb4b0a8016ae8f04f163087d0acb8e9f87f6dfd0d",
+  "finish": "completed",
+  "usage": {
+    "input_tokens": 1921,
+    "input_tokens_details": {
+      "cache_write_tokens": 1918,
+      "cached_tokens": 0
+    },
+    "output_tokens": 415,
+    "output_tokens_details": {
+      "reasoning_tokens": 373
+    },
+    "total_tokens": 2336
+  },
+  "rawResponse": {
+    "file": "raw/04-DB-P04.response.raw",
+    "sha256": "72ed485d9f70585bbb6609b381813ce2f773954c0d6c61d7a6a23c60f4db5154",
+    "bytes": 7936,
+    "json": true
+  },
+  "visibleText": "{\"A-B\":\"cut\",\"A-C\":\"fold\",\"B-D\":\"fold\",\"E-F\":\"cut\",\"E-G\":\"fold\",\"F-H\":\"fold\",\"C-G\":\"none\"}",
+  "parsedAnswer": {
+    "A-B": "cut",
+    "A-C": "fold",
+    "B-D": "fold",
+    "E-F": "cut",
+    "E-G": "fold",
+    "F-H": "fold",
+    "C-G": "none"
+  },
+  "grade": {
+    "caseId": "DB-P04",
+    "graderVersion": "dielinebench.pilot5.grader/2",
+    "responseStatus": "ok",
+    "parseMode": "raw",
+    "strictFormatCompliance": true,
+    "requirements": [
+      {
+        "id": "A-B",
+        "outcome": "correct",
+        "expected": "cut",
+        "given": "cut"
+      },
+      {
+        "id": "A-C",
+        "outcome": "correct",
+        "expected": "fold",
+        "given": "fold"
+      },
+      {
+        "id": "B-D",
+        "outcome": "correct",
+        "expected": "fold",
+        "given": "fold"
+      },
+      {
+        "id": "E-F",
+        "outcome": "correct",
+        "expected": "cut",
+        "given": "cut"
+      },
+      {
+        "id": "E-G",
+        "outcome": "correct",
+        "expected": "fold",
+        "given": "fold"
+      },
+      {
+        "id": "F-H",
+        "outcome": "correct",
+        "expected": "fold",
+        "given": "fold"
+      },
+      {
+        "id": "C-G",
+        "outcome": "correct",
+        "expected": "none",
+        "given": "none"
+      }
+    ],
+    "extraKeys": [],
+    "counts": {
+      "correct": 7,
+      "incorrect": 0,
+      "missing": 0,
+      "invalid": 0
+    },
+    "requirementAccuracy": 1,
+    "complete": true,
+    "findings": []
+  },
+  "strictFormatCompliance": true
+}

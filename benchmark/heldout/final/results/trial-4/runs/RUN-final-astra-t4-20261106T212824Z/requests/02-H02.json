@@ -1,0 +1,75 @@
+{
+  "runId": "RUN-final-astra-t4-20261106T212824Z",
+  "n": 2,
+  "trial": 4,
+  "taskId": "H02",
+  "model": "astra",
+  "provider": "openai",
+  "requestedModel": "gpt-6-astra",
+  "resolvedModel": "gpt-6-astra",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Responses API, non-streaming, store: false (no server-side conversation state)",
+    "temperature": "not sent: not documented for GPT-6 Astra with reasoning; provider default sampling",
+    "topP": "not sent",
+    "reasoning": "reasoning.effort max (highest documented level for gpt-6-astra); no reasoning summary requested",
+    "effort": "max",
+    "maxOutputTokens": 128000,
+    "maxOutputTokensNote": "documented maximum for gpt-6-astra; caps reasoning and visible output together",
+    "imageResolution": "input_image detail \"original\" (documented for gpt-6-astra as preserving the image's dimensions)",
+    "system": "none (no instructions field)",
+    "transport": "node:https, 60 min timeout, no response-header timeout"
+  },
+  "promptSha256": "bde38180c62a2cb0d5d70dcfee1af638e4c4c89e949433765b2cd080c89b6a76",
+  "imageSha256": "4ed343eed07f3dcbe56738cc2443643f8df1c6341b989bebc6555e504ffd2c15",
+  "requestBodySha256": "ce33570776fc6598a6be7fb159f63f2e72bb305b1cf637a019c9fa0962eea58d",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "gpt-6-astra",
+      "input_image",
+      "input_text",
+      "max",
+      "original",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-06T21:29:05.511Z",
+  "responseTimestamp": "2026-11-06T21:30:13.460Z",
+  "latencyMs": 67949,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "x-request-id": "req_4f8f9060404b42b2b10bde050cc6d2c2"
+  },
+  "providerResponseId": "resp_05158dfbfbca1883016aee46a19f4087d0b069435cd1ad444a",
+  "finish": "completed",
+  "usage": {
+    "input_tokens": 2079,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 2076
+    },
+    "output_tokens": 2139,
+    "output_tokens_details": {
+      "reasoning_tokens": 2070
+    },
+    "total_tokens": 4218
+  },
+  "rawResponse": {
+    "file": "raw/02-H02.response.raw",
+    "sha256": "ca16ddea85624f3a07c6133a394ece69ece80c97be4d144d3b913aaa2af0e1df",
+    "bytes": 33268,
+    "json": true
+  },
+  "visibleText": "The central strip wraps around to form the four side walls. With P12 on top and P06 at the front, P02 becomes the left side wall. Its arrow points away from P06, toward the back of the box—which is left when you look straight at P02 from outside.\n\nFinal answer: left",
+  "parsedAnswer": "left",
+  "grade": {
+    "graderVersion": "dielinebench.gate5.grader/2",
+    "answer": "left",
+    "rule": "final-line",
+    "strictFormat": true,
+    "valid": true,
+    "correct": true
+  },
+  "retryHistory": []
+}

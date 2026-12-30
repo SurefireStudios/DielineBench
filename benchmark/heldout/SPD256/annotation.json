@@ -1,0 +1,478 @@
+{
+  "schemaVersion": "dielinebench.gate4a.physical-annotation/1",
+  "designId": "SPD256",
+  "kit": {
+    "manifestSha256": "10ab5307329ceec01ec17a195391b24ee594f76e95d75750dbbc6f8ea98ac98d",
+    "oracleModelSha256": "fef6b2703df1b96b960f4411f02060352ce713896b253572c1c61f1677c43a2e"
+  },
+  "status": "in-progress",
+  "annotator": {
+    "name": "Stephen Fitzgerald",
+    "role": "human designer review (not a certified structural-packaging engineer)"
+  },
+  "date": "2026-11-05",
+  "material": {
+    "stock": null,
+    "note": "No physical sample was made (owner decision 2026-11-05). Values come from software proposals the owner confirmed from pictures."
+  },
+  "printScale": {
+    "paper": null,
+    "printedAtActualSize": "unknown",
+    "squareMeasuredMm": null,
+    "barMeasuredMm": null
+  },
+  "folds": {
+    "F01": {
+      "folded": "unknown",
+      "direction": "unknown",
+      "angle": "unknown",
+      "customAngleDeg": null,
+      "confidence": "unknown",
+      "note": "Small lock tabs and feet (P01–P03, P10, P11, P17, P18, P25–P27): hidden once assembled, and the dieline does not fix how they lock. Left unknown; no task uses them."
+    },
+    "F02": {
+      "folded": "unknown",
+      "direction": "unknown",
+      "angle": "unknown",
+      "customAngleDeg": null,
+      "confidence": "unknown",
+      "note": "Small lock tabs and feet (P01–P03, P10, P11, P17, P18, P25–P27): hidden once assembled, and the dieline does not fix how they lock. Left unknown; no task uses them."
+    },
+    "F03": {
+      "folded": "unknown",
+      "direction": "unknown",
+      "angle": "unknown",
+      "customAngleDeg": null,
+      "confidence": "unknown",
+      "note": "Small lock tabs and feet (P01–P03, P10, P11, P17, P18, P25–P27): hidden once assembled, and the dieline does not fix how they lock. Left unknown; no task uses them."
+    },
+    "F04": {
+      "folded": "yes",
+      "direction": "mountain",
+      "angle": "custom",
+      "customAngleDeg": 154.52,
+      "confidence": "probable",
+      "note": "S3: software proposal confirmed by the owner from pictures on 2026-11-05; no physical sample was made"
+    },
+    "F05": {
+      "folded": "unknown",
+      "direction": "unknown",
+      "angle": "unknown",
+      "customAngleDeg": null,
+      "confidence": "unknown",
+      "note": "Corner webs (P06–P09, P19–P22): they fold flat inside the tray, but the dieline allows them to lie against either the end or the side walls. Left unknown; no task uses them."
+    },
+    "F06": {
+      "folded": "unknown",
+      "direction": "unknown",
+      "angle": "unknown",
+      "customAngleDeg": null,
+      "confidence": "unknown",
+      "note": "Corner webs (P06–P09, P19–P22): they fold flat inside the tray, but the dieline allows them to lie against either the end or the side walls. Left unknown; no task uses them."
+    },
+    "F07": {
+      "folded": "yes",
+      "direction": "mountain",
+      "angle": "90",
+      "customAngleDeg": null,
+      "confidence": "probable",
+      "note": "S1: software proposal confirmed by the owner from pictures on 2026-11-05; no physical sample was made"
+    },
+    "F08A": {
+      "folded": "unknown",
+      "direction": "unknown",
+      "angle": "unknown",
+      "customAngleDeg": null,
+      "confidence": "unknown",
+      "note": "Small lock tabs and feet (P01–P03, P10, P11, P17, P18, P25–P27): hidden once assembled, and the dieline does not fix how they lock. Left unknown; no task uses them."
+    },
+    "F08B": {
+      "folded": "unknown",
+      "direction": "unknown",
+      "angle": "unknown",
+      "customAngleDeg": null,
+      "confidence": "unknown",
+      "note": "Corner webs (P06–P09, P19–P22): they fold flat inside the tray, but the dieline allows them to lie against either the end or the side walls. Left unknown; no task uses them."
+    },
+    "F09A": {
+      "folded": "unknown",
+      "direction": "unknown",
+      "angle": "unknown",
+      "customAngleDeg": null,
+      "confidence": "unknown",
+      "note": "Corner webs (P06–P09, P19–P22): they fold flat inside the tray, but the dieline allows them to lie against either the end or the side walls. Left unknown; no task uses them."
+    },
+    "F09B": {
+      "folded": "unknown",
+      "direction": "unknown",
+      "angle": "unknown",
+      "customAngleDeg": null,
+      "confidence": "unknown",
+      "note": "Small lock tabs and feet (P01–P03, P10, P11, P17, P18, P25–P27): hidden once assembled, and the dieline does not fix how they lock. Left unknown; no task uses them."
+    },
+    "F10": {
+      "folded": "yes",
+      "direction": "mountain",
+      "angle": "180",
+      "customAngleDeg": null,
+      "confidence": "probable",
+      "note": "S2: software proposal confirmed by the owner from pictures on 2026-11-05; no physical sample was made"
+    },
+    "F11": {
+      "folded": "yes",
+      "direction": "mountain",
+      "angle": "180",
+      "customAngleDeg": null,
+      "confidence": "probable",
+      "note": "S2: software proposal confirmed by the owner from pictures on 2026-11-05; no physical sample was made"
+    },
+    "F12A": {
+      "folded": "unknown",
+      "direction": "unknown",
+      "angle": "unknown",
+      "customAngleDeg": null,
+      "confidence": "unknown",
+      "note": "Corner webs (P06–P09, P19–P22): they fold flat inside the tray, but the dieline allows them to lie against either the end or the side walls. Left unknown; no task uses them."
+    },
+    "F12B": {
+      "folded": "unknown",
+      "direction": "unknown",
+      "angle": "unknown",
+      "customAngleDeg": null,
+      "confidence": "unknown",
+      "note": "Corner contacts under 3 pt long: not hinges (they crush or tear when the corner is formed). Left unknown."
+    },
+    "F12C": {
+      "folded": "yes",
+      "direction": "mountain",
+      "angle": "90",
+      "customAngleDeg": null,
+      "confidence": "probable",
+      "note": "S1: software proposal confirmed by the owner from pictures on 2026-11-05; no physical sample was made"
+    },
+    "F12D": {
+      "folded": "unknown",
+      "direction": "unknown",
+      "angle": "unknown",
+      "customAngleDeg": null,
+      "confidence": "unknown",
+      "note": "Corner contacts under 3 pt long: not hinges (they crush or tear when the corner is formed). Left unknown."
+    },
+    "F12E": {
+      "folded": "unknown",
+      "direction": "unknown",
+      "angle": "unknown",
+      "customAngleDeg": null,
+      "confidence": "unknown",
+      "note": "Corner webs (P06–P09, P19–P22): they fold flat inside the tray, but the dieline allows them to lie against either the end or the side walls. Left unknown; no task uses them."
+    },
+    "F13A": {
+      "folded": "unknown",
+      "direction": "unknown",
+      "angle": "unknown",
+      "customAngleDeg": null,
+      "confidence": "unknown",
+      "note": "Corner webs (P06–P09, P19–P22): they fold flat inside the tray, but the dieline allows them to lie against either the end or the side walls. Left unknown; no task uses them."
+    },
+    "F13B": {
+      "folded": "unknown",
+      "direction": "unknown",
+      "angle": "unknown",
+      "customAngleDeg": null,
+      "confidence": "unknown",
+      "note": "Corner contacts under 3 pt long: not hinges (they crush or tear when the corner is formed). Left unknown."
+    },
+    "F13C": {
+      "folded": "yes",
+      "direction": "mountain",
+      "angle": "90",
+      "customAngleDeg": null,
+      "confidence": "probable",
+      "note": "S1: software proposal confirmed by the owner from pictures on 2026-11-05; no physical sample was made"
+    },
+    "F13D": {
+      "folded": "unknown",
+      "direction": "unknown",
+      "angle": "unknown",
+      "customAngleDeg": null,
+      "confidence": "unknown",
+      "note": "Corner contacts under 3 pt long: not hinges (they crush or tear when the corner is formed). Left unknown."
+    },
+    "F13E": {
+      "folded": "unknown",
+      "direction": "unknown",
+      "angle": "unknown",
+      "customAngleDeg": null,
+      "confidence": "unknown",
+      "note": "Corner webs (P06–P09, P19–P22): they fold flat inside the tray, but the dieline allows them to lie against either the end or the side walls. Left unknown; no task uses them."
+    },
+    "F14A": {
+      "folded": "unknown",
+      "direction": "unknown",
+      "angle": "unknown",
+      "customAngleDeg": null,
+      "confidence": "unknown",
+      "note": "Small lock tabs and feet (P01–P03, P10, P11, P17, P18, P25–P27): hidden once assembled, and the dieline does not fix how they lock. Left unknown; no task uses them."
+    },
+    "F14B": {
+      "folded": "unknown",
+      "direction": "unknown",
+      "angle": "unknown",
+      "customAngleDeg": null,
+      "confidence": "unknown",
+      "note": "Corner webs (P06–P09, P19–P22): they fold flat inside the tray, but the dieline allows them to lie against either the end or the side walls. Left unknown; no task uses them."
+    },
+    "F15A": {
+      "folded": "unknown",
+      "direction": "unknown",
+      "angle": "unknown",
+      "customAngleDeg": null,
+      "confidence": "unknown",
+      "note": "Small lock tabs and feet (P01–P03, P10, P11, P17, P18, P25–P27): hidden once assembled, and the dieline does not fix how they lock. Left unknown; no task uses them."
+    },
+    "F15B": {
+      "folded": "unknown",
+      "direction": "unknown",
+      "angle": "unknown",
+      "customAngleDeg": null,
+      "confidence": "unknown",
+      "note": "Corner webs (P06–P09, P19–P22): they fold flat inside the tray, but the dieline allows them to lie against either the end or the side walls. Left unknown; no task uses them."
+    },
+    "F16": {
+      "folded": "yes",
+      "direction": "mountain",
+      "angle": "90",
+      "customAngleDeg": null,
+      "confidence": "probable",
+      "note": "S1: software proposal confirmed by the owner from pictures on 2026-11-05; no physical sample was made"
+    },
+    "F17": {
+      "folded": "unknown",
+      "direction": "unknown",
+      "angle": "unknown",
+      "customAngleDeg": null,
+      "confidence": "unknown",
+      "note": "Corner webs (P06–P09, P19–P22): they fold flat inside the tray, but the dieline allows them to lie against either the end or the side walls. Left unknown; no task uses them."
+    },
+    "F18": {
+      "folded": "unknown",
+      "direction": "unknown",
+      "angle": "unknown",
+      "customAngleDeg": null,
+      "confidence": "unknown",
+      "note": "Corner webs (P06–P09, P19–P22): they fold flat inside the tray, but the dieline allows them to lie against either the end or the side walls. Left unknown; no task uses them."
+    },
+    "F19": {
+      "folded": "yes",
+      "direction": "mountain",
+      "angle": "custom",
+      "customAngleDeg": 156.83,
+      "confidence": "probable",
+      "note": "S3: software proposal confirmed by the owner from pictures on 2026-11-05; no physical sample was made"
+    },
+    "F20": {
+      "folded": "unknown",
+      "direction": "unknown",
+      "angle": "unknown",
+      "customAngleDeg": null,
+      "confidence": "unknown",
+      "note": "Small lock tabs and feet (P01–P03, P10, P11, P17, P18, P25–P27): hidden once assembled, and the dieline does not fix how they lock. Left unknown; no task uses them."
+    },
+    "F21": {
+      "folded": "unknown",
+      "direction": "unknown",
+      "angle": "unknown",
+      "customAngleDeg": null,
+      "confidence": "unknown",
+      "note": "Small lock tabs and feet (P01–P03, P10, P11, P17, P18, P25–P27): hidden once assembled, and the dieline does not fix how they lock. Left unknown; no task uses them."
+    },
+    "F22": {
+      "folded": "unknown",
+      "direction": "unknown",
+      "angle": "unknown",
+      "customAngleDeg": null,
+      "confidence": "unknown",
+      "note": "Small lock tabs and feet (P01–P03, P10, P11, P17, P18, P25–P27): hidden once assembled, and the dieline does not fix how they lock. Left unknown; no task uses them."
+    }
+  },
+  "panels": {
+    "P01": {
+      "printedFace": "unknown",
+      "arrowDirection": "unknown",
+      "finalFace": "unknown",
+      "note": null
+    },
+    "P02": {
+      "printedFace": "unknown",
+      "arrowDirection": "unknown",
+      "finalFace": "unknown",
+      "note": null
+    },
+    "P03": {
+      "printedFace": "unknown",
+      "arrowDirection": "unknown",
+      "finalFace": "unknown",
+      "note": null
+    },
+    "P04": {
+      "printedFace": "unknown",
+      "arrowDirection": "unknown",
+      "finalFace": "unknown",
+      "note": null
+    },
+    "P05": {
+      "printedFace": "unknown",
+      "arrowDirection": "unknown",
+      "finalFace": "unknown",
+      "note": null
+    },
+    "P06": {
+      "printedFace": "unknown",
+      "arrowDirection": "unknown",
+      "finalFace": "unknown",
+      "note": null
+    },
+    "P07": {
+      "printedFace": "unknown",
+      "arrowDirection": "unknown",
+      "finalFace": "unknown",
+      "note": null
+    },
+    "P08": {
+      "printedFace": "unknown",
+      "arrowDirection": "unknown",
+      "finalFace": "unknown",
+      "note": null
+    },
+    "P09": {
+      "printedFace": "unknown",
+      "arrowDirection": "unknown",
+      "finalFace": "unknown",
+      "note": null
+    },
+    "P10": {
+      "printedFace": "unknown",
+      "arrowDirection": "unknown",
+      "finalFace": "unknown",
+      "note": null
+    },
+    "P11": {
+      "printedFace": "unknown",
+      "arrowDirection": "unknown",
+      "finalFace": "unknown",
+      "note": null
+    },
+    "P12": {
+      "printedFace": "exterior",
+      "arrowDirection": "unknown",
+      "finalFace": "bottom",
+      "note": "S4: software proposal confirmed by the owner from pictures on 2026-11-05; no physical sample was made"
+    },
+    "P13": {
+      "printedFace": "unknown",
+      "arrowDirection": "unknown",
+      "finalFace": "unknown",
+      "note": null
+    },
+    "P14": {
+      "printedFace": "unknown",
+      "arrowDirection": "unknown",
+      "finalFace": "unknown",
+      "note": null
+    },
+    "P15": {
+      "printedFace": "unknown",
+      "arrowDirection": "unknown",
+      "finalFace": "unknown",
+      "note": null
+    },
+    "P16": {
+      "printedFace": "unknown",
+      "arrowDirection": "unknown",
+      "finalFace": "unknown",
+      "note": null
+    },
+    "P17": {
+      "printedFace": "unknown",
+      "arrowDirection": "unknown",
+      "finalFace": "unknown",
+      "note": null
+    },
+    "P18": {
+      "printedFace": "unknown",
+      "arrowDirection": "unknown",
+      "finalFace": "unknown",
+      "note": null
+    },
+    "P19": {
+      "printedFace": "unknown",
+      "arrowDirection": "unknown",
+      "finalFace": "unknown",
+      "note": null
+    },
+    "P20": {
+      "printedFace": "unknown",
+      "arrowDirection": "unknown",
+      "finalFace": "unknown",
+      "note": null
+    },
+    "P21": {
+      "printedFace": "unknown",
+      "arrowDirection": "unknown",
+      "finalFace": "unknown",
+      "note": null
+    },
+    "P22": {
+      "printedFace": "unknown",
+      "arrowDirection": "unknown",
+      "finalFace": "unknown",
+      "note": null
+    },
+    "P23": {
+      "printedFace": "exterior",
+      "arrowDirection": "unknown",
+      "finalFace": "front",
+      "note": "S4: software proposal confirmed by the owner from pictures on 2026-11-05; no physical sample was made"
+    },
+    "P24": {
+      "printedFace": "unknown",
+      "arrowDirection": "unknown",
+      "finalFace": "unknown",
+      "note": null
+    },
+    "P25": {
+      "printedFace": "unknown",
+      "arrowDirection": "unknown",
+      "finalFace": "unknown",
+      "note": null
+    },
+    "P26": {
+      "printedFace": "unknown",
+      "arrowDirection": "unknown",
+      "finalFace": "unknown",
+      "note": null
+    },
+    "P27": {
+      "printedFace": "unknown",
+      "arrowDirection": "unknown",
+      "finalFace": "unknown",
+      "note": null
+    }
+  },
+  "relations": [],
+  "assembly": {
+    "steps": []
+  },
+  "photos": {
+    "flatBeforeCutting": [],
+    "cutAndScored": [],
+    "partlyAssembled": [],
+    "assembledFront": [],
+    "assembledBack": [],
+    "assembledTop": [],
+    "assembledBottom": [],
+    "perspective": [],
+    "other": []
+  },
+  "notes": "Proposal v1. Answers: S1 yes, S2 yes, S3 yes, S4 yes."
+}

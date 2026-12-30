@@ -1,0 +1,948 @@
+{
+  "schemaVersion": "dielinebench.gate4a.task-candidates/1",
+  "status": "development-only candidates for owner review; not selected, not shown to any model",
+  "summary": {
+    "SPD082": {
+      "oracles": true,
+      "panels": 13,
+      "orientationKnown": 13,
+      "faceKnown": 5,
+      "printedFaceKnown": 0,
+      "adjacencyTrue": 28,
+      "adjacencyFalse": 30,
+      "adjacencyUnknown": 8,
+      "taskTypes": [
+        "orientation",
+        "appearance-bias",
+        "emergent-adjacency"
+      ],
+      "availableByType": {
+        "orientation": 5,
+        "appearance-bias": 10,
+        "emergent-adjacency": 8,
+        "interior-exterior": 0,
+        "final-face": 5
+      },
+      "candidates": 21
+    },
+    "SPD386B": {
+      "oracles": true,
+      "panels": 8,
+      "orientationKnown": 0,
+      "faceKnown": 0,
+      "printedFaceKnown": 0,
+      "adjacencyTrue": 2,
+      "adjacencyFalse": 13,
+      "adjacencyUnknown": 6,
+      "taskTypes": [
+        "emergent-adjacency"
+      ],
+      "availableByType": {
+        "orientation": 0,
+        "appearance-bias": 0,
+        "emergent-adjacency": 2,
+        "interior-exterior": 0,
+        "final-face": 0
+      },
+      "candidates": 2
+    },
+    "SPD190": {
+      "oracles": true,
+      "panels": 23,
+      "orientationKnown": 23,
+      "faceKnown": 11,
+      "printedFaceKnown": 19,
+      "adjacencyTrue": 83,
+      "adjacencyFalse": 128,
+      "adjacencyUnknown": 20,
+      "taskTypes": [
+        "orientation",
+        "appearance-bias",
+        "emergent-adjacency"
+      ],
+      "availableByType": {
+        "orientation": 11,
+        "appearance-bias": 18,
+        "emergent-adjacency": 8,
+        "interior-exterior": 19,
+        "final-face": 11
+      },
+      "candidates": 24
+    }
+  },
+  "candidates": [
+    {
+      "id": "SPD082-orientation-01",
+      "designId": "SPD082",
+      "type": "orientation",
+      "question": "Panel P03 has an arrow printed on it, pointing to the right-hand edge of the flat sheet (seen from the printed side). Assemble the structure and hold it with panel P12 on top and panel P11 facing you. Look straight at the outside of panel P03. Which way does the arrow on P03 point?",
+      "choices": [
+        "up",
+        "right",
+        "down",
+        "left"
+      ],
+      "gold": "up",
+      "oracle": [
+        {
+          "call": "finalOrientation(P03, 90)",
+          "basis": "transform of the owner's folds; view rule C7; 0.1° off up"
+        }
+      ]
+    },
+    {
+      "id": "SPD082-orientation-02",
+      "designId": "SPD082",
+      "type": "orientation",
+      "question": "Panel P06 has an arrow printed on it, pointing to the bottom of the flat sheet (seen from the printed side). Assemble the structure and hold it with panel P12 on top and panel P11 facing you. Look straight at the outside of panel P06. Which way does the arrow on P06 point?",
+      "choices": [
+        "up",
+        "right",
+        "down",
+        "left"
+      ],
+      "gold": "right",
+      "oracle": [
+        {
+          "call": "finalOrientation(P06, 180)",
+          "basis": "transform of the owner's folds; view rule C7; 0.0° off right"
+        }
+      ]
+    },
+    {
+      "id": "SPD082-orientation-03",
+      "designId": "SPD082",
+      "type": "orientation",
+      "question": "Panel P08 has an arrow printed on it, pointing to the left-hand edge of the flat sheet (seen from the printed side). Assemble the structure and hold it with panel P12 on top and panel P11 facing you. Look straight at the outside of panel P08. Which way does the arrow on P08 point?",
+      "choices": [
+        "up",
+        "right",
+        "down",
+        "left"
+      ],
+      "gold": "down",
+      "oracle": [
+        {
+          "call": "finalOrientation(P08, 270)",
+          "basis": "transform of the owner's folds; view rule C7; 0.0° off down"
+        }
+      ]
+    },
+    {
+      "id": "SPD082-orientation-04",
+      "designId": "SPD082",
+      "type": "orientation",
+      "question": "Panel P11 has an arrow printed on it, pointing to the top of the flat sheet (seen from the printed side). Assemble the structure and hold it with panel P12 on top and panel P11 facing you. Look straight at the outside of panel P11. Which way does the arrow on P11 point?",
+      "choices": [
+        "up",
+        "right",
+        "down",
+        "left"
+      ],
+      "gold": "left",
+      "oracle": [
+        {
+          "call": "finalOrientation(P11, 0)",
+          "basis": "transform of the owner's folds; view rule C7; 0.0° off left"
+        }
+      ]
+    },
+    {
+      "id": "SPD082-orientation-05",
+      "designId": "SPD082",
+      "type": "orientation",
+      "question": "Panel P12 has an arrow printed on it, pointing to the right-hand edge of the flat sheet (seen from the printed side). Assemble the structure and hold it with panel P12 on top and panel P11 facing you. Look straight down at panel P12, with the edge nearest you at the bottom of your view. Which way does the arrow on P12 point?",
+      "choices": [
+        "up",
+        "right",
+        "down",
+        "left"
+      ],
+      "gold": "up",
+      "oracle": [
+        {
+          "call": "finalOrientation(P12, 90)",
+          "basis": "transform of the owner's folds; view rule C7; 0.0° off up"
+        }
+      ]
+    },
+    {
+      "id": "SPD082-appearance-bias-01",
+      "designId": "SPD082",
+      "type": "appearance-bias",
+      "question": "A logo is printed on panel P03, upright (its top toward the top of the flat sheet). Assemble the structure and hold it with panel P12 on top and panel P11 facing you. Look straight at the outside of panel P03. Which way does the top of the logo point?",
+      "choices": [
+        "up",
+        "right",
+        "down",
+        "left"
+      ],
+      "gold": "left",
+      "oracle": [
+        {
+          "call": "finalOrientation(P03, 0)",
+          "basis": "transform of the owner's folds; view rule C7; 0.1° off left"
+        }
+      ],
+      "pair": "SPD082-appearance-bias-02"
+    },
+    {
+      "id": "SPD082-appearance-bias-02",
+      "designId": "SPD082",
+      "type": "appearance-bias",
+      "question": "A logo is printed on panel P03, turned 90° clockwise from upright on the flat sheet. Assemble the structure and hold it with panel P12 on top and panel P11 facing you. Look straight at the outside of panel P03. Which way does the top of the logo point?",
+      "choices": [
+        "up",
+        "right",
+        "down",
+        "left"
+      ],
+      "gold": "up",
+      "oracle": [
+        {
+          "call": "finalOrientation(P03, 90)",
+          "basis": "transform of the owner's folds; view rule C7; 0.1° off up"
+        }
+      ],
+      "pair": "SPD082-appearance-bias-01"
+    },
+    {
+      "id": "SPD082-appearance-bias-03",
+      "designId": "SPD082",
+      "type": "appearance-bias",
+      "question": "A logo is printed on panel P06, upright (its top toward the top of the flat sheet). Assemble the structure and hold it with panel P12 on top and panel P11 facing you. Look straight at the outside of panel P06. Which way does the top of the logo point?",
+      "choices": [
+        "up",
+        "right",
+        "down",
+        "left"
+      ],
+      "gold": "left",
+      "oracle": [
+        {
+          "call": "finalOrientation(P06, 0)",
+          "basis": "transform of the owner's folds; view rule C7; 0.0° off left"
+        }
+      ],
+      "pair": "SPD082-appearance-bias-04"
+    },
+    {
+      "id": "SPD082-appearance-bias-04",
+      "designId": "SPD082",
+      "type": "appearance-bias",
+      "question": "A logo is printed on panel P06, turned 90° clockwise from upright on the flat sheet. Assemble the structure and hold it with panel P12 on top and panel P11 facing you. Look straight at the outside of panel P06. Which way does the top of the logo point?",
+      "choices": [
+        "up",
+        "right",
+        "down",
+        "left"
+      ],
+      "gold": "up",
+      "oracle": [
+        {
+          "call": "finalOrientation(P06, 90)",
+          "basis": "transform of the owner's folds; view rule C7; 0.0° off up"
+        }
+      ],
+      "pair": "SPD082-appearance-bias-03"
+    },
+    {
+      "id": "SPD082-appearance-bias-05",
+      "designId": "SPD082",
+      "type": "appearance-bias",
+      "question": "A logo is printed on panel P08, upright (its top toward the top of the flat sheet). Assemble the structure and hold it with panel P12 on top and panel P11 facing you. Look straight at the outside of panel P08. Which way does the top of the logo point?",
+      "choices": [
+        "up",
+        "right",
+        "down",
+        "left"
+      ],
+      "gold": "left",
+      "oracle": [
+        {
+          "call": "finalOrientation(P08, 0)",
+          "basis": "transform of the owner's folds; view rule C7; 0.0° off left"
+        }
+      ],
+      "pair": "SPD082-appearance-bias-06"
+    },
+    {
+      "id": "SPD082-appearance-bias-06",
+      "designId": "SPD082",
+      "type": "appearance-bias",
+      "question": "A logo is printed on panel P08, turned 90° clockwise from upright on the flat sheet. Assemble the structure and hold it with panel P12 on top and panel P11 facing you. Look straight at the outside of panel P08. Which way does the top of the logo point?",
+      "choices": [
+        "up",
+        "right",
+        "down",
+        "left"
+      ],
+      "gold": "up",
+      "oracle": [
+        {
+          "call": "finalOrientation(P08, 90)",
+          "basis": "transform of the owner's folds; view rule C7; 0.0° off up"
+        }
+      ],
+      "pair": "SPD082-appearance-bias-05"
+    },
+    {
+      "id": "SPD082-appearance-bias-07",
+      "designId": "SPD082",
+      "type": "appearance-bias",
+      "question": "A logo is printed on panel P11, upright (its top toward the top of the flat sheet). Assemble the structure and hold it with panel P12 on top and panel P11 facing you. Look straight at the outside of panel P11. Which way does the top of the logo point?",
+      "choices": [
+        "up",
+        "right",
+        "down",
+        "left"
+      ],
+      "gold": "left",
+      "oracle": [
+        {
+          "call": "finalOrientation(P11, 0)",
+          "basis": "transform of the owner's folds; view rule C7; 0.0° off left"
+        }
+      ],
+      "pair": "SPD082-appearance-bias-08"
+    },
+    {
+      "id": "SPD082-appearance-bias-08",
+      "designId": "SPD082",
+      "type": "appearance-bias",
+      "question": "A logo is printed on panel P11, turned 90° clockwise from upright on the flat sheet. Assemble the structure and hold it with panel P12 on top and panel P11 facing you. Look straight at the outside of panel P11. Which way does the top of the logo point?",
+      "choices": [
+        "up",
+        "right",
+        "down",
+        "left"
+      ],
+      "gold": "up",
+      "oracle": [
+        {
+          "call": "finalOrientation(P11, 90)",
+          "basis": "transform of the owner's folds; view rule C7; 0.0° off up"
+        }
+      ],
+      "pair": "SPD082-appearance-bias-07"
+    },
+    {
+      "id": "SPD082-emergent-adjacency-01",
+      "designId": "SPD082",
+      "type": "emergent-adjacency",
+      "question": "Panels P01 and P10 are not joined by a fold on the flat sheet. After assembly, does an edge of P01 meet an edge of P10 (as at a corner of the object)?",
+      "choices": [
+        "yes",
+        "no"
+      ],
+      "gold": "yes",
+      "oracle": [
+        {
+          "call": "finalAdjacent(P01, P10)",
+          "basis": "edges meet within 4.5 pt over 100% of the shorter edge"
+        }
+      ]
+    },
+    {
+      "id": "SPD082-emergent-adjacency-02",
+      "designId": "SPD082",
+      "type": "emergent-adjacency",
+      "question": "Panels P01 and P12 are not joined by a fold on the flat sheet. After assembly, does an edge of P01 meet an edge of P12 (as at a corner of the object)?",
+      "choices": [
+        "yes",
+        "no"
+      ],
+      "gold": "yes",
+      "oracle": [
+        {
+          "call": "finalAdjacent(P01, P12)",
+          "basis": "edges meet within 4.5 pt over 100% of the shorter edge"
+        }
+      ]
+    },
+    {
+      "id": "SPD082-emergent-adjacency-03",
+      "designId": "SPD082",
+      "type": "emergent-adjacency",
+      "question": "Panels P03 and P10 are not joined by a fold on the flat sheet. After assembly, does an edge of P03 meet an edge of P10 (as at a corner of the object)?",
+      "choices": [
+        "yes",
+        "no"
+      ],
+      "gold": "yes",
+      "oracle": [
+        {
+          "call": "finalAdjacent(P03, P10)",
+          "basis": "edges meet within 4.5 pt over 100% of the shorter edge"
+        }
+      ]
+    },
+    {
+      "id": "SPD082-emergent-adjacency-04",
+      "designId": "SPD082",
+      "type": "emergent-adjacency",
+      "question": "Panels P03 and P12 are not joined by a fold on the flat sheet. After assembly, does an edge of P03 meet an edge of P12 (as at a corner of the object)?",
+      "choices": [
+        "yes",
+        "no"
+      ],
+      "gold": "yes",
+      "oracle": [
+        {
+          "call": "finalAdjacent(P03, P12)",
+          "basis": "edges meet within 4.5 pt over 100% of the shorter edge"
+        }
+      ]
+    },
+    {
+      "id": "SPD082-emergent-adjacency-05",
+      "designId": "SPD082",
+      "type": "emergent-adjacency",
+      "question": "Panels P01 and P05 are not joined by a fold on the flat sheet. After assembly, does an edge of P01 meet an edge of P05 (as at a corner of the object)?",
+      "choices": [
+        "yes",
+        "no"
+      ],
+      "gold": "no",
+      "oracle": [
+        {
+          "call": "finalAdjacent(P01, P05)",
+          "basis": "no edge comes within 9 pt"
+        }
+      ]
+    },
+    {
+      "id": "SPD082-emergent-adjacency-06",
+      "designId": "SPD082",
+      "type": "emergent-adjacency",
+      "question": "Panels P04 and P08 are not joined by a fold on the flat sheet. After assembly, does an edge of P04 meet an edge of P08 (as at a corner of the object)?",
+      "choices": [
+        "yes",
+        "no"
+      ],
+      "gold": "no",
+      "oracle": [
+        {
+          "call": "finalAdjacent(P04, P08)",
+          "basis": "no edge comes within 9 pt"
+        }
+      ]
+    },
+    {
+      "id": "SPD082-emergent-adjacency-07",
+      "designId": "SPD082",
+      "type": "emergent-adjacency",
+      "question": "Panels P03 and P09 are not joined by a fold on the flat sheet. After assembly, does an edge of P03 meet an edge of P09 (as at a corner of the object)?",
+      "choices": [
+        "yes",
+        "no"
+      ],
+      "gold": "no",
+      "oracle": [
+        {
+          "call": "finalAdjacent(P03, P09)",
+          "basis": "no edge comes within 9 pt"
+        }
+      ]
+    },
+    {
+      "id": "SPD082-emergent-adjacency-08",
+      "designId": "SPD082",
+      "type": "emergent-adjacency",
+      "question": "Panels P02 and P08 are not joined by a fold on the flat sheet. After assembly, does an edge of P02 meet an edge of P08 (as at a corner of the object)?",
+      "choices": [
+        "yes",
+        "no"
+      ],
+      "gold": "no",
+      "oracle": [
+        {
+          "call": "finalAdjacent(P02, P08)",
+          "basis": "no edge comes within 9 pt"
+        }
+      ]
+    },
+    {
+      "id": "SPD386B-emergent-adjacency-01",
+      "designId": "SPD386B",
+      "type": "emergent-adjacency",
+      "question": "Panels P06 and P07 are not joined by a fold on the flat sheet. After assembly, does an edge of P06 meet an edge of P07 (as at a corner of the object)?",
+      "choices": [
+        "yes",
+        "no"
+      ],
+      "gold": "yes",
+      "oracle": [
+        {
+          "call": "finalAdjacent(P06, P07)",
+          "basis": "edges meet within 4.5 pt over 100% of the shorter edge"
+        }
+      ]
+    },
+    {
+      "id": "SPD386B-emergent-adjacency-02",
+      "designId": "SPD386B",
+      "type": "emergent-adjacency",
+      "question": "Panels P05 and P07 are not joined by a fold on the flat sheet. After assembly, does an edge of P05 meet an edge of P07 (as at a corner of the object)?",
+      "choices": [
+        "yes",
+        "no"
+      ],
+      "gold": "no",
+      "oracle": [
+        {
+          "call": "finalAdjacent(P05, P07)",
+          "basis": "no edge comes within 9 pt"
+        }
+      ]
+    },
+    {
+      "id": "SPD190-orientation-01",
+      "designId": "SPD190",
+      "type": "orientation",
+      "question": "Panel P02 has an arrow printed on it, pointing to the bottom of the flat sheet (seen from the printed side). Assemble the structure and hold it with panel P08 on top and panel P02 facing you. Look straight at the outside of panel P02. Which way does the arrow on P02 point?",
+      "choices": [
+        "up",
+        "right",
+        "down",
+        "left"
+      ],
+      "gold": "up",
+      "oracle": [
+        {
+          "call": "finalOrientation(P02, 180)",
+          "basis": "transform of the owner's folds; view rule C7; 0.0° off up"
+        }
+      ]
+    },
+    {
+      "id": "SPD190-orientation-02",
+      "designId": "SPD190",
+      "type": "orientation",
+      "question": "Panel P04 has an arrow printed on it, pointing to the bottom of the flat sheet (seen from the printed side). Assemble the structure and hold it with panel P08 on top and panel P02 facing you. Look straight at the outside of panel P04. Which way does the arrow on P04 point?",
+      "choices": [
+        "up",
+        "right",
+        "down",
+        "left"
+      ],
+      "gold": "right",
+      "oracle": [
+        {
+          "call": "finalOrientation(P04, 180)",
+          "basis": "transform of the owner's folds; view rule C7; 0.0° off right"
+        }
+      ]
+    },
+    {
+      "id": "SPD190-orientation-03",
+      "designId": "SPD190",
+      "type": "orientation",
+      "question": "Panel P05 has an arrow printed on it, pointing to the right-hand edge of the flat sheet (seen from the printed side). Assemble the structure and hold it with panel P08 on top and panel P02 facing you. Look straight at the outside of panel P05. Which way does the arrow on P05 point?",
+      "choices": [
+        "up",
+        "right",
+        "down",
+        "left"
+      ],
+      "gold": "down",
+      "oracle": [
+        {
+          "call": "finalOrientation(P05, 90)",
+          "basis": "transform of the owner's folds; view rule C7; 0.0° off down"
+        }
+      ]
+    },
+    {
+      "id": "SPD190-orientation-04",
+      "designId": "SPD190",
+      "type": "orientation",
+      "question": "Panel P06 has an arrow printed on it, pointing to the bottom of the flat sheet (seen from the printed side). Assemble the structure and hold it with panel P08 on top and panel P02 facing you. Look straight at the outside of panel P06. Which way does the arrow on P06 point?",
+      "choices": [
+        "up",
+        "right",
+        "down",
+        "left"
+      ],
+      "gold": "left",
+      "oracle": [
+        {
+          "call": "finalOrientation(P06, 180)",
+          "basis": "transform of the owner's folds; view rule C7; 0.0° off left"
+        }
+      ]
+    },
+    {
+      "id": "SPD190-orientation-05",
+      "designId": "SPD190",
+      "type": "orientation",
+      "question": "Panel P07 has an arrow printed on it, pointing to the right-hand edge of the flat sheet (seen from the printed side). Assemble the structure and hold it with panel P08 on top and panel P02 facing you. Look straight at the outside of panel P07. Which way does the arrow on P07 point?",
+      "choices": [
+        "up",
+        "right",
+        "down",
+        "left"
+      ],
+      "gold": "up",
+      "oracle": [
+        {
+          "call": "finalOrientation(P07, 90)",
+          "basis": "transform of the owner's folds; view rule C7; 0.0° off up"
+        }
+      ]
+    },
+    {
+      "id": "SPD190-orientation-06",
+      "designId": "SPD190",
+      "type": "orientation",
+      "question": "Panel P08 has an arrow printed on it, pointing to the left-hand edge of the flat sheet (seen from the printed side). Assemble the structure and hold it with panel P08 on top and panel P02 facing you. Look straight down at panel P08, with the edge nearest you at the bottom of your view. Which way does the arrow on P08 point?",
+      "choices": [
+        "up",
+        "right",
+        "down",
+        "left"
+      ],
+      "gold": "right",
+      "oracle": [
+        {
+          "call": "finalOrientation(P08, 270)",
+          "basis": "transform of the owner's folds; view rule C7; 0.0° off right"
+        }
+      ]
+    },
+    {
+      "id": "SPD190-orientation-07",
+      "designId": "SPD190",
+      "type": "orientation",
+      "question": "Panel P09 has an arrow printed on it, pointing to the right-hand edge of the flat sheet (seen from the printed side). Assemble the structure and hold it with panel P08 on top and panel P02 facing you. Look straight at the outside of panel P09. Which way does the arrow on P09 point?",
+      "choices": [
+        "up",
+        "right",
+        "down",
+        "left"
+      ],
+      "gold": "down",
+      "oracle": [
+        {
+          "call": "finalOrientation(P09, 90)",
+          "basis": "transform of the owner's folds; view rule C7; 0.0° off down"
+        }
+      ]
+    },
+    {
+      "id": "SPD190-orientation-08",
+      "designId": "SPD190",
+      "type": "orientation",
+      "question": "Panel P10 has an arrow printed on it, pointing to the top of the flat sheet (seen from the printed side). Assemble the structure and hold it with panel P08 on top and panel P02 facing you. Look straight at the outside of panel P10. Which way does the arrow on P10 point?",
+      "choices": [
+        "up",
+        "right",
+        "down",
+        "left"
+      ],
+      "gold": "left",
+      "oracle": [
+        {
+          "call": "finalOrientation(P10, 0)",
+          "basis": "transform of the owner's folds; view rule C7; 0.0° off left"
+        }
+      ]
+    },
+    {
+      "id": "SPD190-appearance-bias-01",
+      "designId": "SPD190",
+      "type": "appearance-bias",
+      "question": "A logo is printed on panel P02, upright (its top toward the top of the flat sheet). Assemble the structure and hold it with panel P08 on top and panel P02 facing you. Look straight at the outside of panel P02. Which way does the top of the logo point?",
+      "choices": [
+        "up",
+        "right",
+        "down",
+        "left"
+      ],
+      "gold": "down",
+      "oracle": [
+        {
+          "call": "finalOrientation(P02, 0)",
+          "basis": "transform of the owner's folds; view rule C7; 0.0° off down"
+        }
+      ],
+      "pair": "SPD190-appearance-bias-02"
+    },
+    {
+      "id": "SPD190-appearance-bias-02",
+      "designId": "SPD190",
+      "type": "appearance-bias",
+      "question": "A logo is printed on panel P02, turned 180° clockwise from upright on the flat sheet. Assemble the structure and hold it with panel P08 on top and panel P02 facing you. Look straight at the outside of panel P02. Which way does the top of the logo point?",
+      "choices": [
+        "up",
+        "right",
+        "down",
+        "left"
+      ],
+      "gold": "up",
+      "oracle": [
+        {
+          "call": "finalOrientation(P02, 180)",
+          "basis": "transform of the owner's folds; view rule C7; 0.0° off up"
+        }
+      ],
+      "pair": "SPD190-appearance-bias-01"
+    },
+    {
+      "id": "SPD190-appearance-bias-03",
+      "designId": "SPD190",
+      "type": "appearance-bias",
+      "question": "A logo is printed on panel P04, upright (its top toward the top of the flat sheet). Assemble the structure and hold it with panel P08 on top and panel P02 facing you. Look straight at the outside of panel P04. Which way does the top of the logo point?",
+      "choices": [
+        "up",
+        "right",
+        "down",
+        "left"
+      ],
+      "gold": "left",
+      "oracle": [
+        {
+          "call": "finalOrientation(P04, 0)",
+          "basis": "transform of the owner's folds; view rule C7; 0.0° off left"
+        }
+      ],
+      "pair": "SPD190-appearance-bias-04"
+    },
+    {
+      "id": "SPD190-appearance-bias-04",
+      "designId": "SPD190",
+      "type": "appearance-bias",
+      "question": "A logo is printed on panel P04, turned 90° clockwise from upright on the flat sheet. Assemble the structure and hold it with panel P08 on top and panel P02 facing you. Look straight at the outside of panel P04. Which way does the top of the logo point?",
+      "choices": [
+        "up",
+        "right",
+        "down",
+        "left"
+      ],
+      "gold": "up",
+      "oracle": [
+        {
+          "call": "finalOrientation(P04, 90)",
+          "basis": "transform of the owner's folds; view rule C7; 0.0° off up"
+        }
+      ],
+      "pair": "SPD190-appearance-bias-03"
+    },
+    {
+      "id": "SPD190-appearance-bias-05",
+      "designId": "SPD190",
+      "type": "appearance-bias",
+      "question": "A logo is printed on panel P05, upright (its top toward the top of the flat sheet). Assemble the structure and hold it with panel P08 on top and panel P02 facing you. Look straight at the outside of panel P05. Which way does the top of the logo point?",
+      "choices": [
+        "up",
+        "right",
+        "down",
+        "left"
+      ],
+      "gold": "right",
+      "oracle": [
+        {
+          "call": "finalOrientation(P05, 0)",
+          "basis": "transform of the owner's folds; view rule C7; 0.0° off right"
+        }
+      ],
+      "pair": "SPD190-appearance-bias-06"
+    },
+    {
+      "id": "SPD190-appearance-bias-06",
+      "designId": "SPD190",
+      "type": "appearance-bias",
+      "question": "A logo is printed on panel P05, turned 270° clockwise from upright on the flat sheet. Assemble the structure and hold it with panel P08 on top and panel P02 facing you. Look straight at the outside of panel P05. Which way does the top of the logo point?",
+      "choices": [
+        "up",
+        "right",
+        "down",
+        "left"
+      ],
+      "gold": "up",
+      "oracle": [
+        {
+          "call": "finalOrientation(P05, 270)",
+          "basis": "transform of the owner's folds; view rule C7; 0.0° off up"
+        }
+      ],
+      "pair": "SPD190-appearance-bias-05"
+    },
+    {
+      "id": "SPD190-appearance-bias-07",
+      "designId": "SPD190",
+      "type": "appearance-bias",
+      "question": "A logo is printed on panel P06, upright (its top toward the top of the flat sheet). Assemble the structure and hold it with panel P08 on top and panel P02 facing you. Look straight at the outside of panel P06. Which way does the top of the logo point?",
+      "choices": [
+        "up",
+        "right",
+        "down",
+        "left"
+      ],
+      "gold": "right",
+      "oracle": [
+        {
+          "call": "finalOrientation(P06, 0)",
+          "basis": "transform of the owner's folds; view rule C7; 0.0° off right"
+        }
+      ],
+      "pair": "SPD190-appearance-bias-08"
+    },
+    {
+      "id": "SPD190-appearance-bias-08",
+      "designId": "SPD190",
+      "type": "appearance-bias",
+      "question": "A logo is printed on panel P06, turned 270° clockwise from upright on the flat sheet. Assemble the structure and hold it with panel P08 on top and panel P02 facing you. Look straight at the outside of panel P06. Which way does the top of the logo point?",
+      "choices": [
+        "up",
+        "right",
+        "down",
+        "left"
+      ],
+      "gold": "up",
+      "oracle": [
+        {
+          "call": "finalOrientation(P06, 270)",
+          "basis": "transform of the owner's folds; view rule C7; 0.0° off up"
+        }
+      ],
+      "pair": "SPD190-appearance-bias-07"
+    },
+    {
+      "id": "SPD190-emergent-adjacency-01",
+      "designId": "SPD190",
+      "type": "emergent-adjacency",
+      "question": "Panels P03 and P22 are not joined by a fold on the flat sheet. After assembly, does an edge of P03 meet an edge of P22 (as at a corner of the object)?",
+      "choices": [
+        "yes",
+        "no"
+      ],
+      "gold": "yes",
+      "oracle": [
+        {
+          "call": "finalAdjacent(P03, P22)",
+          "basis": "edges meet within 4.5 pt over 100% of the shorter edge"
+        }
+      ]
+    },
+    {
+      "id": "SPD190-emergent-adjacency-02",
+      "designId": "SPD190",
+      "type": "emergent-adjacency",
+      "question": "Panels P02 and P23 are not joined by a fold on the flat sheet. After assembly, does an edge of P02 meet an edge of P23 (as at a corner of the object)?",
+      "choices": [
+        "yes",
+        "no"
+      ],
+      "gold": "yes",
+      "oracle": [
+        {
+          "call": "finalAdjacent(P02, P23)",
+          "basis": "edges meet within 4.5 pt over 100% of the shorter edge"
+        }
+      ]
+    },
+    {
+      "id": "SPD190-emergent-adjacency-03",
+      "designId": "SPD190",
+      "type": "emergent-adjacency",
+      "question": "Panels P01 and P22 are not joined by a fold on the flat sheet. After assembly, does an edge of P01 meet an edge of P22 (as at a corner of the object)?",
+      "choices": [
+        "yes",
+        "no"
+      ],
+      "gold": "yes",
+      "oracle": [
+        {
+          "call": "finalAdjacent(P01, P22)",
+          "basis": "edges meet within 4.5 pt over 100% of the shorter edge"
+        }
+      ]
+    },
+    {
+      "id": "SPD190-emergent-adjacency-04",
+      "designId": "SPD190",
+      "type": "emergent-adjacency",
+      "question": "Panels P02 and P21 are not joined by a fold on the flat sheet. After assembly, does an edge of P02 meet an edge of P21 (as at a corner of the object)?",
+      "choices": [
+        "yes",
+        "no"
+      ],
+      "gold": "yes",
+      "oracle": [
+        {
+          "call": "finalAdjacent(P02, P21)",
+          "basis": "edges meet within 4.5 pt over 100% of the shorter edge"
+        }
+      ]
+    },
+    {
+      "id": "SPD190-emergent-adjacency-05",
+      "designId": "SPD190",
+      "type": "emergent-adjacency",
+      "question": "Panels P14 and P22 are not joined by a fold on the flat sheet. After assembly, does an edge of P14 meet an edge of P22 (as at a corner of the object)?",
+      "choices": [
+        "yes",
+        "no"
+      ],
+      "gold": "no",
+      "oracle": [
+        {
+          "call": "finalAdjacent(P14, P22)",
+          "basis": "no edge comes within 9 pt"
+        }
+      ]
+    },
+    {
+      "id": "SPD190-emergent-adjacency-06",
+      "designId": "SPD190",
+      "type": "emergent-adjacency",
+      "question": "Panels P15 and P22 are not joined by a fold on the flat sheet. After assembly, does an edge of P15 meet an edge of P22 (as at a corner of the object)?",
+      "choices": [
+        "yes",
+        "no"
+      ],
+      "gold": "no",
+      "oracle": [
+        {
+          "call": "finalAdjacent(P15, P22)",
+          "basis": "no edge comes within 9 pt"
+        }
+      ]
+    },
+    {
+      "id": "SPD190-emergent-adjacency-07",
+      "designId": "SPD190",
+      "type": "emergent-adjacency",
+      "question": "Panels P12 and P20 are not joined by a fold on the flat sheet. After assembly, does an edge of P12 meet an edge of P20 (as at a corner of the object)?",
+      "choices": [
+        "yes",
+        "no"
+      ],
+      "gold": "no",
+      "oracle": [
+        {
+          "call": "finalAdjacent(P12, P20)",
+          "basis": "no edge comes within 9 pt"
+        }
+      ]
+    },
+    {
+      "id": "SPD190-emergent-adjacency-08",
+      "designId": "SPD190",
+      "type": "emergent-adjacency",
+      "question": "Panels P12 and P19 are not joined by a fold on the flat sheet. After assembly, does an edge of P12 meet an edge of P19 (as at a corner of the object)?",
+      "choices": [
+        "yes",
+        "no"
+      ],
+      "gold": "no",
+      "oracle": [
+        {
+          "call": "finalAdjacent(P12, P19)",
+          "basis": "no edge comes within 9 pt"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "runId": "RUN-final-openai-t2-20261106T202243Z",
+  "n": 1,
+  "trial": 2,
+  "taskId": "H01",
+  "model": "openai",
+  "provider": "openai",
+  "requestedModel": "gpt-5.6-sol",
+  "resolvedModel": "gpt-5.6-sol",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Responses API, non-streaming, store: false (no server-side conversation state)",
+    "temperature": "not sent: not documented as supported for GPT-5.6 Sol with reasoning; provider default sampling",
+    "topP": "not sent",
+    "reasoning": "reasoning.effort high; no reasoning summary requested",
+    "effort": "high",
+    "maxOutputTokens": 32000,
+    "maxOutputTokensNote": "max_output_tokens caps reasoning and visible output together",
+    "imageResolution": "input_image detail \"original\" (full resolution, as documented for GPT-5.6)",
+    "system": "none (no instructions field)"
+  },
+  "promptSha256": "e662affc03b26e65ec0ecf089f3c277fa463a0856619b282861e23e4054eb426",
+  "imageSha256": "d7958a754b597e340e0d5a24ff1403868540ad0edcbbbd4e53bd6d27725339c4",
+  "requestBodySha256": "8842a3be12eadca15f084dca6806c8babfff6b7024f37ecc817e5a5132beae8e",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "gpt-5.6-sol",
+      "high",
+      "input_image",
+      "input_text",
+      "original",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-06T20:22:43.669Z",
+  "responseTimestamp": "2026-11-06T20:23:34.182Z",
+  "latencyMs": 50513,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "x-request-id": "req_7a1e389ba6054d3aa0d535af33fda222"
+  },
+  "providerResponseId": "resp_0e8dbe8310e889ff016aee3713ea6887d09b15affb915bfdb9",
+  "finish": "completed",
+  "usage": {
+    "input_tokens": 2093,
+    "input_tokens_details": {
+      "cache_write_tokens": 2090,
+      "cached_tokens": 0
+    },
+    "output_tokens": 4501,
+    "output_tokens_details": {
+      "reasoning_tokens": 4416
+    },
+    "total_tokens": 6594
+  },
+  "rawResponse": {
+    "file": "raw/01-H01.response.raw",
+    "sha256": "e8a5f527c9b328314e1af3b17743b80b182280b43f3474d38f8804ce8f6d3bc1",
+    "bytes": 72002,
+    "json": true
+  },
+  "visibleText": "P12 and P14 fold from opposite edges of the central panel, becoming the top and bottom. The central panel is opposite P06, so P14’s right-hand edge in the flat dieline becomes its rear edge. Thus the arrow points from the near/front edge toward the rear edge. Viewed from below with the near edge at the bottom, that direction is upward.\n\nFinal answer: up",
+  "parsedAnswer": "up",
+  "grade": {
+    "graderVersion": "dielinebench.gate5.grader/2",
+    "answer": "up",
+    "rule": "final-line",
+    "strictFormat": true,
+    "valid": true,
+    "correct": true
+  },
+  "retryHistory": []
+}

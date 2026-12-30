@@ -1,0 +1,73 @@
+{
+  "runId": "RUN-gate4b-dev-astra-20261104T211813Z",
+  "n": 5,
+  "taskId": "SPD082-orientation-05",
+  "model": "astra",
+  "provider": "openai",
+  "requestedModel": "gpt-6-astra",
+  "resolvedModel": "gpt-6-astra",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Responses API, non-streaming, store: false (no server-side conversation state)",
+    "temperature": "not sent: not documented for GPT-6 Astra with reasoning; provider default sampling",
+    "topP": "not sent",
+    "reasoning": "reasoning.effort max (highest documented level for gpt-6-astra); no reasoning summary requested",
+    "effort": "max",
+    "maxOutputTokens": 128000,
+    "maxOutputTokensNote": "documented maximum for gpt-6-astra; caps reasoning and visible output together",
+    "imageResolution": "input_image detail \"original\" (documented for gpt-6-astra as preserving the image's dimensions)",
+    "system": "none (no instructions field)",
+    "transport": "node:https, 60 min timeout, no response-header timeout"
+  },
+  "promptSha256": "6a450c7ce516b47a0ad6479cb234c1c0c0292ef5e61f2a663f0d75b39fe571b6",
+  "imageSha256": "0e3a9b5f65a68eef4521fa91dd9b61522196ea3dbecd5bd7445d27dc676af2ee",
+  "requestBodySha256": "196dbc1f2ef0e75c77ca0495d6fd970d5988ae50829a60f1d4ded83f66ad43c9",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "gpt-6-astra",
+      "input_image",
+      "input_text",
+      "max",
+      "original",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-04T21:20:12.237Z",
+  "responseTimestamp": "2026-11-04T21:20:31.702Z",
+  "latencyMs": 19465,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "x-request-id": "req_5b4dea897f124e84b31f83765127cfd0"
+  },
+  "providerResponseId": "resp_03d1540a6fc25cf2016aeba18c5e4487d09ea4056f643c3ed0",
+  "finish": "completed",
+  "usage": {
+    "input_tokens": 2521,
+    "input_tokens_details": {
+      "cache_write_tokens": 2518,
+      "cached_tokens": 0
+    },
+    "output_tokens": 627,
+    "output_tokens_details": {
+      "reasoning_tokens": 620
+    },
+    "total_tokens": 3148
+  },
+  "rawResponse": {
+    "file": "raw/05-SPD082-orientation-05.response.raw",
+    "sha256": "33bbe7e6592a24732630193ca56872f697026ecfb67af4e764d26a5ff3794a96",
+    "bytes": 12573,
+    "json": true
+  },
+  "visibleText": "up",
+  "parsedAnswer": "up",
+  "grade": {
+    "graderVersion": "dielinebench.gate4b.grader/1",
+    "answer": "up",
+    "rule": "strict",
+    "strictFormat": true,
+    "correct": true
+  },
+  "retryHistory": []
+}

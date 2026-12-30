@@ -1,0 +1,849 @@
+{
+  "note": "Dry run only: no network request, no credential used.",
+  "frozen": {
+    "gate1": {
+      "file": "corpus/pool/gate1-freeze.json",
+      "sha256": "eb0faa4c1a2e76aaf076749bd675553ec8643533c5e0a34061651ab32f83c242",
+      "match": 19,
+      "total": 19
+    },
+    "gate2": {
+      "file": "benchmark/pilot5/pilot5-freeze.json",
+      "sha256": "2534b4dfb046ae909df11883de2c9476bec91ba310d4d59a42977c79ab851a46",
+      "match": 78,
+      "total": 78
+    }
+  },
+  "filesRead": [
+    "benchmark/pilot5/cases/DB-P01/model/prompt.txt",
+    "benchmark/pilot5/cases/DB-P01/model/image.png",
+    "benchmark/pilot5/cases/DB-P02/model/prompt.txt",
+    "benchmark/pilot5/cases/DB-P02/model/image.png",
+    "benchmark/pilot5/cases/DB-P03/model/prompt.txt",
+    "benchmark/pilot5/cases/DB-P03/model/image.png",
+    "benchmark/pilot5/cases/DB-P04/model/prompt.txt",
+    "benchmark/pilot5/cases/DB-P04/model/image.png",
+    "benchmark/pilot5/cases/DB-P05/model/prompt.txt",
+    "benchmark/pilot5/cases/DB-P05/model/image.png",
+    "benchmark/pilot5/counterfactuals/DB-P01-CF1/model/prompt.txt",
+    "benchmark/pilot5/counterfactuals/DB-P01-CF1/model/image.png",
+    "benchmark/pilot5/counterfactuals/DB-P02-CF1/model/prompt.txt",
+    "benchmark/pilot5/counterfactuals/DB-P02-CF1/model/image.png",
+    "benchmark/pilot5/counterfactuals/DB-P02-CF2/model/prompt.txt",
+    "benchmark/pilot5/counterfactuals/DB-P02-CF2/model/image.png",
+    "benchmark/pilot5/counterfactuals/DB-P03-CF1/model/prompt.txt",
+    "benchmark/pilot5/counterfactuals/DB-P03-CF1/model/image.png",
+    "benchmark/pilot5/counterfactuals/DB-P04-CF1/model/prompt.txt",
+    "benchmark/pilot5/counterfactuals/DB-P04-CF1/model/image.png",
+    "benchmark/pilot5/counterfactuals/DB-P05-CF1/model/prompt.txt",
+    "benchmark/pilot5/counterfactuals/DB-P05-CF1/model/image.png"
+  ],
+  "providers": [
+    {
+      "provider": "anthropic",
+      "model": "claude-opus-5-5",
+      "endpoint": "https://api.anthropic.com/v1/messages",
+      "envVar": "DIELINEBENCH_ANTHROPIC_API_KEY",
+      "config": {
+        "api": "Messages API, anthropic-version 2026-10-21, non-streaming",
+        "temperature": "not settable: Claude Opus 5.5 rejects temperature/top_p/top_k (400); provider default sampling",
+        "topP": "not settable (see temperature)",
+        "reasoning": "adaptive thinking is always on for this model and cannot be disabled; thinking parameter omitted; thinking display left at its default (omitted), so no reasoning text is requested or returned",
+        "effort": "high",
+        "maxOutputTokens": 32000,
+        "maxOutputTokensNote": "max_tokens caps thinking and visible output together",
+        "imageResolution": "not exposed; PNG sent at native size (largest frozen image 1311x1332 px)",
+        "refusalFallbacks": "not enabled: a server-side fallback would answer with a different model",
+        "system": "none"
+      },
+      "requests": [
+        {
+          "n": 1,
+          "variantId": "DB-P01",
+          "phase": "canonical",
+          "promptSha256": "79e0b3a6152aa791b352114a2568de47069eb9bfa4b4f0be73a89f4218ef171c",
+          "imageSha256": "28ba05948cdcb9511fb7debe11ab0417bfa2176d3311d053cf62a1955f8a8817",
+          "bodySha256": "3630524d2d977629003bc1a683c09eb2bc0cec9252515f14245b08d02372c87f",
+          "bodyBytes": 24827,
+          "audit": {
+            "ok": true,
+            "problems": [],
+            "promptMatches": true,
+            "imageMatches": true,
+            "otherStrings": [
+              "base64",
+              "claude-opus-5-5",
+              "high",
+              "image",
+              "image/png",
+              "text",
+              "user"
+            ]
+          }
+        },
+        {
+          "n": 2,
+          "variantId": "DB-P02",
+          "phase": "canonical",
+          "promptSha256": "a404f7a79092906e98f23030a220aa382ec83cd1d502320fa3e1266cbdd7bcc0",
+          "imageSha256": "c7f9aa93c59b3b652bdd82e1b31a622dbe281e8e458a835e6e0d5d89afb741f6",
+          "bodySha256": "a250e6d62add15ce1c28c64f1646dc953d251b09b4ad9352c53f85dad8ee251d",
+          "bodyBytes": 35053,
+          "audit": {
+            "ok": true,
+            "problems": [],
+            "promptMatches": true,
+            "imageMatches": true,
+            "otherStrings": [
+              "base64",
+              "claude-opus-5-5",
+              "high",
+              "image",
+              "image/png",
+              "text",
+              "user"
+            ]
+          }
+        },
+        {
+          "n": 3,
+          "variantId": "DB-P03",
+          "phase": "canonical",
+          "promptSha256": "7427745dca8f7ef4ee1719f57515ee1ed81449c7f690ed3d9d138142f72efae3",
+          "imageSha256": "ce55df1cc5965dbf2054b825f5baf00cfe5d9764655a9e2824aaa51be5a4c846",
+          "bodySha256": "1c5fa3ef45990bc2df9eb5aa69d5886a9c36a8e6edafa781a4f95274c36a98d3",
+          "bodyBytes": 103413,
+          "audit": {
+            "ok": true,
+            "problems": [],
+            "promptMatches": true,
+            "imageMatches": true,
+            "otherStrings": [
+              "base64",
+              "claude-opus-5-5",
+              "high",
+              "image",
+              "image/png",
+              "text",
+              "user"
+            ]
+          }
+        },
+        {
+          "n": 4,
+          "variantId": "DB-P04",
+          "phase": "canonical",
+          "promptSha256": "0b10b9a371e5576001d7610d158e717e846ded68c458c35986b3fe4718f111d4",
+          "imageSha256": "56a52f709e4324839faf1b61d193c19b07e1e0f81d3440e058ca3f04e2b94dfc",
+          "bodySha256": "a19a002226f731a913405d941ab60a05ce3d1279d972595f6974b2217430c445",
+          "bodyBytes": 58760,
+          "audit": {
+            "ok": true,
+            "problems": [],
+            "promptMatches": true,
+            "imageMatches": true,
+            "otherStrings": [
+              "base64",
+              "claude-opus-5-5",
+              "high",
+              "image",
+              "image/png",
+              "text",
+              "user"
+            ]
+          }
+        },
+        {
+          "n": 5,
+          "variantId": "DB-P05",
+          "phase": "canonical",
+          "promptSha256": "424e7f2d4cbf369ce7d48a4233b8ad7f1b27036644522c6c7e6f4867de21e3ff",
+          "imageSha256": "7373706f8ddcc07f02e599c4b8a840b1960eec601177a18b802d12717ed6475f",
+          "bodySha256": "7b383a0843ceef535213684949e24dd7ddf591fd0d5990420fd3ff8505bb6f5c",
+          "bodyBytes": 57169,
+          "audit": {
+            "ok": true,
+            "problems": [],
+            "promptMatches": true,
+            "imageMatches": true,
+            "otherStrings": [
+              "base64",
+              "claude-opus-5-5",
+              "high",
+              "image",
+              "image/png",
+              "text",
+              "user"
+            ]
+          }
+        },
+        {
+          "n": 6,
+          "variantId": "DB-P01-CF1",
+          "phase": "counterfactual",
+          "promptSha256": "79e0b3a6152aa791b352114a2568de47069eb9bfa4b4f0be73a89f4218ef171c",
+          "imageSha256": "fa1fe7535ae29cb022daab4f6d46a8d681bdaf01e3ab34be8525d926c04e1a2a",
+          "bodySha256": "70dedfd54d29bf5c76893fca9bcfac9c4dc39a083fc5307c576bbd9acdbf2438",
+          "bodyBytes": 24771,
+          "audit": {
+            "ok": true,
+            "problems": [],
+            "promptMatches": true,
+            "imageMatches": true,
+            "otherStrings": [
+              "base64",
+              "claude-opus-5-5",
+              "high",
+              "image",
+              "image/png",
+              "text",
+              "user"
+            ]
+          }
+        },
+        {
+          "n": 7,
+          "variantId": "DB-P02-CF1",
+          "phase": "counterfactual",
+          "promptSha256": "a404f7a79092906e98f23030a220aa382ec83cd1d502320fa3e1266cbdd7bcc0",
+          "imageSha256": "7908e92e325cc62e6d7b1210ca7085ea2e506d091d08a65f100628d33b868c61",
+          "bodySha256": "c3ad6cadae099979f8bf7308e21ec32d96d09fac63ffad81698f71e050caf64b",
+          "bodyBytes": 34913,
+          "audit": {
+            "ok": true,
+            "problems": [],
+            "promptMatches": true,
+            "imageMatches": true,
+            "otherStrings": [
+              "base64",
+              "claude-opus-5-5",
+              "high",
+              "image",
+              "image/png",
+              "text",
+              "user"
+            ]
+          }
+        },
+        {
+          "n": 8,
+          "variantId": "DB-P02-CF2",
+          "phase": "counterfactual",
+          "promptSha256": "a404f7a79092906e98f23030a220aa382ec83cd1d502320fa3e1266cbdd7bcc0",
+          "imageSha256": "562071c846d0e06e469d9db3424dc1a707c47a7de4ab1a71ad2b936b45b9c489",
+          "bodySha256": "2d7111fc2bd54ab5bdb778988f98fe92df460174816e8b9d1b1b95e034f60210",
+          "bodyBytes": 34965,
+          "audit": {
+            "ok": true,
+            "problems": [],
+            "promptMatches": true,
+            "imageMatches": true,
+            "otherStrings": [
+              "base64",
+              "claude-opus-5-5",
+              "high",
+              "image",
+              "image/png",
+              "text",
+              "user"
+            ]
+          }
+        },
+        {
+          "n": 9,
+          "variantId": "DB-P03-CF1",
+          "phase": "counterfactual",
+          "promptSha256": "7427745dca8f7ef4ee1719f57515ee1ed81449c7f690ed3d9d138142f72efae3",
+          "imageSha256": "add38c0110b70f09923fcddc798e3186767ad2fee643b13015041936cd64b4fb",
+          "bodySha256": "a89b04872e995d4fc5d20e40e6ca0f388b92a44371f864743828ed8071cc27d3",
+          "bodyBytes": 103437,
+          "audit": {
+            "ok": true,
+            "problems": [],
+            "promptMatches": true,
+            "imageMatches": true,
+            "otherStrings": [
+              "base64",
+              "claude-opus-5-5",
+              "high",
+              "image",
+              "image/png",
+              "text",
+              "user"
+            ]
+          }
+        },
+        {
+          "n": 10,
+          "variantId": "DB-P04-CF1",
+          "phase": "counterfactual",
+          "promptSha256": "0b10b9a371e5576001d7610d158e717e846ded68c458c35986b3fe4718f111d4",
+          "imageSha256": "3c91275ba8469e898988f2d1c1a40008c2a8628a80fe9bf477a1cf187c772526",
+          "bodySha256": "d0b726ed0baed56ce615c9a32dada775108fd00f0188871dbc1efcee36ad06c6",
+          "bodyBytes": 57344,
+          "audit": {
+            "ok": true,
+            "problems": [],
+            "promptMatches": true,
+            "imageMatches": true,
+            "otherStrings": [
+              "base64",
+              "claude-opus-5-5",
+              "high",
+              "image",
+              "image/png",
+              "text",
+              "user"
+            ]
+          }
+        },
+        {
+          "n": 11,
+          "variantId": "DB-P05-CF1",
+          "phase": "counterfactual",
+          "promptSha256": "424e7f2d4cbf369ce7d48a4233b8ad7f1b27036644522c6c7e6f4867de21e3ff",
+          "imageSha256": "ad548e6d6ec5536d1617f85f33704c74f61bfa52a6dff39433475b1afcd66dbb",
+          "bodySha256": "588016a31285616dd9633230dc33d25d0f7c1019a616640f06433a856671f284",
+          "bodyBytes": 57409,
+          "audit": {
+            "ok": true,
+            "problems": [],
+            "promptMatches": true,
+            "imageMatches": true,
+            "otherStrings": [
+              "base64",
+              "claude-opus-5-5",
+              "high",
+              "image",
+              "image/png",
+              "text",
+              "user"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-5.6-sol",
+      "endpoint": "https://api.openai.com/v1/responses",
+      "envVar": "DIELINEBENCH_OPENAI_API_KEY",
+      "config": {
+        "api": "Responses API, non-streaming, store: false (no server-side conversation state)",
+        "temperature": "not sent: not documented as supported for GPT-5.6 Sol with reasoning; provider default sampling",
+        "topP": "not sent",
+        "reasoning": "reasoning.effort high; no reasoning summary requested",
+        "effort": "high",
+        "maxOutputTokens": 32000,
+        "maxOutputTokensNote": "max_output_tokens caps reasoning and visible output together",
+        "imageResolution": "input_image detail \"original\" (full resolution, as documented for GPT-5.6)",
+        "system": "none (no instructions field)"
+      },
+      "requests": [
+        {
+          "n": 1,
+          "variantId": "DB-P01",
+          "phase": "canonical",
+          "promptSha256": "79e0b3a6152aa791b352114a2568de47069eb9bfa4b4f0be73a89f4218ef171c",
+          "imageSha256": "28ba05948cdcb9511fb7debe11ab0417bfa2176d3311d053cf62a1955f8a8817",
+          "bodySha256": "3ab7977596ade49fb0fe2f57ddef735b3abbce46e76a95eaee53f6581ce2f33f",
+          "bodyBytes": 24844,
+          "audit": {
+            "ok": true,
+            "problems": [],
+            "promptMatches": true,
+            "imageMatches": true,
+            "otherStrings": [
+              "gpt-5.6-sol",
+              "high",
+              "input_image",
+              "input_text",
+              "original",
+              "user"
+            ]
+          }
+        },
+        {
+          "n": 2,
+          "variantId": "DB-P02",
+          "phase": "canonical",
+          "promptSha256": "a404f7a79092906e98f23030a220aa382ec83cd1d502320fa3e1266cbdd7bcc0",
+          "imageSha256": "c7f9aa93c59b3b652bdd82e1b31a622dbe281e8e458a835e6e0d5d89afb741f6",
+          "bodySha256": "7b82b887032293f58ba304f1621f5384ecb05f634f87f783e45ba79265443d70",
+          "bodyBytes": 35070,
+          "audit": {
+            "ok": true,
+            "problems": [],
+            "promptMatches": true,
+            "imageMatches": true,
+            "otherStrings": [
+              "gpt-5.6-sol",
+              "high",
+              "input_image",
+              "input_text",
+              "original",
+              "user"
+            ]
+          }
+        },
+        {
+          "n": 3,
+          "variantId": "DB-P03",
+          "phase": "canonical",
+          "promptSha256": "7427745dca8f7ef4ee1719f57515ee1ed81449c7f690ed3d9d138142f72efae3",
+          "imageSha256": "ce55df1cc5965dbf2054b825f5baf00cfe5d9764655a9e2824aaa51be5a4c846",
+          "bodySha256": "5433010670769682c5e0c6339c9232993795de0685c10674683a2d1bf1efd1ed",
+          "bodyBytes": 103430,
+          "audit": {
+            "ok": true,
+            "problems": [],
+            "promptMatches": true,
+            "imageMatches": true,
+            "otherStrings": [
+              "gpt-5.6-sol",
+              "high",
+              "input_image",
+              "input_text",
+              "original",
+              "user"
+            ]
+          }
+        },
+        {
+          "n": 4,
+          "variantId": "DB-P04",
+          "phase": "canonical",
+          "promptSha256": "0b10b9a371e5576001d7610d158e717e846ded68c458c35986b3fe4718f111d4",
+          "imageSha256": "56a52f709e4324839faf1b61d193c19b07e1e0f81d3440e058ca3f04e2b94dfc",
+          "bodySha256": "5147c81b15de6b79ebaf880870dbc1b754d6d61f08dcf6d6007361a60ae12154",
+          "bodyBytes": 58777,
+          "audit": {
+            "ok": true,
+            "problems": [],
+            "promptMatches": true,
+            "imageMatches": true,
+            "otherStrings": [
+              "gpt-5.6-sol",
+              "high",
+              "input_image",
+              "input_text",
+              "original",
+              "user"
+            ]
+          }
+        },
+        {
+          "n": 5,
+          "variantId": "DB-P05",
+          "phase": "canonical",
+          "promptSha256": "424e7f2d4cbf369ce7d48a4233b8ad7f1b27036644522c6c7e6f4867de21e3ff",
+          "imageSha256": "7373706f8ddcc07f02e599c4b8a840b1960eec601177a18b802d12717ed6475f",
+          "bodySha256": "79adb9a5fcd15c6ca0cc6ad99fa0e0ce646aeeecf868cebfcd52bc38cbc164e8",
+          "bodyBytes": 57186,
+          "audit": {
+            "ok": true,
+            "problems": [],
+            "promptMatches": true,
+            "imageMatches": true,
+            "otherStrings": [
+              "gpt-5.6-sol",
+              "high",
+              "input_image",
+              "input_text",
+              "original",
+              "user"
+            ]
+          }
+        },
+        {
+          "n": 6,
+          "variantId": "DB-P01-CF1",
+          "phase": "counterfactual",
+          "promptSha256": "79e0b3a6152aa791b352114a2568de47069eb9bfa4b4f0be73a89f4218ef171c",
+          "imageSha256": "fa1fe7535ae29cb022daab4f6d46a8d681bdaf01e3ab34be8525d926c04e1a2a",
+          "bodySha256": "063b06afef55b744a4869adb52c3313adb24735a86593ec72b0ba226647fa19b",
+          "bodyBytes": 24788,
+          "audit": {
+            "ok": true,
+            "problems": [],
+            "promptMatches": true,
+            "imageMatches": true,
+            "otherStrings": [
+              "gpt-5.6-sol",
+              "high",
+              "input_image",
+              "input_text",
+              "original",
+              "user"
+            ]
+          }
+        },
+        {
+          "n": 7,
+          "variantId": "DB-P02-CF1",
+          "phase": "counterfactual",
+          "promptSha256": "a404f7a79092906e98f23030a220aa382ec83cd1d502320fa3e1266cbdd7bcc0",
+          "imageSha256": "7908e92e325cc62e6d7b1210ca7085ea2e506d091d08a65f100628d33b868c61",
+          "bodySha256": "82d40fd16f7c57bbcec2fe556fd80c61b1078b43b9eb0736e5992a1cbbfbdf8f",
+          "bodyBytes": 34930,
+          "audit": {
+            "ok": true,
+            "problems": [],
+            "promptMatches": true,
+            "imageMatches": true,
+            "otherStrings": [
+              "gpt-5.6-sol",
+              "high",
+              "input_image",
+              "input_text",
+              "original",
+              "user"
+            ]
+          }
+        },
+        {
+          "n": 8,
+          "variantId": "DB-P02-CF2",
+          "phase": "counterfactual",
+          "promptSha256": "a404f7a79092906e98f23030a220aa382ec83cd1d502320fa3e1266cbdd7bcc0",
+          "imageSha256": "562071c846d0e06e469d9db3424dc1a707c47a7de4ab1a71ad2b936b45b9c489",
+          "bodySha256": "dad9beae0ace5e5bf2dbb39de7e015b42e177bafe9fc0282446e293dad0f46e2",
+          "bodyBytes": 34982,
+          "audit": {
+            "ok": true,
+            "problems": [],
+            "promptMatches": true,
+            "imageMatches": true,
+            "otherStrings": [
+              "gpt-5.6-sol",
+              "high",
+              "input_image",
+              "input_text",
+              "original",
+              "user"
+            ]
+          }
+        },
+        {
+          "n": 9,
+          "variantId": "DB-P03-CF1",
+          "phase": "counterfactual",
+          "promptSha256": "7427745dca8f7ef4ee1719f57515ee1ed81449c7f690ed3d9d138142f72efae3",
+          "imageSha256": "add38c0110b70f09923fcddc798e3186767ad2fee643b13015041936cd64b4fb",
+          "bodySha256": "f2597b8503f737d1ab7b881a02648c4eba6809780662a9e99c87b9185e634e20",
+          "bodyBytes": 103454,
+          "audit": {
+            "ok": true,
+            "problems": [],
+            "promptMatches": true,
+            "imageMatches": true,
+            "otherStrings": [
+              "gpt-5.6-sol",
+              "high",
+              "input_image",
+              "input_text",
+              "original",
+              "user"
+            ]
+          }
+        },
+        {
+          "n": 10,
+          "variantId": "DB-P04-CF1",
+          "phase": "counterfactual",
+          "promptSha256": "0b10b9a371e5576001d7610d158e717e846ded68c458c35986b3fe4718f111d4",
+          "imageSha256": "3c91275ba8469e898988f2d1c1a40008c2a8628a80fe9bf477a1cf187c772526",
+          "bodySha256": "c3dc58ad60e9e5a7ee78405eb3c6331dc8ad6a16afa9d178470ad14a0857db64",
+          "bodyBytes": 57361,
+          "audit": {
+            "ok": true,
+            "problems": [],
+            "promptMatches": true,
+            "imageMatches": true,
+            "otherStrings": [
+              "gpt-5.6-sol",
+              "high",
+              "input_image",
+              "input_text",
+              "original",
+              "user"
+            ]
+          }
+        },
+        {
+          "n": 11,
+          "variantId": "DB-P05-CF1",
+          "phase": "counterfactual",
+          "promptSha256": "424e7f2d4cbf369ce7d48a4233b8ad7f1b27036644522c6c7e6f4867de21e3ff",
+          "imageSha256": "ad548e6d6ec5536d1617f85f33704c74f61bfa52a6dff39433475b1afcd66dbb",
+          "bodySha256": "c4946ee0cf95261b29725881bbbd02d718a93e159b36576f422b94ed83f48dbc",
+          "bodyBytes": 57426,
+          "audit": {
+            "ok": true,
+            "problems": [],
+            "promptMatches": true,
+            "imageMatches": true,
+            "otherStrings": [
+              "gpt-5.6-sol",
+              "high",
+              "input_image",
+              "input_text",
+              "original",
+              "user"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "provider": "google",
+      "model": "gemini-4-argon",
+      "endpoint": "https://generativelanguage.googleapis.com/v1beta/models/gemini-4-argon:generateContent",
+      "envVar": "DIELINEBENCH_GEMINI_API_KEY",
+      "config": {
+        "api": "Gemini API generateContent (v1beta), non-streaming",
+        "temperature": "not sent: Google says sampling parameters are ignored for Gemini 4 Argon; provider default",
+        "topP": "not sent (ignored by this model)",
+        "reasoning": "thinkingConfig.thinkingLevel high (the highest documented level); includeThoughts false, so no thought summaries are requested",
+        "effort": "high",
+        "maxOutputTokens": 32000,
+        "maxOutputTokensNote": "maxOutputTokens as documented; thinking-token accounting follows the provider",
+        "imageResolution": "per-part mediaResolution.level MEDIA_RESOLUTION_HIGH",
+        "system": "none (no systemInstruction)"
+      },
+      "requests": [
+        {
+          "n": 1,
+          "variantId": "DB-P01",
+          "phase": "canonical",
+          "promptSha256": "79e0b3a6152aa791b352114a2568de47069eb9bfa4b4f0be73a89f4218ef171c",
+          "imageSha256": "28ba05948cdcb9511fb7debe11ab0417bfa2176d3311d053cf62a1955f8a8817",
+          "bodySha256": "720468cd5c34febc75a7d0c570507f952f5ce7de1c2f25cbc43ea9a38fc68410",
+          "bodyBytes": 24866,
+          "audit": {
+            "ok": true,
+            "problems": [],
+            "promptMatches": true,
+            "imageMatches": true,
+            "otherStrings": [
+              "MEDIA_RESOLUTION_HIGH",
+              "high",
+              "image/png",
+              "user"
+            ]
+          }
+        },
+        {
+          "n": 2,
+          "variantId": "DB-P02",
+          "phase": "canonical",
+          "promptSha256": "a404f7a79092906e98f23030a220aa382ec83cd1d502320fa3e1266cbdd7bcc0",
+          "imageSha256": "c7f9aa93c59b3b652bdd82e1b31a622dbe281e8e458a835e6e0d5d89afb741f6",
+          "bodySha256": "1d0d2808d165ff9d4e3e2ad80db8d91747b898f61d7c8d85f6f46df615abaf12",
+          "bodyBytes": 35092,
+          "audit": {
+            "ok": true,
+            "problems": [],
+            "promptMatches": true,
+            "imageMatches": true,
+            "otherStrings": [
+              "MEDIA_RESOLUTION_HIGH",
+              "high",
+              "image/png",
+              "user"
+            ]
+          }
+        },
+        {
+          "n": 3,
+          "variantId": "DB-P03",
+          "phase": "canonical",
+          "promptSha256": "7427745dca8f7ef4ee1719f57515ee1ed81449c7f690ed3d9d138142f72efae3",
+          "imageSha256": "ce55df1cc5965dbf2054b825f5baf00cfe5d9764655a9e2824aaa51be5a4c846",
+          "bodySha256": "83f3281319b85c079a7348b6b60e5e4b47a780b8d4823712a5eac0d4b23bc377",
+          "bodyBytes": 103452,
+          "audit": {
+            "ok": true,
+            "problems": [],
+            "promptMatches": true,
+            "imageMatches": true,
+            "otherStrings": [
+              "MEDIA_RESOLUTION_HIGH",
+              "high",
+              "image/png",
+              "user"
+            ]
+          }
+        },
+        {
+          "n": 4,
+          "variantId": "DB-P04",
+          "phase": "canonical",
+          "promptSha256": "0b10b9a371e5576001d7610d158e717e846ded68c458c35986b3fe4718f111d4",
+          "imageSha256": "56a52f709e4324839faf1b61d193c19b07e1e0f81d3440e058ca3f04e2b94dfc",
+          "bodySha256": "22cc778fc118f999449cdc77c3d7c0a820c48d00332f216bb50c7c7aa17bcc5f",
+          "bodyBytes": 58799,
+          "audit": {
+            "ok": true,
+            "problems": [],
+            "promptMatches": true,
+            "imageMatches": true,
+            "otherStrings": [
+              "MEDIA_RESOLUTION_HIGH",
+              "high",
+              "image/png",
+              "user"
+            ]
+          }
+        },
+        {
+          "n": 5,
+          "variantId": "DB-P05",
+          "phase": "canonical",
+          "promptSha256": "424e7f2d4cbf369ce7d48a4233b8ad7f1b27036644522c6c7e6f4867de21e3ff",
+          "imageSha256": "7373706f8ddcc07f02e599c4b8a840b1960eec601177a18b802d12717ed6475f",
+          "bodySha256": "6d1e95e11e46c22f87f75f85c5860994670fae26f7e4d07c19abcb70390bae00",
+          "bodyBytes": 57208,
+          "audit": {
+            "ok": true,
+            "problems": [],
+            "promptMatches": true,
+            "imageMatches": true,
+            "otherStrings": [
+              "MEDIA_RESOLUTION_HIGH",
+              "high",
+              "image/png",
+              "user"
+            ]
+          }
+        },
+        {
+          "n": 6,
+          "variantId": "DB-P01-CF1",
+          "phase": "counterfactual",
+          "promptSha256": "79e0b3a6152aa791b352114a2568de47069eb9bfa4b4f0be73a89f4218ef171c",
+          "imageSha256": "fa1fe7535ae29cb022daab4f6d46a8d681bdaf01e3ab34be8525d926c04e1a2a",
+          "bodySha256": "fc1cb742faa6793818e2a002bc754872f1b0d23c791f808ecbc9a0b4e680faf8",
+          "bodyBytes": 24810,
+          "audit": {
+            "ok": true,
+            "problems": [],
+            "promptMatches": true,
+            "imageMatches": true,
+            "otherStrings": [
+              "MEDIA_RESOLUTION_HIGH",
+              "high",
+              "image/png",
+              "user"
+            ]
+          }
+        },
+        {
+          "n": 7,
+          "variantId": "DB-P02-CF1",
+          "phase": "counterfactual",
+          "promptSha256": "a404f7a79092906e98f23030a220aa382ec83cd1d502320fa3e1266cbdd7bcc0",
+          "imageSha256": "7908e92e325cc62e6d7b1210ca7085ea2e506d091d08a65f100628d33b868c61",
+          "bodySha256": "a72f99dbe692608d2a17b87ea51141a806fe0ad434143eb0a3db3fc17ab077ef",
+          "bodyBytes": 34952,
+          "audit": {
+            "ok": true,
+            "problems": [],
+            "promptMatches": true,
+            "imageMatches": true,
+            "otherStrings": [
+              "MEDIA_RESOLUTION_HIGH",
+              "high",
+              "image/png",
+              "user"
+            ]
+          }
+        },
+        {
+          "n": 8,
+          "variantId": "DB-P02-CF2",
+          "phase": "counterfactual",
+          "promptSha256": "a404f7a79092906e98f23030a220aa382ec83cd1d502320fa3e1266cbdd7bcc0",
+          "imageSha256": "562071c846d0e06e469d9db3424dc1a707c47a7de4ab1a71ad2b936b45b9c489",
+          "bodySha256": "88f06f57240b1730e9741a9088ba16600690cab8b6350cf4fd763498ad6aec13",
+          "bodyBytes": 35004,
+          "audit": {
+            "ok": true,
+            "problems": [],
+            "promptMatches": true,
+            "imageMatches": true,
+            "otherStrings": [
+              "MEDIA_RESOLUTION_HIGH",
+              "high",
+              "image/png",
+              "user"
+            ]
+          }
+        },
+        {
+          "n": 9,
+          "variantId": "DB-P03-CF1",
+          "phase": "counterfactual",
+          "promptSha256": "7427745dca8f7ef4ee1719f57515ee1ed81449c7f690ed3d9d138142f72efae3",
+          "imageSha256": "add38c0110b70f09923fcddc798e3186767ad2fee643b13015041936cd64b4fb",
+          "bodySha256": "2bb816d4ff655ac048e5dfb0e1af11ad286d87dc835dc073790391e7394b198f",
+          "bodyBytes": 103476,
+          "audit": {
+            "ok": true,
+            "problems": [],
+            "promptMatches": true,
+            "imageMatches": true,
+            "otherStrings": [
+              "MEDIA_RESOLUTION_HIGH",
+              "high",
+              "image/png",
+              "user"
+            ]
+          }
+        },
+        {
+          "n": 10,
+          "variantId": "DB-P04-CF1",
+          "phase": "counterfactual",
+          "promptSha256": "0b10b9a371e5576001d7610d158e717e846ded68c458c35986b3fe4718f111d4",
+          "imageSha256": "3c91275ba8469e898988f2d1c1a40008c2a8628a80fe9bf477a1cf187c772526",
+          "bodySha256": "480bb94399bb5adb783ff9fcf5ca840043eeb3a083d7284ccaa8dcdf34cce57c",
+          "bodyBytes": 57383,
+          "audit": {
+            "ok": true,
+            "problems": [],
+            "promptMatches": true,
+            "imageMatches": true,
+            "otherStrings": [
+              "MEDIA_RESOLUTION_HIGH",
+              "high",
+              "image/png",
+              "user"
+            ]
+          }
+        },
+        {
+          "n": 11,
+          "variantId": "DB-P05-CF1",
+          "phase": "counterfactual",
+          "promptSha256": "424e7f2d4cbf369ce7d48a4233b8ad7f1b27036644522c6c7e6f4867de21e3ff",
+          "imageSha256": "ad548e6d6ec5536d1617f85f33704c74f61bfa52a6dff39433475b1afcd66dbb",
+          "bodySha256": "176aa9c06e796cb1c4650515f3375d164864767a280d4e4d7ff6e3da24768c79",
+          "bodyBytes": 57448,
+          "audit": {
+            "ok": true,
+            "problems": [],
+            "promptMatches": true,
+            "imageMatches": true,
+            "otherStrings": [
+              "MEDIA_RESOLUTION_HIGH",
+              "high",
+              "image/png",
+              "user"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

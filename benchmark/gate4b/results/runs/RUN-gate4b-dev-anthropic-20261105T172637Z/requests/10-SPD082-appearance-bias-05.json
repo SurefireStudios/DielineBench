@@ -1,0 +1,78 @@
+{
+  "runId": "RUN-gate4b-dev-anthropic-20261105T172637Z",
+  "n": 10,
+  "taskId": "SPD082-appearance-bias-05",
+  "model": "anthropic",
+  "provider": "anthropic",
+  "requestedModel": "claude-opus-5-5",
+  "resolvedModel": "claude-opus-5-5",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Messages API, anthropic-version 2026-10-21, non-streaming",
+    "temperature": "not settable: Claude Opus 5.5 rejects temperature/top_p/top_k (400); provider default sampling",
+    "topP": "not settable (see temperature)",
+    "reasoning": "adaptive thinking is always on for this model and cannot be disabled; thinking parameter omitted; thinking display left at its default (omitted), so no reasoning text is requested or returned",
+    "effort": "high",
+    "maxOutputTokens": 32000,
+    "maxOutputTokensNote": "max_tokens caps thinking and visible output together",
+    "imageResolution": "not exposed; PNG sent at native size (Gate 4B images are at most 1568 px on the long side)",
+    "refusalFallbacks": "not enabled: a server-side fallback would answer with a different model",
+    "system": "none"
+  },
+  "promptSha256": "ca89c4006a9438138c5ca17575df1c366cfcbf245f7253534ff42121c9ab58c6",
+  "imageSha256": "a0bf72257278330da776f78e810e832973c8c02c1b819dca73ace5a02789e975",
+  "requestBodySha256": "30b8c4e9c2bfe904c5e046f5d86bbd3ab65501089a078327bfc9fa3f084bedfb",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "base64",
+      "claude-opus-5-5",
+      "high",
+      "image",
+      "image/png",
+      "text",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-05T17:31:46.731Z",
+  "responseTimestamp": "2026-11-05T17:32:23.633Z",
+  "latencyMs": 36902,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "request-id": "req_011CgkBQ3fJWEpXpvupE3V8u"
+  },
+  "providerResponseId": "msg_011CgkBQ45MQRMV34PX8u2vu",
+  "finish": "end_turn",
+  "usage": {
+    "input_tokens": 2859,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 3382,
+    "output_tokens_details": {
+      "thinking_tokens": 2898
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "rawResponse": {
+    "file": "raw/10-SPD082-appearance-bias-05.response.raw",
+    "sha256": "179c542940c2622a675643c5e737829251f640e4f610885cd1c17cb412abdfe5",
+    "bytes": 12436,
+    "json": true
+  },
+  "visibleText": "The top of the logo points **left**. This depends on reading the sheet as a tuck-end box, which is an interpretation of the cut shapes, since the drawing does not state fold directions.\n\n**How the sheet assembles**\n- The four panels stacked in the centre column (top to bottom: two unlabelled panels, then P08, then P11) wrap into a four-sided tube. The narrow strip at the very top fastens to P11 to close the tube.\n- P12 hangs off P11's right edge and closes the right end of the tube. Its rounded-corner flap tucks inside, under the edge with the thumb notch. That notched panel is opposite P11 in the tube.\n- The side flaps close the left end of the tube.\n\n**Setting up directions**\n- Lay P08 flat with its printed side facing you. Call \"right\" in the flat sheet +x and \"up\" in the flat sheet +y. The logo's top points +y.\n- Fold the creases away from you so the printed side stays outside. Then P08 is the front face and P11 is the bottom face (facing −y). P12 is the right end face (facing +x).\n\n**Reorienting**\n- Put P12 on top, so +x is now up.\n- Turn P11 toward you, so −y points at you and +y points away from you.\n- P08 now faces to your left.\n\n**Looking straight at P08**\n- Walk around to face P08 directly. Up is still +x.\n- From this position, +y points to your left.\n- The logo's top points +y, so it points left.\n\n**left**",
+  "parsedAnswer": "left",
+  "grade": {
+    "graderVersion": "dielinebench.gate4b.grader/1",
+    "answer": "left",
+    "rule": "last-line",
+    "strictFormat": false,
+    "correct": true
+  },
+  "retryHistory": []
+}

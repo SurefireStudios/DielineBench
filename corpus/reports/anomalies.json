@@ -1,0 +1,1692 @@
+{
+  "generatedBy": "scripts/report.ts",
+  "total": 208,
+  "filesAffected": 133,
+  "bySeverity": {
+    "blocker": 0,
+    "review": 23,
+    "info": 185
+  },
+  "categories": [
+    {
+      "category": "missing-pair",
+      "count": 0,
+      "files": [],
+      "severities": {
+        "blocker": 0,
+        "review": 0,
+        "info": 0
+      }
+    },
+    {
+      "category": "parser-failure",
+      "count": 0,
+      "files": [],
+      "severities": {
+        "blocker": 0,
+        "review": 0,
+        "info": 0
+      }
+    },
+    {
+      "category": "unknown-operator",
+      "count": 0,
+      "files": [],
+      "severities": {
+        "blocker": 0,
+        "review": 0,
+        "info": 0
+      }
+    },
+    {
+      "category": "unexpected-dash-convention",
+      "count": 3,
+      "files": [
+        "SPD288",
+        "SPD298",
+        "SPD322"
+      ],
+      "severities": {
+        "blocker": 0,
+        "review": 3,
+        "info": 0
+      }
+    },
+    {
+      "category": "unclassified-paths",
+      "count": 0,
+      "files": [],
+      "severities": {
+        "blocker": 0,
+        "review": 0,
+        "info": 0
+      }
+    },
+    {
+      "category": "zero-crease",
+      "count": 5,
+      "files": [
+        "SPD408A",
+        "SPD414A",
+        "SPD414B",
+        "SPD416",
+        "SPD418"
+      ],
+      "severities": {
+        "blocker": 0,
+        "review": 5,
+        "info": 0
+      }
+    },
+    {
+      "category": "zero-cut",
+      "count": 0,
+      "files": [],
+      "severities": {
+        "blocker": 0,
+        "review": 0,
+        "info": 0
+      }
+    },
+    {
+      "category": "disconnected-structure",
+      "count": 25,
+      "files": [
+        "SPD088",
+        "SPD090",
+        "SPD128",
+        "SPD130",
+        "SPD148",
+        "SPD154",
+        "SPD156",
+        "SPD158",
+        "SPD178",
+        "SPD208",
+        "SPD216",
+        "SPD226",
+        "SPD236",
+        "SPD252",
+        "SPD258",
+        "SPD260",
+        "SPD276",
+        "SPD292",
+        "SPD296",
+        "SPD302",
+        "SPD304",
+        "SPD334",
+        "SPD340",
+        "SPD364",
+        "SPD422"
+      ],
+      "severities": {
+        "blocker": 0,
+        "review": 0,
+        "info": 25
+      }
+    },
+    {
+      "category": "suspicious-bbox",
+      "count": 0,
+      "files": [],
+      "severities": {
+        "blocker": 0,
+        "review": 0,
+        "info": 0
+      }
+    },
+    {
+      "category": "duplicate-geometry-within-file",
+      "count": 0,
+      "files": [],
+      "severities": {
+        "blocker": 0,
+        "review": 0,
+        "info": 0
+      }
+    },
+    {
+      "category": "duplicate-geometry-across-files",
+      "count": 0,
+      "files": [],
+      "severities": {
+        "blocker": 0,
+        "review": 0,
+        "info": 0
+      }
+    },
+    {
+      "category": "eps-jpg-mismatch",
+      "count": 0,
+      "files": [],
+      "severities": {
+        "blocker": 0,
+        "review": 0,
+        "info": 0
+      }
+    },
+    {
+      "category": "cut-crease-coincident",
+      "count": 64,
+      "files": [
+        "SPD074",
+        "SPD076",
+        "SPD078",
+        "SPD080",
+        "SPD086",
+        "SPD092",
+        "SPD094",
+        "SPD098",
+        "SPD110",
+        "SPD112",
+        "SPD116",
+        "SPD118",
+        "SPD120",
+        "SPD122",
+        "SPD132",
+        "SPD134",
+        "SPD136",
+        "SPD138",
+        "SPD140",
+        "SPD148",
+        "SPD152",
+        "SPD154",
+        "SPD166",
+        "SPD168",
+        "SPD170",
+        "SPD172",
+        "SPD174",
+        "SPD176",
+        "SPD180",
+        "SPD182",
+        "SPD184",
+        "SPD186",
+        "SPD188",
+        "SPD192",
+        "SPD198",
+        "SPD204",
+        "SPD206",
+        "SPD208",
+        "SPD222",
+        "SPD238",
+        "SPD242",
+        "SPD254",
+        "SPD264",
+        "SPD276",
+        "SPD282",
+        "SPD290",
+        "SPD298",
+        "SPD304",
+        "SPD310",
+        "SPD314",
+        "SPD320",
+        "SPD322",
+        "SPD324",
+        "SPD330",
+        "SPD334",
+        "SPD336",
+        "SPD348",
+        "SPD358B",
+        "SPD366",
+        "SPD368A",
+        "SPD368B",
+        "SPD370A",
+        "SPD412B",
+        "SPD422"
+      ],
+      "severities": {
+        "blocker": 0,
+        "review": 0,
+        "info": 64
+      }
+    },
+    {
+      "category": "multi-piece",
+      "count": 31,
+      "files": [
+        "SPD080",
+        "SPD166",
+        "SPD168",
+        "SPD170",
+        "SPD172",
+        "SPD174",
+        "SPD176",
+        "SPD178",
+        "SPD198",
+        "SPD204",
+        "SPD206",
+        "SPD212",
+        "SPD214",
+        "SPD216",
+        "SPD218",
+        "SPD294",
+        "SPD326",
+        "SPD352",
+        "SPD356A",
+        "SPD358A",
+        "SPD360",
+        "SPD364",
+        "SPD394B",
+        "SPD404B",
+        "SPD408A",
+        "SPD410A",
+        "SPD410B",
+        "SPD414A",
+        "SPD414B",
+        "SPD416",
+        "SPD418"
+      ],
+      "severities": {
+        "blocker": 0,
+        "review": 0,
+        "info": 31
+      }
+    },
+    {
+      "category": "hidden-or-excluded-content",
+      "count": 59,
+      "files": [
+        "SPD096",
+        "SPD108",
+        "SPD110",
+        "SPD114",
+        "SPD124",
+        "SPD126",
+        "SPD138",
+        "SPD146",
+        "SPD148",
+        "SPD152",
+        "SPD156",
+        "SPD162",
+        "SPD186",
+        "SPD196",
+        "SPD210",
+        "SPD220",
+        "SPD230",
+        "SPD234",
+        "SPD236",
+        "SPD238",
+        "SPD240",
+        "SPD242",
+        "SPD244",
+        "SPD246",
+        "SPD248",
+        "SPD250",
+        "SPD252",
+        "SPD254",
+        "SPD258",
+        "SPD260",
+        "SPD262",
+        "SPD266",
+        "SPD270",
+        "SPD272",
+        "SPD276",
+        "SPD282",
+        "SPD290",
+        "SPD292",
+        "SPD296",
+        "SPD298",
+        "SPD302",
+        "SPD304",
+        "SPD310",
+        "SPD312",
+        "SPD324",
+        "SPD326",
+        "SPD328",
+        "SPD330",
+        "SPD334",
+        "SPD338",
+        "SPD340",
+        "SPD342",
+        "SPD344",
+        "SPD346",
+        "SPD350",
+        "SPD352",
+        "SPD386A",
+        "SPD390B",
+        "SPD404B"
+      ],
+      "severities": {
+        "blocker": 0,
+        "review": 0,
+        "info": 59
+      }
+    },
+    {
+      "category": "filled-shapes",
+      "count": 1,
+      "files": [
+        "SPD154"
+      ],
+      "severities": {
+        "blocker": 0,
+        "review": 1,
+        "info": 0
+      }
+    },
+    {
+      "category": "knockout-fill-occlusion",
+      "count": 5,
+      "files": [
+        "SPD196",
+        "SPD330",
+        "SPD332",
+        "SPD350",
+        "SPD352"
+      ],
+      "severities": {
+        "blocker": 0,
+        "review": 5,
+        "info": 0
+      }
+    },
+    {
+      "category": "panel-segmentation-low-confidence",
+      "count": 5,
+      "files": [
+        "SPD196",
+        "SPD216",
+        "SPD272",
+        "SPD296",
+        "SPD356B"
+      ],
+      "severities": {
+        "blocker": 0,
+        "review": 0,
+        "info": 5
+      }
+    },
+    {
+      "category": "dangling-creases",
+      "count": 3,
+      "files": [
+        "SPD216",
+        "SPD272",
+        "SPD356B"
+      ],
+      "severities": {
+        "blocker": 0,
+        "review": 3,
+        "info": 0
+      }
+    },
+    {
+      "category": "dotted-stroke",
+      "count": 6,
+      "files": [
+        "SPD290",
+        "SPD292",
+        "SPD298",
+        "SPD302",
+        "SPD304",
+        "SPD332"
+      ],
+      "severities": {
+        "blocker": 0,
+        "review": 6,
+        "info": 0
+      }
+    },
+    {
+      "category": "binary-eps-container",
+      "count": 1,
+      "files": [
+        "SPD324"
+      ],
+      "severities": {
+        "blocker": 0,
+        "review": 0,
+        "info": 1
+      }
+    }
+  ],
+  "anomalies": [
+    {
+      "id": "SPD074",
+      "category": "cut-crease-coincident",
+      "severity": "info",
+      "message": "31.8 units of crease drawn on top of cut lines"
+    },
+    {
+      "id": "SPD076",
+      "category": "cut-crease-coincident",
+      "severity": "info",
+      "message": "26.9 units of crease drawn on top of cut lines"
+    },
+    {
+      "id": "SPD078",
+      "category": "cut-crease-coincident",
+      "severity": "info",
+      "message": "31.9 units of crease drawn on top of cut lines"
+    },
+    {
+      "id": "SPD080",
+      "category": "cut-crease-coincident",
+      "severity": "info",
+      "message": "21.3 units of crease drawn on top of cut lines"
+    },
+    {
+      "id": "SPD080",
+      "category": "multi-piece",
+      "severity": "info",
+      "message": "2 separate material pieces"
+    },
+    {
+      "id": "SPD086",
+      "category": "cut-crease-coincident",
+      "severity": "info",
+      "message": "18.1 units of crease drawn on top of cut lines"
+    },
+    {
+      "id": "SPD088",
+      "category": "disconnected-structure",
+      "severity": "info",
+      "message": "5 connected components for 1 piece(s) + 0 hole(s): free-floating slits or creases inside material"
+    },
+    {
+      "id": "SPD090",
+      "category": "disconnected-structure",
+      "severity": "info",
+      "message": "3 connected components for 1 piece(s) + 0 hole(s): free-floating slits or creases inside material"
+    },
+    {
+      "id": "SPD092",
+      "category": "cut-crease-coincident",
+      "severity": "info",
+      "message": "30.4 units of crease drawn on top of cut lines"
+    },
+    {
+      "id": "SPD094",
+      "category": "cut-crease-coincident",
+      "severity": "info",
+      "message": "15.0 units of crease drawn on top of cut lines"
+    },
+    {
+      "id": "SPD096",
+      "category": "hidden-or-excluded-content",
+      "severity": "info",
+      "message": "2 excluded path(s) (zero-length stray anchor point (paints nothing)), 0 raster image(s) on layer(s) -"
+    },
+    {
+      "id": "SPD098",
+      "category": "cut-crease-coincident",
+      "severity": "info",
+      "message": "96.8 units of crease drawn on top of cut lines"
+    },
+    {
+      "id": "SPD108",
+      "category": "hidden-or-excluded-content",
+      "severity": "info",
+      "message": "5 excluded path(s) (zero-length stray anchor point (paints nothing)), 0 raster image(s) on layer(s) -"
+    },
+    {
+      "id": "SPD110",
+      "category": "cut-crease-coincident",
+      "severity": "info",
+      "message": "3.3 units of crease drawn on top of cut lines"
+    },
+    {
+      "id": "SPD110",
+      "category": "hidden-or-excluded-content",
+      "severity": "info",
+      "message": "3 excluded path(s) (zero-length stray anchor point (paints nothing)), 0 raster image(s) on layer(s) -"
+    },
+    {
+      "id": "SPD112",
+      "category": "cut-crease-coincident",
+      "severity": "info",
+      "message": "233.0 units of crease drawn on top of cut lines"
+    },
+    {
+      "id": "SPD114",
+      "category": "hidden-or-excluded-content",
+      "severity": "info",
+      "message": "1 excluded path(s) (zero-length stray anchor point (paints nothing)), 0 raster image(s) on layer(s) -"
+    },
+    {
+      "id": "SPD116",
+      "category": "cut-crease-coincident",
+      "severity": "info",
+      "message": "3.1 units of crease drawn on top of cut lines"
+    },
+    {
+      "id": "SPD118",
+      "category": "cut-crease-coincident",
+      "severity": "info",
+      "message": "7.3 units of crease drawn on top of cut lines"
+    },
+    {
+      "id": "SPD120",
+      "category": "cut-crease-coincident",
+      "severity": "info",
+      "message": "12.7 units of crease drawn on top of cut lines"
+    },
+    {
+      "id": "SPD122",
+      "category": "cut-crease-coincident",
+      "severity": "info",
+      "message": "7.3 units of crease drawn on top of cut lines"
+    },
+    {
+      "id": "SPD124",
+      "category": "hidden-or-excluded-content",
+      "severity": "info",
+      "message": "16 excluded path(s) (zero-length stray anchor point (paints nothing)), 0 raster image(s) on layer(s) -"
+    },
+    {
+      "id": "SPD126",
+      "category": "hidden-or-excluded-content",
+      "severity": "info",
+      "message": "31 excluded path(s) (zero-length stray anchor point (paints nothing)), 0 raster image(s) on layer(s) -"
+    },
+    {
+      "id": "SPD128",
+      "category": "disconnected-structure",
+      "severity": "info",
+      "message": "3 connected components for 1 piece(s) + 0 hole(s): free-floating slits or creases inside material"
+    },
+    {
+      "id": "SPD130",
+      "category": "disconnected-structure",
+      "severity": "info",
+      "message": "5 connected components for 1 piece(s) + 0 hole(s): free-floating slits or creases inside material"
+    },
+    {
+      "id": "SPD132",
+      "category": "cut-crease-coincident",
+      "severity": "info",
+      "message": "4.1 units of crease drawn on top of cut lines"
+    },
+    {
+      "id": "SPD134",
+      "category": "cut-crease-coincident",
+      "severity": "info",
+      "message": "2.2 units of crease drawn on top of cut lines"
+    },
+    {
+      "id": "SPD136",
+      "category": "cut-crease-coincident",
+      "severity": "info",
+      "message": "2.2 units of crease drawn on top of cut lines"
+    },
+    {
+      "id": "SPD138",
+      "category": "cut-crease-coincident",
+      "severity": "info",
+      "message": "7.7 units of crease drawn on top of cut lines"
+    },
+    {
+      "id": "SPD138",
+      "category": "hidden-or-excluded-content",
+      "severity": "info",
+      "message": "4 excluded path(s) (zero-length stray anchor point (paints nothing)), 0 raster image(s) on layer(s) -"
+    },
+    {
+      "id": "SPD140",
+      "category": "cut-crease-coincident",
+      "severity": "info",
+      "message": "23.3 units of crease drawn on top of cut lines"
+    },
+    {
+      "id": "SPD146",
+      "category": "hidden-or-excluded-content",
+      "severity": "info",
+      "message": "4 excluded path(s) (zero-length stray anchor point (paints nothing)), 0 raster image(s) on layer(s) -"
+    },
+    {
+      "id": "SPD148",
+      "category": "cut-crease-coincident",
+      "severity": "info",
+      "message": "6.6 units of crease drawn on top of cut lines"
+    },
+    {
+      "id": "SPD148",
+      "category": "disconnected-structure",
+      "severity": "info",
+      "message": "3 connected components for 1 piece(s) + 0 hole(s): free-floating slits or creases inside material"
+    },
+    {
+      "id": "SPD148",
+      "category": "hidden-or-excluded-content",
+      "severity": "info",
+      "message": "2 excluded path(s) (zero-length stray anchor point (paints nothing)), 0 raster image(s) on layer(s) -"
+    },
+    {
+      "id": "SPD152",
+      "category": "cut-crease-coincident",
+      "severity": "info",
+      "message": "5.7 units of crease drawn on top of cut lines"
+    },
+    {
+      "id": "SPD152",
+      "category": "hidden-or-excluded-content",
+      "severity": "info",
+      "message": "1 excluded path(s) (zero-length stray anchor point (paints nothing)), 0 raster image(s) on layer(s) -"
+    },
+    {
+      "id": "SPD154",
+      "category": "cut-crease-coincident",
+      "severity": "info",
+      "message": "16.9 units of crease drawn on top of cut lines"
+    },
+    {
+      "id": "SPD154",
+      "category": "disconnected-structure",
+      "severity": "info",
+      "message": "3 connected components for 1 piece(s) + 0 hole(s): free-floating slits or creases inside material"
+    },
+    {
+      "id": "SPD154",
+      "category": "filled-shapes",
+      "severity": "review",
+      "message": "4 filled shape(s) left UNCLASSIFIED (filled-and-stroked-shape (black fill, area 12.96 pt²))"
+    },
+    {
+      "id": "SPD156",
+      "category": "disconnected-structure",
+      "severity": "info",
+      "message": "5 connected components for 1 piece(s) + 0 hole(s): free-floating slits or creases inside material"
+    },
+    {
+      "id": "SPD156",
+      "category": "hidden-or-excluded-content",
+      "severity": "info",
+      "message": "1 excluded path(s) (zero-length stray anchor point (paints nothing)), 0 raster image(s) on layer(s) -"
+    },
+    {
+      "id": "SPD158",
+      "category": "disconnected-structure",
+      "severity": "info",
+      "message": "3 connected components for 1 piece(s) + 0 hole(s): free-floating slits or creases inside material"
+    },
+    {
+      "id": "SPD162",
+      "category": "hidden-or-excluded-content",
+      "severity": "info",
+      "message": "1 excluded path(s) (zero-length stray anchor point (paints nothing)), 0 raster image(s) on layer(s) -"
+    },
+    {
+      "id": "SPD166",
+      "category": "cut-crease-coincident",
+      "severity": "info",
+      "message": "22.9 units of crease drawn on top of cut lines"
+    },
+    {
+      "id": "SPD166",
+      "category": "multi-piece",
+      "severity": "info",
+      "message": "2 separate material pieces"
+    },
+    {
+      "id": "SPD168",
+      "category": "cut-crease-coincident",
+      "severity": "info",
+      "message": "22.9 units of crease drawn on top of cut lines"
+    },
+    {
+      "id": "SPD168",
+      "category": "multi-piece",
+      "severity": "info",
+      "message": "2 separate material pieces"
+    },
+    {
+      "id": "SPD170",
+      "category": "cut-crease-coincident",
+      "severity": "info",
+      "message": "2.6 units of crease drawn on top of cut lines"
+    },
+    {
+      "id": "SPD170",
+      "category": "multi-piece",
+      "severity": "info",
+      "message": "2 separate material pieces"
+    },
+    {
+      "id": "SPD172",
+      "category": "cut-crease-coincident",
+      "severity": "info",
+      "message": "18.2 units of crease drawn on top of cut lines"
+    },
+    {
+      "id": "SPD172",
+      "category": "multi-piece",
+      "severity": "info",
+      "message": "2 separate material pieces"
+    },
+    {
+      "id": "SPD174",
+      "category": "cut-crease-coincident",
+      "severity": "info",
+      "message": "26.2 units of crease drawn on top of cut lines"
+    },
+    {
+      "id": "SPD174",
+      "category": "multi-piece",
+      "severity": "info",
+      "message": "3 separate material pieces"
+    },
+    {
+      "id": "SPD176",
+      "category": "cut-crease-coincident",
+      "severity": "info",
+      "message": "44.1 units of crease drawn on top of cut lines"
+    },
+    {
+      "id": "SPD176",
+      "category": "multi-piece",
+      "severity": "info",
+      "message": "3 separate material pieces"
+    },
+    {
+      "id": "SPD178",
+      "category": "disconnected-structure",
+      "severity": "info",
+      "message": "10 connected components for 2 piece(s) + 0 hole(s): free-floating slits or creases inside material"
+    },
+    {
+      "id": "SPD178",
+      "category": "multi-piece",
+      "severity": "info",
+      "message": "2 separate material pieces"
+    },
+    {
+      "id": "SPD180",
+      "category": "cut-crease-coincident",
+      "severity": "info",
+      "message": "29.5 units of crease drawn on top of cut lines"
+    },
+    {
+      "id": "SPD182",
+      "category": "cut-crease-coincident",
+      "severity": "info",
+      "message": "41.2 units of crease drawn on top of cut lines"
+    },
+    {
+      "id": "SPD184",
+      "category": "cut-crease-coincident",
+      "severity": "info",
+      "message": "55.0 units of crease drawn on top of cut lines"
+    },
+    {
+      "id": "SPD186",
+      "category": "cut-crease-coincident",
+      "severity": "info",
+      "message": "90.0 units of crease drawn on top of cut lines"
+    },
+    {
+      "id": "SPD186",
+      "category": "hidden-or-excluded-content",
+      "severity": "info",
+      "message": "1 excluded path(s) (zero-length stray anchor point (paints nothing)), 0 raster image(s) on layer(s) -"
+    },
+    {
+      "id": "SPD188",
+      "category": "cut-crease-coincident",
+      "severity": "info",
+      "message": "2.3 units of crease drawn on top of cut lines"
+    },
+    {
+      "id": "SPD192",
+      "category": "cut-crease-coincident",
+      "severity": "info",
+      "message": "136.3 units of crease drawn on top of cut lines"
+    },
+    {
+      "id": "SPD196",
+      "category": "hidden-or-excluded-content",
+      "severity": "info",
+      "message": "3 excluded path(s) (zero-length stray anchor point (paints nothing); knockout fill (white, area 2.02 pt²): paints no line but occludes geometry drawn before it; knockout fill (white, area 1.38 pt²): paints no line but occludes geometry drawn before it), 0 raster image(s) on layer(s) -"
+    },
+    {
+      "id": "SPD196",
+      "category": "knockout-fill-occlusion",
+      "severity": "review",
+      "message": "1 cut/crease path(s) partly hidden under 2 white fill(s): 1.5 units drawn but not printed (geometry kept as drawn)"
+    },
+    {
+      "id": "SPD196",
+      "category": "panel-segmentation-low-confidence",
+      "severity": "info",
+      "message": "4 sliver/tiny faces; snap clusters chained: end points moved up to 1.434 pt"
+    },
+    {
+      "id": "SPD198",
+      "category": "cut-crease-coincident",
+      "severity": "info",
+      "message": "2.4 units of crease drawn on top of cut lines"
+    },
+    {
+      "id": "SPD198",
+      "category": "multi-piece",
+      "severity": "info",
+      "message": "2 separate material pieces"
+    },
+    {
+      "id": "SPD204",
+      "category": "cut-crease-coincident",
+      "severity": "info",
+      "message": "15.4 units of crease drawn on top of cut lines"
+    },
+    {
+      "id": "SPD204",
+      "category": "multi-piece",
+      "severity": "info",
+      "message": "2 separate material pieces"
+    },
+    {
+      "id": "SPD206",
+      "category": "cut-crease-coincident",
+      "severity": "info",
+      "message": "17.2 units of crease drawn on top of cut lines"
+    },
+    {
+      "id": "SPD206",
+      "category": "multi-piece",
+      "severity": "info",
+      "message": "3 separate material pieces"
+    },
+    {
+      "id": "SPD208",
+      "category": "cut-crease-coincident",
+      "severity": "info",
+      "message": "17.7 units of crease drawn on top of cut lines"
+    },
+    {
+      "id": "SPD208",
+      "category": "disconnected-structure",
+      "severity": "info",
+      "message": "5 connected components for 1 piece(s) + 0 hole(s): free-floating slits or creases inside material"
+    },
+    {
+      "id": "SPD210",
+      "category": "hidden-or-excluded-content",
+      "severity": "info",
+      "message": "10 excluded path(s) (zero-length stray anchor point (paints nothing)), 0 raster image(s) on layer(s) -"
+    },
+    {
+      "id": "SPD212",
+      "category": "multi-piece",
+      "severity": "info",
+      "message": "3 separate material pieces"
+    },
+    {
+      "id": "SPD214",
+      "category": "multi-piece",
+      "severity": "info",
+      "message": "2 separate material pieces"
+    },
+    {
+      "id": "SPD216",
+      "category": "dangling-creases",
+      "severity": "review",
+      "message": "26.0% of crease length has a free end (crease not meeting cut/crease within 0.5 pt)"
+    },
+    {
+      "id": "SPD216",
+      "category": "disconnected-structure",
+      "severity": "info",
+      "message": "6 connected components for 3 piece(s) + 0 hole(s): free-floating slits or creases inside material"
+    },
+    {
+      "id": "SPD216",
+      "category": "multi-piece",
+      "severity": "info",
+      "message": "3 separate material pieces"
+    },
+    {
+      "id": "SPD216",
+      "category": "panel-segmentation-low-confidence",
+      "severity": "info",
+      "message": "dangling crease length 26.0% of total crease length"
+    },
+    {
+      "id": "SPD218",
+      "category": "multi-piece",
+      "severity": "info",
+      "message": "2 separate material pieces"
+    },
+    {
+      "id": "SPD220",
+      "category": "hidden-or-excluded-content",
+      "severity": "info",
+      "message": "2 excluded path(s) (zero-length stray anchor point (paints nothing)), 0 raster image(s) on layer(s) -"
+    },
+    {
+      "id": "SPD222",
+      "category": "cut-crease-coincident",
+      "severity": "info",
+      "message": "10.0 units of crease drawn on top of cut lines"
+    },
+    {
+      "id": "SPD226",
+      "category": "disconnected-structure",
+      "severity": "info",
+      "message": "2 connected components for 1 piece(s) + 0 hole(s): free-floating slits or creases inside material"
+    },
+    {
+      "id": "SPD230",
+      "category": "hidden-or-excluded-content",
+      "severity": "info",
+      "message": "1 excluded path(s) (zero-length stray anchor point (paints nothing)), 0 raster image(s) on layer(s) -"
+    },
+    {
+      "id": "SPD234",
+      "category": "hidden-or-excluded-content",
+      "severity": "info",
+      "message": "1 excluded path(s) (zero-length stray anchor point (paints nothing)), 0 raster image(s) on layer(s) -"
+    },
+    {
+      "id": "SPD236",
+      "category": "disconnected-structure",
+      "severity": "info",
+      "message": "3 connected components for 1 piece(s) + 0 hole(s): free-floating slits or creases inside material"
+    },
+    {
+      "id": "SPD236",
+      "category": "hidden-or-excluded-content",
+      "severity": "info",
+      "message": "2 excluded path(s) (zero-length stray anchor point (paints nothing)), 0 raster image(s) on layer(s) -"
+    },
+    {
+      "id": "SPD238",
+      "category": "cut-crease-coincident",
+      "severity": "info",
+      "message": "5.8 units of crease drawn on top of cut lines"
+    },
+    {
+      "id": "SPD238",
+      "category": "hidden-or-excluded-content",
+      "severity": "info",
+      "message": "4 excluded path(s) (zero-length stray anchor point (paints nothing)), 0 raster image(s) on layer(s) -"
+    },
+    {
+      "id": "SPD240",
+      "category": "hidden-or-excluded-content",
+      "severity": "info",
+      "message": "4 excluded path(s) (zero-length stray anchor point (paints nothing)), 0 raster image(s) on layer(s) -"
+    },
+    {
+      "id": "SPD242",
+      "category": "cut-crease-coincident",
+      "severity": "info",
+      "message": "23.8 units of crease drawn on top of cut lines"
+    },
+    {
+      "id": "SPD242",
+      "category": "hidden-or-excluded-content",
+      "severity": "info",
+      "message": "2 excluded path(s) (zero-length stray anchor point (paints nothing)), 0 raster image(s) on layer(s) -"
+    },
+    {
+      "id": "SPD244",
+      "category": "hidden-or-excluded-content",
+      "severity": "info",
+      "message": "1 excluded path(s) (zero-length stray anchor point (paints nothing)), 0 raster image(s) on layer(s) -"
+    },
+    {
+      "id": "SPD246",
+      "category": "hidden-or-excluded-content",
+      "severity": "info",
+      "message": "3 excluded path(s) (zero-length stray anchor point (paints nothing)), 0 raster image(s) on layer(s) -"
+    },
+    {
+      "id": "SPD248",
+      "category": "hidden-or-excluded-content",
+      "severity": "info",
+      "message": "1 excluded path(s) (zero-length stray anchor point (paints nothing)), 0 raster image(s) on layer(s) -"
+    },
+    {
+      "id": "SPD250",
+      "category": "hidden-or-excluded-content",
+      "severity": "info",
+      "message": "1 excluded path(s) (zero-length stray anchor point (paints nothing)), 0 raster image(s) on layer(s) -"
+    },
+    {
+      "id": "SPD252",
+      "category": "disconnected-structure",
+      "severity": "info",
+      "message": "5 connected components for 1 piece(s) + 0 hole(s): free-floating slits or creases inside material"
+    },
+    {
+      "id": "SPD252",
+      "category": "hidden-or-excluded-content",
+      "severity": "info",
+      "message": "1 excluded path(s) (zero-length stray anchor point (paints nothing)), 0 raster image(s) on layer(s) -"
+    },
+    {
+      "id": "SPD254",
+      "category": "cut-crease-coincident",
+      "severity": "info",
+      "message": "17.3 units of crease drawn on top of cut lines"
+    },
+    {
+      "id": "SPD254",
+      "category": "hidden-or-excluded-content",
+      "severity": "info",
+      "message": "3 excluded path(s) (zero-length stray anchor point (paints nothing)), 0 raster image(s) on layer(s) -"
+    },
+    {
+      "id": "SPD258",
+      "category": "disconnected-structure",
+      "severity": "info",
+      "message": "6 connected components for 1 piece(s) + 0 hole(s): free-floating slits or creases inside material"
+    },
+    {
+      "id": "SPD258",
+      "category": "hidden-or-excluded-content",
+      "severity": "info",
+      "message": "3 excluded path(s) (zero-length stray anchor point (paints nothing)), 0 raster image(s) on layer(s) -"
+    },
+    {
+      "id": "SPD260",
+      "category": "disconnected-structure",
+      "severity": "info",
+      "message": "7 connected components for 1 piece(s) + 0 hole(s): free-floating slits or creases inside material"
+    },
+    {
+      "id": "SPD260",
+      "category": "hidden-or-excluded-content",
+      "severity": "info",
+      "message": "1 excluded path(s) (zero-length stray anchor point (paints nothing)), 0 raster image(s) on layer(s) -"
+    },
+    {
+      "id": "SPD262",
+      "category": "hidden-or-excluded-content",
+      "severity": "info",
+      "message": "1 excluded path(s) (zero-length stray anchor point (paints nothing)), 0 raster image(s) on layer(s) -"
+    },
+    {
+      "id": "SPD264",
+      "category": "cut-crease-coincident",
+      "severity": "info",
+      "message": "3.2 units of crease drawn on top of cut lines"
+    },
+    {
+      "id": "SPD266",
+      "category": "hidden-or-excluded-content",
+      "severity": "info",
+      "message": "3 excluded path(s) (zero-length stray anchor point (paints nothing)), 0 raster image(s) on layer(s) -"
+    },
+    {
+      "id": "SPD270",
+      "category": "hidden-or-excluded-content",
+      "severity": "info",
+      "message": "7 excluded path(s) (zero-length stray anchor point (paints nothing)), 0 raster image(s) on layer(s) -"
+    },
+    {
+      "id": "SPD272",
+      "category": "dangling-creases",
+      "severity": "review",
+      "message": "24.5% of crease length has a free end (crease not meeting cut/crease within 0.5 pt)"
+    },
+    {
+      "id": "SPD272",
+      "category": "hidden-or-excluded-content",
+      "severity": "info",
+      "message": "2 excluded path(s) (zero-length stray anchor point (paints nothing)), 0 raster image(s) on layer(s) -"
+    },
+    {
+      "id": "SPD272",
+      "category": "panel-segmentation-low-confidence",
+      "severity": "info",
+      "message": "dangling crease length 24.5% of total crease length; drafting gaps up to 2.97 pt closed"
+    },
+    {
+      "id": "SPD276",
+      "category": "cut-crease-coincident",
+      "severity": "info",
+      "message": "1.1 units of crease drawn on top of cut lines"
+    },
+    {
+      "id": "SPD276",
+      "category": "disconnected-structure",
+      "severity": "info",
+      "message": "2 connected components for 1 piece(s) + 0 hole(s): free-floating slits or creases inside material"
+    },
+    {
+      "id": "SPD276",
+      "category": "hidden-or-excluded-content",
+      "severity": "info",
+      "message": "1 excluded path(s) (zero-length stray anchor point (paints nothing)), 0 raster image(s) on layer(s) -"
+    },
+    {
+      "id": "SPD282",
+      "category": "cut-crease-coincident",
+      "severity": "info",
+      "message": "3.8 units of crease drawn on top of cut lines"
+    },
+    {
+      "id": "SPD282",
+      "category": "hidden-or-excluded-content",
+      "severity": "info",
+      "message": "2 excluded path(s) (zero-length stray anchor point (paints nothing)), 0 raster image(s) on layer(s) -"
+    },
+    {
+      "id": "SPD288",
+      "category": "unexpected-dash-convention",
+      "severity": "review",
+      "message": "2 crease path(s) with nonstandard dash [9 3] (classified CREASE, needs confirmation)"
+    },
+    {
+      "id": "SPD290",
+      "category": "cut-crease-coincident",
+      "severity": "info",
+      "message": "7.9 units of crease drawn on top of cut lines"
+    },
+    {
+      "id": "SPD290",
+      "category": "dotted-stroke",
+      "severity": "review",
+      "message": "3 dotted path(s) [0.01 2], [0.01 1] left UNCLASSIFIED"
+    },
+    {
+      "id": "SPD290",
+      "category": "hidden-or-excluded-content",
+      "severity": "info",
+      "message": "1 excluded path(s) (zero-length stray anchor point (paints nothing)), 0 raster image(s) on layer(s) -"
+    },
+    {
+      "id": "SPD292",
+      "category": "disconnected-structure",
+      "severity": "info",
+      "message": "2 connected components for 1 piece(s) + 0 hole(s): free-floating slits or creases inside material"
+    },
+    {
+      "id": "SPD292",
+      "category": "dotted-stroke",
+      "severity": "review",
+      "message": "3 dotted path(s) [0.01 1] left UNCLASSIFIED"
+    },
+    {
+      "id": "SPD292",
+      "category": "hidden-or-excluded-content",
+      "severity": "info",
+      "message": "3 excluded path(s) (zero-length stray anchor point (paints nothing)), 0 raster image(s) on layer(s) -"
+    },
+    {
+      "id": "SPD294",
+      "category": "multi-piece",
+      "severity": "info",
+      "message": "2 separate material pieces"
+    },
+    {
+      "id": "SPD296",
+      "category": "disconnected-structure",
+      "severity": "info",
+      "message": "2 connected components for 1 piece(s) + 0 hole(s): free-floating slits or creases inside material"
+    },
+    {
+      "id": "SPD296",
+      "category": "hidden-or-excluded-content",
+      "severity": "info",
+      "message": "1 excluded path(s) (zero-length stray anchor point (paints nothing)), 0 raster image(s) on layer(s) -"
+    },
+    {
+      "id": "SPD296",
+      "category": "panel-segmentation-low-confidence",
+      "severity": "info",
+      "message": "panel area / material area = 15.7329; snap clusters chained: end points moved up to 0.661 pt; 3 crease-connected panel groups vs 1 cut pieces (crease-free cut-off regions)"
+    },
+    {
+      "id": "SPD298",
+      "category": "cut-crease-coincident",
+      "severity": "info",
+      "message": "8.7 units of crease drawn on top of cut lines"
+    },
+    {
+      "id": "SPD298",
+      "category": "dotted-stroke",
+      "severity": "review",
+      "message": "1 dotted path(s) [0.01 1] left UNCLASSIFIED"
+    },
+    {
+      "id": "SPD298",
+      "category": "hidden-or-excluded-content",
+      "severity": "info",
+      "message": "1 excluded path(s) (zero-length stray anchor point (paints nothing)), 0 raster image(s) on layer(s) -"
+    },
+    {
+      "id": "SPD298",
+      "category": "unexpected-dash-convention",
+      "severity": "review",
+      "message": "2 crease path(s) with nonstandard dash [5] (classified CREASE, needs confirmation)"
+    },
+    {
+      "id": "SPD302",
+      "category": "disconnected-structure",
+      "severity": "info",
+      "message": "3 connected components for 1 piece(s) + 0 hole(s): free-floating slits or creases inside material"
+    },
+    {
+      "id": "SPD302",
+      "category": "dotted-stroke",
+      "severity": "review",
+      "message": "1 dotted path(s) [0.01 2] left UNCLASSIFIED"
+    },
+    {
+      "id": "SPD302",
+      "category": "hidden-or-excluded-content",
+      "severity": "info",
+      "message": "1 excluded path(s) (zero-length stray anchor point (paints nothing)), 0 raster image(s) on layer(s) -"
+    },
+    {
+      "id": "SPD304",
+      "category": "cut-crease-coincident",
+      "severity": "info",
+      "message": "2.1 units of crease drawn on top of cut lines"
+    },
+    {
+      "id": "SPD304",
+      "category": "disconnected-structure",
+      "severity": "info",
+      "message": "3 connected components for 1 piece(s) + 1 hole(s): free-floating slits or creases inside material"
+    },
+    {
+      "id": "SPD304",
+      "category": "dotted-stroke",
+      "severity": "review",
+      "message": "1 dotted path(s) [0.01 2] left UNCLASSIFIED"
+    },
+    {
+      "id": "SPD304",
+      "category": "hidden-or-excluded-content",
+      "severity": "info",
+      "message": "12 excluded path(s) (zero-length stray anchor point (paints nothing)), 0 raster image(s) on layer(s) -"
+    },
+    {
+      "id": "SPD310",
+      "category": "cut-crease-coincident",
+      "severity": "info",
+      "message": "89.4 units of crease drawn on top of cut lines"
+    },
+    {
+      "id": "SPD310",
+      "category": "hidden-or-excluded-content",
+      "severity": "info",
+      "message": "1 excluded path(s) (zero-length stray anchor point (paints nothing)), 0 raster image(s) on layer(s) -"
+    },
+    {
+      "id": "SPD312",
+      "category": "hidden-or-excluded-content",
+      "severity": "info",
+      "message": "1 excluded path(s) (zero-length stray anchor point (paints nothing)), 0 raster image(s) on layer(s) -"
+    },
+    {
+      "id": "SPD314",
+      "category": "cut-crease-coincident",
+      "severity": "info",
+      "message": "2.8 units of crease drawn on top of cut lines"
+    },
+    {
+      "id": "SPD320",
+      "category": "cut-crease-coincident",
+      "severity": "info",
+      "message": "4.4 units of crease drawn on top of cut lines"
+    },
+    {
+      "id": "SPD322",
+      "category": "cut-crease-coincident",
+      "severity": "info",
+      "message": "2.0 units of crease drawn on top of cut lines"
+    },
+    {
+      "id": "SPD322",
+      "category": "unexpected-dash-convention",
+      "severity": "review",
+      "message": "1 crease path(s) with nonstandard dash [5 1] (classified CREASE, needs confirmation)"
+    },
+    {
+      "id": "SPD324",
+      "category": "binary-eps-container",
+      "severity": "info",
+      "message": "DOS EPS binary wrapper (PostScript section extracted by header offsets)"
+    },
+    {
+      "id": "SPD324",
+      "category": "cut-crease-coincident",
+      "severity": "info",
+      "message": "89.3 units of crease drawn on top of cut lines"
+    },
+    {
+      "id": "SPD324",
+      "category": "hidden-or-excluded-content",
+      "severity": "info",
+      "message": "2 excluded path(s) (zero-length stray anchor point (paints nothing)), 0 raster image(s) on layer(s) -"
+    },
+    {
+      "id": "SPD326",
+      "category": "hidden-or-excluded-content",
+      "severity": "info",
+      "message": "6 excluded path(s) (zero-length stray anchor point (paints nothing)), 0 raster image(s) on layer(s) -"
+    },
+    {
+      "id": "SPD326",
+      "category": "multi-piece",
+      "severity": "info",
+      "message": "3 separate material pieces"
+    },
+    {
+      "id": "SPD328",
+      "category": "hidden-or-excluded-content",
+      "severity": "info",
+      "message": "4 excluded path(s) (zero-length stray anchor point (paints nothing)), 0 raster image(s) on layer(s) -"
+    },
+    {
+      "id": "SPD330",
+      "category": "cut-crease-coincident",
+      "severity": "info",
+      "message": "9.0 units of crease drawn on top of cut lines"
+    },
+    {
+      "id": "SPD330",
+      "category": "hidden-or-excluded-content",
+      "severity": "info",
+      "message": "2 excluded path(s) (zero-length stray anchor point (paints nothing)), 0 raster image(s) on layer(s) -"
+    },
+    {
+      "id": "SPD330",
+      "category": "knockout-fill-occlusion",
+      "severity": "review",
+      "message": "2 cut/crease path(s) partly hidden under 1 white fill(s): 282 units drawn but not printed (geometry kept as drawn)"
+    },
+    {
+      "id": "SPD332",
+      "category": "dotted-stroke",
+      "severity": "review",
+      "message": "1 dotted path(s) [0.01 2] left UNCLASSIFIED"
+    },
+    {
+      "id": "SPD332",
+      "category": "knockout-fill-occlusion",
+      "severity": "review",
+      "message": "2 cut/crease path(s) partly hidden under 3 white fill(s): 125.5 units drawn but not printed (geometry kept as drawn)"
+    },
+    {
+      "id": "SPD334",
+      "category": "cut-crease-coincident",
+      "severity": "info",
+      "message": "1.6 units of crease drawn on top of cut lines"
+    },
+    {
+      "id": "SPD334",
+      "category": "disconnected-structure",
+      "severity": "info",
+      "message": "7 connected components for 1 piece(s) + 5 hole(s): free-floating slits or creases inside material"
+    },
+    {
+      "id": "SPD334",
+      "category": "hidden-or-excluded-content",
+      "severity": "info",
+      "message": "3 excluded path(s) (zero-length stray anchor point (paints nothing)), 0 raster image(s) on layer(s) -"
+    },
+    {
+      "id": "SPD336",
+      "category": "cut-crease-coincident",
+      "severity": "info",
+      "message": "37.5 units of crease drawn on top of cut lines"
+    },
+    {
+      "id": "SPD338",
+      "category": "hidden-or-excluded-content",
+      "severity": "info",
+      "message": "1 excluded path(s) (zero-length stray anchor point (paints nothing)), 0 raster image(s) on layer(s) -"
+    },
+    {
+      "id": "SPD340",
+      "category": "disconnected-structure",
+      "severity": "info",
+      "message": "6 connected components for 1 piece(s) + 1 hole(s): free-floating slits or creases inside material"
+    },
+    {
+      "id": "SPD340",
+      "category": "hidden-or-excluded-content",
+      "severity": "info",
+      "message": "7 excluded path(s) (zero-length stray anchor point (paints nothing)), 0 raster image(s) on layer(s) -"
+    },
+    {
+      "id": "SPD342",
+      "category": "hidden-or-excluded-content",
+      "severity": "info",
+      "message": "2 excluded path(s) (zero-length stray anchor point (paints nothing)), 0 raster image(s) on layer(s) -"
+    },
+    {
+      "id": "SPD344",
+      "category": "hidden-or-excluded-content",
+      "severity": "info",
+      "message": "1 excluded path(s) (zero-length stray anchor point (paints nothing)), 0 raster image(s) on layer(s) -"
+    },
+    {
+      "id": "SPD346",
+      "category": "hidden-or-excluded-content",
+      "severity": "info",
+      "message": "1 excluded path(s) (zero-length stray anchor point (paints nothing)), 0 raster image(s) on layer(s) -"
+    },
+    {
+      "id": "SPD348",
+      "category": "cut-crease-coincident",
+      "severity": "info",
+      "message": "1.9 units of crease drawn on top of cut lines"
+    },
+    {
+      "id": "SPD350",
+      "category": "hidden-or-excluded-content",
+      "severity": "info",
+      "message": "9 excluded path(s) (zero-length stray anchor point (paints nothing)), 0 raster image(s) on layer(s) -"
+    },
+    {
+      "id": "SPD350",
+      "category": "knockout-fill-occlusion",
+      "severity": "review",
+      "message": "2 cut/crease path(s) partly hidden under 2 white fill(s): 250.5 units drawn but not printed (geometry kept as drawn)"
+    },
+    {
+      "id": "SPD352",
+      "category": "hidden-or-excluded-content",
+      "severity": "info",
+      "message": "2 excluded path(s) (zero-length stray anchor point (paints nothing); knockout fill (white, area 2848.79 pt²): paints no line but occludes geometry drawn before it), 0 raster image(s) on layer(s) -"
+    },
+    {
+      "id": "SPD352",
+      "category": "knockout-fill-occlusion",
+      "severity": "review",
+      "message": "1 cut/crease path(s) partly hidden under 1 white fill(s): 64.5 units drawn but not printed (geometry kept as drawn)"
+    },
+    {
+      "id": "SPD352",
+      "category": "multi-piece",
+      "severity": "info",
+      "message": "3 separate material pieces"
+    },
+    {
+      "id": "SPD356A",
+      "category": "multi-piece",
+      "severity": "info",
+      "message": "2 separate material pieces"
+    },
+    {
+      "id": "SPD356B",
+      "category": "dangling-creases",
+      "severity": "review",
+      "message": "39.6% of crease length has a free end (crease not meeting cut/crease within 0.5 pt)"
+    },
+    {
+      "id": "SPD356B",
+      "category": "panel-segmentation-low-confidence",
+      "severity": "info",
+      "message": "dangling crease length 39.6% of total crease length"
+    },
+    {
+      "id": "SPD358A",
+      "category": "multi-piece",
+      "severity": "info",
+      "message": "3 separate material pieces"
+    },
+    {
+      "id": "SPD358B",
+      "category": "cut-crease-coincident",
+      "severity": "info",
+      "message": "12.3 units of crease drawn on top of cut lines"
+    },
+    {
+      "id": "SPD360",
+      "category": "multi-piece",
+      "severity": "info",
+      "message": "3 separate material pieces"
+    },
+    {
+      "id": "SPD364",
+      "category": "disconnected-structure",
+      "severity": "info",
+      "message": "4 connected components for 2 piece(s) + 0 hole(s): free-floating slits or creases inside material"
+    },
+    {
+      "id": "SPD364",
+      "category": "multi-piece",
+      "severity": "info",
+      "message": "2 separate material pieces"
+    },
+    {
+      "id": "SPD366",
+      "category": "cut-crease-coincident",
+      "severity": "info",
+      "message": "10.2 units of crease drawn on top of cut lines"
+    },
+    {
+      "id": "SPD368A",
+      "category": "cut-crease-coincident",
+      "severity": "info",
+      "message": "8.7 units of crease drawn on top of cut lines"
+    },
+    {
+      "id": "SPD368B",
+      "category": "cut-crease-coincident",
+      "severity": "info",
+      "message": "5.7 units of crease drawn on top of cut lines"
+    },
+    {
+      "id": "SPD370A",
+      "category": "cut-crease-coincident",
+      "severity": "info",
+      "message": "3.7 units of crease drawn on top of cut lines"
+    },
+    {
+      "id": "SPD386A",
+      "category": "hidden-or-excluded-content",
+      "severity": "info",
+      "message": "0 excluded path(s) (none), 1 raster image(s) on layer(s) 1"
+    },
+    {
+      "id": "SPD390B",
+      "category": "hidden-or-excluded-content",
+      "severity": "info",
+      "message": "0 excluded path(s) (none), 1 raster image(s) on layer(s) 1"
+    },
+    {
+      "id": "SPD394B",
+      "category": "multi-piece",
+      "severity": "info",
+      "message": "2 separate material pieces"
+    },
+    {
+      "id": "SPD404B",
+      "category": "hidden-or-excluded-content",
+      "severity": "info",
+      "message": "1 excluded path(s) (zero-length stray anchor point (paints nothing)), 0 raster image(s) on layer(s) -"
+    },
+    {
+      "id": "SPD404B",
+      "category": "multi-piece",
+      "severity": "info",
+      "message": "2 separate material pieces"
+    },
+    {
+      "id": "SPD408A",
+      "category": "multi-piece",
+      "severity": "info",
+      "message": "5 separate material pieces"
+    },
+    {
+      "id": "SPD408A",
+      "category": "zero-crease",
+      "severity": "review",
+      "message": "no crease (dashed) paths"
+    },
+    {
+      "id": "SPD410A",
+      "category": "multi-piece",
+      "severity": "info",
+      "message": "4 separate material pieces"
+    },
+    {
+      "id": "SPD410B",
+      "category": "multi-piece",
+      "severity": "info",
+      "message": "2 separate material pieces"
+    },
+    {
+      "id": "SPD412B",
+      "category": "cut-crease-coincident",
+      "severity": "info",
+      "message": "3.2 units of crease drawn on top of cut lines"
+    },
+    {
+      "id": "SPD414A",
+      "category": "multi-piece",
+      "severity": "info",
+      "message": "2 separate material pieces"
+    },
+    {
+      "id": "SPD414A",
+      "category": "zero-crease",
+      "severity": "review",
+      "message": "no crease (dashed) paths"
+    },
+    {
+      "id": "SPD414B",
+      "category": "multi-piece",
+      "severity": "info",
+      "message": "5 separate material pieces"
+    },
+    {
+      "id": "SPD414B",
+      "category": "zero-crease",
+      "severity": "review",
+      "message": "no crease (dashed) paths"
+    },
+    {
+      "id": "SPD416",
+      "category": "multi-piece",
+      "severity": "info",
+      "message": "2 separate material pieces"
+    },
+    {
+      "id": "SPD416",
+      "category": "zero-crease",
+      "severity": "review",
+      "message": "no crease (dashed) paths"
+    },
+    {
+      "id": "SPD418",
+      "category": "multi-piece",
+      "severity": "info",
+      "message": "2 separate material pieces"
+    },
+    {
+      "id": "SPD418",
+      "category": "zero-crease",
+      "severity": "review",
+      "message": "no crease (dashed) paths"
+    },
+    {
+      "id": "SPD422",
+      "category": "cut-crease-coincident",
+      "severity": "info",
+      "message": "3.7 units of crease drawn on top of cut lines"
+    },
+    {
+      "id": "SPD422",
+      "category": "disconnected-structure",
+      "severity": "info",
+      "message": "2 connected components for 1 piece(s) + 0 hole(s): free-floating slits or creases inside material"
+    }
+  ]
+}

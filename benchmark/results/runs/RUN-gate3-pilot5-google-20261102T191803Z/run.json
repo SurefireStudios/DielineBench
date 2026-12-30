@@ -1,0 +1,106 @@
+{
+  "runId": "RUN-gate3-pilot5-google-20261102T191803Z",
+  "startedAt": "2026-11-02T19:18:03.270Z",
+  "schemaVersion": "dielinebench.gate3.run/1",
+  "benchmark": "DielineBench Pilot-5",
+  "gate1FreezeSha256": "eb0faa4c1a2e76aaf076749bd675553ec8643533c5e0a34061651ab32f83c242",
+  "gate2FreezeSha256": "2534b4dfb046ae909df11883de2c9476bec91ba310d4d59a42977c79ab851a46",
+  "provider": "google",
+  "displayName": "Google Gemini 4 Argon",
+  "requestedModel": "gemini-4-argon",
+  "endpoint": "https://generativelanguage.googleapis.com/v1beta/models/gemini-4-argon:generateContent",
+  "publicHeaders": {
+    "content-type": "application/json"
+  },
+  "credential": "DIELINEBENCH_GEMINI_API_KEY (value never recorded)",
+  "config": {
+    "api": "Gemini API generateContent (v1beta), non-streaming",
+    "temperature": "not sent: Google says sampling parameters are ignored for Gemini 4 Argon; provider default",
+    "topP": "not sent (ignored by this model)",
+    "reasoning": "thinkingConfig.thinkingLevel high (the highest documented level); includeThoughts false, so no thought summaries are requested",
+    "effort": "high",
+    "maxOutputTokens": 32000,
+    "maxOutputTokensNote": "maxOutputTokens as documented; thinking-token accounting follows the provider",
+    "imageResolution": "per-part mediaResolution.level MEDIA_RESOLUTION_HIGH",
+    "system": "none (no systemInstruction)"
+  },
+  "graderVersion": "dielinebench.pilot5.grader/2",
+  "harness": {
+    "docs/gate-3-plan.md": "0f7c68799e0f0254481c2c59fbc59ec349c0e94acab83a42d74aba38ba895786",
+    "scripts/gate3/evaluate.ts": "1823744c1a0c28f0258aa0aeaf1f736dec4191674edd98caf4913adff1bf8db2",
+    "scripts/gate3/frozen.ts": "d58fbf88c4ea6973631f9dae4f5cbf2bc3ef2f27e7debd1aa467302de3088685",
+    "scripts/gate3/grading.ts": "a4df1d63ceeb13ac47686a3a60db18370192b18c82d9ed988e8760b6dee9ddcb",
+    "scripts/gate3/metrics.ts": "898cafd3bec1f83fcaad0a5b97939a5ec91c434062c15b95e684527275b7354d",
+    "scripts/gate3/providers.ts": "8d55850fc33fcf28d9d4bda5e9606aabe95440b75146c2dd3e474e016fde3345",
+    "scripts/gate3/store.ts": "ab5c1bd27cb62a34166e391158018b93369e29fbb6b4e57b9e3f439b166acfbd"
+  },
+  "order": [
+    {
+      "variantId": "DB-P01",
+      "phase": "canonical",
+      "promptSha256": "79e0b3a6152aa791b352114a2568de47069eb9bfa4b4f0be73a89f4218ef171c",
+      "imageSha256": "28ba05948cdcb9511fb7debe11ab0417bfa2176d3311d053cf62a1955f8a8817"
+    },
+    {
+      "variantId": "DB-P02",
+      "phase": "canonical",
+      "promptSha256": "a404f7a79092906e98f23030a220aa382ec83cd1d502320fa3e1266cbdd7bcc0",
+      "imageSha256": "c7f9aa93c59b3b652bdd82e1b31a622dbe281e8e458a835e6e0d5d89afb741f6"
+    },
+    {
+      "variantId": "DB-P03",
+      "phase": "canonical",
+      "promptSha256": "7427745dca8f7ef4ee1719f57515ee1ed81449c7f690ed3d9d138142f72efae3",
+      "imageSha256": "ce55df1cc5965dbf2054b825f5baf00cfe5d9764655a9e2824aaa51be5a4c846"
+    },
+    {
+      "variantId": "DB-P04",
+      "phase": "canonical",
+      "promptSha256": "0b10b9a371e5576001d7610d158e717e846ded68c458c35986b3fe4718f111d4",
+      "imageSha256": "56a52f709e4324839faf1b61d193c19b07e1e0f81d3440e058ca3f04e2b94dfc"
+    },
+    {
+      "variantId": "DB-P05",
+      "phase": "canonical",
+      "promptSha256": "424e7f2d4cbf369ce7d48a4233b8ad7f1b27036644522c6c7e6f4867de21e3ff",
+      "imageSha256": "7373706f8ddcc07f02e599c4b8a840b1960eec601177a18b802d12717ed6475f"
+    },
+    {
+      "variantId": "DB-P01-CF1",
+      "phase": "counterfactual",
+      "promptSha256": "79e0b3a6152aa791b352114a2568de47069eb9bfa4b4f0be73a89f4218ef171c",
+      "imageSha256": "fa1fe7535ae29cb022daab4f6d46a8d681bdaf01e3ab34be8525d926c04e1a2a"
+    },
+    {
+      "variantId": "DB-P02-CF1",
+      "phase": "counterfactual",
+      "promptSha256": "a404f7a79092906e98f23030a220aa382ec83cd1d502320fa3e1266cbdd7bcc0",
+      "imageSha256": "7908e92e325cc62e6d7b1210ca7085ea2e506d091d08a65f100628d33b868c61"
+    },
+    {
+      "variantId": "DB-P02-CF2",
+      "phase": "counterfactual",
+      "promptSha256": "a404f7a79092906e98f23030a220aa382ec83cd1d502320fa3e1266cbdd7bcc0",
+      "imageSha256": "562071c846d0e06e469d9db3424dc1a707c47a7de4ab1a71ad2b936b45b9c489"
+    },
+    {
+      "variantId": "DB-P03-CF1",
+      "phase": "counterfactual",
+      "promptSha256": "7427745dca8f7ef4ee1719f57515ee1ed81449c7f690ed3d9d138142f72efae3",
+      "imageSha256": "add38c0110b70f09923fcddc798e3186767ad2fee643b13015041936cd64b4fb"
+    },
+    {
+      "variantId": "DB-P04-CF1",
+      "phase": "counterfactual",
+      "promptSha256": "0b10b9a371e5576001d7610d158e717e846ded68c458c35986b3fe4718f111d4",
+      "imageSha256": "3c91275ba8469e898988f2d1c1a40008c2a8628a80fe9bf477a1cf187c772526"
+    },
+    {
+      "variantId": "DB-P05-CF1",
+      "phase": "counterfactual",
+      "promptSha256": "424e7f2d4cbf369ce7d48a4233b8ad7f1b27036644522c6c7e6f4867de21e3ff",
+      "imageSha256": "ad548e6d6ec5536d1617f85f33704c74f61bfa52a6dff39433475b1afcd66dbb"
+    }
+  ],
+  "repetitions": "one primary request per variant"
+}

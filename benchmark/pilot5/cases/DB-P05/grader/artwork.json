@@ -1,0 +1,99 @@
+{
+  "schemaVersion": "dielinebench.pilot5.artwork/1",
+  "caseId": "DB-P05",
+  "sourceDesign": "SPD212",
+  "units": "EPS source units (1/72 inch), y up, same coordinate system as the frozen oracle model",
+  "conventions": "rectangle: x, y = lower-left corner; dot/panelLabel: x, y = centre (the graded point); pointer: target = graded point on targetLine; labelAt = lower-left of the label text",
+  "items": [
+    {
+      "kind": "region",
+      "id": "REGION_A",
+      "label": "A",
+      "shape": "rectangle",
+      "x": 234,
+      "y": 250.46,
+      "width": 40,
+      "height": 24,
+      "color": "#2563eb",
+      "labelAt": {
+        "x": 234,
+        "y": 276.46
+      }
+    },
+    {
+      "kind": "region",
+      "id": "REGION_B",
+      "label": "B",
+      "shape": "rectangle",
+      "x": 234,
+      "y": 420,
+      "width": 40,
+      "height": 30,
+      "color": "#ea580c",
+      "labelAt": {
+        "x": 234,
+        "y": 452
+      }
+    },
+    {
+      "kind": "region",
+      "id": "REGION_C",
+      "label": "C",
+      "shape": "rectangle",
+      "x": 234,
+      "y": 121,
+      "width": 40,
+      "height": 24,
+      "color": "#16a34a",
+      "labelAt": {
+        "x": 234,
+        "y": 147
+      }
+    },
+    {
+      "kind": "region",
+      "id": "REGION_D",
+      "label": "D",
+      "shape": "rectangle",
+      "x": 372,
+      "y": 243,
+      "width": 36,
+      "height": 24,
+      "color": "#9333ea",
+      "labelAt": {
+        "x": 372,
+        "y": 269
+      }
+    },
+    {
+      "kind": "region",
+      "id": "REGION_E",
+      "label": "E",
+      "shape": "rectangle",
+      "x": 90,
+      "y": 365,
+      "width": 40,
+      "height": 30,
+      "color": "#0d9488",
+      "labelAt": {
+        "x": 90,
+        "y": 397
+      }
+    },
+    {
+      "kind": "region",
+      "id": "REGION_F",
+      "label": "F",
+      "shape": "rectangle",
+      "x": 234,
+      "y": 66,
+      "width": 40,
+      "height": 44,
+      "color": "#be185d",
+      "labelAt": {
+        "x": 234,
+        "y": 56
+      }
+    }
+  ]
+}

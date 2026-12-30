@@ -1,0 +1,78 @@
+{
+  "runId": "RUN-gate4b-dev-anthropic-20261105T172637Z",
+  "n": 21,
+  "taskId": "SPD082-emergent-adjacency-08",
+  "model": "anthropic",
+  "provider": "anthropic",
+  "requestedModel": "claude-opus-5-5",
+  "resolvedModel": "claude-opus-5-5",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Messages API, anthropic-version 2026-10-21, non-streaming",
+    "temperature": "not settable: Claude Opus 5.5 rejects temperature/top_p/top_k (400); provider default sampling",
+    "topP": "not settable (see temperature)",
+    "reasoning": "adaptive thinking is always on for this model and cannot be disabled; thinking parameter omitted; thinking display left at its default (omitted), so no reasoning text is requested or returned",
+    "effort": "high",
+    "maxOutputTokens": 32000,
+    "maxOutputTokensNote": "max_tokens caps thinking and visible output together",
+    "imageResolution": "not exposed; PNG sent at native size (Gate 4B images are at most 1568 px on the long side)",
+    "refusalFallbacks": "not enabled: a server-side fallback would answer with a different model",
+    "system": "none"
+  },
+  "promptSha256": "9ad679bcfa3f2e48f3d1d551dd200d595e95d6f006a21d1fa7aa971be176210e",
+  "imageSha256": "3184377463de8d40d656b24f3f57bd0175cc883d9052de10b0b661b64d48781d",
+  "requestBodySha256": "cde4ee302dc81942ccd4c0593e040b6b63da254c73d0b7c054f985ed3e5696b4",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "base64",
+      "claude-opus-5-5",
+      "high",
+      "image",
+      "image/png",
+      "text",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-05T17:38:01.919Z",
+  "responseTimestamp": "2026-11-05T17:38:37.729Z",
+  "latencyMs": 35810,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "request-id": "req_011CgkBshsxEUxj1YWViZJid"
+  },
+  "providerResponseId": "msg_011CgkBsiZsTL2yF3fb9q6nf",
+  "finish": "end_turn",
+  "usage": {
+    "input_tokens": 2829,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 3175,
+    "output_tokens_details": {
+      "thinking_tokens": 3027
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "rawResponse": {
+    "file": "raw/21-SPD082-emergent-adjacency-08.response.raw",
+    "sha256": "6dc2eb7819102452da82522e54e7172befcb2c54a00e22c7da63839f7a5e6df9",
+    "bytes": 11645,
+    "json": true
+  },
+  "visibleText": "**no**\n\nWhen folded, P08 forms the bottom of the box. The panel above it, which carries the tuck flap, becomes the lid, and P02 folds down from the lid's left edge onto the left end wall. P02 reaches only partway down that wall. Its tab locks into the notch of the large flap rising from P08's left edge. So P02 meets that flap's top edge, not P08 itself, and stays clear of the bottom edge where P08 sits.",
+  "parsedAnswer": null,
+  "grade": {
+    "graderVersion": "dielinebench.gate4b.grader/1",
+    "answer": null,
+    "rule": "unparsed",
+    "strictFormat": false,
+    "correct": false
+  },
+  "retryHistory": []
+}

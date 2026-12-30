@@ -1,0 +1,78 @@
+{
+  "runId": "RUN-gate4b-dev-anthropic-20261105T172637Z",
+  "n": 17,
+  "taskId": "SPD082-emergent-adjacency-04",
+  "model": "anthropic",
+  "provider": "anthropic",
+  "requestedModel": "claude-opus-5-5",
+  "resolvedModel": "claude-opus-5-5",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Messages API, anthropic-version 2026-10-21, non-streaming",
+    "temperature": "not settable: Claude Opus 5.5 rejects temperature/top_p/top_k (400); provider default sampling",
+    "topP": "not settable (see temperature)",
+    "reasoning": "adaptive thinking is always on for this model and cannot be disabled; thinking parameter omitted; thinking display left at its default (omitted), so no reasoning text is requested or returned",
+    "effort": "high",
+    "maxOutputTokens": 32000,
+    "maxOutputTokensNote": "max_tokens caps thinking and visible output together",
+    "imageResolution": "not exposed; PNG sent at native size (Gate 4B images are at most 1568 px on the long side)",
+    "refusalFallbacks": "not enabled: a server-side fallback would answer with a different model",
+    "system": "none"
+  },
+  "promptSha256": "cf563a6c29e5b7c91d1b985587bd3aa0a271b68f26ae2abce75233e410f5f517",
+  "imageSha256": "0ea632d78311f77136e016a8cce8e26a8f675186070ab082bed989a7c57d28bc",
+  "requestBodySha256": "499ae5f332db702cb7a1a8554a9020ce528748b7abcbced6a1b1a6e9af449311",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "base64",
+      "claude-opus-5-5",
+      "high",
+      "image",
+      "image/png",
+      "text",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-05T17:35:38.974Z",
+  "responseTimestamp": "2026-11-05T17:36:08.471Z",
+  "latencyMs": 29497,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "request-id": "req_011CgkBhAcjF1S9yzS6PKSkm"
+  },
+  "providerResponseId": "msg_011CgkBhBMt1VKS1B2oFgsGW",
+  "finish": "end_turn",
+  "usage": {
+    "input_tokens": 2829,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 2647,
+    "output_tokens_details": {
+      "thinking_tokens": 2408
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "rawResponse": {
+    "file": "raw/17-SPD082-emergent-adjacency-04.response.raw",
+    "sha256": "73c87a09bbed7dc2e8a648fd45f6db8245926ac6274aeca5829ad26cd2a267b5",
+    "bytes": 9955,
+    "json": true
+  },
+  "visibleText": "**yes**\n\nThe centre column folds into a four-sided tube in the order P03, then the next panel down, then the one after, then the bottom one, and back to P03. The flap above P03 closes the tube. P12 hangs off the right edge of the bottom panel. It swings across to close the right end of the tube, and its rounded flap tucks in beside the panel with the thumb notch.\n\nIn the tube, P03 sits between the bottom panel and the notched panel, so it is one of the side walls next to that end. P03's right edge therefore runs along one edge of P12 at a corner of the box.\n\nThe edges are not quite the same length in the drawing (about 338 against 362). I read that as drawing tolerance rather than a sign that the panels don't meet.",
+  "parsedAnswer": null,
+  "grade": {
+    "graderVersion": "dielinebench.gate4b.grader/1",
+    "answer": null,
+    "rule": "unparsed",
+    "strictFormat": false,
+    "correct": false
+  },
+  "retryHistory": []
+}

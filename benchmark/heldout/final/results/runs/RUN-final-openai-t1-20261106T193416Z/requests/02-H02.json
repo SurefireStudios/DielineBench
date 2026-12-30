@@ -1,0 +1,74 @@
+{
+  "runId": "RUN-final-openai-t1-20261106T193416Z",
+  "n": 2,
+  "trial": 1,
+  "taskId": "H02",
+  "model": "openai",
+  "provider": "openai",
+  "requestedModel": "gpt-5.6-sol",
+  "resolvedModel": "gpt-5.6-sol",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Responses API, non-streaming, store: false (no server-side conversation state)",
+    "temperature": "not sent: not documented as supported for GPT-5.6 Sol with reasoning; provider default sampling",
+    "topP": "not sent",
+    "reasoning": "reasoning.effort high; no reasoning summary requested",
+    "effort": "high",
+    "maxOutputTokens": 32000,
+    "maxOutputTokensNote": "max_output_tokens caps reasoning and visible output together",
+    "imageResolution": "input_image detail \"original\" (full resolution, as documented for GPT-5.6)",
+    "system": "none (no instructions field)"
+  },
+  "promptSha256": "bde38180c62a2cb0d5d70dcfee1af638e4c4c89e949433765b2cd080c89b6a76",
+  "imageSha256": "4ed343eed07f3dcbe56738cc2443643f8df1c6341b989bebc6555e504ffd2c15",
+  "requestBodySha256": "85c380e606079dc008194f2af2a82c976d3d34a146bd8db330ae457a1dca2f2a",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "gpt-5.6-sol",
+      "high",
+      "input_image",
+      "input_text",
+      "original",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-06T19:34:47.398Z",
+  "responseTimestamp": "2026-11-06T19:35:32.997Z",
+  "latencyMs": 45599,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "x-request-id": "req_cf0cfb1aa13b4b5eb0b6b1cd201a5f40"
+  },
+  "providerResponseId": "resp_01cb3e2f139f1add016aee2bd7894c87d0a3b1541adc08f3b1",
+  "finish": "completed",
+  "usage": {
+    "input_tokens": 2079,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 2076
+    },
+    "output_tokens": 3472,
+    "output_tokens_details": {
+      "reasoning_tokens": 3371
+    },
+    "total_tokens": 5551
+  },
+  "rawResponse": {
+    "file": "raw/02-H02.response.raw",
+    "sha256": "26408c43992b1668d98073759180d79c18148cf687a09015de1d5a451c3000a3",
+    "bytes": 52345,
+    "json": true
+  },
+  "visibleText": "The four panels in the vertical strip wrap around the box. P02 folds from the upper edge of P06, so its arrow—pointing away from that crease—points toward the back of the box.\n\nThe panel carrying P12 folds from the right side of the opposite face. With P12 on top and P06 facing forward, P02 becomes the left face. Viewed straight from the left side, the box’s back is to the left.\n\nFinal answer: left",
+  "parsedAnswer": "left",
+  "grade": {
+    "graderVersion": "dielinebench.gate5.grader/2",
+    "answer": "left",
+    "rule": "final-line",
+    "strictFormat": true,
+    "valid": true,
+    "correct": true
+  },
+  "retryHistory": []
+}

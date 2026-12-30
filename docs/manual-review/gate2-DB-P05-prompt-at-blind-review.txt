@@ -1,0 +1,15 @@
+The image shows a flat packaging dieline: the drawing a die-cutter uses, seen flat before folding.
+- Solid black lines are cut lines: the board is cut through there.
+- Dashed black lines are crease lines: the board is folded there but stays connected.
+- The board/material is the area inside each separate piece’s outer solid cut boundary. A dieline may contain more than one separate piece. Everything outside all such boundaries is empty space.
+Two areas are on the same piece if they would stay connected (directly or through other panels across creases) after every cut line has been cut.
+
+The coloured rectangles labelled A, B, C, D, E and F are planned artwork. Check each one and list every problem that applies:
+- "crease": a crease line runs through it
+- "cut": a cut line runs through it
+- "off_material": some or all of it lies off the board
+Use an empty list when none applies.
+Also list the regions that lie on a different piece of board from region A ("different_piece_from_A"). Do not list a region that lies on no board at all.
+
+Reply with only the JSON object below, filled in, and nothing else.
+{"A": [ ... ], "B": [ ... ], "C": [ ... ], "D": [ ... ], "E": [ ... ], "F": [ ... ], "different_piece_from_A": [ ... ]}

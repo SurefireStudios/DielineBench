@@ -1,0 +1,132 @@
+{
+  "schemaVersion": "dielinebench.gate4b.task/1",
+  "taskId": "SPD190-emergent-adjacency-05",
+  "candidateId": "SPD190-emergent-adjacency-05",
+  "designId": "SPD190",
+  "type": "emergent-adjacency",
+  "gate4aFreezeSha256": "4cfef51faf980e6d9c677c6fad96526990a288a3f4da640bf20ab511caac7d9f",
+  "sources": {
+    "taskCandidates": {
+      "path": "benchmark/physical-dev/task-candidates.json",
+      "sha256": "00d5216ac1075cb46913ac3eb3afe341cfd48572c5516021b5becd129466f625"
+    },
+    "oracleModel": {
+      "path": "corpus/pool/oracle-models/SPD190.json",
+      "sha256": "6cf8fa25c54d0b85a200ede35c0e4a97836347962582441a5598d54d2daed358"
+    },
+    "kitManifest": {
+      "path": "benchmark/physical-dev/SPD190/kit-manifest.json",
+      "sha256": "54f4b28e836c0e21ce3404fae51157899e5d0fb9f5468f476dfd7cbbbe24a815"
+    },
+    "oracleAnswers": {
+      "path": "benchmark/physical-dev/SPD190/oracle-answers.json",
+      "sha256": "6be8736cfcede415cee2f376c2bb7cdcb7d77cf7cf66c5e7a466c1e34b9d4e22"
+    }
+  },
+  "flatGeometrySha256": "4a2a2e2085cbce841627b5fb1e6da1b88b454f2ddd14b1f4d98a238a63f96860",
+  "artworkSpec": null,
+  "artworkSpecSha256": "38e0b9de817f645c4bec37c0d4a3e58baecccb040f5718dc069a72c7385a0bed",
+  "renderSpec": {
+    "schemaVersion": "dielinebench.gate4b.render/1",
+    "geometrySha256": "4a2a2e2085cbce841627b5fb1e6da1b88b454f2ddd14b1f4d98a238a63f96860",
+    "shaded": [
+      "P14",
+      "P22"
+    ],
+    "labels": [
+      {
+        "panel": "P14",
+        "heightPt": 6,
+        "box": {
+          "x": 68.5,
+          "y": -202,
+          "w": 15,
+          "h": 6
+        }
+      },
+      {
+        "panel": "P22",
+        "heightPt": 9,
+        "box": {
+          "x": 115.75,
+          "y": -351.5,
+          "w": 22.5,
+          "h": 9
+        }
+      }
+    ],
+    "artwork": null,
+    "page": {
+      "minX": 45.152,
+      "minY": -386.504,
+      "widthPt": 262.298,
+      "heightPt": 447.028,
+      "marginPt": 18,
+      "widthPx": 920,
+      "heightPx": 1568
+    },
+    "style": {
+      "cut": {
+        "color": "#000000",
+        "width": 0.8
+      },
+      "crease": {
+        "color": "#000000",
+        "width": 0.7,
+        "dash": [
+          4,
+          3
+        ]
+      },
+      "shade": "#e6e6e6",
+      "label": "#000000",
+      "artwork": "#333333"
+    }
+  },
+  "renderSpecSha256": "280c07e67304d372d752f218e11a8fa0f72b6aaa94705c330174cd0e1ed70880",
+  "model": {
+    "prompt": {
+      "path": "benchmark/gate4b/tasks/SPD190-emergent-adjacency-05/model/prompt.txt",
+      "sha256": "ba7f15d8ad5112c4d99c0ca75a93dafc5e6e47f21837a4aee88079387d22c155"
+    },
+    "image": {
+      "path": "benchmark/gate4b/tasks/SPD190-emergent-adjacency-05/model/image.png",
+      "sha256": "74a80b92815c639c7e94356317523fe67aff53d6be6fe881df49aa87b1fad0f4",
+      "widthPx": 920,
+      "heightPx": 1568,
+      "mediaType": "image/png"
+    }
+  },
+  "answerKind": "yesno",
+  "presentedChoices": "none: the prompt asks for an exact answer word; no ordered choice list is shown",
+  "gold": "no",
+  "choicesUnordered": [
+    "no",
+    "yes"
+  ],
+  "pair": null,
+  "flatDirection": null,
+  "oracleEvidence": [
+    {
+      "call": "finalAdjacent(P14, P22)",
+      "basis": "no edge comes within 9 pt"
+    }
+  ],
+  "frozenCandidate": {
+    "id": "SPD190-emergent-adjacency-05",
+    "designId": "SPD190",
+    "type": "emergent-adjacency",
+    "question": "Panels P14 and P22 are not joined by a fold on the flat sheet. After assembly, does an edge of P14 meet an edge of P22 (as at a corner of the object)?",
+    "choices": [
+      "yes",
+      "no"
+    ],
+    "gold": "no",
+    "oracle": [
+      {
+        "call": "finalAdjacent(P14, P22)",
+        "basis": "no edge comes within 9 pt"
+      }
+    ]
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "runId": "RUN-gate4b-dev-anthropic-20261105T172637Z",
+  "n": 29,
+  "taskId": "SPD190-orientation-06",
+  "model": "anthropic",
+  "provider": "anthropic",
+  "requestedModel": "claude-opus-5-5",
+  "resolvedModel": "claude-opus-5-5",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Messages API, anthropic-version 2026-10-21, non-streaming",
+    "temperature": "not settable: Claude Opus 5.5 rejects temperature/top_p/top_k (400); provider default sampling",
+    "topP": "not settable (see temperature)",
+    "reasoning": "adaptive thinking is always on for this model and cannot be disabled; thinking parameter omitted; thinking display left at its default (omitted), so no reasoning text is requested or returned",
+    "effort": "high",
+    "maxOutputTokens": 32000,
+    "maxOutputTokensNote": "max_tokens caps thinking and visible output together",
+    "imageResolution": "not exposed; PNG sent at native size (Gate 4B images are at most 1568 px on the long side)",
+    "refusalFallbacks": "not enabled: a server-side fallback would answer with a different model",
+    "system": "none"
+  },
+  "promptSha256": "f2d4ffc62fe2a7390c5ded17cc09ba0608a01a0186a684034306398ebf5d3da7",
+  "imageSha256": "652c3d88c1e7fec613364b9fb136121a13e2590157fb06f97ed0533c9013e2d2",
+  "requestBodySha256": "ff29db243f23b1640fea340501ba77c52d5c1a3be9059bc5d236d7ba8b790e66",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "base64",
+      "claude-opus-5-5",
+      "high",
+      "image",
+      "image/png",
+      "text",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-05T17:42:04.555Z",
+  "responseTimestamp": "2026-11-05T17:42:14.798Z",
+  "latencyMs": 10243,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "request-id": "req_011CgkCBbBsM5sfaR8jSVuCm"
+  },
+  "providerResponseId": "msg_011CgkCBbYTbzn2iCGjdvi2Z",
+  "finish": "end_turn",
+  "usage": {
+    "input_tokens": 2273,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 915,
+    "output_tokens_details": {
+      "thinking_tokens": 612
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "rawResponse": {
+    "file": "raw/29-SPD190-orientation-06.response.raw",
+    "sha256": "595e4f097e17e2d33da605365aa2c6bd88784c8d8909c1b0bc30534acb3b4b2d",
+    "bytes": 4521,
+    "json": true
+  },
+  "visibleText": "**right**\n\n1. **Identify the structure.** The centre column runs, from top to bottom: P02 (short), P08 (large), a short panel, a large panel, and a short panel. These fold into a box. The large panels become the top and bottom, and the short panels become the walls. The side flaps with diagonal creases fold in to form the corner and end walls.\n2. **Place P02.** P02 is joined to P08 along P08's top edge in the flat sheet. When P08 is on top, P02 hangs down from that edge as a side wall.\n3. **Orient the view.** P02 faces you, so P08's flat-sheet top edge is the edge nearest you. Looking down, that edge is at the bottom of your view. The printed side faces outward, so you see it directly with no mirroring.\n4. **Turn the arrow.** The view is therefore the flat sheet turned 180°. An arrow pointing left on the flat sheet now points right.",
+  "parsedAnswer": null,
+  "grade": {
+    "graderVersion": "dielinebench.gate4b.grader/1",
+    "answer": null,
+    "rule": "unparsed",
+    "strictFormat": false,
+    "correct": false
+  },
+  "retryHistory": []
+}

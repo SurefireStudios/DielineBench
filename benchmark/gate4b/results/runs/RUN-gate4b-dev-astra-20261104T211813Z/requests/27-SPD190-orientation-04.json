@@ -1,0 +1,73 @@
+{
+  "runId": "RUN-gate4b-dev-astra-20261104T211813Z",
+  "n": 27,
+  "taskId": "SPD190-orientation-04",
+  "model": "astra",
+  "provider": "openai",
+  "requestedModel": "gpt-6-astra",
+  "resolvedModel": "gpt-6-astra",
+  "modelMatchesRequest": true,
+  "config": {
+    "api": "Responses API, non-streaming, store: false (no server-side conversation state)",
+    "temperature": "not sent: not documented for GPT-6 Astra with reasoning; provider default sampling",
+    "topP": "not sent",
+    "reasoning": "reasoning.effort max (highest documented level for gpt-6-astra); no reasoning summary requested",
+    "effort": "max",
+    "maxOutputTokens": 128000,
+    "maxOutputTokensNote": "documented maximum for gpt-6-astra; caps reasoning and visible output together",
+    "imageResolution": "input_image detail \"original\" (documented for gpt-6-astra as preserving the image's dimensions)",
+    "system": "none (no instructions field)",
+    "transport": "node:https, 60 min timeout, no response-header timeout"
+  },
+  "promptSha256": "94458f11240bfdd437cbf5845e26666b96ed965d5ceaf3643c4da359ed15480c",
+  "imageSha256": "3e19dc5ac5fbd809d919f09314c7dbf011f2d90c1795e693b555a677c8f7943d",
+  "requestBodySha256": "698361df6c1bf0cc0a5931451cc4c05088352c4fc8473c04d42bf1a9e25509a1",
+  "requestAudit": {
+    "ok": true,
+    "otherStrings": [
+      "gpt-6-astra",
+      "input_image",
+      "input_text",
+      "max",
+      "original",
+      "user"
+    ]
+  },
+  "requestTimestamp": "2026-11-04T21:48:57.357Z",
+  "responseTimestamp": "2026-11-04T21:49:44.200Z",
+  "latencyMs": 46843,
+  "httpStatus": 200,
+  "providerRequestId": {
+    "x-request-id": "req_cc6e200b6b9a42918e17b7a46890153c"
+  },
+  "providerResponseId": "resp_0976c6658a98bf27016aeba8497b8087d081cb47e91e8bd554",
+  "finish": "completed",
+  "usage": {
+    "input_tokens": 1980,
+    "input_tokens_details": {
+      "cache_write_tokens": 1977,
+      "cached_tokens": 0
+    },
+    "output_tokens": 1494,
+    "output_tokens_details": {
+      "reasoning_tokens": 1487
+    },
+    "total_tokens": 3474
+  },
+  "rawResponse": {
+    "file": "raw/27-SPD190-orientation-04.response.raw",
+    "sha256": "41c2e7f30f0afcb65f38c525d1f1dcbcfd85db66da5c044f4e748f5ea1d895e4",
+    "bytes": 24954,
+    "json": true
+  },
+  "visibleText": "left",
+  "parsedAnswer": "left",
+  "grade": {
+    "graderVersion": "dielinebench.gate4b.grader/1",
+    "answer": "left",
+    "rule": "strict",
+    "strictFormat": true,
+    "correct": true
+  },
+  "retryHistory": []
+}

@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gate 4A physical review</title>
+<style>
+  :root { --ink:#111; --muted:#666; --line:#d4d4d8; --bg:#fafafa; --ok:#15803d; --warn:#b45309; --bad:#b91c1c; --accent:#1d4ed8; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:14px/1.45 Arial, Helvetica, sans-serif; color:var(--ink); background:#fff; display:flex; min-height:100vh; }
+  nav { width:240px; flex:0 0 240px; border-right:1px solid var(--line); background:var(--bg); padding:12px; position:sticky; top:0; height:100vh; overflow:auto; }
+  nav h1 { font-size:15px; margin:0 0 4px; }
+  nav .sub { color:var(--muted); font-size:12px; margin-bottom:12px; }
+  nav button.design { display:block; width:100%; text-align:left; border:1px solid transparent; background:none; padding:7px 8px; border-radius:6px; cursor:pointer; font:inherit; margin-bottom:2px; }
+  nav button.design.on { background:#fff; border-color:var(--line); font-weight:bold; }
+  nav .st { display:block; font-size:12px; color:var(--muted); font-weight:normal; }
+  nav .st.ready { color:var(--ok); }
+  nav a { display:block; font-size:13px; color:var(--accent); text-decoration:none; padding:2px 8px; }
+  main { flex:1; padding:16px 24px 120px; max-width:1400px; }
+  h2 { font-size:17px; margin:28px 0 6px; padding-top:8px; border-top:1px solid var(--line); }
+  h2:first-of-type { border-top:0; }
+  .help { color:var(--muted); font-size:13px; max-width:900px; margin:4px 0 10px; }
+  .help b { color:var(--ink); }
+  table { border-collapse:collapse; margin:8px 0; width:100%; }
+  td, th { border:1px solid var(--line); padding:4px 6px; text-align:left; vertical-align:middle; }
+  th { background:var(--bg); font-weight:normal; color:var(--muted); font-size:12px; }
+  td.id { font-weight:bold; white-space:nowrap; }
+  td.sub { color:var(--muted); font-size:12px; white-space:nowrap; }
+  select, input, textarea { font:inherit; padding:3px 4px; border:1px solid #bbb; border-radius:4px; background:#fff; }
+  select.unknown { color:var(--muted); }
+  input.note { width:100%; min-width:120px; }
+  input.num { width:80px; }
+  input.wide, textarea { width:100%; }
+  .grid { display:grid; grid-template-columns: 240px 1fr; gap:6px 12px; max-width:900px; align-items:center; }
+  .grid label { color:var(--muted); font-size:13px; }
+  .preview { display:flex; gap:16px; align-items:flex-start; }
+  .preview img { max-width:420px; width:100%; border:1px solid var(--line); cursor:zoom-in; }
+  .preview .side { flex:1; }
+  .bar { position:fixed; bottom:0; left:240px; right:0; background:#fff; border-top:1px solid var(--line); padding:8px 24px; display:flex; gap:16px; align-items:center; z-index:5; }
+  .bar button { font:inherit; padding:6px 16px; border-radius:6px; border:1px solid var(--accent); background:var(--accent); color:#fff; cursor:pointer; }
+  .bar button:disabled { background:#93a3c8; border-color:#93a3c8; cursor:default; }
+  .bar .msg { font-size:13px; }
+  .bar .msg.bad { color:var(--bad); }
+  .bar .msg.ok { color:var(--ok); }
+  ul.issues { margin:4px 0; padding-left:18px; font-size:13px; }
+  ul.issues li.err { color:var(--bad); }
+  ul.issues li.warn { color:var(--warn); }
+  .pill { display:inline-block; font-size:12px; padding:1px 8px; border-radius:10px; background:#eef2ff; color:var(--accent); margin:0 4px 4px 0; }
+  .pill button { border:0; background:none; color:var(--bad); cursor:pointer; padding:0 0 0 4px; font:inherit; }
+  .photo-slot { border:1px solid var(--line); border-radius:6px; padding:8px; margin:6px 0; }
+  .photo-slot .thumbs img { height:90px; margin:4px 6px 0 0; border:1px solid var(--line); }
+  .small { font-size:12px; color:var(--muted); }
+  button.minor { font:inherit; font-size:12px; padding:2px 8px; border-radius:4px; border:1px solid #bbb; background:#fff; cursor:pointer; }
+  .bad-input { border-color:var(--bad) !important; background:#fef2f2; }
+  svg.mv { border:1px solid var(--line); background:#fff; }
+  .flips { display:flex; flex-wrap:wrap; gap:6px; margin:8px 0; }
+  .flips button { font:inherit; font-size:13px; padding:4px 10px; border-radius:6px; border:1px solid #bbb; background:#fff; cursor:pointer; }
+  .flips button.mountain { border-color:#c2410c; background:#fff7ed; }
+  .flips button.valley { border-color:#1d4ed8; background:#eff6ff; }
+  .flips button.flat { color:var(--muted); }
+  #shape svg { width:100%; height:auto; border:1px solid var(--line); }
+  #shape.busy { opacity:.5; }
+  #zoom { display:none; position:fixed; inset:0; background:rgba(0,0,0,.8); z-index:10; overflow:auto; cursor:zoom-out; }
+  #zoom img { display:block; margin:20px auto; max-width:none; background:#fff; }
+</style>
+</head>
+<body>
+<nav>
+  <h1>Gate 4A physical review</h1>
+  <div class="sub">Development structures only. Record only what you saw on your physical sample. <b>Unknown is always better than a guess.</b></div>
+  <div id="designs"></div>
+  <div class="sub" style="margin-top:14px">Sections</div>
+  <a href="#s-shape">Folded shape (live)</a>
+  <a href="#s-setup">1. Print, material, you</a>
+  <a href="#s-folds">2. Folds</a>
+  <a href="#s-panels">3. Panels</a>
+  <a href="#s-rel">4. Panel relationships</a>
+  <a href="#s-steps">5. Assembly steps</a>
+  <a href="#s-photos">6. Photos</a>
+  <a href="#s-done">7. Notes and status</a>
+</nav>
+<main id="main">Loading…</main>
+<div class="bar"><button id="save" disabled>Save</button><span class="msg" id="msg"></span></div>
+<div id="zoom"><img alt="kit preview, full size"></div>
+<script>
+"use strict";
+let S = null, cur = null, rec = null, dirty = false;
+const $ = (s, r = document) => r.querySelector(s);
+const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+const LABEL = {
+  folded: { yes: "Folded", no: "Stays flat", unknown: "Unknown" },
+  direction: { mountain: "Mountain", valley: "Valley", unknown: "Unknown" },
+  angle: { "0": "0° (flat)", "45": "45°", "90": "90°", "135": "135°", "180": "180° (flat back)", custom: "Other…", unknown: "Unknown" },
+  confidence: { "physically-established": "Checked on the sample", probable: "Probable", unknown: "Unknown" },
+  printedFace: { exterior: "Outside", interior: "Inside", "mixed-occluded": "Mixed / hidden", unknown: "Unknown" },
+  arrowDirection: { up: "Up", right: "Right", down: "Down", left: "Left", "not-visible": "Not visible", unknown: "Unknown" },
+  finalFace: { front: "Front", back: "Back", left: "Left", right: "Right", top: "Top", bottom: "Bottom", interior: "Inside (not a face)", other: "Other", unknown: "Unknown" },
+  relation: { adjacent: "meets (edge to edge) after assembly", overlaps: "overlaps", tuck: "tucks into", slot: "slots into", glue: "is glued to" },
+  overlapOuter: { a: "first panel is outermost", b: "second panel is outermost", unknown: "order unknown" },
+  joinType: { none: "None", "fold-only": "Fold only", glue: "Glue", tuck: "Tuck", slot: "Slot", tape: "Tape", other: "Other", unknown: "Unknown" },
+  paper: { letter: "US Letter", a4: "A4", other: "Other" },
+  yesNoUnknown: { yes: "Yes", no: "No", unknown: "Unknown" },
+  status: { "in-progress": "In progress", complete: "Complete — ready for review" },
+};
+const SLOT_LABEL = { flatBeforeCutting: "Flat printed sheet, before cutting", cutAndScored: "Cut and scored sheet, still flat", partlyAssembled: "Partly assembled", assembledFront: "Assembled: front", assembledBack: "Assembled: back", assembledTop: "Assembled: top", assembledBottom: "Assembled: bottom", perspective: "Assembled: one view showing at least three faces", other: "Any other photos (optional)" };
+
+function sel(key, value, onchange, opts = {}) {
+  const s = document.createElement("select");
+  const vals = opts.values ?? S.enums[key];
+  if (opts.allowNull) s.append(new Option("—", ""));
+  for (const v of vals) s.append(new Option(LABEL[key]?.[v] ?? v, v));
+  s.value = value ?? "";
+  const mark = () => s.classList.toggle("unknown", s.value === "unknown" || s.value === "");
+  mark();
+  s.onchange = () => { mark(); onchange(s.value === "" ? null : s.value); touch(); };
+  return s;
+}
+function txt(value, onchange, cls = "note", type = "text") {
+  const i = document.createElement("input");
+  i.type = type; i.className = cls; i.value = value ?? "";
+  i.oninput = () => { onchange(i.value); touch(); };
+  return i;
+}
+const nullIfEmpty = (s) => (s.trim() === "" ? null : s);
+const numOrNull = (s) => (s.trim() === "" ? null : Number(s));
+function touch() { dirty = true; $("#save").disabled = false; $("#msg").className = "msg"; $("#msg").textContent = "Unsaved changes"; refold(); }
+
+// Live picture: the unsaved draft folded by the transform engine on the local server. Nothing is written.
+let foldTimer = null, foldSeq = 0, dirSel = {};
+function refold() {
+  clearTimeout(foldTimer);
+  foldTimer = setTimeout(async () => {
+    const box = $("#shape"); if (!box) return;
+    const seq = ++foldSeq, id = cur;
+    box.classList.add("busy");
+    const r = await fetch(`/api/fold/${id}`, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(rec) });
+    const j = await r.json();
+    if (seq !== foldSeq || id !== cur) return;
+    box.classList.remove("busy");
+    if (!r.ok) { box.innerHTML = `<p class="help" style="color:var(--bad)">Could not fold: ${esc(j.error)}</p>`; return; }
+    box.innerHTML = j.svg +
+      (j.problems.length ? `<p class="help" style="color:var(--bad)"><b>Physically impossible as set:</b></p><ul class="issues">${j.problems.map((p) => `<li class="err">${esc(p)}</li>`).join("")}</ul>` : `<p class="help" style="color:var(--ok)">No panels pass through each other.</p>`) +
+      (j.unknown.length ? `<p class="small">Not drawn because a fold on the way is Unknown: ${esc(j.unknown.join(", "))}</p>` : "");
+    flipButtons();
+  }, 120);
+}
+function flipButtons() {
+  const el = $("#flips"); if (!el) return;
+  const M = S.designs.find((x) => x.designId === cur).manifest;
+  el.innerHTML = "";
+  for (const f of M.folds) {
+    const r = rec.folds[f.foldId];
+    const b = document.createElement("button");
+    const flat = r.folded === "no";
+    b.className = flat ? "flat" : r.direction;
+    const ang = r.angle === "custom" ? `${r.customAngleDeg ?? "?"}°` : r.angle === "unknown" ? "angle ?" : `${r.angle}°`;
+    b.textContent = flat ? `${f.foldId} flat` : `${f.foldId} ${LABEL.direction[r.direction]} ${ang}`;
+    b.title = flat ? "Recorded as staying flat; change it in the Folds table" : "Click to flip between mountain and valley";
+    b.disabled = flat;
+    b.onclick = () => {
+      r.direction = r.direction === "valley" ? "mountain" : "valley";
+      if (dirSel[f.foldId]) { dirSel[f.foldId].value = r.direction; dirSel[f.foldId].classList.remove("unknown"); }
+      touch(); flipButtons();
+    };
+    el.append(b);
+  }
+}
+function idList(value, valid, onchange) {
+  const i = txt(value.join(", "), (v) => {
+    const ids = v.split(/[\s,]+/).map((x) => x.trim().toUpperCase()).filter(Boolean);
+    i.classList.toggle("bad-input", ids.some((x) => !valid.includes(x)));
+    onchange([...new Set(ids)]);
+  }, "note");
+  i.placeholder = "e.g. " + valid.slice(0, 2).join(", ");
+  return i;
+}
+function row(cells) { const tr = document.createElement("tr"); for (const c of cells) { const td = document.createElement("td"); if (c instanceof Node) td.append(c); else td.innerHTML = c; tr.append(td); } return tr; }
+
+async function load(keep) {
+  S = await (await fetch("/api/state")).json();
+  const nav = $("#designs");
+  nav.innerHTML = "";
+  for (const d of S.designs) {
+    const b = document.createElement("button");
+    b.className = "design" + (d.designId === cur ? " on" : "");
+    const c = d.validation.completeness;
+    b.innerHTML = `${esc(d.designId)}<span class="st ${c.ready ? "ready" : ""}">${c.ready ? "ready for review" : `${c.counts.folds - c.counts.foldsUnknown}/${c.counts.folds} folds recorded · ${c.counts.photoSlotsFilled}/8 photo views`}</span>`;
+    b.onclick = () => { if (dirty && !confirm("You have unsaved changes. Leave without saving?")) return; cur = d.designId; dirty = false; render(); load(true); };
+    nav.append(b);
+  }
+  if (!cur) cur = S.designs[0].designId;
+  if (!keep) render();
+}
+
+function render() {
+  const d = S.designs.find((x) => x.designId === cur);
+  rec = JSON.parse(JSON.stringify(d.annotation));
+  const M = d.manifest;
+  const foldIds = M.folds.map((f) => f.foldId);
+  const panelIds = M.panels.map((p) => p.panel);
+  const main = $("#main");
+  main.innerHTML = "";
+  $("#save").disabled = true;
+
+  const h = (html) => { const e = document.createElement("div"); e.innerHTML = html; main.append(...e.childNodes); };
+  h(`<div class="preview"><img src="/kit/${cur}/preview.png?${d.manifestSha256.slice(0, 8)}" alt="${cur} kit preview" id="pv"><div class="side">
+    <h1 style="margin:0 0 6px;font-size:20px">${cur}</h1>
+    <p class="help">Print <b>benchmark/physical-dev/${cur}/print-letter.pdf</b> (or print-a4.pdf) at <b>100% / actual size</b>, then cut the solid lines, score the dashed lines and assemble the structure the way it naturally goes together. Instructions: <b>${cur}/README.md</b>. Click the drawing to enlarge it.</p>
+    <p class="help"><b>The inked side is the printed reference face.</b> Every mountain/valley and outside/inside answer is judged from that side. Every grey arrow points to the top of the flat printed sheet.</p>
+    <p class="help">Nothing on this page is pre-filled from the drawing. Every answer starts as <b>Unknown</b>, and Unknown is a good answer whenever you are not sure.</p>
+    <div id="issues"></div></div></div>`);
+  showIssues(d.validation);
+  $("#pv").onclick = () => { const z = $("#zoom"); z.querySelector("img").src = $("#pv").src; z.style.display = "block"; };
+
+  // Folded shape (live)
+  h(`<h2 id="s-shape">Folded shape (live)</h2><p class="help">Your sheet, folded by the fold answers on this page. <b>Click a fold to flip it between mountain and valley</b>; the picture redraws. When it matches the book drawing and your sample, press Save. Nothing changes until you save. Angles and "stays flat" are set in the Folds table below.</p>
+    <div class="flips" id="flips"></div><div id="shape"><p class="help">Folding…</p></div>`);
+  dirSel = {};
+
+  // 1. Setup
+  h(`<h2 id="s-setup">1. Print, material, you</h2><p class="help">Measure the printed square (it should be 25.4 mm) and the bar (it should be 50 mm). Write what you actually measure, even if it is exact.</p>`);
+  const g = document.createElement("div"); g.className = "grid";
+  const field = (label, el) => { const l = document.createElement("label"); l.textContent = label; g.append(l, el); };
+  field("Your name", txt(rec.annotator.name, (v) => (rec.annotator.name = nullIfEmpty(v)), "wide"));
+  field("Your role", txt(rec.annotator.role, (v) => (rec.annotator.role = nullIfEmpty(v)), "wide"));
+  field("Date of the physical review", txt(rec.date, (v) => (rec.date = nullIfEmpty(v)), "", "date"));
+  field("Material (e.g. 250 gsm card, 80 gsm paper)", txt(rec.material.stock, (v) => (rec.material.stock = nullIfEmpty(v)), "wide"));
+  field("Material note (optional)", txt(rec.material.note, (v) => (rec.material.note = nullIfEmpty(v)), "wide"));
+  field("Paper size printed on", sel("paper", rec.printScale.paper, (v) => (rec.printScale.paper = v), { allowNull: true }));
+  field("Printed at 100% / actual size?", sel("yesNoUnknown", rec.printScale.printedAtActualSize, (v) => (rec.printScale.printedAtActualSize = v)));
+  const sq = txt(rec.printScale.squareMeasuredMm, (v) => (rec.printScale.squareMeasuredMm = numOrNull(v)), "num", "number"); sq.step = "0.1";
+  const br = txt(rec.printScale.barMeasuredMm, (v) => (rec.printScale.barMeasuredMm = numOrNull(v)), "num", "number"); br.step = "0.1";
+  field("1-inch square, measured (mm)", sq);
+  field("50 mm bar, measured (mm)", br);
+  main.append(g);
+
+  // 2. Folds
+  h(`<h2 id="s-folds">2. Folds</h2>
+  <div class="help" style="display:flex;gap:18px;align-items:flex-start">
+  <svg class="mv" width="260" height="96" viewBox="0 0 260 96" aria-label="mountain and valley seen from the inked side">
+    <text x="10" y="14" font-size="11" fill="#111">Seen from the inked side (eye above):</text>
+    <g stroke="#111" stroke-width="2" fill="none"><path d="M15 80 L60 45 L105 80"/><path d="M150 45 L195 80 L240 45"/></g>
+    <g stroke="#1d4ed8" stroke-width="3"><path d="M15 80 L60 45"/><path d="M150 45 L195 80"/></g>
+    <text x="22" y="94" font-size="11" fill="#111">Mountain: ridge toward you</text>
+    <text x="150" y="94" font-size="11" fill="#111">Valley: a V you look into</text>
+    <text x="10" y="30" font-size="10" fill="#1d4ed8">blue = inked side</text>
+  </svg>
+  <div><b>Folded</b>: is this hinge folded in the finished object, or does it stay flat?<br>
+  <b>Direction</b>, looking at the inked side of the flat sheet: <b>valley</b> = the two panels come up toward you and their inked faces meet inside the fold; <b>mountain</b> = they go away from you and the inked faces end up outside.<br>
+  <b>Angle</b> = how far the fold has turned from flat in the finished object: 0° flat, 90° right angle, 180° folded flat back on the other panel.<br>
+  <b>Confidence</b>: "Checked on the sample" only if you physically checked it.</div></div>`);
+  const ft = document.createElement("table");
+  ft.innerHTML = "<tr><th>Fold id</th><th>Hinges panels</th><th>Folded?</th><th>Direction (from inked side)</th><th>Finished angle</th><th>Confidence</th><th>Note</th></tr>";
+  for (const f of M.folds) {
+    const r = rec.folds[f.foldId];
+    const custom = txt(r.customAngleDeg, (v) => (r.customAngleDeg = numOrNull(v)), "num", "number");
+    custom.placeholder = "degrees"; custom.min = 0; custom.max = 180;
+    custom.style.display = r.angle === "custom" ? "" : "none";
+    const ang = document.createElement("span");
+    ang.append(sel("angle", r.angle, (v) => { r.angle = v; custom.style.display = v === "custom" ? "" : "none"; if (v !== "custom") { r.customAngleDeg = null; custom.value = ""; } }), " ", custom);
+    dirSel[f.foldId] = sel("direction", r.direction, (v) => (r.direction = v));
+    ft.append(row([`<b>${esc(f.foldId)}</b>`, `<span class="small">${esc(f.panels.join(" – "))}</span>`, sel("folded", r.folded, (v) => (r.folded = v)), dirSel[f.foldId], ang, sel("confidence", r.confidence, (v) => (r.confidence = v)), txt(r.note, (v) => (r.note = nullIfEmpty(v)))]));
+  }
+  main.append(ft);
+
+  // 3. Panels
+  h(`<h2 id="s-panels">3. Panels</h2><p class="help">
+  <b>Inked face finishes</b>: does this panel's inked side end up on the outside or the inside of the finished object? "Mixed / hidden" if it is partly covered or you cannot tell.<br>
+  <b>Arrow points</b>: stand the finished object the way it naturally sits, and look straight at this panel's inked side (from outside or inside, wherever the ink is). For an upright panel, up is up. For a top or bottom panel, turn your view so the object's front edge is at the bottom of what you see; then "up" means toward the back. Choose "Not visible" if you cannot see the arrow.<br>
+  <b>Final face</b>: only if it is obvious (front, back, left, right, top, bottom, inside). Otherwise leave Unknown.</p>`);
+  const pt = document.createElement("table");
+  pt.innerHTML = "<tr><th>Panel</th><th>Inked face finishes</th><th>Arrow points</th><th>Final face</th><th>Note</th></tr>";
+  for (const p of M.panels) {
+    const r = rec.panels[p.panel];
+    pt.append(row([`<b>${esc(p.panel)}</b>${p.arrow ? "" : ' <span class="small">(no arrow)</span>'}`, sel("printedFace", r.printedFace, (v) => (r.printedFace = v)), sel("arrowDirection", r.arrowDirection, (v) => (r.arrowDirection = v)), sel("finalFace", r.finalFace, (v) => (r.finalFace = v)), txt(r.note, (v) => (r.note = nullIfEmpty(v)))]));
+  }
+  main.append(pt);
+
+  // 4. Relationships
+  h(`<h2 id="s-rel">4. Panel relationships</h2><p class="help">Record only what you physically observed: panels that are apart on the flat sheet but <b>meet edge to edge</b> once assembled, panels that <b>overlap</b> (and which is outermost, seen from outside), and panels that <b>tuck</b>, <b>slot</b> or are <b>glued</b> together.</p>`);
+  const rt = document.createElement("table");
+  const relRows = () => {
+    rt.innerHTML = "<tr><th>Panel</th><th>Relationship</th><th>Panel</th><th>Overlap order</th><th>Note</th><th></th></tr>";
+    rec.relations.forEach((x, i) => {
+      const outer = x.kind === "overlaps" ? sel("overlapOuter", x.outer ?? "unknown", (v) => (x.outer = v)) : document.createTextNode("—");
+      const del = document.createElement("button"); del.className = "minor"; del.textContent = "Remove";
+      del.onclick = () => { rec.relations.splice(i, 1); relRows(); touch(); };
+      rt.append(row([sel("panel", x.a, (v) => (x.a = v), { values: panelIds }), sel("relation", x.kind, (v) => { x.kind = v; x.outer = v === "overlaps" ? "unknown" : null; relRows(); }), sel("panel", x.b, (v) => (x.b = v), { values: panelIds }), outer, txt(x.note, (v) => (x.note = nullIfEmpty(v))), del]));
+    });
+  };
+  relRows();
+  const addRel = document.createElement("button"); addRel.className = "minor"; addRel.textContent = "+ Add a relationship";
+  addRel.onclick = () => { rec.relations.push({ a: panelIds[0], b: panelIds[1], kind: "adjacent", outer: null, note: null }); relRows(); touch(); };
+  main.append(rt, addRel);
+
+  // 5. Steps
+  h(`<h2 id="s-steps">5. Assembly steps</h2><p class="help">The actions you actually performed, in order, in your own words. Optionally list the fold ids and panel ids involved (comma-separated) and the join used.</p>`);
+  const st = document.createElement("table");
+  const stepRows = () => {
+    st.innerHTML = "<tr><th>#</th><th>What you did</th><th>Fold ids</th><th>Panel ids</th><th>Join</th><th>Note</th><th></th></tr>";
+    rec.assembly.steps.forEach((s, i) => {
+      const ctl = document.createElement("span");
+      for (const [label, fn] of [["↑", () => i > 0 && rec.assembly.steps.splice(i - 1, 0, rec.assembly.steps.splice(i, 1)[0])], ["↓", () => i < rec.assembly.steps.length - 1 && rec.assembly.steps.splice(i + 1, 0, rec.assembly.steps.splice(i, 1)[0])], ["Remove", () => rec.assembly.steps.splice(i, 1)]]) {
+        const b = document.createElement("button"); b.className = "minor"; b.textContent = label; b.onclick = () => { fn(); stepRows(); touch(); }; ctl.append(b, " ");
+      }
+      st.append(row([String(i + 1), txt(s.action, (v) => (s.action = v), "wide"), idList(s.folds, foldIds, (v) => (s.folds = v)), idList(s.panels, panelIds, (v) => (s.panels = v)), sel("joinType", s.joinType, (v) => (s.joinType = v)), txt(s.note, (v) => (s.note = nullIfEmpty(v))), ctl]));
+    });
+  };
+  stepRows();
+  const addStep = document.createElement("button"); addStep.className = "minor"; addStep.textContent = "+ Add a step";
+  addStep.onclick = () => { rec.assembly.steps.push({ action: "", folds: [], panels: [], joinType: "unknown", note: null }); stepRows(); touch(); };
+  main.append(st, addStep);
+
+  // 6. Photos
+  h(`<h2 id="s-photos">6. Photos</h2><p class="help">Upload each photo here (it is copied into <b>benchmark/physical-dev/${cur}/photos/</b> and never overwritten), or copy files into that folder yourself and pick them from the list. Photos are evidence for review only; nothing is read from them automatically.</p>`);
+  const ph = document.createElement("div");
+  const photoRows = () => {
+    ph.innerHTML = "";
+    for (const slot of [...S.photoSlots, "other"]) {
+      const box = document.createElement("div"); box.className = "photo-slot";
+      box.innerHTML = `<b>${esc(SLOT_LABEL[slot])}</b>${slot === "other" ? "" : rec.photos[slot].length ? "" : ' <span class="small" style="color:var(--warn)">(needed)</span>'}<div class="list"></div><div class="thumbs"></div>`;
+      for (const f of rec.photos[slot]) {
+        const p = document.createElement("span"); p.className = "pill"; p.textContent = f;
+        const x = document.createElement("button"); x.textContent = "×"; x.title = "Remove from this view (the file stays in the folder)";
+        x.onclick = () => { rec.photos[slot] = rec.photos[slot].filter((y) => y !== f); photoRows(); touch(); };
+        p.append(x); box.querySelector(".list").append(p);
+        if (/\.(jpe?g|png|webp)$/i.test(f) && d.photos.includes(f)) { const im = document.createElement("img"); im.src = `/photos/${cur}/${encodeURIComponent(f)}`; im.alt = f; box.querySelector(".thumbs").append(im); }
+      }
+      const pick = document.createElement("select"); pick.append(new Option("Add a file from the photos folder…", ""));
+      for (const f of d.photos) if (!rec.photos[slot].includes(f)) pick.append(new Option(f, f));
+      pick.onchange = () => { if (pick.value) { rec.photos[slot].push(pick.value); photoRows(); touch(); } };
+      const up = document.createElement("input"); up.type = "file"; up.accept = ".jpg,.jpeg,.png,.webp,.heic,.heif"; up.multiple = true;
+      up.onchange = async () => {
+        for (const file of up.files) {
+          const r = await fetch(`/api/photo/${cur}?name=${encodeURIComponent(file.name)}`, { method: "POST", body: file });
+          const j = await r.json();
+          if (!r.ok) { alert(j.error); continue; }
+          d.photos = j.photos; rec.photos[slot].push(j.name);
+        }
+        photoRows(); touch();
+      };
+      const ctl = document.createElement("div"); ctl.style.marginTop = "6px"; ctl.append(pick, "  or upload: ", up);
+      box.append(ctl); ph.append(box);
+    }
+  };
+  photoRows();
+  main.append(ph);
+
+  // 7. Notes and status
+  h(`<h2 id="s-done">7. Notes and status</h2><p class="help">Anything odd: folds that would not sit, panels that did not meet, things you were unsure about. Set the status to Complete only when you have recorded everything you physically checked. Unknown answers are fine; the page lists what is still missing.</p>`);
+  const ta = document.createElement("textarea"); ta.rows = 5; ta.value = rec.notes ?? ""; ta.oninput = () => { rec.notes = nullIfEmpty(ta.value); touch(); };
+  main.append(ta);
+  const sw = document.createElement("p"); sw.append("Status: ", sel("status", rec.status, (v) => (rec.status = v))); main.append(sw);
+  flipButtons(); refold();
+}
+
+function showIssues(v) {
+  const el = $("#issues"); if (!el) return;
+  const c = v.completeness;
+  el.innerHTML = `<p class="help"><b>${c.ready ? "Everything the freeze needs is recorded." : "Still missing:"}</b></p>
+  <ul class="issues">${c.missing.map((m) => `<li>${esc(m)}</li>`).join("")}${v.errors.map((m) => `<li class="err">${esc(m)}</li>`).join("")}${v.warnings.map((m) => `<li class="warn">${esc(m)}</li>`).join("")}</ul>
+  <p class="small">Folds: ${c.counts.folds - c.counts.foldsUnknown}/${c.counts.folds} recorded, ${c.counts.foldsEstablished} checked on the sample · Panels: ${c.counts.panels - c.counts.panelsPrintedFaceUnknown}/${c.counts.panels} with inked face recorded · Photo views: ${c.counts.photoSlotsFilled}/8 · Steps: ${c.counts.steps}</p>`;
+}
+
+async function save() {
+  $("#save").disabled = true;
+  const r = await fetch(`/api/annotation/${cur}`, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(rec) });
+  const v = await r.json();
+  if (!r.ok) {
+    $("#msg").className = "msg bad"; $("#msg").textContent = "Not saved: " + (v.errors ?? [v.error]).join("; "); $("#save").disabled = false;
+    if (v.errors) showIssues(v);
+    return;
+  }
+  dirty = false;
+  $("#msg").className = "msg ok"; $("#msg").textContent = `Saved ${new Date().toLocaleTimeString()}` + (v.warnings.length ? ` — ${v.warnings.length} warning(s), see the list at the top` : "");
+  await load(true);
+  showIssues(v);
+}
+$("#save").onclick = save;
+document.addEventListener("keydown", (e) => { if ((e.ctrlKey || e.metaKey) && e.key === "s") { e.preventDefault(); if (dirty) save(); } });
+window.addEventListener("beforeunload", (e) => { if (dirty) { e.preventDefault(); e.returnValue = ""; } });
+$("#zoom").onclick = () => ($("#zoom").style.display = "none");
+load();
+</script>
+</body>
+</html>
